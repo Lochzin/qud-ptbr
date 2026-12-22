@@ -21,18 +21,19 @@ Tradução completa do Caves of Qud para o português do Brasil: menus, itens, c
 
 [h2]O que está incluído[/h2]
 [list]
-[*] Cerca de 98% dos textos de XML traduzidos (interface, criaturas, itens, missões, diálogos).
+[*] Mais de 99% dos textos traduzidos (interface, criaturas, itens, missões, diálogos), além de textos escritos direto no código do jogo (combate, diário, categorias do inventário).
 [*] Gramática em português: concordância de gênero e número, contrações (da, no, pelo, à), verbos conjugados, artigos e pronomes.
-[*] Textos procedurais (HistorySpice): culinária, lendas, vilas, lápides e livros gerados, em português.
+[*] Textos procedurais (HistorySpice): culinária, lendas, vilas e lápides, em português.
+[*] [b]Livros da biblioteca em português[/b]: os livros gerados pelo jogo (estantes, tatuagens, trechos legíveis) são montados a partir de textos em português de época: Livro de Esopo (séc. XV), Cantigas de Santa Maria, Fernão Lopes, Camões, Vieira e outros. O texto é aleatório e a grafia antiga é proposital.
 [*] Nomes inventados do jogo traduzidos de forma criativa. Passe o mouse sobre o nome sublinhado para ver o original em inglês.
 [*] Idioma extra [b]"português + original (comparar)"[/b]: mostra o texto em português e o original ao lado, para estudar ou comparar.
 [/list]
 
 [h2]Limitações conhecidas[/h2]
 [list]
-[*] A biblioteca de poemas (LibraryCorpus) fica em inglês.
+[*] Os 46 "segredos" da Casa Isner continuam em inglês.
 [*] Alguns textos gerados ainda aparecem em inglês (pronomes de entidade em algumas lendas).
-[*] Objetos e textos já criados em um save antigo mantêm o idioma em que foram gerados; para ver tudo em português, comece um personagem novo.
+[*] Objetos, livros e textos já criados em um save antigo mantêm o idioma em que foram gerados; para ver tudo em português, comece um personagem novo.
 [*] O sublinhado do nome original só funciona em títulos, menus e nomes; ainda não em descrições longas.
 [*] Não é possível trocar de idioma sem reiniciar o jogo.
 [/list]
@@ -120,18 +121,19 @@ A Brazilian Portuguese translation of Caves of Qud: menus, items, creatures, que
 
 [h2]What is included[/h2]
 [list]
-[*] About 98% of the XML text translated (interface, creatures, items, quests, dialogue).
+[*] Over 99% of the text translated (interface, creatures, items, quests, dialogue), plus text hard-coded in the game (combat, journal, inventory categories).
 [*] Portuguese grammar: gender and number agreement, contractions (da, no, pelo, à), conjugated verbs, articles and pronouns.
-[*] Procedural text (HistorySpice): cooking, legends, villages, tombstones and generated books, in Portuguese.
+[*] Procedural text (HistorySpice): cooking, legends, villages and tombstones, in Portuguese.
+[*] [b]Library books in Portuguese[/b]: the books the game generates (shelves, tattoos, legible excerpts) are built from period Portuguese texts: Livro de Esopo (15th c.), Cantigas de Santa Maria, Fernão Lopes, Camões, Vieira and others. The text is random and the old spelling is intentional.
 [*] Invented names translated creatively. Hover the underlined name to see the original English.
 [*] Extra language [b]"português + original (comparar)"[/b]: shows Portuguese with the original English next to it, for studying or checking translations.
 [/list]
 
 [h2]Known limitations[/h2]
 [list]
-[*] The poem library (LibraryCorpus) stays in English.
+[*] The 46 "secrets" of the Isner house stay in English.
 [*] Some generated legends still show English pronouns.
-[*] Saves created before an update keep their old text; start a new character to see everything in Portuguese.
+[*] Items, books and text created in an old save keep their old language; start a new character to see everything in Portuguese.
 [*] The name hover works on titles, menus and names, not yet inside long descriptions.
 [*] Switching language requires a restart (game limitation).
 [/list]
@@ -264,4 +266,32 @@ Spotted an odd translation, a better term or an agreement error? Suggest it here
 
 [hr][/hr]
 [quote]Invented names (Fuso, Palafita dos Seis Dias, betilo...) were translated creatively. Suggestions and votes from other players help decide changes.[/quote]
+```
+
+# Nota de alteração para o upload da 0.3.9b (campo "change note")
+
+```
+[b]0.3.9b[/b]
+[list]
+[*] [b]Livros da biblioteca em português[/b]: os livros gerados pelo jogo (estantes, bibliotecas, tatuagens, trechos legíveis) agora são montados a partir de textos em português: Livro de Esopo (séc. XV), Cantigas de Santa Maria, Fernão Lopes, Camões, Vieira, Bernardim, Gil Vicente, Augusto dos Anjos, Pessoa e o texto do próprio jogo. A grafia é a de época de propósito. No modo "comparar" aparece o aviso de que o texto é gerado e não tem original.
+[*] [b]Combate e verbos[/b]: verbos conjugados (acerta, erra, esquiva) e frases de combate em português.
+[*] [b]Mais textos do código traduzidos[/b]: categorias do inventário, diário, ordinais (13º), "dracma", mensagens avulsas.
+[*] [b]Nomes[/b]: canossalgue (antes "salmoureira"), pedra de sal; fala da Yrame corrigida.
+[*] [b]Modo comparar[/b]: o original em inglês volta a aparecer sublinhado e nas descrições longas; sem textos técnicos soltos.
+[*] Livros já gerados em saves antigos continuam com o texto antigo: comece um personagem novo para ver os livros em português.
+[/list]
+```
+
+# Change note for the 0.3.9b upload
+
+```
+[b]0.3.9b[/b]
+[list]
+[*] [b]Library books in Portuguese[/b]: generated books (shelves, libraries, tattoos, legible excerpts) are now built from Portuguese texts: Livro de Esopo (15th c.), Cantigas de Santa Maria, Fernão Lopes, Camões, Vieira, Bernardim, Gil Vicente, Augusto dos Anjos, Pessoa and the game's own text. Period spelling is intentional. In the "compare" language a notice says the text is generated and has no original.
+[*] [b]Combat and verbs[/b]: conjugated verbs (hits, misses, dodges) and combat sentences in Portuguese.
+[*] [b]More hard-coded text translated[/b]: inventory categories, journal, ordinals (13th), "dram", stray messages.
+[*] [b]Names[/b]: canossalgue (was "salmoureira"), pedra de sal; Yrame's line fixed.
+[*] [b]Compare mode[/b]: the English original is underlined again and shown in long descriptions; no stray technical text.
+[*] Books already generated in old saves keep the old text: start a new character to see Portuguese books.
+[/list]
 ```

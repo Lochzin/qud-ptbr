@@ -8,3 +8,7 @@ release/
 __pycache__/
 QudPTBR-diag.txt
 Thumbs.db
+corpus-fontes/
+
+# corpus gerado (regeneravel com ferramentas/corpus_gerar.py)
+extras/LibraryCorpus*.json

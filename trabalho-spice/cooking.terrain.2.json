@@ -1,0 +1,179 @@
+{
+  "cooking": {
+    "terrain": {
+      "LakeHinnom=": {
+        "someIngredients": [
+          "algas",
+          "casca de ovo de svardym",
+          "kelp",
+          "estilhaços de cristaço",
+          "bochecha de perca",
+          "carne de peixe",
+          "salmoura",
+          "pelo de enguia",
+          "esponja de túnel",
+          "baba de svardym",
+          "água algal"
+        ],
+        "aIngredients": [
+          "perca-prisma",
+          "escama de perca",
+          "pena de esh branco",
+          "dólar de sucata",
+          "espinho de dólar de sucata",
+          "esponja",
+          "massa esponjosa",
+          "dedo de coral",
+          "estilhaço de cristaço",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "PalladiumReef=": {
+        "someIngredients": [
+          "coral vermelho",
+          "coral azul",
+          "coral dourado",
+          "paládio",
+          "algas",
+          "casca de ovo de svardym",
+          "cristal de sucata",
+          "sucata de metal",
+          "sucata eletrônica",
+          "kelp",
+          "estilhaços de cristaço",
+          "bochecha de perca",
+          "carne de peixe",
+          "salmoura",
+          "pelo de enguia",
+          "esponja de túnel",
+          "baba de svardym",
+          "água algal"
+        ],
+        "aIngredients": [
+          "pólipo de coral",
+          "escora de paládio",
+          "perca-prisma",
+          "escama de perca",
+          "pena de esh branco",
+          "dólar de sucata",
+          "espinho de dólar de sucata",
+          "esponja",
+          "massa esponjosa",
+          "dedo de coral",
+          "estilhaço de cristaço",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "MoonStair=": {
+        "someIngredients": [
+          "estática fria",
+          "néctar cristalino",
+          "estática diluída",
+          "ritmo psíquico",
+          "quartzo-vela",
+          "penugem quântica",
+          "sal algébrico",
+          "pó de quartzo",
+          "hexágonos",
+          "matéria-pensamento comprimida",
+          "fungo de entropia",
+          "folhas de árvore-falha",
+          "pelo de cauda de unimax",
+          "dreamcrunglem",
+          "fótons",
+          "formas-pensamento",
+          "flores de cristal"
+        ],
+        "aIngredients": [
+          "pétala de cristal",
+          "seixo de ritmo psíquico",
+          "hexágono",
+          "folha de árvore-falha",
+          "icosaedro",
+          "fóton",
+          "metacristal",
+          "número negativo",
+          "número imaginário",
+          "pena de carriça-onírica",
+          "folha de Chavvah, a Árvore da Vida",
+          "sólido platônico",
+          "escudete de casca-estelar",
+          "folha de capim-ruído",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "Brightsheol=": {
+        "someIngredients": [
+          "qualia indeterminável",
+          "pó de sonho",
+          "luz fraca",
+          "=spice:objectNouns.!random|pluralize= =spice:commonPhrases.astral.!random=",
+          "=spice:objectNouns.!random|pluralize= =spice:commonPhrases.astral.!random=",
+          "=spice:objectNouns.!random|pluralize= =spice:commonPhrases.astral.!random="
+        ],
+        "aIngredients": [
+          "=spice:objectNouns.!random= =spice:commonPhrases.astral.!random=",
+          "=spice:objectNouns.!random= =spice:commonPhrases.astral.!random=",
+          "=spice:objectNouns.!random= =spice:commonPhrases.astral.!random=",
+          "forma abstrata",
+          "memória turva",
+          "fóton",
+          "bit",
+          "byte"
+        ]
+      },
+      "Tzimtzlum=": {
+        "someIngredients": [
+          "amêijoas =spice:adjectives.!random="
+        ],
+        "aIngredients": [
+          "amêijoa =spice:adjectives.!random="
+        ]
+      },
+      "NorthSheva=": {
+        "someIngredients": [
+          "esporos cintilantes",
+          "esporos cintilantes",
+          "poeira estelar",
+          "restos erodidos de =spice:history.gospels.EarlySultanate.vehicle.!random=",
+          "restos erodidos de =spice:history.gospels.EarlySultanate.vehicle.!random=",
+          "=spice:objectNouns.!random|pluralize= =spice:commonPhrases.astral.!random=",
+          "líquido de observação",
+          "fagulhas da floresta",
+          "pó da Grande Máquina",
+          "luz ultravioleta",
+          "lascas de xisto negro",
+          "pó de Triangulum",
+          "matéria escura",
+          "exaustão de nave estelar",
+          "estrato estilhaçado",
+          "papel de cristaço trançado",
+          "flocos de labirintita",
+          "fumaça de turíbulo",
+          "pó de cromo desviado para o azul",
+          "pó de orquídea-estrela"
+        ],
+        "aIngredients": [
+          "=spice:objectNouns.!random= =spice:commonPhrases.astral.!random=",
+          "raspa de subestrato",
+          "semente =spice:adjectives.!random=",
+          "pino de uma antena-corneta",
+          "painel de fita solar",
+          "pino de uma subcorneta",
+          "caranguejinho",
+          "caco de uma cúpula de vidro",
+          "acoplamento de força",
+          "ímã de movimento",
+          "pino de uma corneta de adivinhação",
+          "acoplador holográfico",
+          "glifo eclíptico",
+          "esporo cintilante",
+          "esporo cintilante"
+        ]
+      }
+    }
+  }
+}

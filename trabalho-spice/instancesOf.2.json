@@ -1,0 +1,157 @@
+{
+  "instancesOf": {
+    "chantedOrSang=": [
+      "entoou",
+      "cantou",
+      "gritou",
+      "cantarolou",
+      "ecoou",
+      "rugiu"
+    ],
+    "marriageBlessing=": [
+      "=spice:commonPhrases.blessed.!random= sejam os =spice:commonPhrases.betrothed.!random=",
+      "=spice:commonPhrases.voice.!random= uma =spice:commonPhrases.prayer.!random= pelos =spice:commonPhrases.lovers.!random="
+    ],
+    "warrior=": [
+      "guerreiro",
+      "gladiador",
+      "campeão",
+      "mercenário",
+      "duelista",
+      "espadachim",
+      "machadeiro",
+      "adagueiro",
+      "pistoleiro",
+      "maceiro",
+      "=spice:personNouns.!random="
+    ],
+    "tutor=": [
+      "tutor",
+      "sofista",
+      "mentor",
+      "conferencista",
+      "erudito",
+      "áugure",
+      "cientista",
+      "filósofo",
+      "sábio",
+      "iconoclasta",
+      "historiador",
+      "escriba"
+    ],
+    "priest=": [
+      "sacerdote",
+      "herege",
+      "pontífice",
+      "monge",
+      "clérigo",
+      "pagão",
+      "anacoreta",
+      "sacerdotisa",
+      "apóstata"
+    ],
+    "kindred=": [
+      "parente",
+      "irmão de sangue",
+      "primo",
+      "aparentados",
+      "parentas",
+      "parentela",
+      "consanguíneo",
+      "irmão",
+      "irmã"
+    ],
+    "warriorAdj=": [
+      "nobre",
+      "honrado",
+      "temível",
+      "militante",
+      "cavalheiresco",
+      "impiedoso",
+      "feroz",
+      "brutal"
+    ],
+    "tutorAdj=": [
+      "sábio",
+      "astuto",
+      "douto",
+      "erudito",
+      "polêmico",
+      "cerebral",
+      "profundo",
+      "metódico"
+    ],
+    "priestAdj=": [
+      "piedoso",
+      "devoto",
+      "herético",
+      "divino",
+      "moral",
+      "santo",
+      "cismático",
+      "dissidente"
+    ],
+    "royalAdj=": [
+      "divino",
+      "imperial",
+      "soberano",
+      "sagrado",
+      "deífico",
+      "régio",
+      "real",
+      "adotivo"
+    ],
+    "warriorIdeal=": [
+      "bravura",
+      "ferocidade",
+      "honra",
+      "coragem",
+      "valor",
+      "violência",
+      "guarda",
+      "proteção",
+      "derramamento de sangue",
+      "guerra",
+      "combate",
+      "poder"
+    ],
+    "priestIdeal=": [
+      "devoção a deus",
+      "deus",
+      "divindade",
+      "virtude",
+      "piedade",
+      "Gjaus",
+      "fé",
+      "santidade"
+    ],
+    "warriorFoe=": [
+      "a morte",
+      "o morrer",
+      "o vazio",
+      "a mortalidade",
+      "o infortúnio",
+      "a batalha",
+      "os inimigos",
+      "os adversários",
+      "os rivais"
+    ],
+    "trembleBefore=": [
+      "temer",
+      "estremecer diante de",
+      "tremer diante de",
+      "ter pavor de",
+      "evitar",
+      "reverenciar"
+    ],
+    "tar=": [
+      "piche",
+      "asfalto",
+      "gosma",
+      "resina",
+      "cola",
+      "piche",
+      "piche"
+    ]
+  }
+}

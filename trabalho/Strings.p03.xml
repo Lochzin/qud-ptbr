@@ -1,0 +1,491 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="Resheph Gospel (closes tomb)" ID="In %=year=%, Resheph closed the gates to the Tomb of the Eaters, abdicated the throne, and dissolved the sultanate in order to lift the curse of the Gyre.">Em %=year=%, Resheph fechou os portões da Tumba dos Devoradores, abdicou do trono e dissolveu o sultanato para suspender a maldição do Gyre.</string>
+  <string Context="Resheph Gospel (dies)" ID="In %=year=%, Resheph, the Above, Ghost-in-Cerulean, the Coiled Lamb of Baetyls, died of natural causes. He was 216 years old.">Em %=year=%, Resheph, o Altíssimo, Fantasma-em-Cerúleo, o Cordeiro Enroscado dos Betilos, morreu de causas naturais. Tinha 216 anos de idade.</string>
+  <string Context="Resheph Gospel (founds harborage)" ID="After conferring with mysterious strangers, Resheph convinced them to help him found a harborage for the purpose of receiving visitors from across the clustered cosmos. They named it Starfarer's Quay.">Depois de confabular com estranhos misteriosos, Resheph convenceu-os a ajudá-lo a fundar um porto de abrigo com o propósito de receber visitantes de todo o cosmos aglomerado. Deram-lhe o nome de Starfarer's Quay.</string>
+  <string Context="Resheph Gospel (star experience)" ID="While traveling alone through the Rust Wells, Resheph came across a trove of gleaming stars in a bottle. From that day forth, he always kept some stardust on his person.">Viajando sozinho pelos Poços de Ferrugem, Resheph deparou-se com um tesouro de estrelas reluzentes numa garrafa. Daquele dia em diante, sempre trouxe consigo um pouco de poeira estelar.</string>
+  <string Context="Resheph Gospel (heals gyre 1)" ID="In %=year=%, the Gyre widened, and the first triad of plagues afflicted the land. The water was poisoned with salt, girshlings ravaged the fruit and wheat, and tongues rotted away in the mouths of kith and kin. Resheph walked below the chrome arches and healed the sick.">Em %=year=%, o Gyre se alargou, e a primeira tríade de pragas afligiu a terra. A água foi envenenada com sal, girshinhos devastaram as frutas e o trigo, e as línguas apodreceram nas bocas de parentes e aderentes. Resheph caminhou sob os arcos de cromo e curou os doentes.</string>
+  <string Context="Resheph Gospel (heals gyre 2)" ID="In %=year=%, the Gyre widened, and the second triad of plagues afflicted the land. The legs of kith and kin annealed to iron, darkness bloomed from the earth, and the svardym blackened the sky. Resheph walked below the chrome arches and healed the sick.">Em %=year=%, o Gyre se alargou, e a segunda tríade de pragas afligiu a terra. As pernas de parentes e aderentes temperaram-se em ferro, a escuridão brotou da terra, e o svardym enegreceu o céu. Resheph caminhou sob os arcos de cromo e curou os doentes.</string>
+  <string Context="Resheph Gospel (birth)" ID="One starry evening, a babe was found swaddled with its mouth full of circuits by a group of baetyls in Red Rock. They took him into their fold and fostered him, and he became known as Resheph, the Coiled Lamb of Baetyls.">Numa noite estrelada, um bebê foi encontrado enrolado em panos, com a boca cheia de circuitos, por um grupo de betilos em Pedra Vermelha. Eles o acolheram em seu meio e o criaram, e ele passou a ser conhecido como Resheph, o Cordeiro Enroscado dos Betilos.</string>
+  <string Context="Resheph Cognomen" ID="the Coiled Lamb of Baetyls">o Cordeiro Enroscado dos Betilos</string>
+  <string Context="Resheph Gospel (learns curse)" ID="At Starfarer's Quay, Resheph consulted with mysterious strangers and learned the secret of the Gyre. By cause of the misdeeds of the elder saads and sultans, star beings had levied a curse on Qud. Resheph vowed to make right from this wrong and redeem our doomed world.">Em Starfarer's Quay, Resheph consultou estranhos misteriosos e aprendeu o segredo do Gyre. Por causa dos malfeitos dos antigos saads e sultões, seres estelares haviam lançado uma maldição sobre Qud. Resheph jurou reparar esse mal e redimir nosso mundo condenado.</string>
+  <string Context="Resheph Gospel (meets Rebekah)" ID="While traveling near Bethesda Susa, Resheph lost control of his chariot and drove it off a cliff. Luckily, a local physician named Rebekah came to his rescue. Moved by her kindness, Resheph enrolled at a nearby hospice as her apprentice.">Viajando perto de Bethesda Susa, Resheph perdeu o controle de sua carruagem e a jogou de um penhasco. Por sorte, uma médica local chamada Rebekah veio em seu socorro. Tocado pela bondade dela, Resheph ingressou num hospício próximo como seu aprendiz.</string>
+  <string Context="Resheph Gospel (rebuffs Girsh)" ID="In %=year=%, the Gyre widened, and the final plague afflicted the land. The Girsh Nephilim rose from their cradles on the Moon Stair and slouched toward Qud to eat its young. Resheph rose to meet them in battle and cast them back.">Em %=year=%, o Gyre se alargou, e a praga final afligiu a terra. Os Girsh Nephilim ergueram-se de seus berços na Moon Stair e arrastaram-se rumo a Qud para devorar seus jovens. Resheph ergueu-se para enfrentá-los em batalha e os repeliu.</string>
+  <string Context="Resheph Gospel (weird sky)" ID="At twilight in the shadow of the Spindle, the people of Omonporch saw an image on the horizon that looked like a ghost bathed in cerulean. It was Resheph, and after he came and left Omonporch, the people built a monument to him, and thenceforth called him Ghost-in-Cerulean.">Ao crepúsculo, à sombra do Fuso, o povo de Omonporch viu no horizonte uma imagem que parecia um fantasma banhado em cerúleo. Era Resheph, e depois que ele veio e deixou Omonporch, o povo ergueu-lhe um monumento, e daí em diante o chamou de Fantasma-em-Cerúleo.</string>
+  <string Context="Resheph Cognomen" ID="Ghost-in-Cerulean">Fantasma-em-Cerúleo</string>
+  <string Context="HistoricEvent SecretRitual Gospel" ID="=spice:commonPhrases.whileExploringRegion.!random|capitalize=, =spice.entity:name= stumbled upon a clan of =faction.name= performing a secret ritual. Because of =spice.entity:possessivePronoun= =spice:elements.entity@elements[random].quality.!random=, they accepted =spice.entity:objectPronoun= into their fold and taught =spice.entity:objectPronoun= their secrets.">=spice:commonPhrases.whileExploringRegion.!random|capitalize=, =spice.entity:name= deparou com um clã de =faction.name= realizando um ritual secreto. Por causa de =spice:elements.entity@elements[random].quality.!random= =spice.entity:possessivePronoun=, eles acolheram =spice.entity:objectPronoun= em seu meio e ensinaram a =spice.entity:objectPronoun= os segredos do clã.</string>
+  <string Context="HistoricEvent SecretRitual tombInscription" ID="=spice:commonPhrases.remember.!random|capitalize= when, =spice:commonPhrases.whileExploringRegion.!random=, =spice.entity:name= taught a clan of =faction.name= the ritual of the =spice:history.gospels.RitualName.entity@era.!random=, which can only be performed by one with =spice.entity:possessivePronoun= =spice:elements.entity@elements[random].quality.!random=. The =faction.name= were =spice:commonPhrases.thankful.!random=, and in return they accepted =spice.entity:objectPronoun= into their fold and taught =spice.entity:objectPronoun= their secrets.">=spice:commonPhrases.remember.!random|capitalize= quando, =spice:commonPhrases.whileExploringRegion.!random=, =spice.entity:name= ensinou a um clã de =faction.name= o ritual do =spice:history.gospels.RitualName.entity@era.!random=, que só pode ser realizado por quem tem =spice:elements.entity@elements[random].quality.!random= =spice.entity:possessivePronoun=. Os =faction.name= ficaram =spice:commonPhrases.thankful.!random=, e em troca acolheram =spice.entity:objectPronoun= em seu meio e ensinaram a =spice.entity:objectPronoun= seus segredos.</string>
+  <string Context="HistoricEvent SecretRitual Gospel" ID="=spice:commonPhrases.whileExploringRegion.!random|capitalize=, =spice.entity:name= stumbled upon a clan of =faction.formattedName= performing a secret ritual. Because of =spice.entity:possessivePronoun= =spice:elements.entity@elements[random].quality.!random=, they furiously rebuked =spice.entity:objectPronoun= and declared =spice.entity:objectPronoun= a villain to their kind.">=spice:commonPhrases.whileExploringRegion.!random|capitalize=, =spice.entity:name= deparou com um clã de =faction.formattedName= realizando um ritual secreto. Por causa de =spice:elements.entity@elements[random].quality.!random= =spice.entity:possessivePronoun=, eles repreenderam =spice.entity:objectPronoun= com fúria e declararam =spice.entity:objectPronoun= um vilão para o seu povo.</string>
+  <string Context="HistoricEvent SecretRitual tombInscription" ID="=spice:commonPhrases.remember.!random|capitalize= when, =spice:commonPhrases.whileExploringRegion.!random=, =spice.entity:name= taught a clan of =faction.name= the ritual of the =spice:history.gospels.RitualName.entity@era.!random=, which can only be performed by one with =spice.entity:possessivePronoun= =spice:elements.entity@elements[random].quality.!random=. The treacherous =faction.name= =spice:instancesOf.brokeFaithWith.!random= =spice.entity:objectPronoun= and stole the secrets of the ritual.">=spice:commonPhrases.remember.!random|capitalize= quando, =spice:commonPhrases.whileExploringRegion.!random=, =spice.entity:name= ensinou a um clã de =faction.name= o ritual do =spice:history.gospels.RitualName.entity@era.!random=, que só pode ser realizado por quem tem =spice:elements.entity@elements[random].quality.!random= =spice.entity:possessivePronoun=. Os traiçoeiros =faction.name= =spice:instancesOf.brokeFaithWith.!random= =spice.entity:objectPronoun= e roubaram os segredos do ritual.</string>
+  <string Context="HistoricEvent UnderWeirdSky cognomen" ID="the =color|title= =elementNoun|title=">o =elementNoun|title= =color|title=</string>
+  <string Context="HistoricEvent UnderWeirdSky cognomen" ID="=elementNoun|randomMeaningfulWord|title=-in-=color|title=">=elementNoun|randomMeaningfulWord|title=-em-=color|title=</string>
+  <string Context="HistoricEvent UnderWeirdSky Gospel" ID="At =spice:time.partsOfDay.!random= under =spice:commonPhrases.strange.!random|article= and =color= sky, the people of =location= saw an image on the horizon that looked like =elementNoun|article= bathed in =color=. It was =spice.entity:name=, and after =spice.entity:subjectPronoun= came and left =location=, the people built a monument to =spice.entity:objectPronoun=, and thenceforth called =spice.entity:objectPronoun= =cognomen=.">Ao =spice:time.partsOfDay.!random=, sob um céu =spice:commonPhrases.strange.!random|article= e =color=, o povo de =location= viu no horizonte uma imagem que parecia =elementNoun|article= banhado em =color=. Era =spice.entity:name=, e depois que =spice.entity:subjectPronoun= veio e deixou =location=, o povo ergueu um monumento a =spice.entity:objectPronoun=, e daí em diante chamou =spice.entity:objectPronoun= de =cognomen=.</string>
+  <string Context="HistoricEvent Abandoned Gospel" ID="In %=year=%, the village of =spice.entity:name= was =spice:commonPhrases.sacked.!random= by =faction.formattedName=.|=id=">Em %=year=%, a vila de =spice.entity:name= foi =spice:commonPhrases.sacked.!random= por =faction.formattedName=.|=id=</string>
+  <string Context="HistoricEvent Abandoned Gospel" ID="=spice:instancesOf.aCurseUpon.!random|capitalize= =spice.entity:sacredThing= and the =spice:commonPhrases.despicable.!random= village of =spice.entity:name=! Let no =spice:personNouns.!random= =spice:commonPhrases.settle.!random= here =spice:instancesOf.forAllTime.!random=.|=id=">=spice:instancesOf.aCurseUpon.!random|capitalize= =spice.entity:sacredThing= e a =spice:commonPhrases.despicable.!random= vila de =spice.entity:name=! Que nenhum =spice:personNouns.!random= =spice:commonPhrases.settle.!random= aqui =spice:instancesOf.forAllTime.!random=.|=id=</string>
+  <string Context="HistoricEvent Abandoned Gospel" ID="=spice:instancesOf.overTime.!random|capitalize=, the villagers of =spice.entity:name= =spice:instancesOf.lostInterestIn.!random= =spice.entity:sacredThing=, and the village was =spice:commonPhrases.abandoned.!random=.|=id=">=spice:instancesOf.overTime.!random|capitalize=, os aldeões de =spice.entity:name= =spice:instancesOf.lostInterestIn.!random= =spice.entity:sacredThing=, e a vila foi =spice:commonPhrases.abandoned.!random=.|=id=</string>
+  <string Context="HistoricEvent Abandoned Gospel" ID="=spice:instancesOf.overTime.!random|capitalize=, the =spice:commonPhrases.profanity.!random= of =spice.entity:profaneThing= was =spice:commonPhrases.embraced.!random= by the villagers of =spice.entity:name=. Having lost the cohesion of its communal principles, the village was =spice:commonPhrases.abandoned.!random= in %=year=%.|=id=">=spice:instancesOf.overTime.!random|capitalize=, a =spice:commonPhrases.profanity.!random= de =spice.entity:profaneThing= foi =spice:commonPhrases.embraced.!random= pelos aldeões de =spice.entity:name=. Tendo perdido a coesão de seus princípios comunitários, a vila foi =spice:commonPhrases.abandoned.!random= em %=year=%.|=id=</string>
+  <string Context="HistoricEvent Abandoned Gospel" ID="=spice:instancesOf.overTime.!random|capitalize=, the villagers of =spice.entity:name= =spice:instancesOf.lostFaithIn.!random= =spice.entity:governor=, and the village was =spice:commonPhrases.abandoned.!random=.|=id=">=spice:instancesOf.overTime.!random|capitalize=, os aldeões de =spice.entity:name= =spice:instancesOf.lostFaithIn.!random= =spice.entity:governor=, e a vila foi =spice:commonPhrases.abandoned.!random=.|=id=</string>
+  <string Context="HistoricEvent BecomesKnownFor sacredThing" ID="=item.refname:BecomesKnownForSacred:withIndefiniteArticle|strip=">=item.refname:BecomesKnownForSacred:withIndefiniteArticle|strip=</string>
+  <string Context="HistoricEvent BecomesKnownFor profaneThing" ID="those who =spice:commonPhrases.profane.!random= =item.pluralName|strip=">aqueles que =spice:commonPhrases.profane.!random= =item.pluralName|strip=</string>
+  <string Context="HistoricEvent BecomesKnownFor Gospel founder name" ID="=founderName|'s=">=founderName|'s=</string>
+  <string Context="HistoricEvent BecomesKnownFor Gospel fromThenOn phrase" ID="=spice:commonPhrases.fromThenOn.!random=">=spice:commonPhrases.fromThenOn.!random=</string>
+  <string Context="HistoricEvent BecomesKnownFor Gospel" ID="=spice:commonPhrases.yearsAgo.!random|capitalize=, on the =spice:myth.mythicDays.!random=, =founderName= founded =spice.entity:name= with =item.refname:BecomesKnownForAppear:withIndefiniteArticle|strip= in each hand. =fromThenOn|capitalize=, the villagers of =spice.entity:name= were known as the people of =item.refname:BecomesKnownForPeople:withDefiniteArticle=.|=id=">=spice:commonPhrases.yearsAgo.!random|capitalize=, no =spice:myth.mythicDays.!random=, =founderName= fundou =spice.entity:name= com =item.refname:BecomesKnownForAppear:withIndefiniteArticle|strip= em cada mão. =fromThenOn|capitalize=, os aldeões de =spice.entity:name= passaram a ser conhecidos como o povo cujo símbolo é =item.refname:BecomesKnownForPeople:withDefiniteArticle=.|=id=</string>
+  <string Context="HistoricEvent BecomesKnownFor sacredThing" ID="the =spice:commonPhrases.practice.!random= of =skillOrPower.snippet=">a =spice:commonPhrases.practice.!random= de =skillOrPower.snippet=</string>
+  <string Context="HistoricEvent BecomesKnownFor profaneThing" ID="the =spice:commonPhrases.misuse.!random= of =skillOrPower.snippet=">o =spice:commonPhrases.misuse.!random= de =skillOrPower.snippet=</string>
+  <string Context="HistoricEvent BecomesKnownFor Gospel" ID="=spice:instancesOf.openingTime.!random|capitalize=, =person.a.name= from =spice.entity:name= =spice:commonPhrases.trekked.!random= through land =spice:history.regions.terrain.entity$region.over.!random=. There =person.subjective= visited =spice:professions.@random.guildhall|article= and met =person2.a.name= who taught =person.objective= the way of =skillOrPower.snippet=. =person.Subjective= returned home and taught what =person.subjective= had learned to the =spice:commonPhrases.cult.!random= of =spice.entity:name=.|=id=">=spice:instancesOf.openingTime.!random|capitalize=, =person.a.name= de =spice.entity:name= =spice:commonPhrases.trekked.!random= pela terra =spice:history.regions.terrain.entity$region.over.!random=. Lá, =person.subjective= visitou =spice:professions.@random.guildhall|article= e conheceu =person2.a.name=, que lhe ensinou o caminho de =skillOrPower.snippet=. =person.Subjective= voltou para casa e ensinou o que aprendera ao =spice:commonPhrases.cult.!random= de =spice.entity:name=.|=id=</string>
+  <string Context="HistoricEvent BecomesKnownFor Gospel" ID="=spice:instancesOf.openingTime.!random|capitalize=, =person.a.name= from a nearby =spice:placeNouns.!random= visited =spice.entity:name= and insulted =spice.entity:sacredThing=. The villagers of =spice.entity:name= responded with great =spice:temperaments.Angry.synonym.!random= and had =person.objective= =spice:temperaments.Angry.action.!random=.|=id=">=spice:instancesOf.openingTime.!random|capitalize=, =person.a.name= de um lugar =spice:placeNouns.!random= próximo visitou =spice.entity:name= e insultou =spice.entity:sacredThing=. Os aldeões de =spice.entity:name= responderam com grande =spice:temperaments.Angry.synonym.!random= e mandaram =person.objective= =spice:temperaments.Angry.action.!random=.|=id=</string>
+  <string Context="HistoricEntity BecomesKnownFor item refname for spice" ID="=item.refname:withDefiniteArticle=">=item.refname:withDefiniteArticle=</string>
+  <string Context="HistoricEntity BecomesKnownFor historic item name" ID="=spice:villages.SignatureHistoricObject.!random=">=spice:villages.SignatureHistoricObject.!random=</string>
+  <string Context="HistoricEntity BecomesKnownFor profaneThing" ID="those who =spice:commonPhrases.profane.!random= the =historicItemName=">aqueles que =spice:commonPhrases.profane.!random= o(a) =historicItemName=</string>
+  <string Context="HistoricEntity BecomesKnownFor Gospel" ID="=spice:commonPhrases.yearsAgo.!random|capitalize=, =spice:commonPhrases.people.!random= gathered around =historicItemName= in =spice:commonPhrases.grave.!random= =spice:commonPhrases.reverence.!random=. Thus the village of =spice.entity:name= was founded.|=id=">=spice:commonPhrases.yearsAgo.!random|capitalize=, =spice:commonPhrases.people.!random= reuniram-se em torno de =historicItemName= em =spice:commonPhrases.reverence.!random= =spice:commonPhrases.grave.!random=. Assim foi fundada a vila de =spice.entity:name=.|=id=</string>
+  <string Context="HistoricEvent Despises pre-fetch a profaneThing" ID="=spice.entity:profaneThing=">=spice.entity:profaneThing=</string>
+  <string Context="HistoricEvent Despises sultanName w/ cognomen" ID="=spice.entity:name=, =spice.entity:cognomen[random]=">=spice.entity:name=, =spice.entity:cognomen[random]=</string>
+  <string Context="HistoricEvent Despises Gospel" ID="The =spice:instancesOf.profaneFeeling.!random= of =spice.entity:name= was revealed to the people of =village= through =spice.entity:profaneThing=.|=id=">A =spice:instancesOf.profaneFeeling.!random= de =spice.entity:name= foi revelada ao povo de =village= por meio de =spice.entity:profaneThing=.|=id=</string>
+  <string Context="HistoricEvent Despises profaneThing" ID="=faction.formattedName=">=faction.formattedName=</string>
+  <string Context="HistoricEvent Despises Gospel" ID="The =spice:instancesOf.profaneFeeling.!random= of =factionName= was revealed to the people of =spice.entity:name= through =factionName=.|=id=">A =spice:instancesOf.profaneFeeling.!random= de =factionName= foi revelada ao povo de =spice.entity:name= por meio de =factionName=.|=id=</string>
+  <string Context="HistoricEvent Despises Creature Name" ID="=subject.refname:Despise:long:withTitles=">=subject.refname:Despise:long:withTitles=</string>
+  <string Context="HistoricEvent Despises profaneThing" ID="=subject.refname:Despise:long:withTitles=">=subject.refname:Despise:long:withTitles=</string>
+  <string Context="HistoricEvent Despises Gospel" ID="=spice:instancesOf.aCurseUpon.!random= =subject.refname:Despise:long:withTitles=, who =spice:commonPhrases.supports.!random= =spice.entity:despises_profaneThing=!|=id=">=spice:instancesOf.aCurseUpon.!random= =subject.refname:Despise:long:withTitles=, que =spice:commonPhrases.supports.!random= =spice.entity:despises_profaneThing=!|=id=</string>
+  <string Context="HistoricEvent ImportedFoodOrDrink Gospel" ID="No =spice:items.blessing.!random= shall be =spice:commonPhrases.honored.!random= in =spice.entity:name= without lifting a =spice:commonPhrases.mug.!random= of =liquid=!|=id=">Nenhum(a) =spice:items.blessing.!random= será =spice:commonPhrases.honored.!random= em =spice.entity:name= sem que se erga um(a) =spice:commonPhrases.mug.!random= de =liquid=!|=id=</string>
+  <string Context="HistoricEvent ImportedFoodOrDrink Gospel" ID="No =spice:items.blessing.!random= shall be =spice:commonPhrases.honored.!random= in =spice.entity:name= without lifting a =spice:commonPhrases.mug.!random= of =liquid= and proposing a toast to =spice.entity:sacredThing=!|=id=">Nenhum(a) =spice:items.blessing.!random= será =spice:commonPhrases.honored.!random= em =spice.entity:name= sem que se erga um(a) =spice:commonPhrases.mug.!random= de =liquid= e se proponha um brinde a =spice.entity:sacredThing=!|=id=</string>
+  <string Context="HistoricEvent ImportedFoodOrDrink descriptor" ID="=spice.entity:sacredThing|beforeComma|randomMeaningfulWord=">=spice.entity:sacredThing|beforeComma|randomMeaningfulWord=</string>
+  <string Context="HistoricEvent ImportedFoodOrDrink specialDishName" ID="=spice:villages.food.specialDishNames.!random|title=">=spice:villages.food.specialDishNames.!random|title=</string>
+  <string Context="HistoricEvent ImportedFoodOrDrink sacredThing" ID="the dish known as =specialDishName=">o prato conhecido como =specialDishName=</string>
+  <string Context="HistoricEvent ImportedFoodOrDrink Gospel" ID="Since the first =spice:villages.festivalName.!random|titleCaseWithArticle=, the villagers of =spice.entity:name= have =spice:commonPhrases.merrily.!random= feasted on =specialDishName=.|=id=">Desde o primeiro =spice:villages.festivalName.!random|titleCaseWithArticle=, os aldeões de =spice.entity:name= =spice:commonPhrases.merrily.!random= se banqueteiam com =specialDishName=.|=id=</string>
+  <string Context="HistoricEvent ImportedFoodOrDrink ingredientName sanitize" ID="=ingredientName.replace: injector=">=ingredientName.replace: injector=</string>
+  <string Context="HistoricEvent ImportedFoodOrDrink Gospel" ID="The villagers of =spice.entity:name= are known throughout the =terrain.displayNameOnlyDirect|strip= for their =spice:adjectivesJudgement.!random= use of =ingredientName= in meal preparation.|=id=">Os aldeões de =spice.entity:name= são conhecidos em todo o(a) =terrain.displayNameOnlyDirect|strip= pelo uso =spice:adjectivesJudgement.!random= de =ingredientName= no preparo das refeições.|=id=</string>
+  <string Context="HistoricEvent ImportedFoodOrDrink generateFactionName" ID="=spice:commonPhrases.cult.!random|capitalize= of the =root|title=">=spice:commonPhrases.cult.!random|capitalize= do =root|title=</string>
+  <string Context="HistoricEvent ImportedFoodOrDrink generateFactionName" ID="=root|title= =spice:commonPhrases.cult.!random|capitalize=">=spice:commonPhrases.cult.!random|capitalize= =root|title=</string>
+  <string Context="HistoricEvent InitializeVillage defaultSacredThing" ID="=spice:villages.reasonForFounding.$reasonForFounding.sacredThing.!random=">=spice:villages.reasonForFounding.$reasonForFounding.sacredThing.!random=</string>
+  <string Context="HistoricEvent InitializeVillage defaultProfaneThing" ID="=spice:villages.reasonForFounding.$reasonForFounding.profaneThing.!random=">=spice:villages.reasonForFounding.$reasonForFounding.profaneThing.!random=</string>
+  <string Context="HistoricEvent InitializeVillage governor" ID="the mayor">o prefeito</string>
+  <string Context="HistoricEvent NewGovernment founderName" ID="King =founder.name= I">Rei =founder.name= I</string>
+  <string Context="HistoricEvent NewGovernment founderName" ID="Queen =founder.name= I">Rainha =founder.name= I</string>
+  <string Context="HistoricEvent NewGovernment Gospel" ID="=spice:commonPhrases.love.!random|capitalize= the memory of =founderName=, who founded the monarchy of =spice.entity:name= for =spice.entity:sacredThing=.|=id=">=spice:commonPhrases.love.!random|capitalize= a memória de =founderName=, que fundou a monarquia de =spice.entity:name= por =spice.entity:sacredThing=.|=id=</string>
+  <string Context="HistoricEvent NewGovernment sacredThing" ID="the king">o rei</string>
+  <string Context="HistoricEvent NewGovernment sacredThing" ID="the queen">a rainha</string>
+  <string Context="HistoricEvent NewGovernment profaneThing" ID="those who =spice:commonPhrases.profane.!random= the king">aqueles que =spice:commonPhrases.profane.!random= o rei</string>
+  <string Context="HistoricEvent NewGovernment profaneThing" ID="those who =spice:commonPhrases.profane.!random= the queen">aqueles que =spice:commonPhrases.profane.!random= a rainha</string>
+  <string Context="HistoricEvent NewGovernment Gospel" ID="In %=year=%, the villagers of =spice.entity:name= demanded that =spice.entity:governor= =spice:instancesOf.stepDown.!random= so the people could govern themselves. The two pillars of =spice:commonPhrases.society.!random= in =spice.entity:name= thus became democracy and =spice.entity:sacredThing=.|=id=">Em %=year=%, os aldeões de =spice.entity:name= exigiram que =spice.entity:governor= =spice:instancesOf.stepDown.!random= para que o povo pudesse governar a si mesmo. Os dois pilares da =spice:commonPhrases.society.!random= em =spice.entity:name= tornaram-se assim a democracia e =spice.entity:sacredThing=.|=id=</string>
+  <string Context="HistoricEvent NewGovernment sacredThing" ID="democracy">a democracia</string>
+  <string Context="HistoricEvent NewGovernment sacredThing" ID="the people">o povo</string>
+  <string Context="HistoricEvent NewGovernment" ID="those who =spice:commonPhrases.profane.!random= the democracy">aqueles que =spice:commonPhrases.profane.!random= a democracia</string>
+  <string Context="HistoricEvent NewGovernment governor" ID="the people">o povo</string>
+  <string Context="HistoricEvent NewGovernment governor" ID="=spice:villages.government.representativeDemocracy.$councilType.governor.!random=">=spice:villages.government.representativeDemocracy.$councilType.governor.!random=</string>
+  <string Context="HistoricEvent NewGovernment Gospel" ID="In %=year=%, the villagers of =spice.entity:name= deposed =spice.entity:governor= and =spice:commonPhrases.bequeathed.!random= power to an elected =spice:villages.government.representativeDemocracy.$councilType.name=. The =spice:villages.mayorTemplate.$newMayorTemplate.name|pluralize|initLower= promised to forever uphold the =spice:commonPhrases.sanctity.!random= of =spice.entity:sacredThing=.|=id=">Em %=year=%, os aldeões de =spice.entity:name= depuseram =spice.entity:governor= e =spice:commonPhrases.bequeathed.!random= o poder a um =spice:villages.government.representativeDemocracy.$councilType.name= eleito. Os =spice:villages.mayorTemplate.$newMayorTemplate.name|pluralize|initLower= prometeram defender para sempre a =spice:commonPhrases.sanctity.!random= de =spice.entity:sacredThing=.|=id=</string>
+  <string Context="HistoricEvent NewGovernment profaneThing" ID="those who =spice:commonPhrases.profane.!random= =spice.entity:governor=">aqueles que =spice:commonPhrases.profane.!random= =spice.entity:governor=</string>
+  <string Context="HistoricEvent NewGovernment governor" ID="the =colonist.displayNameOnlyDirect|strip= colonists">os colonos =colonist.displayNameOnlyDirect|strip=</string>
+  <string Context="HistoricEvent NewGovernment Gospel" ID="In %=year=%, =colonist.displayNameOnlyDirect|strip|pluralize= settled in =spice.entity:name=, unseating =spice.entity:governor= and imposing =spice:commonPhrases.laws.!random= that =spice:commonPhrases.prohibited.!random= =onceSacredThing=.|=id=">Em %=year=%, =colonist.displayNameOnlyDirect|strip|pluralize= se estabeleceram em =spice.entity:name=, depondo =spice.entity:governor= e impondo =spice:commonPhrases.laws.!random= que =spice:commonPhrases.prohibited.!random= =onceSacredThing=.|=id=</string>
+  <string Context="HistoricEvent NewGovernment Gospel" ID="In %=year=%, =colonist.displayNameOnlyDirect|strip|pluralize= settled in =spice.entity:name=, unseating =spice.entity:governor= and imposing =spice:commonPhrases.laws.!random= that =spice:commonPhrases.protection.!random= =onceProfaneThing=.|=id=">Em %=year=%, =colonist.displayNameOnlyDirect|strip|pluralize= se estabeleceram em =spice.entity:name=, depondo =spice.entity:governor= e impondo =spice:commonPhrases.laws.!random= que =spice:commonPhrases.protection.!random= =onceProfaneThing=.|=id=</string>
+  <string Context="HistoricEvent NewGovernment Gospel" ID="In %=year=%, the villagers of =spice.entity:name= demanded that =spice.entity:governor= =spice:instancesOf.stepDown.!random= and all forms of hierarchy be abolished from their village. The two pillars of =spice:commonPhrases.society.!random= in =spice.entity:name= thus became anarchy and =spice.entity:sacredThing=.|=id=">Em %=year=%, os aldeões de =spice.entity:name= exigiram que =spice.entity:governor= =spice:instancesOf.stepDown.!random= e que todas as formas de hierarquia fossem abolidas da vila. Os dois pilares da =spice:commonPhrases.society.!random= em =spice.entity:name= tornaram-se assim a anarquia e =spice.entity:sacredThing=.|=id=</string>
+  <string Context="HistoricEvent NewGovernment sacredThing" ID="anarchy">a anarquia</string>
+  <string Context="HistoricEvent NewGovernment sacredThing" ID="the abolition of hierarchy">a abolição da hierarquia</string>
+  <string Context="HistoricEvent NewGovernment profaneThing" ID="hierarchy">a hierarquia</string>
+  <string Context="VillageHistory PopulationInflux Immigrant name" ID="=immigrant.basename|strip=">=immigrant.basename|strip=</string>
+  <string Context="VillageHistory PopulationInflux Immigrant reasonForComing" ID="=spice:villages.$immigrantRole.reasonIBecame.!random=">=spice:villages.$immigrantRole.reasonIBecame.!random=</string>
+  <string Context="VillageHistory PopulationInflux Immigrant question" ID="Stranger, why did you come to this village?">Forasteiro, por que você veio a esta vila?</string>
+  <string Context="VillageHistory PopulationInflux Immigrant question" ID="=immigrant.FormalAddressTerm=, why did you come to this village?">=immigrant.FormalAddressTerm=, por que você veio a esta vila?</string>
+  <string Context="VillageHistory PopulationInflux Immigrant profaneThing" ID="those who would =spice:commonPhrases.harm.!random= =immigrant.basename|strip=">aqueles que quisessem =spice:commonPhrases.harm.!random= =immigrant.basename|strip=</string>
+  <string Context="VillageHistory PopulationInflux Immigrant villageActivity (leader)" ID="The villagers of =spice.entity:name= asked =immigrant.basename|strip= to =immigrant.makeThirdPerson#villageTask=">Os aldeões de =spice.entity:name= pediram a =immigrant.basename|strip= que =immigrant.makeThirdPerson#villageTask=</string>
+  <string Context="VillageHistory PopulationInflux Immigrant villageActivity (villager)" ID="=immigrant.basename|strip= settled down among the villagers">=immigrant.basename|strip= estabeleceu-se entre os aldeões</string>
+  <string Context="VillageHistory PopulationInflux Immigrant villageActivity (trades)" ID="=immigrant.basename|strip= set up a shop for their trade">=immigrant.basename|strip= montou uma loja para seu ofício</string>
+  <string Context="VillageHistory PopulationInflux Immigrant Gospel" ID="=spice:instancesOf.openingTime.!random=, =immigrant.basename|strip= grew tired of =immigrant.fragment.activity= and =spice:commonPhrases.trekked.!random= to a place =spice:history.regions.terrain.entity$region.over.!random=. There =immigrant.they= came upon =spice.entity:name= and its inhabitants. =villageActivity=.|=id=">=spice:instancesOf.openingTime.!random=, =immigrant.basename|strip= cansou-se de =immigrant.fragment.activity= e =spice:commonPhrases.trekked.!random= para um lugar =spice:history.regions.terrain.entity$region.over.!random=. Lá =immigrant.they= encontrou =spice.entity:name= e seus habitantes. =villageActivity=.|=id=</string>
+  <string Context="VillageHistory PopulationInflux Pets question" ID="Why are there =pet.plural= here?">Por que há =pet.plural= aqui?</string>
+  <string Context="VillageHistory PopulationInflux Pet question" ID="Why =pet.is= there =pet.a.name= here?">Por que =pet.a.name= está aqui?</string>
+  <string Context="VillageHistory PopulationInflux Crowd Gospel" ID="As the gospel of =spice.entity:sacredThing= spread, =spice:commonPhrases.folks.!random= =spice:instancesOf.flockedTo.!random= the village of =spice.entity:name=.|=id=">À medida que o evangelho de =spice.entity:sacredThing= se espalhava, =spice:commonPhrases.folks.!random= =spice:instancesOf.flockedTo.!random= a vila de =spice.entity:name=.|=id=</string>
+  <string Context="VillageHistory PopulationInflux Faction reason" ID="=spice:villages.immigrants.immigrantPopReason.!random=">=spice:villages.immigrants.immigrantPopReason.!random=</string>
+  <string Context="VillageHistory PopulationInflux Faction question" ID="Why is this village populated with =faction.formattedName=?">Por que esta vila é povoada por =faction.formattedName=?</string>
+  <string Context="HistoricEntity SharedMutation snippet" ID="those afflicted with glotrot">os afligidos pelo glotrot</string>
+  <string Context="HistoricEntity SharedMutation snippet" ID="those afflicted with ironshank">os afligidos pelo ironshank</string>
+  <string Context="HistoricEntity SharedMutation snippet" ID="automatons">autômatos</string>
+  <string Context="HistoricEntity SharedMutation gospel" ID="Since the time of the =spice:adjectives.!random= =spice:personNouns.!random=, =snippet= have =spice:commonPhrases.congregated.!random= inside the =spice:commonPhrases.sacred.!random= walls of =spice.entity:name=.|=id=">Desde o tempo do =spice:personNouns.!random= =spice:adjectives.!random=, =snippet= têm =spice:commonPhrases.congregated.!random= dentro dos muros =spice:commonPhrases.sacred.!random= de =spice.entity:name=.|=id=</string>
+  <string Context="HistoricEntity SharedMutation gospel" ID="=snippet|capitalize= are welcome in =spice.entity:name=. By the grace of =sacredThing=, =spice:instancesOf.letItAlwaysBeSo.!random=.|=id=">=snippet|capitalize= são bem-vindos em =spice.entity:name=. Pela graça de =sacredThing=, =spice:instancesOf.letItAlwaysBeSo.!random=.|=id=</string>
+  <string Context="HistoricEntity SharedMutation gospel" ID="=spice:commonPhrases.hark.!random|capitalize=! =snippet|capitalize= =spice:commonPhrases.gather.!random= here. Be =spice:commonPhrases.kind.!random= to them, or may the =spice:adjectives.!random= =spice:personNouns.!random= take you.|=id=">=spice:commonPhrases.hark.!random|capitalize=! =snippet|capitalize= =spice:commonPhrases.gather.!random= aqui. Seja =spice:commonPhrases.kind.!random= com eles, ou que o =spice:personNouns.!random= =spice:adjectives.!random= o leve.|=id=</string>
+  <string Context="HistoricEvent VillageProverb proverb" ID="=spice:$element.!random|scanForAn|capitalize=.">=spice:$element.!random|scanForAn|capitalize=.</string>
+  <string Context="HistoricEvent VillageProverb proverb" ID="Live and drink.">Viva e beba.</string>
+  <string Context="History Worships profaneThings" ID="=spice:commonPhrases.profanity.!random= toward =sultanName=">=spice:commonPhrases.profanity.!random= para com =sultanName=</string>
+  <string Context="History Worships Gospel" ID="The =spice:instancesOf.divineFeeling.!random= of =sultanName= was revealed to the people of =spice.entity:name= through =sacredThing=.|=id=">A =spice:instancesOf.divineFeeling.!random= de =sultanName= foi revelada ao povo de =spice.entity:name= por meio de =sacredThing=.|=id=</string>
+  <string Context="History Worship sacredThings" ID="=faction.the.name=">=faction.the.name=</string>
+  <string Context="History Worship profaneThings" ID="=spice:commonPhrases.profanity.!random= toward =faction.the.name=">=spice:commonPhrases.profanity.!random= contra =faction.the.name=</string>
+  <string Context="History Worship itemAdjectiveRoots" ID="=faction.the.name=">=faction.the.name=</string>
+  <string Context="History Worship Gospel" ID="The =spice:instancesOf.divineFeeling.!random= of =faction.the.name= was revealed to the people of =spice.entity:name= through =sacredThing=.|=id=">O(A) =spice:instancesOf.divineFeeling.!random= de =faction.the.name= foi revelado ao povo de =spice.entity:name= por meio de =sacredThing=.|=id=</string>
+  <string Context="History Worships Creature Full Name" ID="=subject.refname:Worship:long:withTitles|strip=">=subject.refname:Worship:long:withTitles|strip=</string>
+  <string Context="History Worships sacredThing" ID="=subject.refname:Worship:long:withTitles|strip=">=subject.refname:Worship:long:withTitles|strip=</string>
+  <string Context="History Worships profaneThing" ID="=spice:commonPhrases.profanity.!random= toward =subject.refname:Worship:long:withTitles|strip=">=spice:commonPhrases.profanity.!random= para com =subject.refname:Worship:long:withTitles|strip=</string>
+  <string Context="History Worships Gospel" ID="The villagers of =spice.entity:name= laid offerings at the feet of =subject.refname:Worship:long:withTitles|strip= in exchange for =spice:commonPhrases.wisdom.!random= about =sacredThing=.|=id=">Os aldeões de =spice.entity:name= depositaram oferendas aos pés de =subject.refname:Worship:long:withTitles|strip= em troca de =spice:commonPhrases.wisdom.!random= sobre =sacredThing=.|=id=</string>
+  <string Context="History Worships itemAdjectiveRoots" ID="=subject.refname:Worship|strip=">=subject.refname:Worship|strip=</string>
+  <string Context="MakeCommaList Default Separator" ID=", " Value=", " />
+  <string Context="MakeCommaList Alternate Separator" ID="; " Value="; " />
+  <string Context="MakeAndList Default two-word join" ID=" and " Value=" e " />
+  <string Context="MakeAndList Default Separator" ID=", " Value=", " />
+  <string Context="MakeAndList Alternate Separator" ID="; " Value="; " />
+  <string Context="MakeAndList NoSerialComma Separator" ID=" " Value=" " />
+  <string Context="MakeAndList Final And" ID="and">e</string>
+  <string Context="MakeOrList Default two-word join" ID=" or " Value=" ou " />
+  <string Context="MakeOrList Default Separator" ID=", " Value=", " />
+  <string Context="MakeOrList Alternate Separator" ID="; " Value="; " />
+  <string Context="MakeOrList NoSerialComma Separator" ID=" " Value=" " />
+  <string Context="MakeOrList Final Or" ID="or">ou</string>
+  <string Context="GameObject.GetDisplayName Indicate hidden" ID="hidden =name=">=name= oculto</string>
+  <string Context="GameObject.GetDisplayName adjunct noun post" ID="=name= =adjunctNoun=">=name= =adjunctNoun=</string>
+  <string Context="GameObject.GetDisplayName adjunct noun pre" ID="=adjunctNoun= of =name=">=adjunctNoun= de =name=</string>
+  <string Context="GameObject.GetDisplayName prepend article-like (indefinite)" ID="=article|spaceAfter==name=">=article|spaceAfter==name=</string>
+  <string Context="GameObject.GetDisplayName prepend article-like (definite)" ID="=article|spaceAfter==name=">=article|spaceAfter==name=</string>
+  <string Context="Translator Base - generic surface zone name" ID="surface">superfície</string>
+  <string Context="Translator Base - Mutate Zone Name, Biome nouns" ID="=base= and =noun=">=base= e =noun=</string>
+  <string Context="Total weight panel" ID="=current= / =max= lbs.">=current= / =max= lbs.</string>
+  <string Context="Message Log Turn Separator" ID="[--turn start--]">[--início do turno--]</string>
+  <string Context="AutoAct Pathfind Error" ID="You cannot find a path to =object.the.name=.">Você não encontra um caminho até =object.the.name=.</string>
+  <string Context="AutoAct Pathfind Error" ID="You cannot find a path to your destination.">Você não consegue encontrar um caminho até seu destino.</string>
+  <string Context="AutoAct Pathfind Error" ID="You cannot find a path toward the =direction.expandedDirection=.">Você não consegue encontrar um caminho rumo ao =direction.expandedDirection=.</string>
+  <string Context="AutoAct explore interrupt popup" ID="There doesn't seem to be anywhere else to explore.">Parece não haver mais nenhum lugar para explorar.</string>
+  <string Context="AutoAct explore interrupt popup" ID="There is only darkness from an unusual source left to explore.">Só resta explorar a escuridão de uma fonte incomum.</string>
+  <string Context="AutoAct explore interrupt popup" ID="There doesn't seem to be anywhere else to explore from here.">Parece não haver mais nenhum lugar para explorar a partir daqui.</string>
+  <string Context="AutoAct climb methods 'stairways'" ID="stairways leading upward">escadas que sobem</string>
+  <string Context="AutoAct climb methods 'stairways'" ID="stairways leading downward">escadas que descem</string>
+  <string Context="AutoAct climb interrupt popup" ID="There are no =stairways= nearby.">Não há =stairways= por perto.</string>
+  <string Context="AutoAct climb interrupt message" ID="You can't figure out how to safely reach the stairs from here.">Você não consegue descobrir como chegar às escadas com segurança daqui.</string>
+  <string Context="AutoAct Wait Status Bar Done Resting" ID="Done resting.">Descanso concluído.</string>
+  <string Context="AutoAct Wait Resting until morning..." ID="Resting until morning... (=num.things:turn=)">Descansando até a manhã... (=num.things:turno=)</string>
+  <string Context="AutoAct Rest Loading Status Bar" ID="Resting until party healed... Turn: =num=">Descansando até o grupo se curar... Turno: =num=</string>
+  <string Context="AutoAct Rest Loading Status Bar" ID="Resting until healed... Turn: =num=">Descansando até se curar... Turno: =num=</string>
+  <string Context="AutoAct attack interrupt message" ID="You will not auto-attack =target.the.name= because =target.it.is= not hostile to you.">Você não atacará automaticamente =target.the.name= porque =target.it.is= não hostil a você.</string>
+  <string Context="AutoAct attack interrupt message" ID="You cannot see your target.">Você não consegue ver seu alvo.</string>
+  <string Context="AutoAct attack interrupt message" ID="You can't find a way to navigate to =target.the.name=.">Você não encontra um jeito de navegar até =target.the.name=.</string>
+  <string Context="AutoAct attack interrupt message" ID="You are unable to attack =target.the.name=.">Você não consegue atacar =target.the.name=.</string>
+  <string Context="AutoAct attack interrupt message" ID="You can't seem to find a way to reach =target.the.name=.">Você não parece encontrar um jeito de alcançar =target.the.name=.</string>
+  <string Context="AutoAct Wait Loading Status Bar" ID="Waiting for =num.things:turn=...">Aguardando =num.things:turno=...</string>
+  <string Context="AutoAct Wait Loading Status Complete" ID="Done waiting.">Espera concluída.</string>
+  <string Context="AutoAct Wait Loading Status Bar" ID="Waiting for =remaining.things:round=...">Aguardando =remaining.things:rodada=...</string>
+  <string Context="AutoAct interrupt 'because' (clause)" ID="of =object.the.name= =subject.to.its.direction#object=">=object.de.the.name= =subject.to.its.direction#object=</string>
+  <string Context="Core Hotload Config" ID="Configuration hotloaded...">Configuração recarregada a quente...</string>
+  <string Context="Core Hotload Books" ID="Hot Loading Books...">Recarregando livros a quente...</string>
+  <string Context="Core Wait Command" ID="Wait 1 Turn">Esperar 1 turno</string>
+  <string Context="Core Wait Command" ID="Wait N Turns">Esperar N turnos</string>
+  <string Context="Core Wait Command" ID="Wait 20 Turns">Esperar 20 turnos</string>
+  <string Context="Core Wait Command" ID="Wait 100 Turns">Esperar 100 turnos</string>
+  <string Context="Core Wait Command" ID="Wait Until Healed">Esperar até se curar</string>
+  <string Context="Core Wait Command" ID="Wait Until Party Healed">Esperar até o grupo se curar</string>
+  <string Context="Core Wait Command" ID="Wait Until Morning">Esperar até de manhã</string>
+  <string Context="Core Wait Command Popup Title" ID="Select Wait Style">Selecionar modo de espera</string>
+  <string Context="Core Invalid Object" ID="Invalid inventory object: =object.toString=">Objeto de inventário inválido: =object.toString=</string>
+  <string Context="Core HP Threshold Warning" ID="Your health has dropped below {{C|=threshold=%}}!">Sua saúde caiu abaixo de {{C|=threshold=%}}!</string>
+  <string Context="Core Move Command Popup Title" ID="Select Move Style">Selecionar modo de movimento</string>
+  <string Context="Core Quit Text" ID="Quit Without Saving">Sair sem salvar</string>
+  <string Context="Core Abandon Text" ID="Abandon Character">Abandonar personagem</string>
+  <string Context="Core Quit Prompt" ID="QUIT">SAIR</string>
+  <string Context="Core Abandon Prompt" ID="ABANDON">ABANDONAR</string>
+  <string Context="Quit Without Saving No Checkpoint" ID="If you quit without saving, you will lose all your progress and your character will be lost. Are you sure you want to QUIT and LOSE YOUR PROGRESS?&#10;&#10;Type '=abandonConfirm=' to confirm." Value="Se sair sem salvar, você perderá todo o seu progresso e seu personagem será perdido. Tem certeza de que quer SAIR e PERDER SEU PROGRESSO?&#10;&#10;Digite '=abandonConfirm=' para confirmar." />
+  <string Context="Quit Without Saving With Checkpoint" ID="If you quit without saving, you will lose all your unsaved progress. Are you sure you want to QUIT and LOSE YOUR PROGRESS?&#10;&#10;Type '=abandonConfirm=' to confirm." Value="Se sair sem salvar, você perderá todo o progresso não salvo. Tem certeza de que quer SAIR e PERDER SEU PROGRESSO?&#10;&#10;Digite '=abandonConfirm=' para confirmar." />
+  <string Context="Core Saved Notify" ID="Game saved!">Jogo salvo!</string>
+  <string Context="Core Move To Edge Command DirectionPicker Label" ID="Move to which edge? (=glyph:Up==glyph:Down==glyph:Right==glyph:Left=)">Mover para qual borda? (=glyph:Up==glyph:Down==glyph:Right==glyph:Left=)</string>
+  <string Context="Core Wait Turns - Ask number popup" ID="How many turns would you like to wait?">Quantos turnos você quer esperar?</string>
+  <string Context="Core Wait Turns - Bottom Status Bar" ID="Waiting for =turns.things:turn=...">Aguardando =turns.things:turno=...</string>
+  <string Context="Core Wait Turns - Invalid Number (negative)" ID="=turns= is not a valid number of turns to wait.">=turns= não é um número válido de turnos para esperar.</string>
+  <string Context="Core Rest until morning - Bottom bar" ID="Resting until morning... (=turns.things:turn=)">Descansando até a manhã... (=turns.things:turno=)</string>
+  <string Context="Core Abandon Confirm" ID="If you quit without saving, you will lose all your unsaved progress. Are you sure you want to QUIT and LOSE YOUR PROGRESS?&#10;&#10;Type 'ABANDON' to confirm." Value="Se sair sem salvar, você perderá todo o progresso não salvo. Tem certeza de que quer SAIR e PERDER SEU PROGRESSO?&#10;&#10;Digite 'ABANDONAR' para confirmar." />
+  <string Context="Core Quick Save" ID="Quick save the game?">Salvar rápido o jogo?</string>
+  <string Context="Core Load Quick Save" ID="Load your last quick save?">Carregar seu último salvamento rápido?</string>
+  <string Context="Core Load Notify" ID="Game loaded!">Jogo carregado!</string>
+  <string Context="Core No Missile" ID="You do not have a missile weapon equipped!">Você não tem uma arma de projéteis equipada!</string>
+  <string Context="Core Need To Reload" ID="You need to reload! (=commandKey:CmdReload=)">Você precisa recarregar! (=commandKey:CmdReload=)</string>
+  <string Context="Core No Target" ID="You don't have a target.">Você não tem um alvo.</string>
+  <string Context="Core Cannot AutoAttack Confused" ID="You cannot autoattack while you are confused.">Você não pode atacar automaticamente enquanto está confuso.</string>
+  <string Context="Core NoAutoattack NonHostile" ID="You do not autoattack =object.the.name= because =object.it.is= not hostile to you.">Você não ataca automaticamente =object.the.name= porque =object.it.is= não hostil a você.</string>
+  <string Context="Core Cannot See Target" ID="You cannot see your target.">Você não consegue ver seu alvo.</string>
+  <string Context="Core Cannot Flee" ID="You can't find a way to flee from =object.the.name=.">Você não encontra um jeito de fugir =object.de.the.name=.</string>
+  <string Context="Core Cannot Reach" ID="You can't find a way to reach =object.the.name=.">Você não encontra um jeito de alcançar =object.the.name=.</string>
+  <string Context="Core NoHostiles" ID="You don't see any hostiles nearby.">Você não vê nenhum hostil por perto.</string>
+  <string Context="Core Cannot Walk Into" ID="You may not {{Y|w}}alk into a hostile creature!">Você não pode {{Y|a}}ndar contra uma criatura hostil!</string>
+  <string Context="Core No Companions" ID="You have no companions.">Você não tem companheiros.</string>
+  <string Context="Core No Companions Nearby" ID="None of your companions are nearby.">Nenhum de seus companheiros está por perto.</string>
+  <string Context="Core Companions Which" ID="Interact with which companion?">Interagir com qual companheiro?</string>
+  <string Context="Core AbandonHope DeathReason" ID="You abandoned all hope.">Você abandonou toda a esperança.</string>
+  <string Context="Core AbandonHope Accomplishment" ID="On the =day= of =month=, you abandoned all hope.">No =day= de =month=, você abandonou toda a esperança.</string>
+  <string Context="Core LostSightOf" ID="You have lost sight of =object.the.name=.">Você perdeu =object.the.name= de vista.</string>
+  <string Context="MarkOfDeathSecret" ID="The lost Mark of Death from the late sultanate was =MarkOfDeath=.">A Marca da Morte perdida do finado sultanato era =MarkOfDeath=.</string>
+  <string Context="Core MarkOfDeathReveal" ID="You recover the Mark of Death of the late sultanate.">Você recupera a Marca da Morte do finado sultanato.</string>
+  <string Context="Setup game state: FungalCureLiquidDisplay" ID="=liquid.name|strip=">=liquid.name|strip=</string>
+  <string Context="Setup game state: FungalCureWormDisplay" ID="=wormCorpse.name|strip=">=wormCorpse.name|strip=</string>
+  <string Context="Core Game EndType =decor=" ID="{{C|=isAnEnding.if.glyph:PhiUpper:Omega=}}">{{C|=isAnEnding.if.glyph:PhiUpper:Omega=}}</string>
+  <string Context="Core GameEnd Summary Title" ID="=decor= Game summary for {{W|=player.name=}} =decor=">=decor= Resumo do jogo de {{W|=player.name=}} =decor=</string>
+  <string Context="Core GameEnd DateTime" ID="This game ended on =longDate= at =longTime=.">Este jogo terminou em =longDate= às =longTime=.</string>
+  <string Context="Core GameEnd Level" ID="You were level {{C|=level=}}.">Você estava no nível {{C|=level=}}.</string>
+  <string Context="Core GameEnd Score" ID="You scored {{C|=score=}} =score.pluralize:point=.">Você marcou {{C|=score=}} =score.pluralize:ponto=.</string>
+  <string Context="Core GameEnd Turns" ID="You survived for {{C|=turns=}} =turns.pluralize:turn=.">Você sobreviveu por {{C|=turns=}} =turns.pluralize:turno=.</string>
+  <string Context="Core GameEnd Lairs" ID="You found {{C|=lairs=}} =lairs.pluralize:lair=.">Você encontrou {{C|=lairs=}} =lairs.pluralize:covil:covis=.</string>
+  <string Context="Core GameEnd Named Items" ID="You named {{C|=items=}} =items.pluralize:item=.">Você nomeou {{C|=items=}} =items.pluralize:item=.</string>
+  <string Context="Core GameEnd Artifacts" ID="You generated {{C|=artifacts=}} storied =artifacts.pluralize:item=.">Você gerou {{C|=artifacts=}} =artifacts.pluralize:item= com história.</string>
+  <string Context="Core GameEnd Most Advanced Artifact" ID="The most advanced artifact in your possession was =artifact.a.name:asIfKnown:noConfusion=.">O artefato mais avançado em sua posse era =artifact.a.name:asIfKnown:noConfusion=.</string>
+  <string Context="Core GameEnd Mode" ID="This game was played in =game.mode= mode.">Este jogo foi jogado no modo =game.mode=.</string>
+  <string Context="Core GameEnd Chronology Header" ID="=decor= Chronology for {{W|=player.name=}} =decor=">=decor= Cronologia de {{W|=player.name=}} =decor=</string>
+  <string Context="Core GameEnd FinalMessages Header" ID="=decor= Final Messages for {{W|=player.name=}} =decor=">=decor= Mensagens finais de {{W|=player.name=}} =decor=</string>
+  <string Context="Core SavedGame Index" ID="Indexing saved games...">Indexando jogos salvos...</string>
+  <string Context="Core No SavedGame" ID="You have no existing saved games.">Você não tem jogos salvos.</string>
+  <string Context="Delete Save" ID="Are you sure you want to delete this saved game?">Tem certeza de que quer apagar este jogo salvo?</string>
+  <string Context="Embark Builder - Default No Selection Error Message" ID="You must make a selection before advancing.">Você precisa fazer uma escolha antes de avançar.</string>
+  <string Context="EmbarkBuilder CodeCompressor - Missing Mod Decoding" ID="Error decoding build code - Required Mod '=requiredMod=' not found.">Erro ao decodificar o código da montagem - Mod obrigatório '=requiredMod=' não encontrado.</string>
+  <string Context="Chargen EmbarkBuilder Error Popup Title" ID="{{r|Error!}}">{{r|Erro!}}</string>
+  <string Context="Chargen EmbarkBuilder Warnings Popup Message" ID="=warnings=&#10;&#10;Continue anyway?" Value="=warnings=&#10;&#10;Continuar mesmo assim?" />
+  <string Context="Chargen EmbarkBuilder Warnings Popup Title" ID="{{W|Warning!}}">{{W|Aviso!}}</string>
+  <string Context="Chargen EmbarkBuilder MenuOption Randomize" ID="Randomize Selection">Aleatorizar escolha</string>
+  <string Context="Chargen EmbarkBuilder MenuOption Reset" ID="Reset Selection">Redefinir escolha</string>
+  <string Context="Chargen EmbarkBuilder BigHeader" ID="{{W|character creation}}">{{W|criação de personagem}}</string>
+  <string Context="Chargen EmbarkBuilder MenuOption Back" ID="Back">Voltar</string>
+  <string Context="Chargen EmbarkBuilder MenuOption Next" ID="Next">Próximo</string>
+  <string Context="Chargen Attributes DataWarning Unspent" ID="You have unspent attribute points.">Você tem pontos de atributo não gastos.</string>
+  <string Context="Chargen Attributes DataError Overspent" ID="You have spent too many attribute points!">Você gastou pontos de atributo demais!</string>
+  <string Context="Chargen Attributes SummaryBlockData Statline" ID="=stat.title=: =value=">=stat.title=: =value=</string>
+  <string Context="Chargen Attributes SummaryBlockData Title" ID="Attributes">Atributos</string>
+  <string Context="Chargen Attributes Points Remaining" ID="Points Remaining: =ap=">Pontos restantes: =ap=</string>
+  <string Context="Chargen Attributes Breadcrumb" ID="Attributes">Atributos</string>
+  <string Context="Chargen Attributes Stat Bonus Line" ID="=bonus.signed= from =source=">=bonus.signed= de =source=</string>
+  <string Context="Chargen BuildLibrary Title add new" ID="Add a new build code">Adicionar um novo código de montagem</string>
+  <string Context="Chargen BuildLibrary Popup paste build code" ID="Paste build code:">Cole o código de montagem:</string>
+  <string Context="Chargen BuildLibrary Popup invalid code" ID="That code appears to be invalid.">Esse código parece ser inválido.</string>
+  <string Context="Chargen BuildLibrary Popup code exists" ID="That code is already in your library. It's named =buildname=.">Esse código já está na sua biblioteca. O nome dele é =buildname=.</string>
+  <string Context="Chargen BuildLibrary Popup name build" ID="Name this build:">Dê um nome a esta montagem:</string>
+  <string Context="Chargen BuildLibrary Build Popup manage build" ID="Manage Build: =buildname=">Gerenciar montagem: =buildname=</string>
+  <string Context="Chargen BuildLibrary Build Option delete" ID="Delete Build">Apagar montagem</string>
+  <string Context="Chargen BuildLibrary Build Option rename" ID="Rename Build">Renomear montagem</string>
+  <string Context="Chargen BuildLibrary Popup Rename" ID="Name this build:">Dê um nome a esta montagem:</string>
+  <string Context="Chargen BuildLibrary MenuOption Options" ID="Options">Opções</string>
+  <string Context="Chargen BuildLibrary Breadcrumb" ID="Build Library">Biblioteca de montagens</string>
+  <string Context="Chargen BuildSummary Breadcrumb" ID="Summary">Resumo</string>
+  <string Context="Chargen BuildSummary MenuOption Re-Randomize" ID="Re-Randomize Selections">Aleatorizar escolhas de novo</string>
+  <string Context="Chargen BuildSummary MenuOption Export Code" ID="Export Code to Clipboard">Exportar código para a área de transferência</string>
+  <string Context="Chargen BuildSummary MenuOption Save Build" ID="Save Build To Library">Salvar montagem na biblioteca</string>
+  <string Context="Chargen BuildSummary Popup build copied" ID="Build code copied to clipboard.">Código de montagem copiado para a área de transferência.</string>
+  <string Context="Chargen no last character to use popup" ID="There is no valid last character to use.">Não há um último personagem válido para usar.</string>
+  <string Context="Chargen Chartype Breadcrumb" ID="Select Character Option">Selecionar opção de personagem</string>
+  <string Context="Chargen ChooseStartingLocation Breadcrumb" ID="Select Starting Location">Selecionar local inicial</string>
+  <string Context="Chargen CustomizeCharacter Option Gender nonspecific" ID="nonspecific">não especificado</string>
+  <string Context="Chargen CustomizeCharacter Option PronounSet from gender" ID="&lt;from gender&gt;">&lt;pelo gênero&gt;</string>
+  <string Context="Chargen CustomizeCharacter Option random" ID="&lt;random&gt;">&lt;aleatório&gt;</string>
+  <string Context="Chargen CustomizeCharacter Option none" ID="&lt;none&gt;">&lt;nenhum&gt;</string>
+  <string Context="Chargen CustomizeCharacter Option create new" ID="&lt;create new&gt;">&lt;criar novo&gt;</string>
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption Name" ID="Name: " Value="Nome: " />
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption Gender" ID="Gender: " Value="Gênero: " />
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption PronounSet" ID="Pronoun Set: " Value="Conjunto de pronomes: " />
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption Pet" ID="Pet: " Value="Mascote: " />
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption" ID="World Seed: " Value="Semente do mundo: " />
+  <string Context="Chargen CustomizeCharacter Popup Name" ID="Enter name:">Digite o nome:</string>
+  <string Context="Chargen Popup Input Seed Title" ID="Enter world seed:">Digite a semente do mundo:</string>
+  <string Context="Chargen CustomizeCharacter Gender Popup" ID="Choose Gender">Escolher gênero</string>
+  <string Context="Chargen CustomizeCharacter Gender Popup Base" ID="Select Base Gender">Selecionar gênero base</string>
+  <string Context="Chargen CustomizeCharacter PronounSet Popup" ID="Choose Pronoun Set">Escolher conjunto de pronomes</string>
+  <string Context="Chargen CustomizeCharacter PronounSet Popup Base" ID="Select Base Set">Selecionar conjunto base</string>
+  <string Context="Chargen CustomizeCharacter Pet Popup" ID="Choose Pet">Escolher mascote</string>
+  <string Context="Chargen CustomizeCharacter Breadcrumb" ID="Customize">Personalizar</string>
+  <string Context="Chargen Cybernetics Description" ID="=blueprint.displayName= (=slot=)">=blueprint.displayName= (=slot=)</string>
+  <string Context="Chargen Cybernetics Long Description Default" ID="{{C|-2 License Tier&#10;+1 Toughness}}" Value="{{C|-2 Nível de Licença&#10;+1 Vigor}}" />
+  <string Context="Chargen Cybernetics Long Description" ID="=blueprint.description.very.short=&#10;&#10;{{rules|=blueprint.part:CyberneticsBaseItem:BehaviorDescription=}}" Value="=blueprint.description.very.short=&#10;&#10;{{rules|=blueprint.part:CyberneticsBaseItem:BehaviorDescription=}}" />
+  <string Context="Chargen Cybernetics DataError Invalid" ID="Invalid choice selected">Escolha inválida selecionada</string>
+  <string Context="Chargen Cybernetics SummaryBlockData Title" ID="Cybernetics">Cibernética</string>
+  <string Context="Chargen Cybernetics Menu Title" ID="Cybernetics">Cibernética</string>
+  <string Context="Chargen Cybernetics PrefixMenuOption checkbox" ID="=selected.checkbox.basic=">=selected.checkbox.basic=</string>
+  <string Context="Chargen Cybernetics Breadcrumb" ID="Cybernetics">Cibernética</string>
+  <string Context="Chargen GameBoot Player Short Description" ID="It's you.">É você.</string>
+  <string Context="Chargen GameBoot Progress" ID="Initializing protocols...">Inicializando protocolos...</string>
+  <string Context="Chargen GameBoot Progress" ID="Hardening math...">Endurecendo a matemática...</string>
+  <string Context="Chargen GameBoot Progress" ID="Planting world seeds...">Plantando sementes de mundo...</string>
+  <string Context="Chargen GameBoot Progress" ID="Generating topography...">Gerando topografia...</string>
+  <string Context="Chargen GameBoot Progress" ID="Resolving faction relationships...">Resolvendo relações entre facções...</string>
+  <string Context="Chargen GameBoot Progress" ID="Adding player to world...">Adicionando o jogador ao mundo...</string>
+  <string Context="Chargen GameBoot Progress" ID="Starting game!">Começando o jogo!</string>
+  <string Context="Chargen Gamemode DataError Unselected" ID="No game mode selected.">Nenhum modo de jogo selecionado.</string>
+  <string Context="Chargen Gamemode Quickstart Description" ID="Start a new game with one button.">Comece um jogo novo com um botão.</string>
+  <string Context="Chargen Gamemode Quickstart Title" ID="Quickstart">Início rápido</string>
+  <string Context="Chargen Gamemode Breadcrumb" ID="Choose Game Mode">Escolher modo de jogo</string>
+  <string Context="Chargen Gamemode MenuOption Quickstart" ID="[Debug] Quickstart">[Debug] Início rápido</string>
+  <string Context="Chargen Genotype Stat Bonus Source Description" ID="{{important|=genotype=}} genotype">genótipo {{important|=genotype=}}</string>
+  <string Context="Chargen Genotype Breadcrumb" ID="Choose Genotype">Escolher genótipo</string>
+  <string Context="Chargen Mutations DataWarning Unspent" ID="You have unspent mutation points.">Você tem pontos de mutação não gastos.</string>
+  <string Context="Chargen Mutations DataError Overspent" ID="You have spent too many mutation points.">Você gastou pontos de mutação demais.</string>
+  <string Context="Chargen Mutations SummaryBlockData Row" ID="=mutation= =count.x.multiple=">=mutation= =count.x.multiple=</string>
+  <string Context="Chargen Mutations SummaryBlockData empty" ID="none">nenhuma</string>
+  <string Context="Chargen Mutations Display Title" ID="Mutations">Mutações</string>
+  <string Context="Chargen Mutations Format variant available" ID="=displayName= [=commandKey:CmdChargenMutationVariant|color:W=]">=displayName= [=commandKey:CmdChargenMutationVariant|color:W=]</string>
+  <string Context="Chargen Mutations Prefix Checkbox (max 1)" ID="=selected.checkbox.basic=">=selected.checkbox.basic=</string>
+  <string Context="Chargen Mutations Prefix Numberbox" ID="=selected.numberbox=">=selected.numberbox=</string>
+  <string Context="Chargen Mutations Prefix Finalizer" ID="=box==nodecost.numberbox.color=">=box==nodecost.numberbox.color=</string>
+  <string Context="Chargen Mutations Points Remaining" ID="Points Remaining: =mp=">Pontos restantes: =mp=</string>
+  <string Context="Chargen Mutations MenuOption Variant" ID="Choose Variant">Escolher variante</string>
+  <string Context="Chargen Mutations Variant Popup Title" ID="Choose variant">Escolher variante</string>
+  <string Context="Chargen Pregen Breadcrumb" ID="Pregens">Prontos</string>
+  <string Context="Chargen Boot Popup" ID="You embark for the caves of Qud.">Você parte rumo às cavernas de Qud.</string>
+  <string Context="Chargen Subtype Stat Bonus Source Description" ID="{{important|=subtype=}} =singularname=">=singularname= {{important|=subtype=}}</string>
+  <string Context="Chargen Subtype SingularTitle Default" ID="subtype">subtipo</string>
+  <string Context="Chargen Subtype Title Default" ID="choose subtype">escolha o subtipo</string>
+  <string Context="Chargen Subtype Title" ID=":=subtypetitle=:">:=subtypetitle=:</string>
+  <string Context="Chargen Subtype Breadcrumb" ID="=subtypeSingularTitle|capitalize=">=subtypeSingularTitle|capitalize=</string>
+  <string Context="Chargen Attribute Selection Modifier Text" ID="[=modifier=]">[=modifier=]</string>
+  <string Context="Chargen Attribute Selection Title" ID="[=apToRaise=pts]">[=apToRaise=pts]</string>
+  <string Context="GameMain quest step error" ID="Error finishing quest step " Value="Erro ao concluir etapa de missão " />
+  <string Context="GameMain default death reason" ID="You quit.">Você saiu.</string>
+  <string Context="GameMain NoSavedGame" ID="No saved game exists.">Não existe jogo salvo.</string>
+  <string Context="GameMain Loading Game message" ID="Loading game">Carregando jogo</string>
+  <string Context="GameMain save file corrupt" ID="That save file appears to be corrupt, you can try to restore the backup in your save directory (=path=.sav.gz.bak) by removing the 'bak' file extension.">Esse arquivo salvo parece estar corrompido. Você pode tentar restaurar o backup na sua pasta de saves (=path=.sav.gz.bak) removendo a extensão 'bak' do arquivo.</string>
+  <string Context="GameMain save file mod error" ID="That save file is likely not loading because of a mod error from =mod= (=name=), make sure the correct mods are enabled or contact the mod author.">Esse arquivo salvo provavelmente não está carregando por causa de um erro do mod =mod= (=name=). Verifique se os mods corretos estão ativados ou contate o autor do mod.</string>
+  <string Context="GameMain save file older format" ID="That save file looks like it's from an older save format revision (=version=). Sorry!&#10;&#10;You can probably change to a previous branch in your game client and get it to load if you want to finish it off." Value="Esse arquivo salvo parece ser de uma revisão antiga do formato de salvamento (=version=). Desculpe!&#10;&#10;Você provavelmente pode mudar para um branch anterior no seu cliente do jogo e carregá-lo, se quiser terminá-lo." />
+  <string Context="GameMain save file newer format" ID="That save file looks like it's from a newer save format revision (=version=).&#10;&#10;You can probably change to a newer branch in your game client and get it to load if you want to finish it off." Value="Esse arquivo salvo parece ser de uma revisão mais nova do formato de salvamento (=version=).&#10;&#10;Você provavelmente pode mudar para um branch mais novo no seu cliente do jogo e carregá-lo, se quiser terminá-lo." />
+  <string Context="GameMain fatal exception while saving" ID="There was a fatal exception attempting to save your game. Caves of Qud attempted to recover your prior save. You probably want to close the game and reload your most recent save. It'd be helpful to send the save and logs to support@freeholdgames.com">Houve uma exceção fatal ao tentar salvar seu jogo. Caves of Qud tentou recuperar seu salvamento anterior. Provavelmente é melhor fechar o jogo e recarregar seu salvamento mais recente. Seria útil enviar o save e os logs para support@freeholdgames.com</string>
+  <string Context="Naming Expand Property Spice" ID="=spice#query|title=">=spice#query|title=</string>
+  <string Context="NameStyle Naming.xml Format" ID="=name|nameStyle#format=">=name|nameStyle#format=</string>
+  <string Context="Naming.xml Loading Status Bar" ID="Loading Naming.xml">Carregando Naming.xml</string>
+  <string Context="OngoingAction/autoActDescription (verb gerund)" ID="acting">agindo</string>
+  <string Context="direction.expanded (N)" ID="north">norte</string>
+  <string Context="direction.expanded (S)" ID="south">sul</string>
+  <string Context="direction.expanded (E)" ID="east">leste</string>
+  <string Context="direction.expanded (W)" ID="west">oeste</string>
+  <string Context="direction.expanded (NW)" ID="northwest">noroeste</string>
+  <string Context="direction.expanded (NE)" ID="northeast">nordeste</string>
+  <string Context="direction.expanded (SW)" ID="southwest">sudoeste</string>
+  <string Context="direction.expanded (SE)" ID="southeast">sudeste</string>
+  <string Context="direction.expanded (U)" ID="up">cima</string>
+  <string Context="direction.expanded (D)" ID="down">baixo</string>
+  <string Context="direction.expanded (.)" ID="here">aqui</string>
+  <string Context="direction.expanded (?)" ID="somewhere">algum lugar</string>
+  <string Context="direction.toward (N)" ID="northward">para o norte</string>
+  <string Context="direction.toward (S)" ID="southward">para o sul</string>
+  <string Context="direction.toward (E)" ID="eastward">para o leste</string>
+  <string Context="direction.toward (W)" ID="westward">para o oeste</string>
+  <string Context="direction.toward (NW)" ID="northwestward">para o noroeste</string>
+  <string Context="direction.toward (NE)" ID="northeastward">para o nordeste</string>
+  <string Context="direction.toward (SW)" ID="southwestward">para o sudoeste</string>
+  <string Context="direction.toward (SE)" ID="southeastward">para o sudeste</string>
+  <string Context="direction.toward (U)" ID="upward">para cima</string>
+  <string Context="direction.toward (D)" ID="downward">para baixo</string>
+  <string Context="direction.toward (.)" ID="here">aqui</string>
+  <string Context="direction.toward (?)" ID="somewhere">algum lugar</string>
+  <string Context="direction.description (D)" ID="below">abaixo</string>
+  <string Context="direction.description (U)" ID="above">acima</string>
+  <string Context="direction.description (.)" ID="here">aqui</string>
+  <string Context="direction.description (?)" ID="somewhere">algum lugar</string>
+  <string Context="direction.description (compass)" ID="to the =dir.direction.expanded=">a =dir.direction.expanded=</string>
+  <string Context="direction.description.player" ID="=dir.to.the.direction=">=dir.to.the.direction=</string>
+  <string Context="direction.description.actor (D)" ID="below =subject.them=">abaixo =subject.de.the.name=</string>
+  <string Context="direction.description.actor (U)" ID="above =subject.them=">acima =subject.de.the.name=</string>
+  <string Context="direction.description.actor (.)" ID="near =subject.them=">perto =subject.de.the.name=</string>
+  <string Context="direction.description.actor (compass)" ID="to =subject.its= =dir.direction.expanded=">ao =dir.direction.expanded= =subject.de.the.name=</string>
+  <string Context="direction.description.incoming (D)" ID="from below">de baixo</string>
+  <string Context="direction.description.incoming (U)" ID="from above">de cima</string>
+  <string Context="direction.description.incoming (.)" ID="from nearby">de perto</string>
+  <string Context="direction.description.incoming (?)" ID="from somewhere">de algum lugar</string>
+  <string Context="direction.description.incoming (compass)" ID="from the =dir.direction.expanded=">do =dir.direction.expanded=</string>
+  <string Context="direction.description.incoming.player" ID="=dir.from.the.direction=">=dir.from.the.direction=</string>
+  <string Context="direction.description.incoming.null" ID="=dir.from.the.direction=">=dir.from.the.direction=</string>
+  <string Context="direction.description.incoming.actor (D)" ID="from below =subject.them=">vindo de baixo =subject.de.the.name=</string>
+  <string Context="direction.description.incoming.actor (U)" ID="from above =subject.them=">vindo de cima =subject.de.the.name=</string>
+  <string Context="direction.description.incoming.actor (.)" ID="from near =subject.them=">vindo de perto =subject.de.the.name=</string>
+  <string Context="direction.description.incoming.actor (compass)" ID="from =subject.their= =dir.direction.expanded=">vindo do =dir.direction.expanded= =subject.de.the.name=</string>
+  <string Context="direction.short (N)" ID="N">N</string>
+  <string Context="direction.short (S)" ID="S">S</string>
+  <string Context="direction.short (E)" ID="E">L</string>
+  <string Context="direction.short (W)" ID="W">O</string>
+  <string Context="direction.short (NW)" ID="NW">NO</string>
+  <string Context="direction.short (NE)" ID="NE">NE</string>
+  <string Context="direction.short (SW)" ID="SW">SO</string>
+  <string Context="direction.short (SE)" ID="SE">SE</string>
+  <string Context="direction.short (U)" ID="U">C</string>
+  <string Context="direction.short (D)" ID="D">B</string>
+  <string Context="direction.short (.)" ID="here">aqui</string>
+  <string Context="direction.short (?)" ID="somewhere">algum lugar</string>
+  <string Context="Stat Debug Penetrated" ID="Penned with Roll:=roll= Final:=result=">Penetrou com Rolagem:=roll= Final:=result=</string>
+  <string Context="Stat Debug Didn't Penetrate" ID="Didn't pen with Roll:=roll= Final:=result=">Não penetrou com Rolagem:=roll= Final:=result=</string>
+  <string Context="Stat Debug Penetration Summary" ID="Penning Bonus: =bonus= Max: =maxbonus= Used: =used= Target: =target= (Penned =pens.things:time=)">Bônus de Penetração: =bonus= Máx: =maxbonus= Usado: =used= Alvo: =target= (Penetrou =pens.things:vez=)</string>
+  <string Context="Stat RollSave SavingThrowDebug" ID="=who= rolled =naturalroll= =roll|wrap:modified to = on =stat= save =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= with difficulty =basediff= =moddiff|wrap:modified to =">=who= rolou =naturalroll= =roll|wrap:modified to = na salvaguarda de =stat= =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= com dificuldade =basediff= =moddiff|wrap:modified to =</string>
+  <string Context="Stat MakeSave SavingThrowDebug" ID="=who= =success.if:made:failed= =stat= save =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= =source|wrap:via = on =reallynatural.if:natural= =naturalroll= =roll|wrap:modified to = with difficulty =basediff= =moddiff|wrap:modified to = =godmode.if:(godmode)=">=who= =success.if:made:failed= salvaguarda de =stat= =vscause|wrap:vs. = =attacker|wrap:from = =attackerstat|wrap:(using :)= =source|wrap:via = em =reallynatural.if:natural= =naturalroll= =roll|wrap:modified to = com dificuldade =basediff= =moddiff|wrap:modified to = =godmode.if:(godmode)=</string>
+  <string Context="Rules Strings WoundLevel Scanning" ID="{{=healthColor=|=subject.hp=/=subject.baseHp=}} =glyph:AV==subject.combatAV= =glyph:DV==subject.combatDV=">{{=healthColor=|=subject.hp=/=subject.baseHp=}} =glyph:AV==subject.combatAV= =glyph:DV==subject.combatDV=</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{r|Badly Wounded}}">{{r|Gravemente ferido}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{R|Wounded}}">{{R|Ferido}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{W|Injured}}">{{W|Machucado}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{G|Fine}}">{{G|Bem}}</string>
+  <string Context="Rules Strings WoundLevel creature" ID="{{Y|Perfect}}">{{Y|Perfeito}}</string>
+  <string Context="Rules Strings WoundLevel nonorganic" ID="{{r|Badly Damaged}}">{{r|Muito danificado}}</string>
+  <string Context="Rules Strings WoundLevel nonorganic" ID="{{R|Damaged}}">{{R|Danificado}}</string>
+  <string Context="Rules Strings WoundLevel nonorganic" ID="{{W|Lightly Damaged}}">{{W|Levemente danificado}}</string>
+  <string Context="Rules Strings WoundLevel nonorganic" ID="{{G|Fine}}">{{G|Bem}}</string>
+  <string Context="Rules Strings WoundLevel nonorganic" ID="{{Y|Perfect}}">{{Y|Perfeito}}</string>
+  <string Context="Rules Strings WoundLevel no hp stat" ID="Undamaged">Intacto</string>
+  <string Context="ChavvahSystem - Map Note Title" ID="The roaming keter of Chavvah, Tree of Life">O keter errante de Chavvah, a Árvore da Vida</string>
+  <string Context="ChavvahSystem - Reveal Popup - attuned" ID="You touch the chiming rock. White noise carries on a distant wind.">Você toca a rocha que badala. Um ruído branco é levado por um vento distante.</string>
+  <string Context="ChavvahSystem - Reveal Popup" ID="You discover =note.text|initLowerIfArticle=!">Você descobre =note.text|initLowerIfArticle=!</string>
+  <string Context="ChavvahSystem - Hide Popup" ID="Chavvah roams out of feeling range. You are no longer attuned.">Chavvah vagueia para fora do alcance da sua percepção. Você não está mais sintonizado.</string>
+  <string Context="CheckpointingSystem YouDied" ID="You died.">Você morreu.</string>
+  <string Context="CheckpointingSystem ReallyWantToDie" ID="DEBUG: Do you really want to die?">DEBUG: Você quer mesmo morrer?</string>
+  <string Context="CheckpointSystem ViewFinalMessages" ID="View final messages">Ver mensagens finais</string>
+  <string Context="CheckpointSystem ReloadFromCheckpoint" ID="Reload from checkpoint">Recarregar do checkpoint</string>
+  <string Context="CheckpointSystem RetireCharacter" ID="Retire character">Aposentar personagem</string>
+  <string Context="CheckpointSystem QuitToMainMenu" ID="Quit to main menu">Sair para o menu principal</string>
+  <string Context="CheckpointingSystem TypeRetire" ID="Type 'RETIRE' to confirm.">Digite 'APOSENTAR' para confirmar.</string>
+  <string Context="CheckpointingSystem RETIRE" ID="RETIRE">APOSENTAR</string>
+  <string Context="CheckpointingSystem RetireDisappointmentWarning" ID="If you retire this character, your score will be recorded and your character will be lost. Are you sure you want to RETIRE THIS CHARACTER FOREVER?">Se aposentar este personagem, sua pontuação será registrada e seu personagem será perdido. Tem certeza de que quer APOSENTAR ESTE PERSONAGEM PARA SEMPRE?</string>
+  <string Context="CheckpointingSystem CheckpointingEnabled" ID="Checkpointing enabled">Checkpoints ativados</string>
+  <string Context="CodaSystem - Prompt to leave village - Required Response" ID="END GAME">FIM DE JOGO</string>
+  <string Context="CodaSystem - Prompt to leave village" ID="Leaving the village will end the game.&#10;&#10;Type =prompt= to confirm." Value="Deixar a vila encerrará o jogo.&#10;&#10;Digite =prompt= para confirmar." />
+  <string Context="HolyPlaceSystem - Entered a holy site" ID="You feel a sense of holiness here.">Você sente uma aura de santidade aqui.</string>
+  <string Context="NorthSheva - Failure message, only Movers on world map" ID="You can't travel in this environment.">Você não pode viajar neste ambiente.</string>
+  <string Context="NorthSheva - Failure message, can't leave world map on this square" ID="You can't land here.">Você não pode pousar aqui.</string>
+  <string Context="NorthSheva - Failure message, can't leave world map on this square - Ruined Stop" ID="That stop is too ruined for the mover to land.">Essa parada está arruinada demais para o veículo pousar.</string>
+  <string Context="NorthSheva - Failure mesasge, can't spiral borer" ID="You cannot do that here.">Você não pode fazer isso aqui.</string>
+  <string Context="PsychicHunterSystem Hunter Naming Position" ID="Ptoh's =spice:seekers.title.!random=">=spice:seekers.title.!random= de Ptoh</string>
+  <string Context="PsychicHunterSystem Ambush Multi" ID="{{c|You sense the animus of a vast mind. They are near.}}">{{c|Você sente o ânimo de uma mente vasta. Eles estão perto.}}</string>
+  <string Context="PsychicHunterSystem Ambush" ID="{{c|You sense the animus of a vast mind. Someone is near.}}">{{c|Você sente o ânimo de uma mente vasta. Alguém está perto.}}</string>
+  <string Context="PsychicHunterSystem Extradimensional Naming Title" ID="=title=" OrderAdjust="-40">=title=</string>
+  <string Context="PsychicHunterSystem Extradimensional Naming Title" ID="extradimensional =subject.creatureType=" OrderAdjust="-20">=subject.creatureType= extradimensional</string>
+  <string Context="PsychicHunterSystem Extradimensional Naming Title" ID="esper =spice:commonPhrases.hunter.!random=" OrderAdjust="-5">=spice:commonPhrases.hunter.!random= esper</string>
+  <string Context="PsychicHunterSystem Extradimensional Deviant Naming Title" ID="=title=" OrderAdjust="-40">=title=</string>
+  <string Context="PsychicHunterSystem Extradimensional Deviant Naming Title" ID="=subject.creatureType=" OrderAdjust="-20">=subject.creatureType=</string>
+  <string Context="PsychicHunterSystem Extradimensional Deviant Naming Title" ID="transdimensional =spice:commonPhrases.entropist.!random=" OrderAdjust="-5">=spice:commonPhrases.entropist.!random= transdimensional</string>
+  <string Context="PsychicHunterSystem Extradimensional Cult Naming Title" ID="=title=" OrderAdjust="-40">=title=</string>
+  <string Context="PsychicHunterSystem Extradimensional Cult Naming Title" ID="extradimensional =subject.creatureType=" OrderAdjust="-20">=subject.creatureType= extradimensional</string>
+  <string Context="PsychicHunterSystem Extradimensional Cult Naming Title" ID="esper from the =cultName=" OrderAdjust="-5">esper do(a) =cultName=</string>
+  <string Context="PsychicHunterSystem Sense Presence Message" ID="=subject.Does:sense= =number.pluralize:a psychic presence:psychic presences= foreign to this place and time.">=subject.Does:sentir= =number.pluralize:uma presença psíquica estranha:presenças psíquicas estranhas= a este lugar e tempo.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Your psychic glimmer represents how noticeable you are in the vast psychic aether. As your mental mutations increase in level, so does your psychic glimmer and the frequency, strength, and number of those who desire to absorb your mind.">Seu brilho psíquico representa o quanto você é perceptível no vasto éter psíquico. À medida que suas mutações mentais sobem de nível, sobem também seu brilho psíquico e a frequência, a força e o número daqueles que desejam absorver sua mente.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by ospreys, Ptoh's servants and birds of psychic prey who pluck larval espers from their egg sacs.">No momento, você está sendo vigiado e perseguido por águias-pescadoras, servas de Ptoh e aves de rapina psíquica que arrancam espers larvais de suas bolsas de ovos.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by harriers, Ptoh's servants and birds of psychic prey who pluck fledgling espers from the shallows.">No momento, você está sendo vigiado e perseguido por gaviões, servos de Ptoh e aves de rapina psíquica que arrancam espers novatos dos baixios.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by owls, Ptoh's servants and birds of psychic prey who snatch espers from the nighted weald.">No momento, você está sendo vigiado e perseguido por corujas, servas de Ptoh e aves de rapina psíquica que apanham espers do bosque noturno.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by condors, Ptoh's servants and birds of psychic prey who snatch thriving espers from the vast wood.">No momento, você está sendo vigiado e perseguido por condores, servos de Ptoh e aves de rapina psíquica que apanham espers prósperos da vasta mata.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by strixes, Ptoh's servants and birds of psychic prey who drink the blood of mature espers.">No momento, você está sendo vigiado e perseguido por estriges, servas de Ptoh e aves de rapina psíquica que bebem o sangue de espers maduros.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by eagles, Ptoh's servants and birds of psychic prey who seize powerful espers from their roosts.">No momento, você está sendo vigiado e perseguido por águias, servas de Ptoh e aves de rapina psíquica que arrebatam espers poderosos de seus poleiros.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="Currently, you are being watched and pursued by rukhs, Ptoh's most powerful servants and birds of psychic prey who seize masterful espers from their belfries.">No momento, você está sendo vigiado e perseguido por rocs, os servos mais poderosos de Ptoh e aves de rapina psíquica que arrebatam espers magistrais de seus campanários.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription (fragment)" ID="You are also visible to psychic beings from other dimensions.">Você também está visível para seres psíquicos de outras dimensões.</string>
+  <string Context="PsychicHunterSystem GlimmerDescription" ID="=fragments.join:&#10;&#10;=" Value="=fragments.join:&#10;&#10;=" />
+  <string Context="PsychicHunterSystem Reality Stabilzation Failure" ID="Some dimensional interlopers attempt to enter this region of spacetime, but the ambient normality field keeps them at bay.">Alguns intrusos dimensionais tentam entrar nesta região do espaço-tempo, mas o campo de normalidade ambiente os mantém à distância.</string>
+  <string Context="Reclamation Quest, failed attempt rename" ID="=questName=, attempt #=number=">=questName=, tentativa nº =number=</string>
+  <string Context="Svardym Storm" ID="Your hear a swelling thpthp sound.">Você ouve um som de thpthp crescente.</string>
+  <string Context="Svardym Storm" ID="The sky begins to darken.">O céu começa a escurecer.</string>
+  <string Context="Svardym Storm" ID="The thpthp sound wanes.">O som de thpthp se esvai.</string>
+  <string Context="Svardym Storm" ID="The sky begins to brighten.">O céu começa a clarear.</string>
+  <string Context="Scholar Custom Chargen - ChargenInfo Line (shown twice)" ID="Wilderness Lore: Random">Saber dos Ermos: Aleatório</string>
+  <string Context="Genotype Chargen Info" ID="=glyph:ChargenBullet= =extraInfo=">=glyph:ChargenBullet= =extraInfo=</string>
+  <string Context="Chargen Subtype Save Bonus Info Item" ID="=glyph:ChargenBullet= =saveDescription=">=glyph:ChargenBullet= =saveDescription=</string>
+  <string Context="Chargen Subtype Skill Info Item" ID="=glyph:ChargenBullet= =skill.name=">=glyph:ChargenBullet= =skill.name=</string>
+  <string Context="Chargen Subtype Attached Power Info Item" ID="  =glyph:ChargenBullet= =power.name=" Value="  =glyph:ChargenBullet= =power.name=" />
+  <string Context="Chargen Subtype Attached Power Info Item" ID="=glyph:ChargenBullet= =power.disambiguated=">=glyph:ChargenBullet= =power.disambiguated=</string>
+  <string Context="Chargen Subtype Builder Info Item" ID="=glyph:ChargenBullet= =builderInfo=">=glyph:ChargenBullet= =builderInfo=</string>
+  <string Context="Chargen Subtype Faction Info Item" ID="=glyph:ChargenBullet= =reputation.signed= reputation with =faction.formattedName=">=glyph:ChargenBullet= =reputation.signed= de reputação com =faction.formattedName=</string>
+  <string Context="Chargen Subtype Generic Info" ID="=glyph:ChargenBullet= =info=">=glyph:ChargenBullet= =info=</string>
+  <string Context="Chargen Subtype Stat Minimum Info" ID="=glyph:ChargenBullet= minimum =min= =stat.Title=">=glyph:ChargenBullet= =stat.Title= mínimo =min=</string>
+  <string Context="Chargen Subtype Stat Maximum Info" ID="=glyph:ChargenBullet= maximum =max= =stat.Title=">=glyph:ChargenBullet= =stat.Title= máximo =max=</string>
+  <string Context="Chargen Subtype Stat Bonus Info" ID="=glyph:ChargenBullet= =bonus.signed= =stat.Title=">=glyph:ChargenBullet= =bonus.signed= =stat.Title=</string>
+  <string Context="CommonUIStrings MenuOption Navigate" ID="Navigate">Navegar</string>
+  <string Context="CommonUIStrings MenuOption Select" ID="Select">Selecionar</string>
+  <string Context="CommonUIStrings MenuOption Quit" ID="Quit">Sair</string>
+  <string Context="CommonUIStrings MenuOption Accept" ID="Accept">Aceitar</string>
+  <string Context="CommonUIStrings MenuOption Filter" ID="Filter">Filtrar</string>
+  <string Context="CommonUIStrings MenuOption Search" ID="Search">Buscar</string>
+  <string Context="CommonUIStrings MenuOption Collapse" ID="Collapse">Recolher</string>
+  <string Context="CommonUIStrings MenuOption Expand" ID="Expand">Expandir</string>
+  <string Context="CommonUIStrings MenuOption CollapseAll" ID="Collapse All">Recolher tudo</string>
+  <string Context="CommonUIStrings MenuOption ExpandAll" ID="Expand All">Expandir tudo</string>
+  <string Context="CommonUIStrings MenuOption ToggleVisibility" ID="Toggle Visibility">Alternar visibilidade</string>
+  <string Context="CommonUIStrings MenuOption CloseMenu" ID="Close Menu">Fechar menu</string>
+  <string Context="CommonUIStrings MenuOption ToggleSort" ID="Toggle Sort">Alternar ordenação</string>
+  <string Context="CommonUIStrings MenuOption Delete" ID="Delete">Apagar</string>
+  <string Context="CommonUIStrings MenuOption MoveUp" ID="Move Up">Mover para cima</string>
+  <string Context="CommonUIStrings MenuOption MoveDown" ID="Move Down">Mover para baixo</string>
+  <string Context="CommonUIStrings MenuOption Bind" ID="Bind">Atribuir</string>
+  <string Context="CommonUIStrings MenuOption Unbind" ID="Unbind">Desatribuir</string>
+  </strings>

@@ -1,0 +1,1285 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="Conversation HindrenPariah.Start.Text.Text8" ID="Moon and sun, wisdom and will.">
+Lua e sol, sabedoria e vontade.
+  </string>
+  <string Context="Conversation HindrenAfflicted.Start.Text" ID="hhhhhhhhhhhhhh.">
+hhhhhhhhhhhhhh.
+  </string>
+  <string Context="Conversation HindrenAfflicted.Start.EndChoice.Text" ID="My condolences. Live and drink.">
+Meus pêsames. Viva e beba.
+  </string>
+  <string Context="Conversation IQuestKithAndKin.AskRumorChoice.Text" ID="Have you seen or heard anything peculiar?">
+Você viu ou ouviu algo estranho?
+  </string>
+  <string Context="Conversation IQuestKithAndKin.AskRumor.KithAndKinRumor.Text" ID="Is that a patch of hindren fur? There's blood on it...">
+Isso é um tufo de pelo de hindren? Tem sangue nele...
+  </string>
+  <string Context="Conversation IQuestKithAndKin.AskRumor" ID="Sorry, I didn't see anything.">
+Desculpe, não vi nada.
+  </string>
+  <string Context="Conversation HindrenScout.Start.Text.Text" ID="I've a bad feeling about all this.">
+Tenho um mau pressentimento sobre tudo isso.
+  </string>
+  <string Context="Conversation HindrenScout.Start.Text.Text2" ID="The threat is not over. Mark my words.">
+A ameaça não passou. Guarde minhas palavras.
+  </string>
+  <string Context="Conversation HindrenScout.Start.Text.Text3" ID="We're not safe yet. I can feel it.">
+Ainda não estamos a salvo. Eu sinto.
+  </string>
+  <string Context="Conversation HindrenScout.Start.Text.Text4" ID="This resolution is not to my liking...">
+Esse desfecho não me agrada...
+  </string>
+  <string Context="Conversation HindrenScout.Start2.Text.Text" ID="I remain wary, but there is no question that Bey Lah thrives, even with open borders.">
+Continuo desconfiado, mas não há dúvida de que Bey Lah prospera, mesmo com as fronteiras abertas.
+  </string>
+  <string Context="Conversation HindrenScout.Start2.Text.Text3" ID="Live and drink, kendren.">
+Viva e beba, kendren.
+  </string>
+  <string Context="Conversation HindrenScout.Start2.Text.Text4" ID="Oh, it is you. Stay safe.">
+Ah, é você. Fique em segurança.
+  </string>
+  <string Context="Conversation HindrenScout.Start3.Text.Text" ID="I am uncomfortable with change, but it is a skill to train like any other.">
+Não me sinto à vontade com a mudança, mas é uma habilidade que se treina como qualquer outra.
+  </string>
+  <string Context="Conversation HindrenScout.Start3.Text.Text3" ID="Live and drink, kendren.">
+Viva e beba, kendren.
+  </string>
+  <string Context="Conversation HindrenScout.Start3.Text.Text4" ID="I hope Hindriarch Esk can keep us safe.">
+Espero que a Hindriarch Esk consiga nos manter a salvo.
+  </string>
+  <string Context="Conversation HindrenScout.Start4.Text.Text" ID="Live and drink, kendren.">
+Viva e beba, kendren.
+  </string>
+  <string Context="Conversation HindrenScout.Start4.Text.Text2" ID="I will do my best to be civil with you, kendren, but we hindren are bred into wariness.">
+Farei o possível para ser cordial com você, kendren, mas nós, hindren, somos criados na desconfiança.
+  </string>
+  <string Context="Conversation HindrenScout.Start4.Text.Text3" ID="Cause no trouble here, kendren.">
+Não cause problemas aqui, kendren.
+  </string>
+  <string Context="Conversation HindrenScout.Start4.Text.Text4" ID="Be kind, kendren. We are watching you.">
+Seja gentil, kendren. Estamos de olho em você.
+  </string>
+  <string Context="Conversation HindrenScout.Start4.Text.Text5" ID="Why do you remain here? Please, finish your business.">
+Por que ainda está aqui? Por favor, termine seus assuntos.
+  </string>
+  <string Context="Conversation HindrenScout.Start4.Text.Text6" ID="It feels strange to allow you to cross our borders unimpeded, but Grand-Doe wills it.">
+É estranho deixar você cruzar nossas fronteiras sem impedimento, mas a Grã-Corça assim quer.
+  </string>
+  <string Context="Conversation HindrenScout.Start4.Text.Text7" ID="No good can come of allowing kendren into Bey Lah...">
+Nada de bom pode vir de deixar kendren entrar em Bey Lah...
+  </string>
+  <string Context="Conversation HindrenVillager.Start.Text.Text" ID="What now? Nothing like this has ever happened before.">
+E agora? Nada assim jamais aconteceu antes.
+  </string>
+  <string Context="Conversation HindrenVillager.Start.Text.Text2" ID="It's difficult to return to normal life after such an upheaval.">
+É difícil voltar à vida normal depois de tamanha reviravolta.
+  </string>
+  <string Context="Conversation HindrenVillager.Start.Text.Text3" ID="Forgive me, kendren, but the sight of you makes my hands quake.">
+Perdoe-me, kendren, mas a sua visão me faz tremer as mãos.
+  </string>
+  <string Context="Conversation HindrenVillager.Start.Text.Text4" ID="Oh? Is it really over? I'm afraid.">
+Oh? Acabou mesmo? Estou com medo.
+  </string>
+  <string Context="Conversation HindrenVillager.Start2.Text.Text" ID="How Bey Lah prospers! We should have opened the village years ago.">
+Como Bey Lah prospera! Devíamos ter aberto a vila anos atrás.
+  </string>
+  <string Context="Conversation HindrenVillager.Start2.Text.Text3" ID="Live and drink, kendren.">
+Viva e beba, kendren.
+  </string>
+  <string Context="Conversation HindrenVillager.Start2.Text.Text4" ID="Oh, it is you. Thank you for helping the village.">
+Ah, é você. Obrigado por ajudar a vila.
+  </string>
+  <string Context="Conversation HindrenVillager.Start3.Text.Text" ID="I will admit, Hindriarch Esk leads well.">
+Devo admitir: a Hindriarch Esk governa bem.
+  </string>
+  <string Context="Conversation HindrenVillager.Start3.Text.Text2" ID="Can we really trust such a young Hindriarch?">
+Podemos mesmo confiar numa Hindriarch tão jovem?
+  </string>
+  <string Context="Conversation HindrenVillager.Start3.Text.Text3" ID="I am both afraid and hopeful for our future. But perhaps this is what we need.">
+Tenho medo e esperança quanto ao nosso futuro. Mas talvez seja disso que precisamos.
+  </string>
+  <string Context="Conversation HindrenVillager.Start3.Text.Text4" ID="Oh, it is you. Thank you for helping the village.">
+Ah, é você. Obrigado por ajudar a vila.
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text" ID="Ah, l-live and drink.">
+Ah, v-viva e beba.
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text2" ID="Live and drink...">
+Viva e beba...
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text3" ID="Live... live and drink, kendren.">
+Vi... viva e beba, kendren.
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text4" ID="Um.">
+Hum.
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text5" ID="Please go away.">
+Por favor, vá embora.
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text6" ID="W-w-w-w-what are ... what are you...">
+O-o-o-o-o que... o que você...
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text7" ID="Moon and sun, kendren.">
+Lua e sol, kendren.
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text8" ID="Live and drink. Will you be staying long?">
+Viva e beba. Vai ficar muito tempo?
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text9" ID="Forgiveness begged, kendren. I have work to do.">
+Perdão, kendren. Tenho trabalho a fazer.
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text10" ID="Live and drink, kendren. I am very busy.">
+Viva e beba, kendren. Estou muito ocupado.
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text11" ID="You're... kendren...">
+Você é... kendren...
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text12" ID="Please don't hurt me.">
+Por favor, não me machuque.
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text13" ID="Ah... uhm. I... you, ah.">
+Ah... hum. Eu... você, ah.
+  </string>
+  <string Context="Conversation HindrenVillager.Start4.Text.Text14" ID="{{emote|*the hindren stares at you, wide-eyed*}}">
+{{emote|*o hindren o encara, de olhos arregalados*}}
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text" ID="Kendren! Kendren! Tell us a story of the world outside when Grand-Doe is not listening!">
+Kendren! Kendren! Conte-nos uma história do mundo lá fora, enquanto a Grã-Corça não está ouvindo!
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text2" ID="Um. Live and drink, kendren.">
+Hum. Viva e beba, kendren.
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text3" ID="Is it true that all kendren kill one another for sport?">
+É verdade que todos os kendren se matam uns aos outros por esporte?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text4" ID="Is it true that you kendren eat your dead?">
+É verdade que vocês, kendren, comem seus mortos?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text5" ID="Is it true that there are bears covered in quills to the east?">
+É verdade que há ursos cobertos de espinhos a leste?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text6" ID="Is it true that bears live to be a thousand years old?">
+É verdade que os ursos vivem até mil anos?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text7" ID="Is it true that boars can shoot fire?">
+É verdade que os javalis podem cuspir fogo?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text8" ID="Is it true that kendren can't fall in love?">
+É verdade que kendren não conseguem se apaixonar?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text9" ID="Is it true that kendren elders grow eyes upon their hands?">
+É verdade que os anciãos kendren ganham olhos nas mãos?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text10" ID="Is it true that kendren pay for goods with crayons rather than water?">
+É verdade que kendren pagam as coisas com giz de cera em vez de água?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text11" ID="Is it true that kendren worship rocks?">
+É verdade que kendren adoram pedras?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text12" ID="Is it true that kendren spend hours looking at slabs of wood?">
+É verdade que kendren passam horas olhando para tábuas de madeira?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text13" ID="Is it true that nine out of ten kendren cannot speak or understand language?">
+É verdade que nove em cada dez kendren não conseguem falar nem entender a linguagem?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text14" ID="Is it true that instead of dying, kendren are frozen in tubes?">
+É verdade que, em vez de morrer, os kendren são congelados em tubos?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text15" ID="Is it true that kendren children are thrown out of the nest right after being born?">
+É verdade que as crianças kendren são jogadas para fora do ninho logo depois de nascer?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text16" ID="Is it true that all kendren say 'quetzal' when they are happy?">
+É verdade que todos os kendren dizem "quetzal" quando estão felizes?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text17" ID="Is it true that kendren chefs can fry water?">
+É verdade que chefs kendren sabem fritar água?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text18" ID="Is it true that kendren all live far underground?">
+É verdade que os kendren vivem todos bem fundo debaixo da terra?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text19" ID="Is it true that kendren live in great bubbles?">
+É verdade que os kendren vivem em grandes bolhas?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text20" ID="Is it true that kendren sleep in a snarcomfagus?">
+É verdade que os kendren dormem num snarcomfagus?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text21" ID="Is there really a King of the Moon, kendren?">
+Existe mesmo um Rei da Lua, kendren?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text22" ID="I heard from my friend who heard it from their yma that the Grand-Doe says that hindren who leave Bey Lah grow an extra pair of arms. And the Grand-Doe says it so you know it's true.">
+Ouvi de um amigo meu, que ouviu da yma dele, que a Grã-Corça diz que os hindren que deixam Bey Lah ganham mais um par de braços. E a Grã-Corça disse, então você sabe que é verdade.
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text23" ID="Is it true that when kendren eat mah lah soup, they explode?!">
+É verdade que, quando os kendren tomam sopa mah lah, eles explodem?!
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text24" ID="Is it true that... um, oh. I forgot.">
+É verdade que... hum, ah. Esqueci.
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text25" ID="Is it true that kendren don't have to ask permission to do the water ritual?">
+É verdade que os kendren não precisam pedir permissão para fazer o ritual da água?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text26" ID="Is it true that you don't have a Grand-Doe?">
+É verdade que vocês não têm uma Grã-Corça?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text27" ID="How do kendren stay safe when you don't have a Grand-Doe to protect you?">
+Como os kendren se mantêm em segurança sem uma Grã-Corça para proteger vocês?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text28" ID="Um, kendren, does the yempuris phi really exist? Is it really coming to get us?">
+Hum, kendren, o yempuris phi existe mesmo? Ele está mesmo vindo nos pegar?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text29" ID="Do you have glotrot? Do you have ironshank? Do you have funglefection? Have you ever had them? Is it gross? Can I see?">
+Você tem glotrot? Tem ironshank? Tem funglefection? Já teve alguma? É nojento? Posso ver?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text30" ID="Is it true that kendren sometimes die of cooking too hard?">
+É verdade que os kendren às vezes morrem de tanto cozinhar?
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.Text.Text31" ID="Kendren! Kendren! Take me with you! I want to see the Sixty Stilts!">
+Kendren! Kendren! Leve-me com você! Quero ver os Sixty Palafitas!
+  </string>
+  <string Context="Conversation FaundrenVillager.Start.EndChoice.Text" ID="I am busy. Live and drink, little one.">
+Estou ocupado. Viva e beba, pequeno.
+  </string>
+  <string Context="Conversation SparkingBaetyl.Start.Text" ID="YOU ARE OF NO INTEREST.">
+VOCÊ NÃO ME INTERESSA.
+  </string>
+  <string Context="Conversation MerchantGuard.Start.Text" ID="I'm watching you, traveler.">
+Estou de olho em você, viajante.
+  </string>
+  <string Context="Conversation PsychicThrall.Start.Text" ID="{{emote|*stares blankly*}}">
+{{emote|*encara o vazio*}}
+  </string>
+  <string Context="Conversation TemplarDomesticant.Start.Text.Text" ID="Did I do well, Newfather?">
+Eu me saí bem, Pai-Novo?
+  </string>
+  <string Context="Conversation TemplarDomesticant.Start.Text.Text2" ID="Newfather! Look!">
+Pai-Novo! Olha!
+  </string>
+  <string Context="Conversation TemplarDomesticant.Start.Text.Text3" ID="Are you proud, Newfather?">
+Você está orgulhoso, Pai-Novo?
+  </string>
+  <string Context="Conversation TemplarDomesticant.Start.Text.Text4" ID="Newfather!">
+Pai-Novo!
+  </string>
+  <string Context="Conversation 1-FF.Start.Text" ID="{{emote|*Out of an oculus pours a scanning cone of mosaic light. It's unclear if they regard you as an interloper, but they take no aggressive action.*}}">
+{{emote|*De um óculo jorra um cone de varredura de luz em mosaico. Não está claro se a máquina o considera um intruso, mas ela não toma nenhuma atitude agressiva.*}}
+  </string>
+  <string Context="Conversation 1-FF.Start.EndChoice.Text" ID="Live and... remain ever rustless.">
+Viva e... permaneça sempre sem ferrugem.
+  </string>
+  <string Context="Conversation YlaHaj.Start.Text" ID="Traveler. Put down your mangled trinkets and I'll repair them.">
+Viajante. Deixe aqui seus bibelôs estropiados e eu os conserto.
+  </string>
+  <string Context="Conversation YlaHaj.Start.GreetChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation YlaHaj.Start.EzraChoice.Text" ID="Tell me about this ancient village.">
+Fale-me desta vila antiga.
+  </string>
+  <string Context="Conversation YlaHaj.Start.ZothomChoice.Text" ID="Who is the man camped near the graveyard?">
+Quem é o homem acampado perto do cemitério?
+  </string>
+  <string Context="Conversation YlaHaj.Start.SixshrewChoice.Text" ID="What do you think of the plant you share this building with?">
+O que você acha da planta com quem divide este prédio?
+  </string>
+  <string Context="Conversation YlaHaj.Start.EndChoice.Text" ID="Live and drink, tinker.">
+Viva e beba, funileira.
+  </string>
+  <string Context="Conversation YlaHaj.Greet.Text" ID="{{emote|*She gives you a hard stare.*}}&#10;&#10;I am a Daughter of Exile, but you should call me Yla Haj.">
+{{emote|*Ela lhe lança um olhar duro.*}}
+
+Sou uma Filha do Exílio, mas você deve me chamar de Yla Haj.
+  </string>
+  <string Context="Conversation YlaHaj.Greet.DaughterChoice.Text" ID="Daughter of Exile?">
+Filha do Exílio?
+  </string>
+  <string Context="Conversation YlaHaj.Daughter.Text" ID="Tinker-nuns. The world sees fit to call us that, my sisters and me.&#10;&#10;Do you know the story told of Rebekah the Exile? She was a teacher to Resheph, but he excommunicated her from the sultanate and banished her from the realm.&#10;&#10;To know her, I've chosen a life of unbelonging. And among my sisters, I have the honor of permanent residence by her gravesite.&#10;&#10;I'll tell you this, traveler: the shape of a society is visible only from the outside, and there is peace beyond a boundary.">
+Freiras-funileiras. É assim que o mundo vê por bem nos chamar, a mim e a minhas irmãs.
+
+Conhece a história que se conta de Rebekah, a Exilada? Foi mestra de Resheph, mas ele a excomungou do sultanato e a baniu do reino.
+
+Para conhecê-la, escolhi uma vida de não pertencimento. E, entre minhas irmãs, tenho a honra de residir permanentemente junto à sua sepultura.
+
+Eu lhe digo, viajante: a forma de uma sociedade só é visível de fora, e há paz além de uma fronteira.
+  </string>
+  <string Context="Conversation YlaHaj.Daughter.RebekahChoice.Text" ID="Wasn't Rebekah a healer? Why are you an order of tinkers?">
+Rebekah não era uma curandeira? Por que vocês são uma ordem de funileiras?
+  </string>
+  <string Context="Conversation YlaHaj.Rebekah.Text" ID="{{emote|*Yla Haj pauses.*}}&#10;&#10;You presume too narrow a meaning of &quot;health&quot;.">
+{{emote|*Yla Haj faz uma pausa.*}}
+
+Você supõe um sentido estreito demais para "saúde".
+  </string>
+  <string Context="Conversation YlaHaj.Ezra.Text" ID="Ezra sits in the shadow of history, where small things grow. It's the moss beneath the statue, quite literally. For centuries monarchs concerned themselves with felling trees, and now of the Covenate only Ezra remains.&#10;&#10;It's home to Rebekah's gravesite, so for the Daughters, it is a sacred place. You may notice more of us on pilgrimage.">
+Ezra se senta à sombra da história, onde as coisas pequenas crescem. É o musgo sob a estátua, bem literalmente. Por séculos os monarcas se ocuparam em derrubar árvores, e agora do Covenate só resta Ezra.
+
+Aqui está a sepultura de Rebekah, por isso, para as Filhas, é um lugar sagrado. Você talvez note mais de nós em peregrinação.
+  </string>
+  <string Context="Conversation YlaHaj.Zothom.Text" ID="Zothom. I don't see utility in unkindness, but he's a fool. Were it that proximity to meekness made one meek...&#10;&#10;I have no use for a man who seeks salvation in the body of a dead woman.">
+Zothom. Não vejo utilidade em ser cruel, mas ele é um tolo. Quisera que a proximidade da mansidão fizesse alguém manso...
+
+Não tenho serventia para um homem que busca salvação no corpo de uma mulher morta.
+  </string>
+  <string Context="Conversation YlaHaj.Sixshrew.Text" ID="I don't.">
+Eu não acho nada.
+  </string>
+  <string Context="Conversation Zothom.Start.Text" ID="Live and drink, wayfarer.&#10;&#10;Cause no strife here and we will have no quarrel.">
+Viva e beba, andarilho.
+
+Não cause discórdia aqui e não teremos desavença.
+  </string>
+  <string Context="Conversation Zothom.Start.ZothomGreetsChoice.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. E você, quem é?
+  </string>
+  <string Context="Conversation Zothom.Start.ZothomWardenChoice.Text" ID="You speak like a Warden.">
+Você fala como um Guardião.
+  </string>
+  <string Context="Conversation Zothom.Start.ZothomWhatChoice.Text" ID="What are you doing here?">
+O que você faz aqui?
+  </string>
+  <string Context="Conversation Zothom.ZothomGreets.Text" ID="I am no one of any importance.&#10;&#10;But my name is Zothom, and some call me the Penitent.">
+Não sou ninguém de importância.
+
+Mas meu nome é Zothom, e alguns me chamam de Penitente.
+  </string>
+  <string Context="Conversation Zothom.ZothomGreets.ZothomThePenitentChoice.Text" ID="Penitent?">
+Penitente?
+  </string>
+  <string Context="Conversation Zothom.ZothomGreets.ZothomWardenChoice.Text" ID="You speak like a Warden.">
+Você fala como um Guardião.
+  </string>
+  <string Context="Conversation Zothom.ZothomGreets.ZothomWhatChoice.Text" ID="What are you doing here?">
+O que você faz aqui?
+  </string>
+  <string Context="Conversation Zothom.ZothomWarden.Text" ID="I am no Warden. My only fellowship is with my own shame.">
+Não sou Guardião. Minha única irmandade é com minha própria vergonha.
+  </string>
+  <string Context="Conversation Zothom.ZothomWarden.ZothomThePenitentChoice.Text" ID="Why are you ashamed?">
+Por que você tem vergonha?
+  </string>
+  <string Context="Conversation Zothom.ZothomWarden.ZothomGreetsChoice.Text" ID="My name is =name=. What is yours?">
+Meu nome é =name=. Qual é o seu?
+  </string>
+  <string Context="Conversation Zothom.ZothomWarden.ZothomWhatChoice.Text" ID="What are you doing here?">
+O que você faz aqui?
+  </string>
+  <string Context="Conversation Zothom.ZothomWhat.Text" ID="I watch over the Grave of Rebekah to atone for my deeds, and to find my credo.">
+Zelo pela Sepultura de Rebekah para expiar meus atos e encontrar meu credo.
+  </string>
+  <string Context="Conversation Zothom.ZothomWhat.ZothomKnowsRebekahChoice.Text" ID="Who is Rebekah?">
+Quem é Rebekah?
+  </string>
+  <string Context="Conversation Zothom.ZothomWhat.ZothomThePenitentChoice.Text" ID="Your deeds?">
+Seus atos?
+  </string>
+  <string Context="Conversation Zothom.ZothomWhat.ZothomCredoChoice.Text" ID="Your credo?">
+Seu credo?
+  </string>
+  <string Context="Conversation Zothom.ZothomWhat.ZothomWardenChoice.Text" ID="Are you a Warden?">
+Você é um Guardião?
+  </string>
+  <string Context="Conversation Zothom.ZothomWhat.ZothomGreetsChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation Zothom.ZothomThePenitent.Text" ID="I was once a vile graverobber, the lowest of the low. Years ago I sought to plunder the Tomb of the Eaters, and set off to do so with a pair of confederates. I watched both of them die, slain by ancient artifice and entombed with the ancient dead.&#10;&#10;I would have shared their fate, but for a coterie of mopango nesting in the catacombs. They kept me safe and fed me while I treated my wounds. It is in their honor that I seek a credo now.">
+Fui outrora um vil saqueador de túmulos, o mais baixo dos baixos. Anos atrás tentei pilhar a Tumba dos Devoradores e parti para isso com dois comparsas. Vi os dois morrerem, abatidos por antigos engenhos e sepultados com os antigos mortos.
+
+Eu teria partilhado do destino deles, não fosse um grupo de mopango que fazia ninho nas catacumbas. Eles me mantiveram a salvo e me alimentaram enquanto eu tratava minhas feridas. É em honra deles que busco um credo agora.
+  </string>
+  <string Context="Conversation Zothom.ZothomThePenitent.ZothomLovesMopangoChoice.Text" ID="Mopango?">
+Mopango?
+  </string>
+  <string Context="Conversation Zothom.ZothomThePenitent.ZothomCredoChoice.Text" ID="Credo?">
+Credo?
+  </string>
+  <string Context="Conversation Zothom.ZothomThePenitent.ZothomTombChoice.Text" ID="I need to enter the Tomb of the Eaters.">
+Preciso entrar na Tumba dos Devoradores.
+  </string>
+  <string Context="Conversation Zothom.ZothomThePenitent.EndChoice.Text" ID="Live and drink, Penitent One.">
+Viva e beba, Penitente.
+  </string>
+  <string Context="Conversation Zothom.ZothomTomb.Text" ID="Is your motivation just?">
+Seu motivo é justo?
+  </string>
+  <string Context="Conversation Zothom.ZothomTomb.ZothomJustChoice.Text" ID="Yes.">
+Sim.
+  </string>
+  <string Context="Conversation Zothom.ZothomTomb.ZothomUnjustChoice.Text" ID="No.">
+Não.
+  </string>
+  <string Context="Conversation Zothom.ZothomJust.Text" ID="Only those who pay their respects to the Grave of Rebekah will know the way into the tomb.&#10;&#10;If you make it inside, the mopango will offer you solace and knowledge, and can tell you more about the Tomb's contents.">
+Só quem presta suas homenagens à Sepultura de Rebekah saberá o caminho para dentro da tumba.
+
+Se conseguir entrar, os mopango lhe oferecerão consolo e conhecimento, e poderão lhe contar mais sobre o conteúdo da Tumba.
+  </string>
+  <string Context="Conversation Zothom.ZothomJust.ZothomKnowsRebekahChoice.Text" ID="Who is Rebekah?">
+Quem é Rebekah?
+  </string>
+  <string Context="Conversation Zothom.ZothomJust.ZothomLovesMopangoChoice.Text" ID="The mopango?">
+Os mopango?
+  </string>
+  <string Context="Conversation Zothom.ZothomJust.ZothomHelpChoice.Text" ID="Can't you tell me anything else?">
+Não pode me contar mais nada?
+  </string>
+  <string Context="Conversation Zothom.ZothomJust.EndChoice.Text" ID="I will. Live and drink.">
+Vou fazê-lo. Viva e beba.
+  </string>
+  <string Context="Conversation Zothom.ZothomUnjust.Text" ID="May you share my fate, then.">
+Que partilhe do meu destino, então.
+  </string>
+  <string Context="Conversation Zothom.ZothomUnjust.ZothomHelpChoice.Text" ID="Tell me how to get in anyway.">
+Diga-me como entrar mesmo assim.
+  </string>
+  <string Context="Conversation Zothom.ZothomUnjust.EndChoice.Text" ID="We'll see. Live and drink.">
+Veremos. Viva e beba.
+  </string>
+  <string Context="Conversation Zothom.ZothomHelp.Text" ID="No.">
+Não.
+  </string>
+  <string Context="Conversation Zothom.ZothomHelp.ZothomLovesMopangoChoice.Text" ID="Tell me about the mopango, then.">
+Fale-me dos mopango, então.
+  </string>
+  <string Context="Conversation Zothom.ZothomHelp.EndChoice.Text" ID="Fine.">
+Tudo bem.
+  </string>
+  <string Context="Conversation Zothom.ZothomCredo.Text" ID="Yes. It is a rite of passage for the mopango people: a statement that inspires contemplation, discussion, and thought. An ideal credo has no single explanation or interpretation and is meant to inspire contemplation in those who hear it. For this reason, it is considered rude among mopango to ask the meaning of a credo.&#10;&#10;Someday I will find mine.">
+Sim. É um rito de passagem do povo mopango: uma declaração que inspira contemplação, discussão e reflexão. Um credo ideal não tem uma única explicação ou interpretação e serve para inspirar contemplação em quem o ouve. Por isso, entre os mopango, é considerado rude perguntar o significado de um credo.
+
+Um dia encontrarei o meu.
+  </string>
+  <string Context="Conversation Zothom.ZothomCredo.ZothomLovesMopangoChoice.Text" ID="Who are the mopango?">
+Quem são os mopango?
+  </string>
+  <string Context="Conversation Zothom.ZothomCredo.ZothomTombChoice.Text" ID="I need to enter the Tomb of the Eaters.">
+Preciso entrar na Tumba dos Devoradores.
+  </string>
+  <string Context="Conversation Zothom.ZothomLovesMopango.Text" ID="Mopango are plated, digging creatures whose armor scales glow a pale white. They are contemplative, sociable, and mostly peaceful. They commune with ancient objects, which is why a coterie of their kind lives in the Tomb of the Eaters.&#10;&#10;They are patient even with rough-hewn wanderers such as we, but it's still not best to ask one to explain eir credo.">
+Os mopango são criaturas encouraçadas e escavadoras, cujas escamas de armadura brilham num branco pálido. São contemplativos, sociáveis e, em sua maioria, pacíficos. Comungam com objetos antigos, e é por isso que um grupo deles vive na Tumba dos Devoradores.
+
+São pacientes até com andarilhos toscos como nós, mas ainda assim não convém pedir a um deles que explique o credo delu.
+  </string>
+  <string Context="Conversation Zothom.ZothomLovesMopango.PangoQuestChoice.Text" ID="I'd like to meet these mopango.">
+Gostaria de conhecer esses mopango.
+  </string>
+  <string Context="Conversation Zothom.ZothomLovesMopango.ZothomCredoChoice.Text" ID="Credo?">
+Credo?
+  </string>
+  <string Context="Conversation Zothom.ZothomLovesMopango.ZothomTombChoice.Text" ID="I need to enter the Tomb of the Eaters.">
+Preciso entrar na Tumba dos Devoradores.
+  </string>
+  <string Context="Conversation Zothom.ZothomLovesMopango.EndChoice.Text" ID="Live and drink, Penitent One.">
+Viva e beba, Penitente.
+  </string>
+  <string Context="Conversation Zothom.PangoQuest.Text" ID="If you do find =player.reflexive= in the Tomb, the mopango settlement is nestled in the wall of the Northwest Catacombs. The entrance is guarded by a chain turret named Vivira, brightly-painted to distinguish em from eir brethren.&#10;&#10;Resist your reflexive urge to fight or flee, as Vivira is friendly and open to parley. If you meet, tell em I sent you.">
+Se acaso =player.reflexive= se encontrar na Tumba, o povoado dos mopango fica aninhado na parede das Catacumbas do Noroeste. A entrada é guardada por uma torreta de corrente chamada Vivira, pintada em cores vivas para se distinguir das demais.
+
+Resista ao impulso reflexo de lutar ou fugir, pois Vivira é amigável e aceita conversar. Se se encontrarem, diga que fui eu quem mandou.
+  </string>
+  <string Context="Conversation Zothom.PangoQuest.EndChoice.Text" ID="Speak to a... turret? I suppose I will; live and drink.">
+Falar com uma... torreta? Suponho que vou; viva e beba.
+  </string>
+  <string Context="Conversation Zothom.PangoQuest.EndChoice2.Text" ID="Speak to a... turret? No thank you; live and drink.">
+Falar com uma... torreta? Não, obrigado; viva e beba.
+  </string>
+  <string Context="Conversation Zothom.ZothomKnowsRebekah.Text" ID="Rebekah was a physician, and an advisor to Resheph until she lost his favor. When, after years of exile, she lost her voice and her life, she was buried here, an outsider unfit to be interred with the honored dead. So she rests here.&#10;&#10;I believe her proximity will help me find my credo.">
+Rebekah era médica e conselheira de Resheph, até perder o favor dele. Quando, após anos de exílio, perdeu a voz e a vida, foi enterrada aqui, forasteira indigna de ser sepultada com os mortos honrados. Assim ela repousa aqui.
+
+Creio que a proximidade dela me ajudará a encontrar meu credo.
+  </string>
+  <string Context="Conversation Zothom.ZothomKnowsRebekah.ZothomCredoChoice.Text" ID="Credo?">
+Credo?
+  </string>
+  <string Context="Conversation Zothom.ZothomKnowsRebekah.ZothomTombChoice.Text" ID="I need to enter the Tomb of the Eaters.">
+Preciso entrar na Tumba dos Devoradores.
+  </string>
+  <string Context="Conversation Zothom.ZothomKnowsRebekah.EndChoice.Text" ID="Live and drink, Penitent One.">
+Viva e beba, Penitente.
+  </string>
+  <string Context="Conversation Haddas.Start.Text" ID="You are welcome in the village of Ezra, seedling. Sit with me and watch the sun breathe shadows over the day.">
+Você é bem-vindo à vila de Ezra, muda. Sente-se comigo e veja o sol respirar sombras sobre o dia.
+  </string>
+  <string Context="Conversation Haddas.Start.TreeChoice.Text" ID="You're a tree.">
+Você é uma árvore.
+  </string>
+  <string Context="Conversation Haddas.Start.ReliefsChoice.Text" ID="The carved reliefs here are Eater-ancient. What is the history of this place?">
+Os relevos entalhados aqui são antigos como os Comedores. Qual é a história deste lugar?
+  </string>
+  <string Context="Conversation Haddas.Start.WardenChoice.Text" ID="Who is Ezra's warden?">
+Quem é o guardião de Ezra?
+  </string>
+  <string Context="Conversation Haddas.Start.MerchantsChoice.Text" ID="Point me toward your merchants.">
+Aponte-me seus mercadores.
+  </string>
+  <string Context="Conversation Haddas.Start.WorkChoice.Text" ID="I'm looking for work.">
+Estou procurando trabalho.
+  </string>
+  <string Context="Conversation Haddas.Start.EndChoice.Text" ID="Live and drink, tall friend.">
+Viva e beba, amigo alto.
+  </string>
+  <string Context="Conversation Haddas.SlynthRequest.Text" ID="HA. You would fain plant them here, to joggle their fingers at the salt sky alongside the musa?">
+HA. Você os plantaria aqui, para sacudirem os dedos para o céu de sal junto com as musa?
+  </string>
+  <string Context="Conversation Haddas.SlynthRequest.SlynthRequestAcceptChoice.Text" ID="I would.">
+Plantaria.
+  </string>
+  <string Context="Conversation Haddas.SlynthRequestAccept.Text" ID="Lilypad-folk, you say. The slynth, you say. HA..... HA HA HA! Yes! I never thought to see yet fresher thought-sprouts take seed here in Ezra, but our sun is theirs, and the sky below it, and the thickening air down to the ground. Bring them to hear the songs of our musa-herders, and hope that they survive.">
+Gente-nenúfar, você diz. Os slynth, você diz. HA..... HA HA HA! Sim! Nunca pensei em ver brotos de pensamento ainda mais frescos darem semente aqui em Ezra, mas o nosso sol é o deles, e o céu sob ele, e o ar que engrossa até o chão. Leve-os para ouvir as canções de nossos pastores de musa e espere que sobrevivam.
+  </string>
+  <string Context="Conversation Haddas.SlynthRequestAccept.EndChoice.Text" ID="You have my thanks, mayor.">
+Tem minha gratidão, prefeito.
+  </string>
+  <string Context="Conversation Haddas.SlynthRequestReject.Text" ID="Rocky soil fits only so many roots, little walker. Perhaps if yours were more anchored here. HA.">
+O solo rochoso comporta só tantas raízes, pequeno andarilho. Talvez se as suas fossem mais ancoradas aqui. HA.
+  </string>
+  <string Context="Conversation Haddas.SlynthAbout.Text" ID="Tell me of your seedlings.">
+Fale-me de suas mudas.
+  </string>
+  <string Context="Conversation Haddas.SlynthArrived.Text" ID="It is the good wind that brought the slynth to Ezra.&#10;&#10;HA HA HA.&#10;&#10;I will watch as these seedlings wilt or thrive.">
+Foi o bom vento que trouxe os slynth a Ezra.
+
+HA HA HA.
+
+Vou observar essas mudas murcharem ou prosperarem.
+  </string>
+  <string Context="Conversation Haddas.SlynthArrived.StartChoice.Text" ID="My thanks, Mayor.">
+Obrigado, Prefeito.
+  </string>
+  <string Context="Conversation Haddas.SlynthSettled.Text" ID="Returning so soon to check on our seedlings?&#10;&#10;HA. They grow, eat, sing, and joggle their curious little fingers at the salt sky. See for yourself.">
+Voltando tão cedo para ver como vão nossas mudas?
+
+HA. Elas crescem, comem, cantam e sacodem seus curiosos dedinhos para o céu de sal. Veja você mesmo.
+  </string>
+  <string Context="Conversation Haddas.SlynthSettled.EndChoice.Text" ID="My thanks again, Mayor.">
+Obrigado de novo, Prefeito.
+  </string>
+  <string Context="Conversation Haddas.Tree.Text" ID="HA.......&#10;&#10;HA HA HA. So I am. I split stone and joggle my fingers at the salt sky. So I do today, so I did yesterday.">
+HA.......
+
+HA HA HA. É verdade. Racho pedra e sacudo os dedos para o céu de sal. Assim faço hoje, assim fiz ontem.
+  </string>
+  <string Context="Conversation Haddas.Tree.HaddasOldChoice.Text" ID="How old are you?">
+Quantos anos você tem?
+  </string>
+  <string Context="Conversation Haddas.Tree.MayorChoice.Text" ID="How did you become mayor of this village?">
+Como você se tornou prefeito desta vila?
+  </string>
+  <string Context="Conversation Haddas.Tree.HaddasQuestionsChoice.Text" ID="I'd like to ask you something else.">
+Gostaria de lhe perguntar outra coisa.
+  </string>
+  <string Context="Conversation Haddas.Old.Text" ID="I tally so many autumns, but until I am black with rot, I cannot be ring-right. The etching on my undertrunk places my seed-date to the reign of =sultan:4=, so I am told.">
+Conto tantos outonos, mas até que eu esteja negro de podre não posso ser medido em anéis. A gravura no meu subtronco situa minha data de semente no reinado de =sultan:4=, ou assim me disseram.
+  </string>
+  <string Context="Conversation Haddas.Old.EaterChoice.Text" ID="Technically, that makes you an Eater, doesn't it?">
+Tecnicamente, isso faz de você um Comedor, não?
+  </string>
+  <string Context="Conversation Haddas.Eater.Text" ID="HA HA HA. I suppose so.">
+HA HA HA. Suponho que sim.
+  </string>
+  <string Context="Conversation Haddas.Mayor.Text" ID="HA. I stood long enough. I joggled my fingers at the salt sky, and I watched thy seedlings sprout and wither, and I watched thou place stones in straight lines like the bees and their nests of wax. I stood until the stones were nigh by me. The people followed the stones.">
+HA. Fiquei de pé tempo bastante. Sacudi os dedos para o céu de sal, e vi tuas mudas brotarem e murcharem, e vi tu pores pedras em linhas retas como as abelhas e seus ninhos de cera. Fiquei de pé até as pedras chegarem junto a mim. O povo seguiu as pedras.
+  </string>
+  <string Context="Conversation Haddas.Reliefs.Text" ID="Ezra is more than tree-old. It's stone-old. Seedlings have lived here since our roots dreamed of joggling their fingers at the salt sky.&#10;&#10;They ate earth and belched freight at the stars, and this place was their stomach.&#10;&#10;Later, as the Star-Tree died and they buried their dead under its roots, this was their funerary place.&#10;&#10;Now, we nurse electric milk from the old and aching temple to turn our wheels and grind our seeds and grains. Now we are they.">
+Ezra é mais que velha como árvore. É velha como pedra. Mudas vivem aqui desde que nossas raízes sonhavam em sacudir os dedos para o céu de sal.
+
+Elas comiam terra e arrotavam carga para as estrelas, e este lugar era o estômago delas.
+
+Depois, quando a Árvore-Estrela morreu e enterraram seus mortos sob suas raízes, este foi o lugar funerário delas.
+
+Agora mamamos leite elétrico do velho e dolorido templo para girar nossas rodas e moer nossas sementes e grãos. Agora nós somos elas.
+  </string>
+  <string Context="Conversation Haddas.Reliefs.StarTreeChoice.Text" ID="Star-Tree?">
+Árvore-Estrela?
+  </string>
+  <string Context="Conversation Haddas.StarTree.Text" ID="Aye, the Blue Mother who breaks the sky. Those who Eat called her Gjaus, and those who Wake call her Spindle.">
+Sim, a Mãe Azul que rompe o céu. Os que Comiam a chamavam Gjaus, e os que Despertam a chamam Fuso.
+  </string>
+  <string Context="Conversation Haddas.Warden.Text" ID="One called 1-FF, who wandered in errancy out from the Tomb and was reprogrammed by the Daughter who lived and died in the rot-black box, nine Daughters ago.">
+Um chamado 1-FF, que vagou errante para fora da Tumba e foi reprogramado pela Filha que viveu e morreu na caixa negra de podre, nove Filhas atrás.
+  </string>
+  <string Context="Conversation Haddas.Merchants.Text" ID="To the northwest seek the rot-black box. There a plant and Daughter live. There cats of chrome purr at tiny suns.">
+Ao noroeste, busque a caixa negra de podre. Ali vivem uma planta e uma Filha. Ali gatos de cromo ronronam para sóis minúsculos.
+  </string>
+  <string Context="Conversation Haddas.Work.Text" ID="Ezra is old and has long since cut a groove into the world and resides there in stillness and harmony. But Zothom the Penitent One is a seedling, new to the world, and he quakes at all the tensing the world does. Perhaps you can share in his angst.&#10;&#10;Go find him by the headstones for the dead.">
+Ezra é velha e há muito abriu um sulco no mundo e reside ali em quietude e harmonia. Mas Zothom, o Penitente, é uma muda, nova no mundo, e treme com toda a tensão que o mundo faz. Talvez você possa partilhar de sua angústia.
+
+Vá encontrá-lo junto às lápides dos mortos.
+  </string>
+  <string Context="Conversation Sixshrew.Start.Text" ID="Oh joy, another meat-being. Please tell me you're here to buy something.">
+Ah, que alegria, outro ser de carne. Por favor, diga que veio comprar alguma coisa.
+  </string>
+  <string Context="Conversation Sixshrew.Start.Greet.Text" ID="I am =name=. You are?">
+Eu sou =name=. E você?
+  </string>
+  <string Context="Conversation Sixshrew.Start.Rude.Text" ID="You're being a bit rude.">
+Você está sendo um pouco rude.
+  </string>
+  <string Context="Conversation Sixshrew.Start.Ask.Text" ID="Is something the matter?">
+Algo o incomoda?
+  </string>
+  <string Context="Conversation Sixshrew.Start.EndChoice.Text" ID="I suppose I'll be leaving, then.">
+Suponho que vou embora, então.
+  </string>
+  <string Context="Conversation Sixshrew.Introduction.Text" ID="I am Sixshrew, a merchant from the Consortium of Phyta disinclined to waste xyr time on talkative strangers.&#10;&#10;I sell things, and you can buy them. I would in fact strongly encourage you to buy them, or be on your way.">
+Sou Sixshrew, mercadore do Consórcio de Phyta, sem disposição de desperdiçar o tempo dile com estranhos tagarelas.
+
+Eu vendo coisas, e você pode comprá-las. Aliás, eu o aconselho fortemente a comprá-las, ou seguir seu caminho.
+  </string>
+  <string Context="Conversation Sixshrew.Introduction.NameChoice.Text" ID="Why are you called Sixshrew?">
+Por que você se chama Sixshrew?
+  </string>
+  <string Context="Conversation Sixshrew.Introduction.EndChoice.Text" ID="I'll be on my way. Live and drink.">
+Vou seguir meu caminho. Viva e beba.
+  </string>
+  <string Context="Conversation Sixshrew.Name.Text" ID="Why are you called pest?">
+Por que chamam você de praga?
+  </string>
+  <string Context="Conversation Sixshrew.Name.NotPestChoice.Text" ID="I'm not...">
+Eu não sou...
+  </string>
+  <string Context="Conversation Sixshrew.Name.PestChoice.Text" ID="Because I am a pest?">
+Porque sou uma praga?
+  </string>
+  <string Context="Conversation Sixshrew.NotPest.Text" ID="You are now.&#10;&#10;Are you going to buy something, pest?">
+Agora é.
+
+Vai comprar alguma coisa, praga?
+  </string>
+  <string Context="Conversation Sixshrew.NotPest.EndChoice.Text" ID="I'm all set. Live and drink, rude one.">
+Já terminei. Viva e beba, mal-educado.
+  </string>
+  <string Context="Conversation Sixshrew.Pest.Text" ID="Just so.&#10;&#10;Would you like to buy something, pest?">
+Exatamente.
+
+Gostaria de comprar alguma coisa, praga?
+  </string>
+  <string Context="Conversation Sixshrew.Pest.EndChoice.Text" ID="I'm all set. Live and drink, rude one.">
+Já terminei. Viva e beba, mal-educado.
+  </string>
+  <string Context="Conversation Sixshrew.Impolite.Text" ID="You're being a bit annoying, so I suppose both of us have our burdens to bear.&#10;&#10;Perhaps we should do some trading and move on with our lives, hmm?">
+Você está sendo um pouco irritante, então suponho que ambos temos nossos fardos a carregar.
+
+Talvez devêssemos negociar e seguir com nossas vidas, hum?
+  </string>
+  <string Context="Conversation Sixshrew.Impolite.EndChoice.Text" ID="I'll skip to the last part. Live and drink, rude one.">
+Vou pular para a última parte. Viva e beba, mal-educado.
+  </string>
+  <string Context="Conversation Sixshrew.CrankyPlant.Text" ID="Oh, I'm fine, fine.&#10;&#10;I simply adore being assigned this stinking backwater musa grove after decades of service, unceremoniously dumped in an office next to a fleshy tinker who works day and night, making all manner of racket through the thinnest, most conductive walls ever crafted.&#10;&#10;What is it humans say? &quot;Living the dreen?&quot; Yes, I am living the dreen.">
+Ah, estou bem, bem.
+
+Simplesmente adoro que me tenham designado para este fedido bosque de musa nos cafundós, após décadas de serviço, que me tenham largado sem cerimônia num escritório ao lado de um funileiro carnudo que trabalha dia e noite, fazendo todo tipo de barulho através das paredes mais finas e condutoras já fabricadas.
+
+O que é que os humanos dizem? "Vivendo o dreen?" Sim, estou vivendo o dreen.
+  </string>
+  <string Context="Conversation Sixshrew.CrankyPlant.EndChoice.Text" ID="I'll be on my way. Live and drink.">
+Vou seguir meu caminho. Viva e beba.
+  </string>
+  <string Context="Conversation BananaRancher.Start.Text.Text" ID="Eat and thrive, =player.formalAddressTerm=.">
+Coma e prospere, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation BananaRancher.Start.Text.Text2" ID="Is life not sweet? Could it be sweeter?">
+A vida não é doce? Poderia ser mais doce?
+  </string>
+  <string Context="Conversation BananaRancher.Start.Text.Text3" ID="May our lives be as sweet as my harvest, =player.formalAddressTerm=.">
+Que nossas vidas sejam tão doces quanto minha colheita, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation BananaRancher.Start.Text.Text4" ID="Will you sing and work with me, =player.formalAddressTerm=?">
+Vai cantar e trabalhar comigo, =player.formalAddressTerm=?
+  </string>
+  <string Context="Conversation BananaRancher.Start.Text.Text5" ID="Hey, oh-way, it's a long way down, from the reaches of the Spindle to the humble ground...">
+Ei, ô-hê, é longa a descida, do alto do Fuso à terra batida...
+  </string>
+  <string Context="Conversation BananaRancher.Start.Text.Text6" ID="Hey, oh-way, banana tree, count the bunches, one-two-three...">
+Ei, ô-hê, pé de banana, conta os cachos, um-dois-três...
+  </string>
+  <string Context="Conversation BananaRancher.Start.Text.Text7" ID="Hey, oh-way, how I spend my days, working in the ruins of the ancient place...">
+Ei, ô-hê, como passo os meus dias, nas ruínas do lugar de eras vazias...
+  </string>
+  <string Context="Conversation BananaRancher.Start.Text.Text8" ID="Hey, oh-way, live wild and free, fear not the dacca or the quick adiyys...">
+Ei, ô-hê, viva livre e selvagem, não tema o dacca nem os adiyys que passam...
+  </string>
+  <string Context="Conversation BananaRancher.Start.Text.Text9" ID="Eat bananas every day to keep your mind quick, but don't eat too many or you might get sick!">
+Coma bananas todo dia para manter a mente ágil, mas não coma demais ou vai passar mal!
+  </string>
+  <string Context="Conversation MopangoStranger.Start.Text.Text" ID="Oh. Hm?">
+Oh. Hm?
+  </string>
+  <string Context="Conversation MopangoStranger.Start.Text.Text2" ID="An =ifplayerplural:ye are:thou'rt= ready.">
+Se =ifplayerplural:vós estais prontos:tu estás pronto(a)=.
+  </string>
+  <string Context="Conversation MopangoStranger.Start.Text.Text3" ID="An =ifplayerplural:ye will:thou wilt=.">
+Se =ifplayerplural:quiserdes:quiseres=.
+  </string>
+  <string Context="Conversation MopangoStranger.Start.Text.Text4" ID="Peace, =player.formalAddressTerm=.">
+Paz, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation MopangoStranger.Start.Text.Text5" ID="By Her Light.">
+Por Sua Luz.
+  </string>
+  <string Context="Conversation MopangoStranger.Start.Text.Text6" ID="Her Light shine on you.">
+Que Sua Luz brilhe sobre ti.
+  </string>
+  <string Context="Conversation MopangoStranger.Start.Text.Text7" ID="=ifplayerplural:Have ye:Hast thou= business with me?">
+=ifplayerplural:Tendes:Tens= algum assunto comigo?
+  </string>
+  <string Context="Conversation MopangoStranger.Start.Text.Text8" ID="Humble before Her we walk.">
+Humildes diante Dela caminhamos.
+  </string>
+  <string Context="Conversation MopangoStranger.Start.Text.Text9" ID="=ifplayerplural:Will ye:Wilt thou=, =player.formalAddressTerm=?">
+=ifplayerplural:Quereis:Queres=, =player.formalAddressTerm=?
+  </string>
+  <string Context="Conversation MopangoStranger.Start.Text.Text10" ID="May Her Light guide =ifplayerplural:your:thy= steps, =player.formalAddressTerm=.">
+Que Sua Luz guie =ifplayerplural:vossos:teus= passos, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation MopangoStranger.Start.Text.Text11" ID="Live and drink by Her Light.">
+Viva e beba pela Luz Dela.
+  </string>
+  <string Context="Conversation Vivira.Start.Text" ID="{{emote|*BEEP* *crackle*}}&#10;&#10;By Her Light, =player.formalAddressTerm=.&#10;&#10;An =ifplayerplural:ye would:thou wouldst= rest peaceably, =ifplayerplural:ye are:thou'rt= welcome here.">
+{{emote|*BIIP* *estalo*}}
+
+Pela Sua Luz, =player.formalAddressTerm=.
+
+Se =ifplayerplural:quiserdes:quiseres= repousar em paz, =ifplayerplural:sois:és= bem-vindo(a) aqui.
+  </string>
+  <string Context="Conversation Vivira.Start.ViviQuestChoice.Text" ID="Are you Vivira? Zothom sent me.">
+Você é Vivira? Zothom me enviou.
+  </string>
+  <string Context="Conversation Vivira.Start.ViviFriendlyChoice.Text" ID="You are friendlier than most turrets.">
+Você é mais amigável que a maioria das torretas.
+  </string>
+  <string Context="Conversation Vivira.Start.ViviWelcomeChoice.Text" ID="What is this place?">
+Que lugar é este?
+  </string>
+  <string Context="Conversation Vivira.Start.EndChoice.Text" ID="Farewell, Lightspitter.">
+Adeus, Cuspir-Luz.
+  </string>
+  <string Context="Conversation Vivira.ViviQuest.Text" ID="{{emote|*crackle, crackle*}}-othom? My sympathies.&#10;&#10;=ifplayerplural:Ye are:Thou art= of course welcome here, wayfarer. Speak to Agyra an =ifplayerplural:ye need:thou needest= aught, as ey delighteth in hospitality.">
+{{emote|*estalo, estalo*}}-othom? Meus pêsames.
+
+=ifplayerplural:Sois:És= bem-vindo(a) aqui, é claro, viajante. Fale com Agyra se =ifplayerplural:precisardes:precisares= de algo, pois Agyra se deleita com a hospitalidade.
+  </string>
+  <string Context="Conversation Vivira.ViviQuest.ViviZothomChoice.Text" ID="Why are you offering me sympathies?">
+Por que você me oferece condolências?
+  </string>
+  <string Context="Conversation Vivira.ViviQuest.ViviWelcomeChoice.Text" ID="What is &quot;here&quot;?">
+O que é "aqui"?
+  </string>
+  <string Context="Conversation Vivira.ViviQuest.ViviFriendlyChoice.Text" ID="You're much nicer than most turrets I meet.">
+Você é muito mais simpática que a maioria das torretas que encontro.
+  </string>
+  <string Context="Conversation Vivira.ViviQuest.EndChoice.Text" ID="I see. Farewell.">
+Entendo. Adeus.
+  </string>
+  <string Context="Conversation Vivira.ViviZothom.Text" ID="{{emote|*crackle-sigh*}}&#10;&#10;I was being petty. The little time Zothom spent here felt like weeks, so conceited and aggressive was his grief. But Agyra would chide me for saying so. I have a long road to true self-realization, I realize.&#10;&#10;But if you ask me, Zothom's road is far longer. {{emote|*BEEP*}}">
+{{emote|*estalido-suspiro*}}
+
+Foi mesquinharia minha. O pouco tempo que Zothom passou aqui pareceu semanas, de tão presunçoso e agressivo que era seu pesar. Mas Agyra me repreenderia por dizer isso. Tenho um longo caminho até a verdadeira autorrealização, percebo.
+
+Mas, se quer saber, o caminho de Zothom é muito mais longo. {{emote|*BIPE*}}
+  </string>
+  <string Context="Conversation Vivira.ViviZothom.ViviFriendlyChoice.Text" ID="You're rather civil for a turret.">
+Você é bem cordial para uma torreta.
+  </string>
+  <string Context="Conversation Vivira.ViviZothom.ViviWelcomeChoice.Text" ID="What is this place?">
+Que lugar é este?
+  </string>
+  <string Context="Conversation Vivira.ViviZothom.EndChoice.Text" ID="Live and remain rustless, Vivira.">
+Viva e permaneça sem ferrugem, Vivira.
+  </string>
+  <string Context="Conversation Vivira.ViviFriendly.Text" ID="So I am told. I have never had the pleasure nor displeasure to meet another turret. I know only my friends here, who uplifted me by chance and cared for me by choice.&#10;&#10;Wer't not for my shape, I wouldst be little different from other mopango.">
+Assim me dizem. Nunca tive o prazer nem o desprazer de conhecer outra torreta. Conheço apenas meus amigos aqui, que me ergueram por acaso e cuidaram de mim por escolha.
+
+Não fosse minha forma, eu seria pouco diferente dos outros mopango.
+  </string>
+  <string Context="Conversation Vivira.ViviFriendly.ViviWelcomeChoice.Text" ID="What is &quot;here&quot;?">
+O que é "aqui"?
+  </string>
+  <string Context="Conversation Vivira.ViviFriendly.ViviMopangoChoice.Text" ID="What are mopango?">
+O que são os mopango?
+  </string>
+  <string Context="Conversation Vivira.ViviFriendly.EndChoice.Text" ID="I see. Farewell.">
+Entendo. Adeus.
+  </string>
+  <string Context="Conversation Vivira.ViviWelcome.Text" ID="=ifplayerplural:Ye know:Thou knowest= surely that this is the Tomb of the Eaters, but behind me lieth nestled a settlement occupied by the watchers of the tomb, a small coterie of mopango.&#10;&#10;An =ifplayerplural:ye would:thou wouldst= know more of the settlement, =ifplayerplural:ye:thou= must ask the watcher named Agyra residing within. Ey loveth the sharing of knowledge.">
+Sem dúvida =ifplayerplural:sabeis:sabes= que esta é a Tumba dos Comedores, mas atrás de mim jaz aninhado um povoado ocupado pelos vigias da tumba, uma pequena confraria de mopango.
+
+Se =ifplayerplural:quiserdes:quiseres= saber mais do povoado, =ifplayerplural:deveis:deves= perguntar à vigia chamada Agyra, que reside lá dentro. Agyra ama partilhar conhecimento.
+  </string>
+  <string Context="Conversation Vivira.ViviWelcome.ViviFriendlyChoice.Text" ID="You're much nicer than most turrets I meet.">
+Você é muito mais simpática que a maioria das torretas que encontro.
+  </string>
+  <string Context="Conversation Vivira.ViviWelcome.ViviMopangoChoice.Text" ID="What are mopango?">
+O que são os mopango?
+  </string>
+  <string Context="Conversation Vivira.ViviWelcome.EndChoice.Text" ID="I see. Farewell.">
+Entendo. Adeus.
+  </string>
+  <string Context="Conversation Vivira.ViviMopango.Text" ID="Mopango are witnesses of the past and shepherds of the future. We seek peace and harmony through understanding the Kasaphescence and Her many children. We nonetheless eschew conformity, and each of us seeketh a personal credo by which we livest our lives.&#10;&#10;But I am a poor teacher. Speak to Agyra, and =ifplayerplural:ye shall:thou shalt= gain better understanding.">
+Os mopango são testemunhas do passado e pastores do futuro. Buscamos paz e harmonia por meio da compreensão da Kasaphescence e de seus muitos filhos. Ainda assim, rejeitamos a conformidade, e cada um de nós busca um credo pessoal pelo qual viver a própria vida.
+
+Mas sou um mau professor. Fale com Agyra e =ifplayerplural:alcançareis:alcançarás= melhor entendimento.
+  </string>
+  <string Context="Conversation Vivira.ViviMopango.ViviCredoChoice.Text" ID="Do you have a personal credo?">
+Você tem um credo pessoal?
+  </string>
+  <string Context="Conversation Vivira.ViviMopango.EndChoice.Text" ID="I thank you. Farewell.">
+Agradeço. Adeus.
+  </string>
+  <string Context="Conversation Vivira.ViviCredo.Text" ID="I do.&#10;&#10;&quot;Form needeth not follow function.&quot;">
+Tenho.
+
+"A forma não precisa seguir a função."
+  </string>
+  <string Context="Conversation Vivira.ViviCredo.ViviTabooChoice.Text" ID="What does that mean?">
+O que isso significa?
+  </string>
+  <string Context="Conversation Vivira.ViviCredo.ViviWelcomeChoice.Text" ID="What is this place?">
+Que lugar é este?
+  </string>
+  <string Context="Conversation Vivira.ViviCredo.ViviFriendlyChoice.Text" ID="You're very thoughtful, as turrets go.">
+Você é muito atenciosa, para uma torreta.
+  </string>
+  <string Context="Conversation Vivira.ViviCredo.EndChoice.Text" ID="Live and remain rustless, Vivira.">
+Viva e permaneça sem ferrugem, Vivira.
+  </string>
+  <string Context="Conversation Vivira.ViviTaboo.Text" ID="{{emote|*BEEP*}}&#10;&#10;Credos hath no inherent meaning that one may so simply define. So =ifplayerplural:ye know:thou knowest=: asking the meaning of a credo is considered impolite among mopango.">
+{{emote|*BIIP*}}
+
+Credos não têm um significado inerente que se defina tão simplesmente. Pois =ifplayerplural:sabeis:sabes=: perguntar o significado de um credo é considerado indelicado entre os mopango.
+  </string>
+  <string Context="Conversation Vivira.ViviTaboo.ViviSorryChoice.Text" ID="I apologize.">
+Peço desculpas.
+  </string>
+  <string Context="Conversation Vivira.ViviTaboo.ViviRudeChoice.Text" ID="That's ridiculous.">
+Isso é ridículo.
+  </string>
+  <string Context="Conversation Vivira.ViviRude.Text" ID="{{emote|*BEEP*}}&#10;Better ridiculous than rude, which =ifplayerplural:ye plainly are:thou plainly art=.&#10;&#10;{{emote|*crackle*}} =ifplayerplural:Speak ye:Speakest thou= to Agyra. Ey hast more patience for rudeness than I.">
+{{emote|*BIIP*}}
+Antes ridículo que rude, o que =ifplayerplural:claramente sois:claramente és=.
+
+{{emote|*estalo*}} =ifplayerplural:Falai:Fala= com Agyra. Agyra tem mais paciência com a rudeza do que eu.
+  </string>
+  <string Context="Conversation Vivira.ViviRude.EndChoice.Text" ID="Very well.">
+Muito bem.
+  </string>
+  <string Context="Conversation Vivira.ViviSorry.Text" ID="All is forgiven, =player.formalAddressTerm=. I am not wroth with =ifplayerplural:ye:thee=.">
+Está tudo perdoado, =player.formalAddressTerm=. Não estou irado com =ifplayerplural:vós:ti=.
+  </string>
+  <string Context="Conversation Vivira.ViviSorry.ViviFriendlyChoice.Text" ID="You're rather civil for a turret.">
+Você é bem cordial para uma torreta.
+  </string>
+  <string Context="Conversation Vivira.ViviSorry.ViviWelcomeChoice.Text" ID="What is this place?">
+Que lugar é este?
+  </string>
+  <string Context="Conversation Vivira.ViviSorry.EndChoice.Text" ID="Live and remain rustless, Vivira.">
+Viva e permaneça sem ferrugem, Vivira.
+  </string>
+  <string Context="Conversation Agyra.Start.Text" ID="=ifplayerplural:Ye have:Thou hast= changed the world, =factionaddress:Mopango=. These strange beings have been confined for thousands of years, and =ifplayerplural:ye have:thou hast= given one a voice.&#10;&#10;If Nacham is as wise as Doyoba believes, we stand to learn much very soon. Perhaps our coterie will spread the knowledge we gain, and we become a step closer to the Kasaphescence.&#10;&#10;=ifplayerplural:Ye are:Thou'rt= welcome to visit and stay here whenever =ifplayerplural:ye will:thou wilt=.">
+=ifplayerplural:Mudastes:Mudaste= o mundo, =factionaddress:Mopango=. Esses seres estranhos estiveram confinados por milhares de anos, e =ifplayerplural:vós destes:tu deste= voz a um deles.
+
+Se Nacham for tão sábio quanto Doyoba acredita, em breve teremos muito a aprender. Talvez nossa confraria espalhe o conhecimento que obtivermos, e fiquemos um passo mais perto da Kasaphescence.
+
+=ifplayerplural:Sois:És= bem-vindo(a) para visitar e ficar aqui sempre que =ifplayerplural:quiserdes:quiseres=.
+  </string>
+  <string Context="Conversation Agyra.Start.EndChoice.Text" ID="Thank you, Agyra. Live and drink.">
+Obrigado, Agyra. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.Start2.Text" ID="=ifplayerplural:Ye have:Thou hast= changed the world, =factionaddress:Mopango=. These strange beings have been confined for thousands of years, and =ifplayerplural:ye have:thou hast= given one a voice.&#10;&#10;I cannot help but hold some fear toward Dagasha. However, an it means us no harm I am open to allying with it. No doubt the future of this coterie hath changed, mayhap for the better.&#10;&#10;=ifplayerplural:Ye are:Thou'rt= welcome to visit and stay here whenever =ifplayerplural:ye will:thou wilt=.">
+=ifplayerplural:Mudastes:Mudaste= o mundo, =factionaddress:Mopango=. Esses seres estranhos estiveram confinados por milhares de anos, e =ifplayerplural:vós destes:tu deste= voz a um deles.
+
+Não posso deixar de sentir algum temor por Dagasha. Contudo, se não nos quer mal, estou aberto a me aliar a Dagasha. Sem dúvida o futuro desta confraria mudou, quiçá para melhor.
+
+=ifplayerplural:Sois:És= bem-vindo(a) para visitar e ficar aqui sempre que =ifplayerplural:quiserdes:quiseres=.
+  </string>
+  <string Context="Conversation Agyra.Start2.EndChoice.Text" ID="Thank you, Agyra. Live and drink.">
+Obrigado, Agyra. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.Start3.Text" ID="=ifplayerplural:Ye have:Thou hast= changed the world, =factionaddress:Mopango=. These strange beings have been confined for thousands of years, and =ifplayerplural:ye have:thou hast= given one a voice.&#10;&#10;That said, I am uncertain what changes to expect. Dost the ancient Va'am yet have the capacity to defend, or protect? Can we gift it with a better means for transportation? I'll speak to Dadogom of this, and time shall reveal all.&#10;&#10;=ifplayerplural:Ye are:Thou'rt= welcome to visit and stay here whenever =ifplayerplural:ye will:thou wilt=.">
+=ifplayerplural:Mudastes:Mudaste= o mundo, =factionaddress:Mopango=. Esses seres estranhos estiveram confinados por milhares de anos, e =ifplayerplural:vós destes:tu deste= voz a um deles.
+
+Dito isso, não sei ao certo que mudanças esperar. O antigo Va'am ainda tem capacidade de defender ou proteger? Podemos presenteá-lo com um meio melhor de transporte? Falarei com Dadogom sobre isso, e o tempo revelará tudo.
+
+=ifplayerplural:Sois:És= bem-vindo(a) para visitar e ficar aqui sempre que =ifplayerplural:quiserdes:quiseres=.
+  </string>
+  <string Context="Conversation Agyra.Start3.EndChoice.Text" ID="Thank you, Agyra. Live and drink.">
+Obrigado, Agyra. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.Start4.Text" ID="=ifplayerplural:Ye have:Thou hast= changed the world, =factionaddress:Mopango=. These strange beings have been confined for thousands of years, and =ifplayerplural:ye have:thou hast= given one a voice.&#10;&#10;I find myself amused at Kah's 'rest', for it appeareth as active as ever--far more so than I, ever. But running free and running unwillingly are certainly not the same. Perhaps, in time, it can learn a deeper rest from us.&#10;&#10;=ifplayerplural:Ye are:Thou'rt= welcome to visit and stay here whenever =ifplayerplural:ye will:thou wilt=.">
+=ifplayerplural:Mudastes:Mudaste= o mundo, =factionaddress:Mopango=. Esses seres estranhos estiveram confinados por milhares de anos, e =ifplayerplural:vós destes:tu deste= voz a um deles.
+
+Acho graça no 'repouso' de Kah, pois parece tão ativo como sempre — muito mais do que eu jamais fui. Mas correr livre e correr contra a vontade certamente não são a mesma coisa. Quem sabe, com o tempo, Kah aprenda de nós um repouso mais profundo.
+
+=ifplayerplural:Sois:És= bem-vindo(a) para visitar e ficar aqui sempre que =ifplayerplural:quiserdes:quiseres=.
+  </string>
+  <string Context="Conversation Agyra.Start4.EndChoice.Text" ID="Thank you, Agyra. Live and drink.">
+Obrigado, Agyra. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.Start5.Text" ID="Greetings, =player.formalAddressTerm=. =ifplayerplural:Ye are:Thou art= welcome here.&#10;&#10;An =ifplayerplural:ye have:thou hast= any questions, I would fain answer them.">
+Saudações, =player.formalAddressTerm=. =ifplayerplural:Sois bem-vindos:És bem-vindo(a)= aqui.
+
+Se =ifplayerplural:tendes:tens= perguntas, de bom grado as responderei.
+  </string>
+  <string Context="Conversation Agyra.Start5.AgoninonChoice.Text" ID="What can you tell me of k-Goninon?">
+O que pode me dizer sobre k-Goninon?
+  </string>
+  <string Context="Conversation Agyra.Start5.AgyraDeviceChoice.Text" ID="I have recovered a repulsive device.">
+Recuperei um dispositivo repulsivo.
+  </string>
+  <string Context="Conversation Agyra.Start5.AgyraGreetChoice.Text" ID="Greetings. I am =name=. Who are you?">
+Saudações. Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Agyra.Start5.AgyraLeaderChoice.Text" ID="Are you in charge here?">
+Você é quem manda aqui?
+  </string>
+  <string Context="Conversation Agyra.Start5.AgyraWelcomeChoice.Text" ID="This settlement is... cozy.">
+Este assentamento é... aconchegante.
+  </string>
+  <string Context="Conversation Agyra.Start5.AgyraTombChoice.Text" ID="What do you know about the Tomb?">
+O que você sabe sobre a Tumba?
+  </string>
+  <string Context="Conversation Agyra.Start5.AgyraMopangoChoice.Text" ID="Tell me about your people.">
+Fale-me do seu povo.
+  </string>
+  <string Context="Conversation Agyra.Start5.EndChoice.Text" ID="Live and drink, plated one.">
+Viva e beba, couraçado.
+  </string>
+  <string Context="Conversation Agyra.SlynthRequest.Text" ID="=ifplayerplural:Would ye:Wouldst thou= press these slynth into the fissures of historic stone where we reside, that they may observe what we do?">
+=ifplayerplural:Pressionaríeis:Pressionarias= estes slynth nas fissuras da pedra histórica onde residimos, para que observem o que fazemos?
+  </string>
+  <string Context="Conversation Agyra.SlynthRequest.SlynthRequestAcceptChoice.Text" ID="I would.">
+Plantaria.
+  </string>
+  <string Context="Conversation Agyra.SlynthRequestAccept.Text" ID="If these slynth wish to become mopango and =ifplayerplural:ye speak:thou speakest= for them, then we shall accept them. Let them gaze into the schematics that wrote history beside us if they so choose.">
+Se estes slynth desejam tornar-se mopango e =ifplayerplural:falais:falas= por eles, então os aceitaremos. Que contemplem os esquemas que escreveram a história ao nosso lado, se assim escolherem.
+  </string>
+  <string Context="Conversation Agyra.SlynthRequestAccept.EndChoice.Text" ID="You have my thanks, Agyra.">
+Tem minha gratidão, Agyra.
+  </string>
+  <string Context="Conversation Agyra.SlynthRequestReject.Text" ID="Please understand that we mean no slight to =ifplayerplural:you:thee= in saying so, but what =ifplayerplural:ye ask:thou asketh= of us is too heavy a weight for =ifplayerplural:your names:thy name= to bear.&#10;&#10;Perhaps this will change, come deed and time.">
+Compreenda que não queremos ofender =ifplayerplural:vós:ti= ao dizê-lo, mas o que =ifplayerplural:pedis:pedes= de nós é peso demasiado para =ifplayerplural:os vossos nomes suportarem:o teu nome suportar=.
+
+Talvez isto mude, com os feitos e o tempo.
+  </string>
+  <string Context="Conversation Agyra.SlynthAbout.Text" ID="How =ifplayerplural:fare ye:farest thou=, then, and what word of the slynth?&#10;&#10;We shine with curiosity to hear it.">
+Como =ifplayerplural:passais:passas=, então, e que notícias dos slynth?
+
+Brilhamos de curiosidade para ouvir.
+  </string>
+  <string Context="Conversation Agyra.SlynthArrived.Text" ID="The Kasaphescence shine upon =ifplayerplural:ye:thee=, =name=.&#10;&#10;Although the welcome of these slynth be not entirely without incident, I am yet hopeful that their curiosity and dedication to tasks will serve them well among us.">
+Que a Kasaphescence brilhe sobre =ifplayerplural:vós:ti=, =name=.
+
+Embora a recepção desses slynth não tenha sido de todo isenta de incidentes, ainda tenho esperança de que a curiosidade e a dedicação às tarefas lhes sirvam bem entre nós.
+  </string>
+  <string Context="Conversation Agyra.SlynthArrived.StartChoice.Text" ID="My thanks, Agyra.">
+Obrigado, Agyra.
+  </string>
+  <string Context="Conversation Agyra.SlynthSettled.Text" ID="These lilypad folk fascinate by their similarities and differences to us alike--we have much to explore, as individuals and together.&#10;&#10;The experiences and beings =ifplayerplural:ye herald:thou heraldest= overwhelm this humble pilgrim, =name=. May =ifplayerplural:ye:thou= bathe ever in Her light.">
+Esse povo-vitória-régia nos fascina tanto pelas semelhanças quanto pelas diferenças em relação a nós — temos muito a explorar, como indivíduos e em conjunto.
+
+As experiências e os seres que =ifplayerplural:anunciais:anuncias= sobrecarregam este humilde peregrino, =name=. Que =ifplayerplural:vós vos banheis:tu te banhes= sempre em Sua luz.
+  </string>
+  <string Context="Conversation Agyra.SlynthSettled.StartChoice.Text" ID="My thanks again, Agyra.">
+Obrigado de novo, Agyra.
+  </string>
+  <string Context="Conversation Agyra.AgyraDevice.Text" ID="Oh, so =ifplayerplural:ye have:thou hast=, and what a sight. Please forgive my distance, but I am loath to touch it.&#10;&#10;It appeareth of similar make to the children, and I believe its jaw seeketh them. Lebah claimeth that the device grants freedom, and I wonder what that freedom will look like. Perhaps =ifplayerplural:ye should:thou shouldst= speak to the watchers of the children for further insight.">
+Oh, então =ifplayerplural:tendes:tens=, e que visão. Perdoa a minha distância, mas tenho aversão a tocá-lo.
+
+Parece de feitio semelhante ao das crianças, e creio que sua mandíbula as procura. Lebah afirma que o dispositivo concede liberdade, e me pergunto como será essa liberdade. Talvez =ifplayerplural:devêsseis:devesses= falar com os vigias das crianças para mais discernimento.
+  </string>
+  <string Context="Conversation Agyra.AgyraDevice.EndChoice.Text" ID="Understood. Live and drink, Agyra.">
+Entendido. Viva e beba, Agyra.
+  </string>
+  <string Context="Conversation Agyra.Agoninon.Text" ID="=ifplayerplural:Seek-ye:Seekest-thou= the repulsive device, then?&#10;&#10;k-Goninon, ancient and venerated gelatinous cupola, doth patrol the catacombs. Arrived centuries ere we discovered this place, k-Goninon hath hardened and eateth not through the floor, and yet it eateth prodigiously. Safe from the conservators, as k-Goninon long ago consumed the Mark of Death itself.&#10;&#10;Please be careful. k-Goninon hath devoured watchers and wouldst devour =ifplayerplural:ye:thee= as well.">
+=ifplayerplural:Procurais:Procuras= o dispositivo repulsivo, então?
+
+k-Goninon, antiga e venerada cúpula gelatinosa, patrulha as catacumbas. Chegou séculos antes de descobrirmos este lugar; k-Goninon endureceu e já não come através do chão, e no entanto come prodigiosamente. Está a salvo dos conservadores, pois k-Goninon há muito consumiu a própria Marca da Morte.
+
+Por favor, tenha cuidado. k-Goninon devorou vigias e também devoraria =ifplayerplural:vós:ti=.
+  </string>
+  <string Context="Conversation Agyra.Agoninon.EndChoice.Text" ID="I will be careful. Live and drink.">
+Terei cuidado. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.AgyraGreet.Text" ID="I am Agyra, a watcher of the tomb.">
+Sou Agyra, vigia da tumba.
+  </string>
+  <string Context="Conversation Agyra.AgyraGreet.AgyraGenderChoice.Text" ID="May I call you man, woman, or something else?">
+Posso chamar você de homem, mulher ou outra coisa?
+  </string>
+  <string Context="Conversation Agyra.AgyraGreet.AgyraLeaderChoice.Text" ID="Are you in charge here?">
+Você é quem manda aqui?
+  </string>
+  <string Context="Conversation Agyra.AgyraGreet.AgyraWelcomeChoice.Text" ID="It's a cozy home you have here.">
+É um lar aconchegante, o seu.
+  </string>
+  <string Context="Conversation Agyra.AgyraGreet.AgyraTombChoice.Text" ID="What do you know about the Tomb?">
+O que você sabe sobre a Tumba?
+  </string>
+  <string Context="Conversation Agyra.AgyraGreet.AgyraMopangoChoice.Text" ID="Tell me about your people.">
+Fale-me do seu povo.
+  </string>
+  <string Context="Conversation Agyra.AgyraGreet.EndChoice.Text" ID="Live and drink, Agyra.">
+Viva e beba, Agyra.
+  </string>
+  <string Context="Conversation Agyra.AgyraWelcome.Text" ID="I hope it is not overly crowded for =ifplayerplural:ye:thee=. We mopango are most comfortable in close quarters, but I acknowledge that not all creatures adore the close embrace of the depths as we do.&#10;&#10;Regardless, =ifplayerplural:ye are:thou'rt= welcome to stay and sup, and ask of me any questions =ifplayerplural:ye may:thou mayest= have.">
+Espero que não esteja apertado demais para =ifplayerplural:vós:ti=. Nós, mopango, nos sentimos mais confortáveis em espaços estreitos, mas reconheço que nem todas as criaturas adoram o abraço próximo das profundezas como nós.
+
+Seja como for, =ifplayerplural:sois:és= bem-vindo(a) para ficar e cear, e para me fazer quaisquer perguntas que =ifplayerplural:possais:possas= ter.
+  </string>
+  <string Context="Conversation Agyra.AgyraWelcome.AgyraGreetChoice.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Agyra.AgyraWelcome.AgyraLeaderChoice.Text" ID="Are you in charge here?">
+Você é quem manda aqui?
+  </string>
+  <string Context="Conversation Agyra.AgyraWelcome.AgyraWelcomeChoice.Text" ID="This settlement is... cozy.">
+Este assentamento é... aconchegante.
+  </string>
+  <string Context="Conversation Agyra.AgyraWelcome.AgyraTombChoice.Text" ID="What do you know about the Tomb?">
+O que você sabe sobre a Tumba?
+  </string>
+  <string Context="Conversation Agyra.AgyraWelcome.AgyraMopangoChoice.Text" ID="Tell me about your people.">
+Fale-me do seu povo.
+  </string>
+  <string Context="Conversation Agyra.AgyraWelcome.EndChoice.Text" ID="Thank you. Live and drink.">
+Obrigado. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.AgyraLeader.Text" ID="No one leadeth us. We mopango hold little regard for hierarchy, and our shared decisions are made through discussion, quiet consideration, and consensus.&#10;&#10;Shouldst be otherwise?">
+Ninguém nos comanda. Nós, mopango, damos pouca importância à hierarquia, e nossas decisões comuns nascem da conversa, da reflexão calada e do consenso.
+
+Deveria ser de outro modo?
+  </string>
+  <string Context="Conversation Agyra.AgyraLeader.AgyraAssentChoice.Text" ID="I suppose not.">
+Suponho que não.
+  </string>
+  <string Context="Conversation Agyra.AgyraLeader.AgyraWelcomeChoice.Text" ID="It's a cozy home you have here.">
+É um lar aconchegante, o seu.
+  </string>
+  <string Context="Conversation Agyra.AgyraLeader.AgyraTombChoice.Text" ID="What do you know about the Tomb?">
+O que você sabe sobre a Tumba?
+  </string>
+  <string Context="Conversation Agyra.AgyraLeader.AgyraMopangoChoice.Text" ID="Tell me about your people.">
+Fale-me do seu povo.
+  </string>
+  <string Context="Conversation Agyra.AgyraLeader.EndChoice.Text" ID="Live and drink, Agyra.">
+Viva e beba, Agyra.
+  </string>
+  <string Context="Conversation Agyra.AgyraAssent.Text" ID="{{emote|*Agyra smiles at you, glowing softly.*}}">
+{{emote|*Agyra sorri para você, brilhando suavemente.*}}
+  </string>
+  <string Context="Conversation Agyra.AgyraAssent.AgyraWelcomeChoice.Text" ID="It's a cozy home you have here.">
+É um lar aconchegante, o seu.
+  </string>
+  <string Context="Conversation Agyra.AgyraAssent.AgyraTombChoice.Text" ID="What do you know about the Tomb?">
+O que você sabe sobre a Tumba?
+  </string>
+  <string Context="Conversation Agyra.AgyraAssent.AgyraMopangoChoice.Text" ID="Tell me about your people.">
+Fale-me do seu povo.
+  </string>
+  <string Context="Conversation Agyra.AgyraAssent.EndChoice.Text" ID="I should take my leave. Live and drink.">
+Preciso me retirar. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.AgyraMopango.Text" ID="We are mopango: witnesses of the past and shepherds of the future. The Sacred Light of the Kasaphescence shineth within us, and we commune with relics of antiquity to maintain our humility and grow our wisdom.&#10;&#10;We believe that one day, with enough knowledge, anyone who seeketh the Light shalt find it within emself. In the meantime, we work to become better and brighter as each one of us findeth a personal credo by which to live.">
+Somos mopango: testemunhas do passado e pastores do futuro. A Luz Sagrada da Kasaphescence brilha em nós, e comungamos com relíquias da antiguidade para manter nossa humildade e crescer em sabedoria.
+
+Cremos que um dia, com conhecimento bastante, qualquer um que busque a Luz a encontrará dentro de elu mesme. Enquanto isso, trabalhamos para nos tornar melhores e mais brilhantes, à medida que cada um de nós encontra um credo pessoal pelo qual viver.
+  </string>
+  <string Context="Conversation Agyra.AgyraMopango.AgyraGenderChoice.Text" ID="Emself?">
+Elu mesme?
+  </string>
+  <string Context="Conversation Agyra.AgyraMopango.AgyraCredoChoice.Text" ID="Credo?">
+Credo?
+  </string>
+  <string Context="Conversation Agyra.AgyraMopango.AgyraDialectChoice.Text" ID="Why do you speak so strangely?">
+Por que vocês falam de um jeito tão estranho?
+  </string>
+  <string Context="Conversation Agyra.AgyraMopango.AgyraWheelsChoice.Text" ID="Why do some of you have wheels?">
+Por que alguns de vocês têm rodas?
+  </string>
+  <string Context="Conversation Agyra.AgyraMopango.AgyraTombChoice.Text" ID="What do you know about the Tomb?">
+O que você sabe sobre a Tumba?
+  </string>
+  <string Context="Conversation Agyra.AgyraGender.Text" ID="Aye. Ey, em, eir, eirs, emself. Thusly do we call ourselves and one another.&#10;&#10;Sex is personal and mattereth not to a bare acquaintance. Gender is a societal relic in which we see no current utility.">
+Sim. Elu, elu, delu, delu, elu mesme. Assim chamamos a nós mesmos e uns aos outros.
+
+O sexo é pessoal e não importa a um mero conhecido. O gênero é uma relíquia social na qual não vemos utilidade presente.
+  </string>
+  <string Context="Conversation Agyra.AgyraGender.AgyraQuestionsChoice.Text" ID="I see. I have further questions.">
+Entendo. Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Agyra.AgyraGender.EndChoice.Text" ID="Oh. Live and drink.">
+Ah. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.AgyraTomb.Text" ID="The Tomb of the Eaters consisteth of twelve strata, or ten, once =ifplayerplural:ye account:thou accounteth= for transitional levels: the Folk Catacombs (in which =ifplayerplural:ye currently stand:thou currently standeth=), the Crematory and Columbarium, the Two Crypts, and the Six Tombs of Qud's Sultans above.&#10;&#10;An =ifplayerplural:ye seek:thou seekest= fortune here, gird =ifplayerplural:thyselves:thyself= for disappointment. The tomb playeth host to objects wondrous and profane alike, but little of what surface-dwellers considereth treasure.">
+A Tumba dos Comedores consiste em doze estratos, ou dez, se =ifplayerplural:contardes:contares= os níveis de transição: as Catacumbas do Povo (onde =ifplayerplural:vós estais agora:tu estás agora=), o Crematório e Columbário, as Duas Criptas e as Seis Tumbas dos Sultões de Qud acima.
+
+Se =ifplayerplural:buscais:buscas= fortuna aqui, =ifplayerplural:preparai-vos:prepara-te= para a decepção. A tumba abriga objetos maravilhosos e profanos, mas pouco do que os habitantes da superfície consideram tesouro.
+  </string>
+  <string Context="Conversation Agyra.AgyraTomb.WondrousAndProfaneChoice.Text" ID="'Wondrous and profane?' Now I'm curious.">
+"Maravilhosos e profanos?" Agora fiquei curioso.
+  </string>
+  <string Context="Conversation Agyra.AgyraTomb.AgyraQuestionsChoice.Text" ID="I see. I have further questions.">
+Entendo. Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Agyra.AgyraTomb.EndChoice.Text" ID="I thank you. Live and drink.">
+Agradeço. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.AgyraCredo.Text" ID="Aye. One's own credo shouldst inspire reflection and thought, with no clear-cut meaning but meaning nonetheless. Some of our coterie yet seeketh theirs, but an experienced watcher no doubt hath one. Any mopango who hath a credo wilt share it with =ifplayerplural:ye:thee=, an =ifplayerplural:ye request:thou requesteth= it.&#10;&#10;My credo is: &quot;Malice alone staineth the sanctity of questioning.&quot;">
+Sim. O próprio credo deve inspirar reflexão e pensamento, sem significado definido, mas ainda assim significado. Alguns de nossa confraria ainda buscam o seu, mas um vigia experiente sem dúvida possui um. Qualquer mopango que tenha um credo o partilhará com =ifplayerplural:vós:ti=, se =ifplayerplural:o pedirdes:o pedires=.
+
+Meu credo é: "Só a malícia mancha a santidade do questionamento."
+  </string>
+  <string Context="Conversation Agyra.AgyraCredo.AgyraTabooChoice.Text" ID="What does that mean?">
+O que isso significa?
+  </string>
+  <string Context="Conversation Agyra.AgyraCredo.AgyraQuestionsChoice.Text" ID="I have further questions.">
+Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Agyra.AgyraCredo.EndChoice.Text" ID="I will ponder this. Live and drink.">
+Vou refletir sobre isso. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.AgyraTaboo.Text" ID="I cannot simply explain my credo to =ifplayerplural:ye:thee=. A credo informeth and confoundeth at once, and must be reflected upon by the listener.&#10;&#10;=ifplayerplural:Ye are:Thou art= inexperienced in our ways, so please bear my words in the kind spirit they are meant: to ask a mopango to explain eir credo is to commit one of our few taboo acts. Be advised.">
+Não posso simplesmente explicar meu credo a =ifplayerplural:vós:ti=. Um credo informa e confunde ao mesmo tempo, e deve ser refletido por quem o ouve.
+
+=ifplayerplural:Sois:És= inexperiente em nossos costumes, portanto receba minhas palavras no espírito gentil com que são ditas: pedir a um mopango que explique seu credo é cometer um dos nossos poucos atos tabu. Fique avisado.
+  </string>
+  <string Context="Conversation Agyra.AgyraTaboo.AgyraQuestionsChoice.Text" ID="Hmm. I have further questions.">
+Hum. Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Agyra.AgyraTaboo.EndChoice.Text" ID="Thank you. Live and drink.">
+Obrigado. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.AgyraDialect.Text" ID="Why do we speak strangely? Why =ifplayerplural:do ye:dost thou= speak strangely?&#10;&#10;Is not all speech strange?">
+Por que falamos de modo estranho? Por que =ifplayerplural:falais:falas= de modo estranho?
+
+Não é toda fala estranha?
+  </string>
+  <string Context="Conversation Agyra.AgyraDialect.AgyraQuestionsChoice.Text" ID="Hmm. I have further questions.">
+Hum. Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Agyra.AgyraDialect.EndChoice.Text" ID="I see. Live and drink.">
+Entendo. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.AgyraWheels.Text" ID="Maladies of the bone are not uncommon in our people. We build devices to assist friends who wouldst otherwise struggle to walk.">
+Males dos ossos não são raros em nosso povo. Construímos dispositivos para ajudar amigos que de outro modo teriam dificuldade em andar.
+  </string>
+  <string Context="Conversation Agyra.AgyraWheels.AgyraQuestionsChoice.Text" ID="Ah. I have further questions.">
+Ah. Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Agyra.AgyraWheels.EndChoice.Text" ID="I see. Live and drink.">
+Entendo. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.AgyraQuestions.Text" ID="Answering =ifplayerplural:your:thy= questions giveth me satisfaction. Asketh an =ifplayerplural:ye will:thou wilt=.">
+Responder às =ifplayerplural:vossas:tuas= perguntas me dá satisfação. Pergunte, se =ifplayerplural:quiserdes:quiseres=.
+  </string>
+  <string Context="Conversation Agyra.AgyraQuestions.AgyraGreetChoice.Text" ID="May I have your name?">
+Posso saber seu nome?
+  </string>
+  <string Context="Conversation Agyra.AgyraQuestions.AgyraLeaderChoice.Text" ID="Are you in charge here?">
+Você é quem manda aqui?
+  </string>
+  <string Context="Conversation Agyra.AgyraQuestions.AgyraWelcomeChoice.Text" ID="Isn't this settlement a bit cramped?">
+Este assentamento não é um pouco apertado?
+  </string>
+  <string Context="Conversation Agyra.AgyraQuestions.AgyraTombChoice.Text" ID="What do you know about the Tomb?">
+O que você sabe sobre a Tumba?
+  </string>
+  <string Context="Conversation Agyra.AgyraQuestions.AgyraMopangoChoice.Text" ID="May I know more about the mopango?">
+Posso saber mais sobre os mopango?
+  </string>
+  <string Context="Conversation Agyra.AgyraQuestions.EndChoice.Text" ID="Never mind. Live and drink.">
+Deixa pra lá. Viva e beba.
+  </string>
+  <string Context="Conversation Agyra.WondrousAndProfane.Text" ID="I admire =ifplayerplural:your:thy= curiosity and hope =ifplayerplural:your:thy= prudence informeth it.&#10;&#10;I have an example at hand. Mere days ago, one of our coterie named Lebah happened upon a repulsive device. Ey was so shaken after attempting communion with the object that ey hath spent less time away from eir nook than ever.">
+Admiro =ifplayerplural:a vossa:a tua= curiosidade e espero que =ifplayerplural:a vossa:a tua= prudência a informe.
+
+Tenho um exemplo à mão. Há poucos dias, um de nossa confraria chamado Lebah deparou com um dispositivo repulsivo. Ficou tão abalado após tentar comungar com o objeto que passa menos tempo longe de seu nicho do que nunca.
+  </string>
+  <string Context="Conversation Agyra.WondrousAndProfane.AskLebahChoice.Text" ID="Where may I find Lebah? I wish to know more.">
+Onde posso encontrar Lebah? Quero saber mais.
+  </string>
+  <string Context="Conversation Agyra.WondrousAndProfane.AgyraQuestionsChoice.Text" ID="I see. May I ask about something else?">
+Entendo. Posso perguntar sobre outra coisa?
+  </string>
+  <string Context="Conversation Agyra.AskLebah.Text" ID="Our little sanctuary here hath a fissure in its inner walls. Find that gap and =ifplayerplural:ye will:thou wilt= find Lebah.&#10;&#10;Please be gentle. Ey hath ever been the most insightful reader among us, but beareth the weight of an anxious mind.">
+Nosso pequeno santuário tem uma fissura em suas paredes internas. Encontre essa brecha e =ifplayerplural:encontrareis:encontrarás= Lebah.
+
+Por favor, seja gentil. Sempre foi o leitor mais perspicaz entre nós, mas carrega o peso de uma mente ansiosa.
+  </string>
+  <string Context="Conversation Agyra.AskLebah.EndChoice.Text" ID="I will. Live and drink.">
+Vou encontrar. Viva e beba.
+  </string>
+  <string Context="Conversation Lebah.Start.Text" ID="{{emote|*The little watcher stares at you.*}}">
+{{emote|*O pequeno vigia encara você.*}}
+  </string>
+  <string Context="Conversation Lebah.Start.LebahHidesChoice.Text" ID="Look, Lebah. I have recovered the repulsive device.">
+Olhe, Lebah. Recuperei o dispositivo repulsivo.
+  </string>
+  <string Context="Conversation Lebah.Start.HelloLebahChoice.Text" ID="Hello?">
+Olá?
+  </string>
+  <string Context="Conversation Lebah.Start.EndChoice.Text" ID="Live and drink, quiet one.">
+Viva e beba, silencioso.
+  </string>
+  <string Context="Conversation Lebah.HelloLebah.Text" ID="... aye.">
+... sim.
+  </string>
+  <string Context="Conversation Lebah.HelloLebah.LebahQuestChoice.Text" ID="Agyra tells me you found some kind of repulsive device.">
+Agyra me disse que você achou uma espécie de dispositivo repulsivo.
+  </string>
+  <string Context="Conversation Lebah.HelloLebah.LebahReminderChoice.Text" ID="Where is the repulsive device, again?">
+Onde está o dispositivo repulsivo, mesmo?
+  </string>
+  <string Context="Conversation Lebah.HelloLebah.FreedChoice.Text" ID="I have freed one of the children.">
+Libertei uma das crianças.
+  </string>
+  <string Context="Conversation Lebah.HelloLebah.LebahGreetChoice.Text" ID="I am =name=. What is your name?">
+Eu sou =name=. Qual é o seu nome?
+  </string>
+  <string Context="Conversation Lebah.HelloLebah.LebahCredoChoice.Text" ID="What is your credo?">
+Qual é o seu credo?
+  </string>
+  <string Context="Conversation Lebah.HelloLebah.EndChoice.Text" ID="Live and drink, quiet one.">
+Viva e beba, silencioso.
+  </string>
+  <string Context="Conversation Lebah.Freed.Text" ID="Ah.">
+Ah.
+  </string>
+  <string Context="Conversation Lebah.Freed.IndignantChoice.Text" ID="That's all you have to say?">
+É só isso que tem a dizer?
+  </string>
+  <string Context="Conversation Lebah.Indignant.Text" ID="Yes?">
+Sim?
+  </string>
+  <string Context="Conversation Lebah.Indignant.CheckinOutChoice.Text" ID="I barely survived and all you can say is 'ah' and 'yes'?">
+Mal sobrevivi e tudo o que você diz é "ah" e "sim"?
+  </string>
+  <string Context="Conversation Lebah.Indignant.EndChoice.Text" ID="Fair enough. Live and drink.">
+Justo. Viva e beba.
+  </string>
+  <string Context="Conversation Lebah.CheckinOut.Text" ID="{{emote|*Lebah curls into an armored ball and stops responding to your questions.*}}">
+{{emote|*Lebah se enrola numa bola encouraçada e para de responder às suas perguntas.*}}
+  </string>
+  <string Context="Conversation Lebah.CheckinOut.LebahPokeChoice.Text" ID="Lebah, do not ignore me.">
+Lebah, não me ignore.
+  </string>
+  <string Context="Conversation Lebah.CheckinOut.EndChoice.Text" ID="Fine. Live and drink.">
+Tudo bem. Viva e beba.
+  </string>
+  <string Context="Conversation Lebah.LebahGreet.Text" ID="Lebah.">
+Lebah.
+  </string>
+  <string Context="Conversation Lebah.LebahGreet.LebahCredoChoice.Text" ID="What is your credo?">
+Qual é o seu credo?
+  </string>
+  <string Context="Conversation Lebah.LebahGreet.EndChoice.Text" ID="Live and drink, Lebah.">
+Viva e beba, Lebah.
+  </string>
+  <string Context="Conversation Lebah.LebahCredo.Text" ID="&quot;An thou art swallowed by the Gyre, sing thee to the last.&quot;">
+"Se fores engolido pelo Gyre, canta-te até o último fim."
+  </string>
+  <string Context="Conversation Lebah.LebahCredo.LebahMeaningChoice.Text" ID="What does that mean?">
+O que isso significa?
+  </string>
+  <string Context="Conversation Lebah.LebahCredo.LebahGreetChoice.Text" ID="What is your name?">
+Qual é o seu nome?
+  </string>
+  </strings>

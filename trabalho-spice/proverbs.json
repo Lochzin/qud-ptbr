@@ -1,0 +1,27 @@
+{
+  "proverbs=": [
+    "=spice:instancesOf.bless.!random= =sacredThing=",
+    "=spice:instancesOf.curse.!random= =profaneThing=",
+    "só quem é =spice:personNouns.!random|article= pode conhecer =sacredThing=",
+    "em =spice:placeNouns.!random|article= jaz =spice:instancesOf.divineFeeling.!random=",
+    "em =spice:placeNouns.!random|article= jaz =spice:instancesOf.profaneFeeling.!random=",
+    "=valuedOre= nada valem diante de =sacredThing=",
+    "plante sementes em =arableLand= e colha =sacredThing=",
+    "quem é =spice:personNouns.!random|article= =spice:adjectives.!random= conhece a =spice:commonPhrases.sanctity.!random= de =sacredThing=",
+    "quem é =spice:personNouns.!random|article= =spice:adjectives.!random= conhece a =spice:commonPhrases.profanity.!random= de =profaneThing=",
+    "=activity= leva a =profaneThing=",
+    "=activity= não é caminho para =spice:instancesOf.bless.!random= =sacredThing=",
+    "receba os forasteiros =villageActivity=, mas ensine-lhes a =spice:commonPhrases.sanctity.!random= de =sacredThing=",
+    "receba os forasteiros =villageActivity=, mas ensine-lhes a =spice:commonPhrases.profanity.!random= de =profaneThing=",
+    "jamais =spice:commonPhrases.trek.!random= até =spice:placeNouns.!random|article=",
+    "=spice:nouns.!random|article= hoje vale mais que =spice:nouns.!random|article= amanhã",
+    "conhecer =sacredThing= é conhecer =spice:nouns.!random|article=",
+    "=sacredThing= não se compara a =sacredThing=",
+    "assim como =spice:nouns.!random|article= é para =spice:personNouns.!random|article=, assim é =sacredThing= para nós",
+    "=sacredThing= habita em =spice:commonPhrases.hearth.!random|article=",
+    "não peça =spice:personNouns.!random|article= que ensine a =spice:commonPhrases.sanctity.!random=",
+    "vigie =spice:nouns.!random|article= com atenção",
+    "melhor ser =spice:adjectives.!random= que ser =spice:adjectives.!random=",
+    "encontre a =spice:commonPhrases.sanctity.!random= em cada =spice:nouns.!random="
+  ]
+}

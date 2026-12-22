@@ -1,0 +1,384 @@
+{
+  "professions=": {
+    "glassblower": {
+      "singular": "vidreiro",
+      "plural": "vidreiros",
+      "training": "aprendiz",
+      "actions": [
+        "construiu um gazebo de vidro"
+      ],
+      "guildhall": "oficina",
+      "forged": "soprou",
+      "forge": "soprar",
+      "items": [
+        "adaga"
+      ],
+      "studying": "sopro de vidro",
+      "foundingVerbTombInscription": [
+        "sopram vidro =var= para =activity="
+      ]
+    },
+    "window maker": {
+      "singular": "vitralista",
+      "plural": "vitralistas",
+      "training": "aprendiz",
+      "actions": [
+        "tingiu uma vidraça"
+      ],
+      "guildhall": "oficina",
+      "forged": "soprou",
+      "forge": "soprar",
+      "items": [
+        "escudo"
+      ],
+      "studying": "sopro de vidro",
+      "foundingVerbTombInscription": [
+        "sopram vidro =var= para =activity="
+      ]
+    },
+    "scholar": {
+      "singular": "erudito",
+      "plural": "eruditos",
+      "training": "estudante",
+      "actions": [
+        "escreveu um tratado"
+      ],
+      "guildhall": "academia",
+      "forged": "escreveu",
+      "forge": "escrever",
+      "items": [
+        "tratado"
+      ],
+      "studying": "estudando",
+      "foundingVerbTombInscription": [
+        "estudam como =var= poderia ser usado para =activity="
+      ]
+    },
+    "scribe": {
+      "singular": "escriba",
+      "plural": "escribas",
+      "training": "subescriba",
+      "actions": [
+        "registrou os eventos do último ano da vida =spice.entity:possessivePronoun="
+      ],
+      "guildhall": "scriptorium",
+      "forged": "registrou",
+      "forge": "registrar",
+      "items": [
+        "cronologia"
+      ],
+      "studying": "escrevendo cronologias sobre",
+      "foundingVerbTombInscription": [
+        "escrevem cronologias sobre como =var= são usados para =activity="
+      ]
+    },
+    "philosopher": {
+      "singular": "filósofo",
+      "plural": "filósofos",
+      "training": "estudante",
+      "actions": [
+        "refletiu sobre o significado da experiência"
+      ],
+      "guildhall": "colégio",
+      "forged": "formulou",
+      "forge": "formular",
+      "items": [
+        "filosofia"
+      ],
+      "studying": "decifrando o significado de",
+      "foundingVerbTombInscription": [
+        "decifram o elo semântico entre =var= e =activity="
+      ]
+    },
+    "scientist": {
+      "singular": "cientista",
+      "plural": "cientistas",
+      "training": "estudante",
+      "actions": [
+        "formulou uma hipótese sobre o evento"
+      ],
+      "guildhall": "laboratório",
+      "forged": "formulou",
+      "forge": "formular",
+      "items": [
+        "hipótese"
+      ],
+      "studying": "tomando medidas de",
+      "foundingVerbTombInscription": [
+        "experimentam como =var= poderia ser usado para =activity="
+      ]
+    },
+    "historian": {
+      "singular": "historiador",
+      "plural": "historiadores",
+      "training": "estudante",
+      "actions": [
+        "redigiu um relato histórico"
+      ],
+      "guildhall": "colégio",
+      "forged": "redigiu",
+      "forge": "redigir",
+      "items": [
+        "relato"
+      ],
+      "studying": "interpretando a história de",
+      "foundingVerbTombInscription": [
+        "interpretam a história de =var= e =activity="
+      ]
+    },
+    "cook": {
+      "singular": "cozinheiro",
+      "plural": "cozinheiros",
+      "training": "ajudante de cozinha",
+      "actions": [
+        "preparou uma refeição satisfatória"
+      ],
+      "guildhall": "taverna",
+      "forged": "cozinhou",
+      "forge": "cozinhar",
+      "items": [
+        "banquete",
+        "refeição"
+      ],
+      "studying": "cozinhando refeições inspiradas por",
+      "foundingVerbTombInscription": [
+        "cozinham refeições inspiradas por =var= e =activity="
+      ]
+    },
+    "geologist": {
+      "singular": "geólogo",
+      "plural": "geólogos",
+      "training": "estudante",
+      "actions": [
+        "cavou nos estratos da terra"
+      ],
+      "guildhall": "sítio de escavação",
+      "forged": "desenterrou",
+      "forge": "desenterrar",
+      "items": [
+        "artefato"
+      ],
+      "studying": "escavando antigos",
+      "foundingVerbTombInscription": [
+        "escavam antigos =var= que eram usados para =activity="
+      ]
+    },
+    "jeweler": {
+      "singular": "joalheiro",
+      "plural": "joalheiros",
+      "training": "aprendiz",
+      "actions": [
+        "engastou =spice:elements.jewels.nouns.!random|article= =spice:elements.jewels.adjectives.!random= em =spice:jewelry.!random|article= recém-forjado"
+      ],
+      "guildhall": "oficina",
+      "forged": "forjou",
+      "forge": "forjar",
+      "items": [
+        "bracelete"
+      ],
+      "studying": "fazendo joias inspiradas em",
+      "foundingVerbTombInscription": [
+        "fazem joias inspiradas em =var= e =activity="
+      ]
+    },
+    "astrologist": {
+      "singular": "astrólogo",
+      "plural": "astrólogos",
+      "training": "estudante",
+      "actions": [
+        "fez uma leitura de horóscopo"
+      ],
+      "guildhall": "observatório",
+      "forged": "fabricou",
+      "forge": "fabricar",
+      "items": [
+        "leitura de horóscopo"
+      ],
+      "studying": "mapeando estrelas nas formas de",
+      "foundingVerbTombInscription": [
+        "usam =var= para adivinhar como poderíamos prosseguir com =activity="
+      ]
+    },
+    "astronomer": {
+      "singular": "astrônomo",
+      "plural": "astrônomos",
+      "training": "estudante",
+      "actions": [
+        "calculou a distância até uma estrela próxima"
+      ],
+      "guildhall": "observatório",
+      "forged": "inventou",
+      "forge": "inventar",
+      "items": [
+        "ferramenta estelar"
+      ],
+      "studying": "mapeando estrelas nas formas de",
+      "foundingVerbTombInscription": [
+        "usam =var= para descobrir como poderíamos prosseguir com =activity= a partir do espaço"
+      ]
+    },
+    "stargazer": {
+      "singular": "observador de estrelas",
+      "plural": "observadores de estrelas",
+      "training": "noviço",
+      "actions": [
+        "pintou imagens de feras e monstros com sóis flamejantes"
+      ],
+      "guildhall": "iurta de oração",
+      "forged": "despertou",
+      "forge": "despertar",
+      "items": [
+        "alegoria"
+      ],
+      "studying": "contemplando como extraterrestres poderiam usar",
+      "foundingVerbTombInscription": [
+        "usam =var= para descobrir como poderíamos prosseguir com =activity= a partir do espaço"
+      ]
+    },
+    "winter eremite": {
+      "singular": "eremita do inverno",
+      "plural": "eremitas do inverno",
+      "training": "recluso",
+      "actions": [
+        "distribuiu sabedoria a um grande custo"
+      ],
+      "guildhall": "eremitério",
+      "forged": "revelou",
+      "forge": "revelar",
+      "items": [
+        "verdade invernal"
+      ],
+      "studying": "entoando em devoção a",
+      "foundingVerbTombInscription": [
+        "entoam em devoção ao uso de =var= para =activity="
+      ]
+    },
+    "soldier": {
+      "singular": "soldado",
+      "plural": "soldados",
+      "training": "recruta",
+      "actions": [
+        "ajudou a saquear uma vila e queimar suas casas até o chão"
+      ],
+      "guildhall": "posto avançado",
+      "forged": "saqueou",
+      "forge": "saquear",
+      "items": [
+        "=spice:elements.might.nouns.!random="
+      ],
+      "studying": "acumulando os despojos de saque de",
+      "foundingVerbTombInscription": [
+        "estocam =var= recuperados para =activity="
+      ]
+    },
+    "gladiator": {
+      "singular": "gladiador",
+      "plural": "gladiadores",
+      "training": "escravizado",
+      "actions": [
+        "lutou por glória eterna"
+      ],
+      "guildhall": "arena",
+      "forged": "ganhou de presente",
+      "forge": "roubar",
+      "items": [
+        "=spice:elements.might.nouns.!random="
+      ],
+      "studying": "engajando-se em combate cerimonial pela recompensa de",
+      "foundingVerbTombInscription": [
+        "engajam-se em combate cerimonial centrado em =var= e =activity="
+      ]
+    },
+    "gambler": {
+      "singular": "jogador",
+      "plural": "jogadores",
+      "training": "trouxa",
+      "actions": [
+        "jogou jogos de azar a noite toda"
+      ],
+      "guildhall": "covil de jogatina",
+      "forged": "ganhou numa aposta",
+      "forge": "apostar",
+      "items": [
+        "moeda",
+        "dado de =spice:numbers.!random= lados"
+      ],
+      "studying": "tomando decisões escolhendo ao acaso",
+      "foundingVerbTombInscription": [
+        "usam =var= ao acaso com o propósito de =activity="
+      ]
+    },
+    "tinker": {
+      "singular": "funileiro",
+      "plural": "funileiros",
+      "training": "aprendiz",
+      "actions": [
+        "montou uma engenhoca nova"
+      ],
+      "guildhall": "oficina",
+      "forged": "construiu",
+      "forge": "construir",
+      "items": [
+        "artefato"
+      ],
+      "studying": "montando engenhocas baseadas em",
+      "foundingVerbTombInscription": [
+        "montam =var= em engenhocas para =activity="
+      ]
+    },
+    "electrician": {
+      "singular": "eletricista",
+      "plural": "eletricistas",
+      "training": "aprendiz",
+      "actions": [
+        "soldou =spice:elements.circuitry.nounsPlural.!random= entre si"
+      ],
+      "guildhall": "oficina",
+      "forged": "soldou",
+      "forge": "soldar",
+      "items": [
+        "artefato"
+      ],
+      "studying": "soldando fios para alimentar",
+      "foundingVerbTombInscription": [
+        "soldam =var= entre si para =activity="
+      ]
+    },
+    "explorer": {
+      "singular": "explorador",
+      "plural": "exploradores",
+      "training": "andarilho",
+      "actions": [
+        "partiu em aventura para encontrar =spice:elements.!random.nouns.!random|article= de valor sagrado"
+      ],
+      "guildhall": "taverna",
+      "forged": "encontrou",
+      "forge": "encontrar",
+      "items": [
+        "artefato"
+      ],
+      "studying": "vagando em busca de",
+      "foundingVerbTombInscription": [
+        "vagam em busca de =var= para =activity="
+      ]
+    },
+    "nomad": {
+      "singular": "nômade",
+      "plural": "nômades",
+      "training": "vagabundo",
+      "actions": [
+        "encontrou um novo lar"
+      ],
+      "guildhall": "iurta",
+      "forged": "encontrou",
+      "forge": "encontrar",
+      "items": [
+        "artefato"
+      ],
+      "studying": "em busca de",
+      "foundingVerbTombInscription": [
+        "vagam em busca de =var= para =activity="
+      ]
+    }
+  }
+}

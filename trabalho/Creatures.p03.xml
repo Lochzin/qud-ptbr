@@ -1,0 +1,1462 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="Dawning Ape" Load="Merge">
+    <part Name="Render" DisplayName="símio da aurora" />
+    <part Name="Description" Short="Braços de metal esmagadores e um andar de pêndulo põem em movimento a ideia de que andar sobre os nós dos dedos estava em iteração entre vida e máquina. Almofadas artificiais nas bochechas incham a tamanho aterrador em torno da cabeça de cromo =pronouns.possessive=, e a tela facial =pronouns.possessive= emociona na tonalidade do poder." />
+    <stag Name="HardMaterial" Value="carcaça" />
+  </object>
+  <object Name="Dawning ape fist" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|punho de símio}}" />
+  </object>
+  <object Name="Decarbonizer" Load="Merge">
+    <part Name="Render" DisplayName="descarbonizador" />
+    <part Name="Description" Short="Partículas giram no orrery molecular do motor =pronouns.possessive= e zunem contra o chassi cromado =pronouns.possessive=. Fiapos de vida empoeiram o interior do canhão elíptico =pronouns.possessive=." />
+  </object>
+  <object Name="ProjectileDecarbonizer" Load="Merge">
+    <part Name="Render" DisplayName="{{C|feixe de canhão molecular}}" />
+    <part Name="Projectile" PassByVerb="chiar" />
+  </object>
+  <object Name="Dreamcrungle" Load="Merge">
+    <part Name="Render" DisplayName="onirungle" />
+    <part Name="Description" Short="Hastes de âncora molhadas de um visgo sem nome se agarram teimosamente ao chão. Um pires cheio de protuberâncias se curva para cima e, sentado dentro dele, um globo fumegante gorgoleja sons do outro mundo. Há processos em ação naquelas nuvens úmidas e interiores, mas suas regras estão trancadas além do conhecimento." />
+  </object>
+  <object Name="ProjectileCrungleGaze" Load="Merge">
+    <part Name="Render" DisplayName="{{B|olhar crunglante}}" />
+    <part Name="Projectile" PassByVerb="esvoaçar" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+  </object>
+  <object Name="Sated Dreamcrungle" Load="Merge">
+    <part Name="Render" DisplayName="onirungle saciado" />
+    <part Name="Description" Short="As canelas =pronouns.possessive= aquietaram após o tremor do sonho; o pires derrete, e o globo fumega com o calor de uma vida imaginada." />
+  </object>
+  <object Name="Galgal" Load="Merge">
+    <part Name="Render" DisplayName="galgal" />
+    <part Name="Description" Short="Uma troica de rodas monstruosas e reluzentes orbita uma esfera central de nuvens de xenônio e relâmpagos de gálio. Os raios são cristaço laminado, sangrado de suas imperfeições esmeralda, e os aros são epitélio leitoso -- uma única íris esticada até a topologia de um toro -- e quadriculados por baixo de pupilas. O movimento =pronouns.possessive= traça a carpintaria dos mundos." />
+  </object>
+  <object Name="Naser Cannon" Load="Merge">
+    <part Name="Render" DisplayName="canhão naser" />
+  </object>
+  <object Name="ProjectileNaserCannon" Load="Merge">
+    <part Name="Render" DisplayName="{{K|feixe naser}}" />
+    <part Name="Projectile" PassByVerb="vibrar" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+  </object>
+  <object Name="Gamma Moth" Load="Merge">
+    <part Name="Render" DisplayName="mariposa gama" />
+    <part Name="Description" Short="Vastas asas diáfanas, pintadas com os padrões bifurcados de uma geometria fractalizada, batem o ar." />
+  </object>
+  <object Name="Gamma Moth Gaze" Load="Merge">
+    <part Name="Render" DisplayName="olhar mutante" />
+    <part Name="EnergyAmmoLoader" NameForStatus="GammaLensing" />
+  </object>
+  <object Name="ProjectileGammaMothGaze" Load="Merge">
+    <part Name="Render" DisplayName="{{M|clarão de luz}}" />
+    <part Name="Projectile" PassByVerb="tremeluzir" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+  </object>
+  <object Name="Grand Newfather" Load="Merge">
+    <part Name="Render" DisplayName="grão-neopadre" />
+    <part Name="Description" Short="Grandes lábios brancos pendem do rosto encapuzado e de mandíbula excessiva =pronouns.possessive= na assimetria da decepção. A testa =pronouns.possessive= esmaga a suavidade dos velhos olhos sem cor =pronouns.possessive=. =pronouns.Subjective= olha para os grão-novifilhos =pronouns.possessive= com uma mistura de afeição cortante e nojo. Para =pronouns.objective=, eles são pequenos fantoches; seus membros precisam ser dobrados em torno das juntas com precisão amorosa, ou se abrem por vontade própria, inúteis e quebrados." />
+  </object>
+  <object Name="Gyre Wight Apotheote" Load="Merge">
+    <part Name="Render" DisplayName="espectro do giro apoteota" />
+    <part Name="Description" Short="O estômago =pronouns.possessive= está gorduroso e inchado de hemolinfa coalhada, e os membros =pronouns.possessive= estão encolhidos e dobrados. =pronouns.Subjective= =verb:ser:afterpronoun= agora o vaso do númen metamórfico; as cicatrizes do genoma de ovos mexidos =pronouns.possessive= sustentam o corpo curvado =pronouns.possessive= como crostas brilhantes." />
+  </object>
+  <object Name="Apotheote_Claws" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|garra de unha reluzente}}" />
+  </object>
+  <object Name="Apotheote_Bite" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|presas limadas}}" />
+  </object>
+  <object Name="Great Magma Crab" Load="Merge">
+    <part Name="Render" DisplayName="{{R|grande caranguejo de magma}}" />
+    <part Name="Description" Short="Na infância do planeta, a rocha corria por ele em plumas de magma, derramava-se em cavernas silenciosas e despertava poças de protoplasma de sua inércia parada. Placas deslizaram e a matéria foi esmagada, pressurizada. Mais tarde, quando a entropia abriu rachaduras na crosta, coisas-vivas pegajosas se fundiram à rocha e saíram correndo. Em termos geológicos são coisas minúsculas, mas você insiste que essa é a escala errada." />
+  </object>
+  <object Name="Great Magma Crab Claw" Load="Merge">
+    <part Name="Render" DisplayName="{{R|pinça em brasa}}" />
+  </object>
+  <object Name="Leering Stalker" Load="Merge">
+    <part Name="Render" DisplayName="{{r|espreitador malicioso}}" />
+    <part Name="Description" Short="Um quarteto de prensas mecânicas foi arrancado dos tetos abobadados de seus moinhos subterrâneos e soldado ao caixão de uma escavadeira. Duas antenas tocam o fluxo incessante de dados no ar morto, e um jato de luz vermelha alarga um olho semicerrado." />
+  </object>
+  <object Name="LeeringStalker_PneumaticPiston" Load="Merge">
+    <part Name="Render" DisplayName="pistão pneumático" />
+  </object>
+  <object Name="Giant Heap of Chrome Scrap" Load="Merge">
+    <part Name="Render" DisplayName="monte gigante de sucata de {{c|cromo}}" />
+    <part Name="Description" Short="Chapas e formas de cromo foram arrancadas de suas juntas soldadas e empilhadas num monte gigante de sucata." />
+  </object>
+  <object Name="Monad" Load="Merge">
+    <part Name="Render" DisplayName="mônada" />
+    <part Name="Description" Short="Um ternário de transformações ganha forma afiada contra a física difusa do tempo-terra. O triângulo é inerte e de substância algébrica, mas a imobilidade escorrega dos braços incolores =pronouns.possessive=; os objetos em torno =pronouns.objective= são forçados a conjuntos desconhecidos." />
+  </object>
+  <object Name="n-Dimensional Starshell" Load="Merge">
+    <part Name="Render" DisplayName="starshell n-dimensional" />
+    <part Name="Description" Short="Escudos pontudos e expressivos se estendem pelo dorso largo como um mosaico cartográfico. A topografia de um outro-lugar está desenhada em queratina interdimensional." />
+  </object>
+  <object Name="Starshell_Bite" Load="Merge">
+    <part Name="Render" DisplayName="mordida {{K|adumbral}}" />
+  </object>
+  <object Name="Phase Cannon Tinker" Load="Merge">
+    <part Name="Render" DisplayName="funileiro de canhão de fase" />
+  </object>
+  <object Name="Saltwurm" Load="Merge">
+    <part Name="Render" DisplayName="kraken de sal" />
+    <part Name="Description" Short="Uma avalanche de sal de uma duna impostora revela algo do sonho dolorido do mundo tardio: uma gruta viva de iodo, nutrida até o tamanho inverossímil =pronouns.possessive= pela vasta e flutuante planície de ondas de Moghra'yi. Uma cortina de chuva de vidro escorre pela entrada da alimentação por filtro =pronouns.possessive=, e atrás, o planeta ingerido jaz em extensões pulverizadas." />
+  </object>
+  <object Name="Saltwurm_Crush" Load="Merge">
+    <part Name="Render" DisplayName="faixas esmagadoras" />
+  </object>
+  <object Name="Saltwurm Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de kraken de sal" />
+    <part Name="Food" Message="Delicioso!" />
+    <part Name="Description" Short="Anéis colossais de corpo esponjoso de verme estão murchos e imóveis. Cerdas do tamanho de espadas raspam a terra." />
+  </object>
+  <object Name="Star Kraken" Load="Merge">
+    <part Name="Render" DisplayName="kraken estelar" />
+    <part Name="Description" Short="Uma plataforma continental em escala real de massa corporal semicalcificada de orquídea estelar rasteja sobre a terra, pondo pedra, cromo, madeira e latão a tremer. Centenas de milhares de subespinhos põem em movimento o quincunce de braços ciclópicos =pronouns.possessive=, e um delta de músculo estomacal em subducção gruda e subsume matéria nas fronteiras-estrela somáticas =pronouns.possessive=. Em seu rastro =pronouns.possessive= ergue-se uma arcologia de fragmentos de mundo desarranjados." />
+  </object>
+  <object Name="StarKraken_Arm" Load="Merge">
+    <part Name="Render" DisplayName="braço ciclópico" />
+  </object>
+  <object Name="Unimax" Load="Merge">
+    <part Name="Render" DisplayName="unimax" />
+    <part Name="Description" Short="Pelo de cavalo atapeta a bela força bruta =pronouns.possessive= como chuva branca no Mar Pálido, e então é castigado por flâmulas de crina magenta. Isso e a cauda =pronouns.possessive= são galhardetes de um reino Perdido e Jamais. Sobre a cabeça promete-se um sonho: o osso corre rumo a um ponto-nada e é embainhado pelo hálito do Tempo na queratina do brilho." />
+    <tag Name="IndefiniteArticle" Value="um" />
+    <tag Name="SimpleConversation" Value="{{emote|*relincho baixo*}}" />
+  </object>
+  <object Name="Unimax_Kick" Load="Merge">
+    <part Name="Render" DisplayName="coice" />
+  </object>
+  <object Name="Unimax Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de unimax" />
+    <part Name="Description" Short="Uma forma branca desaba como uma cidade-colina abandonada. Seus galhardetes roxos estão imóveis." />
+  </object>
+  <object Name="Vantabloom" Load="Merge">
+    <part Name="Render" DisplayName="flor-vanta" />
+    <part Name="Description" Short="Pétalas sombrias se inclinam rumo a um ponto interior de harmonia e formam uma bela taça floral. A luz escorre da fronteira de sua influência e se infiltra no vazio." />
+  </object>
+  <object Name="Zero Jell" Load="Merge">
+    <part Name="Render" DisplayName="{{y|geleia zero}}" />
+    <part Name="Description" Short="Partículas estouram numa placenta vítrea que separa o mundo desordenado de uma grande cúpula interior de desordem ainda mais vasta. =pronouns.Subjective= se move num foxtrote quantizado, estremecendo pela fronteira do espaço-tempo local e só se assentando em algum lugar quando o emaranhamento exige." />
+  </object>
+  <object Name="Entropic Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pseudópode entrópico}}" />
+  </object>
+  <object Name="VehicleTemplarMech" Load="Merge">
+    <part Name="RulesDescription" Text="Esta criatura não se cura naturalmente e precisa ser consertada." />
+  </object>
+  <object Name="Mech_Kick" Load="Merge">
+    <part Name="Render" DisplayName="coice" />
+  </object>
+  <object Name="VehicleTemplarMech1" Load="Merge">
+    <part Name="Render" DisplayName="mecha do templo mk Ia" />
+    <part Name="Description" Short="Um traje-hominídeo de cromo foi montado com peças de todo o bolo em camadas do tempo: escoras de equilíbrio arrancadas a marteladas do dirigível estelar destroçado, molas de eixo principal arrancadas de capelas flutuantes, atuadores talhados dos corações-máquina de centros urbanos, entradas de ar sopradas de vidro de lâmpada derretido. Um braço termina numa lâmina gigante, usinada em sua forma final nas prensas dos Devoradores que cunham obras de arte no modo eterno." />
+  </object>
+  <object Name="MachinedEdge" Load="Merge">
+    <part Name="Render" DisplayName="{{c|gume usinado}}" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="VehicleTemplarMech2" Load="Merge">
+    <part Name="Render" DisplayName="mecha do templo mk Ib" />
+    <part Name="Description" Short="Um traje-hominídeo de cromo foi montado com peças de todo o bolo em camadas do tempo: escoras de equilíbrio arrancadas a marteladas do dirigível estelar destroçado, molas de eixo principal arrancadas de capelas flutuantes, atuadores talhados dos corações-máquina de centros urbanos, entradas de ar sopradas de vidro de lâmpada derretido. Uma haste de prótons coroa cada ombro, lapidada até o raio Z nas oficinas de espelhos da terra inferior." />
+  </object>
+  <object Name="ShoulderMountedLightCannon" Load="Merge">
+    <part Name="Render" DisplayName="canhão de luz de ombro" />
+  </object>
+  <object Name="ProjectileShoulderMountedLightCannon" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|feixe de prótons}}" />
+    <part Name="Projectile" PassByVerb="crepitar" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+  </object>
+  <object Name="VehicleTemplarMech3" Load="Merge">
+    <part Name="Render" DisplayName="mecha do templo mk II" />
+    <part Name="Description" Short="Um traje-deus de cromo reluz no óleo-sangue batismal da Grande Cisterna, onde mesmo de pé na bacia mais baixa =pronouns.subjective= quebrou os caibros da caverna. Tranças de uuflax cintadas com laços de folha de ouro de outro mundo escorrem do radar da coroa e sobre o chassi deltoide =pronouns.possessive=. Cada peça do vidro e do cromo =pronouns.possessive= veio do coração arcológico, foi encapsulada em resina, içada a corrente e escovada a quente na fundição do templo. A escotilha de entrada é adornada por um tapete-sigilo do piloto, que subiu para ancorar aqui anos atrás e agora comunga com a Divindade." />
+  </object>
+  <object Name="GiganticMachineHull" Load="Merge">
+    <part Name="Render" DisplayName="{{c|casco de máquina}}" />
+  </object>
+  <object Name="MechaPowerCore" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de energia de mecha" />
+    <part Name="Description" Short="Uma jaula quente de torrente termonuclear está amarrada com semicondutores. Há reentrâncias no invólucro para transporte assistido." />
+  </object>
+  <object Name="Vertical Launcher" Load="Merge">
+    <part Name="Render" DisplayName="lançador vertical" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="ProjectileVerticalLauncher" Load="Merge">
+    <part Name="Render" DisplayName="{{b|feixe de mira}}" />
+    <part Name="Projectile" PassByVerb="riscar" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+  </object>
+  <object Name="VLImpactTarget" Load="Merge">
+    <part Name="Render" DisplayName="" />
+  </object>
+  <object Name="Daughter of Exile" Load="Merge">
+    <part Name="Render" DisplayName="filha do Exílio" />
+    <part Name="Description" Short="Manchas de óleo e queimaduras de arco listram a carne que espia por baixo do tronco de cone do hábito =pronouns.possessive=, e as ferramentas atadas à cintura =pronouns.possessive= fazem as calças =pronouns.possessive= pender. =pronouns.Subjective= =verb:ser:afterpronoun= guiado pelo ponto do emblema diaspórico de sua ordem, assentado com agulha magnética, que aponta =pronouns.objective= para os jardins selvagens além do muro." />
+  </object>
+  <object Name="Giant Clam" Load="Merge">
+    <part Name="Render" DisplayName="marisco gigante" />
+    <part Name="Description" Short="Meias-conchas gigantes de cálcio em forma de onda estão polvilhadas de musgo e algas. Repousam num ângulo aberto e acolhedor, e o músculo-portal em seu centro palpita com regularidade espaçotemporal." />
+  </object>
+  <object Name="PsychicSeekerHunter" Load="Merge">
+    <part Name="Render" DisplayName="caçador do Caminho Cego" />
+    <part Name="Description" Short="Envolvendo o corpo frágil deste miúdo está o hábito da ordem =pronouns.possessive=: mantos de matéria cinzenta e uma venda sobre os olhos =pronouns.possessive=." />
+  </object>
+  <object Name="TinkerTurret" Load="Merge">
+    <part Name="Render" DisplayName="{{c|torreta}}" />
+    <part Name="Description" Short="Uma arma está montada nas pernas abertas de um tripé automatizado." />
+  </object>
+  <object Name="SecurityTurret" Load="Merge">
+    <part Name="Render" DisplayName="{{c|torreta de mosquete}}" />
+  </object>
+  <object Name="RifleTurret" Load="Merge">
+    <part Name="Render" DisplayName="{{c|torreta de rifle}}" />
+  </object>
+  <object Name="Microturret" Load="Merge">
+    <part Name="Render" DisplayName="{{c|microtorreta}}" />
+    <part Name="FabricateFromSelf" NameForStatus="MunitionsFab" />
+  </object>
+  <object Name="ChaingunTurret" Load="Merge">
+    <part Name="Render" DisplayName="{{c|torreta de metralhadora em cadeia}}" />
+  </object>
+  <object Name="LaserTurret" Load="Merge">
+    <part Name="Render" DisplayName="{{B|torreta de laser}}" />
+  </object>
+  <object Name="ChainLaserEmplacement" Load="Merge">
+    <part Name="Render" DisplayName="{{B|posto de laser em cadeia}}" />
+    <part Name="Description" Short="Três canos de aço se encaixam num triângulo de arestas curvas de ritualismo luminoso. Repousam sobre uma base articulada por servos." />
+  </object>
+  <object Name="RocketTurret" Load="Merge">
+    <part Name="Render" DisplayName="{{G|torreta de foguetes}}" />
+  </object>
+  <object Name="Plant Turret" Load="Merge">
+    <part Name="Render" DisplayName="{{g|planta cuspideira}}" />
+  </object>
+  <object Name="Urshiib" Load="Merge">
+    <part Name="Description" Short="As costas curvadas =pronouns.possessive= são semeadas de tufos de pelo branco e espinhos como agulhas. O nariz na ponta do focinho de urso =pronouns.possessive= é escuro e úmido. Dedos longos, esguios e de três juntas brotam das patas gorduchas =pronouns.possessive= e adejam com precisão serena." />
+    <xtagTextFragments PoeticFeatures="pelo de alabastro,dedos articulados,espinhos pontiagudos como agulhas" />
+  </object>
+  <object Name="Urshiib Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de urshiib" />
+  </object>
+  <object Name="Barathrumite Tinker" Load="Merge">
+    <part Name="Render" DisplayName="funileiro" />
+    <part Name="DisplayNameFactionAdjective" FactionAdjective="Barathrumite" NonFactionAdjective="urshiib" />
+  </object>
+  <object Name="Barathrumite Arconaut" Load="Merge">
+    <part Name="Render" DisplayName="arconauta" />
+  </object>
+  <object Name="LiquidLichen" Load="Merge">
+    <part Name="Render" DisplayName="{{B|líquen-líquido}}" />
+    <part Name="Description" Short="Os lóbulos frondosos =pronouns.possessive= coram e umedecem de líquido." />
+  </object>
+  <object Name="honeyLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{w|mel}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{w|mel}}" message="Você avista um gotejo gigante de {{w|mel}}." />
+  </object>
+  <object Name="honeyLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{w|mel}}" />
+    <part Name="SecretObject" text="Um gotejo de {{w|mel}}" message="Você avista um gotejo de {{w|mel}}." />
+  </object>
+  <object Name="waxLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{Y|cera}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{Y|cera}}" message="Você avista um gotejo gigante de {{Y|cera}}." />
+  </object>
+  <object Name="waxLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{Y|cera}}" />
+    <part Name="SecretObject" text="Um gotejo de {{Y|cera}}" message="Você avista um gotejo de {{Y|cera}}." />
+  </object>
+  <object Name="inkLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{K|tinta}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{K|tinta}}" message="Você avista um gotejo gigante de {{K|tinta}}." />
+  </object>
+  <object Name="inkLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{K|tinta}}" />
+    <part Name="SecretObject" text="Um gotejo de {{K|tinta}}" message="Você avista um gotejo de {{K|tinta}}." />
+  </object>
+  <object Name="sapLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{W|seiva}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{W|seiva}}" message="Você avista um gotejo gigante de {{W|seiva}}." />
+  </object>
+  <object Name="sapLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{W|seiva}}" />
+    <part Name="SecretObject" text="Um gotejo de {{W|seiva}}" message="Você avista um gotejo de {{W|seiva}}." />
+  </object>
+  <object Name="lavaLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{lava|lava}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{lava|lava}}" message="Você avista um gotejo gigante de {{lava|lava}}." />
+  </object>
+  <object Name="lavaLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{lava|lava}}" />
+    <part Name="SecretObject" text="Um gotejo de {{lava|lava}}" message="Você avista um gotejo de {{lava|lava}}." />
+  </object>
+  <object Name="acidLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{G|ácido}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{G|ácido}}" message="Você avista um gotejo gigante de {{G|ácido}}." />
+  </object>
+  <object Name="acidLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{G|ácido}}" />
+    <part Name="SecretObject" text="Um gotejo de {{G|ácido}}" message="Você avista um gotejo de {{G|ácido}}." />
+  </object>
+  <object Name="wineLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{m|vinho}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{m|vinho}}" message="Você avista um gotejo gigante de {{m|vinho}}." />
+  </object>
+  <object Name="wineLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{m|vinho}}" />
+    <part Name="SecretObject" text="Um gotejo de {{m|vinho}}" message="Você avista um gotejo de {{m|vinho}}." />
+  </object>
+  <object Name="slimeLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{g|lodo}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{g|lodo}}" message="Você avista um gotejo gigante de {{g|lodo}}." />
+  </object>
+  <object Name="slimeLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{g|lodo}}" />
+    <part Name="SecretObject" text="Um gotejo de {{g|lodo}}" message="Você avista um gotejo de {{g|lodo}}." />
+  </object>
+  <object Name="ciderLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{R|sidra}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{R|sidra}}" message="Você avista um gotejo gigante de {{R|sidra}}." />
+  </object>
+  <object Name="ciderLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{R|sidra}}" />
+    <part Name="SecretObject" text="Um gotejo de {{R|sidra}}" message="Você avista um gotejo de {{R|sidra}}." />
+  </object>
+  <object Name="waterLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{B|água}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{B|água}}" message="Você avista um gotejo gigante de {{B|água}}." />
+  </object>
+  <object Name="waterLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{B|água}}" />
+    <part Name="SecretObject" text="Um gotejo de {{B|água}}" message="Você avista um gotejo de {{B|água}}." />
+  </object>
+  <object Name="gelLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{Y|gel}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{Y|gel}}" message="Você avista um gotejo gigante de {{Y|gel}}." />
+  </object>
+  <object Name="gelLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{Y|gel}}" />
+    <part Name="SecretObject" text="Um gotejo de {{Y|gel}}" message="Você avista um gotejo de {{Y|gel}}." />
+  </object>
+  <object Name="asphaltLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{K|asfalto}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{K|asfalto}}" message="Você avista um gotejo gigante de {{K|asfalto}}." />
+  </object>
+  <object Name="asphaltLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{K|asfalto}}" />
+    <part Name="SecretObject" text="Um gotejo de {{K|asfalto}}" message="Você avista um gotejo de {{K|asfalto}}." />
+  </object>
+  <object Name="saltLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{Y|sal}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{Y|sal}}" message="Você avista um gotejo gigante de {{Y|sal}}." />
+  </object>
+  <object Name="saltLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{Y|sal}}" />
+    <part Name="SecretObject" text="Um gotejo de {{Y|sal}}" message="Você avista um gotejo de {{Y|sal}}." />
+  </object>
+  <object Name="oilLichen" Load="Merge">
+    <part Name="Render" DisplayName="gotejo gigante de {{K|óleo}}" />
+    <part Name="SecretObject" text="Um gotejo gigante de {{K|óleo}}" message="Você avista um gotejo gigante de {{K|óleo}}." />
+  </object>
+  <object Name="oilLichen Minor" Load="Merge">
+    <part Name="Render" DisplayName="gotejo de {{K|óleo}}" />
+    <part Name="SecretObject" text="Um gotejo de {{K|óleo}}" message="Você avista um gotejo de {{K|óleo}}." />
+  </object>
+  <object Name="SoupSludge" Load="Merge">
+    <part Name="Render" DisplayName="lodo {{c|sopento}}" />
+    <part Name="Description" Short="Despertado para a vida, ou algo semelhante à vida, pela troca iônica entre uma sopa primordial ultrarreativa e seu primo líquido, o lodo repete um processo encenado em trilhões de rochas-mundo que orbitam estrelas." />
+  </object>
+  <object Name="Acidic Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{G|pseudópode ácido}}" />
+  </object>
+  <object Name="Magmatic Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{R|pseudópode magmático}}" />
+  </object>
+  <object Name="Honeyed Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{w|pseudópode melado}}" />
+  </object>
+  <object Name="Sugary Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pseudópode açucarado}}" />
+  </object>
+  <object Name="Waxen Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pseudópode céreo}}" />
+  </object>
+  <object Name="Tarry Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pseudópode alcatroado}}" />
+  </object>
+  <object Name="Watery Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{B|pseudópode aquoso}}" />
+  </object>
+  <object Name="Salty Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pseudópode salgado}}" />
+  </object>
+  <object Name="Slimy Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{g|pseudópode viscoso}}" />
+  </object>
+  <object Name="Unctuous Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pseudópode untuoso}}" />
+  </object>
+  <object Name="Inky Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pseudópode tintoso}}" />
+  </object>
+  <object Name="Oily Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pseudópode oleoso}}" />
+  </object>
+  <object Name="Bloody Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{r|pseudópode sangrento}}" />
+  </object>
+  <object Name="Lush Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{m|pseudópode viçoso}}" />
+  </object>
+  <object Name="Spiced Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{r|pseudópode condimentado}}" />
+  </object>
+  <object Name="Sludgy Pseudopod2" Load="Merge">
+    <part Name="Render" DisplayName="{{w|pseudópode lamacento}}" />
+  </object>
+  <object Name="Gooey Pseudopod2" Load="Merge">
+    <part Name="Render" DisplayName="{{G|pseudópode pegajoso}}" />
+  </object>
+  <object Name="Putrid Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pseudópode pútrido}}" />
+  </object>
+  <object Name="Oozing Pseudopod2" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pseudópode gotejante}}" />
+  </object>
+  <object Name="Luminous Pseudopod2" Load="Merge">
+    <part Name="Render" DisplayName="{{C|pseudópode luminoso}}" />
+  </object>
+  <object Name="Neutronic Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="pseudópode {{neutronic|neutrônico}}" />
+  </object>
+  <object Name="Homogenized Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pseudópode homogeneizado}}" />
+  </object>
+  <object Name="Nervous Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="pseudópode {{nervous|nervoso}}" />
+  </object>
+  <object Name="Algal Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="pseudópode {{g|algáceo}}" />
+  </object>
+  <object Name="Radiant Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="pseudópode {{radiant|radiante}}" />
+  </object>
+  <object Name="Prey Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim pastador" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Prey Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim pastador mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Baboons Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim babuíno" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Baboons Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim babuíno mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Apes Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim símio" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Apes Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim símio mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Crabs Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim caranguejo" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Crabs Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim caranguejo mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Bears Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim urso" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Bears Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim urso mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Winged Mammals Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim morcego" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Winged Mammals Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim morcego mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Birds Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim pássaro" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Birds Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim pássaro mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Fish Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim peixe" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Fish Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim peixe mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Insects Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim inseto" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Insects Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim inseto mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Swine Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim suíno" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Swine Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim suíno mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Reptiles Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim réptil" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Reptiles Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim réptil mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Cannibals Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim canibal" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Cannibals Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim canibal mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Arachnids Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim aranha" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Arachnids Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim aranha mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Cats Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim gato" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Cats Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim gato mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Dogs Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim cão" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Dogs Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim cão mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mollusks Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim molusco" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Mollusks Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim molusco mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Tortoises Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim tartaruga" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Tortoises Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim tartaruga mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Robots Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim robô" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Robots Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim robô mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Baetyls Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim betilo" />
+    <part Name="Description" Short="" />
+    <part Name="PartsGas" NameForStatus="ParticulateRepulsion" />
+  </object>
+  <object Name="Mechanical Baetyls Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim betilo mecânico" />
+    <part Name="Description" Short="" />
+    <part Name="PartsGas" NameForStatus="ParticulateRepulsion" />
+  </object>
+  <object Name="Antelopes Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim antílope" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Antelopes Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim antílope mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Worms Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim verme" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Worms Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim verme mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Oozes Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim gosma" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Oozes Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim gosma mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Equines Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim equino" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Equines Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim equino mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Newly Sentient Beings Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim de cerâmica" />
+    <part Name="Description" Short="" />
+    <xtagTextFragments Skin="vidrado" PoeticFeatures="engenhosidade,quietude gentil,assombro infantil" />
+  </object>
+  <object Name="Mechanical Newly Sentient Beings Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim de cerâmica mecânico" />
+    <part Name="Description" Short="" />
+    <xtagTextFragments Skin="vidrado" PoeticFeatures="engenhosidade,quietude gentil,assombro infantil" />
+  </object>
+  <object Name="Hermits Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim eremita" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Hermits Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim eremita mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Frogs Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim sapo" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Frogs Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim sapo mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Strangers Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim forasteiro" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Strangers Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim forasteiro mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Flowers Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim flor" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Flowers Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim flor mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Roots Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim raiz" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Roots Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim raiz mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Fungi Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim cogumelo" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Fungi Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim cogumelo mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Vines Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim vinha" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Vines Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim vinha mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Urchins Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim ouriço" />
+    <part Name="Description" Short="" />
+    <xtagTextFragments Skin="carne linguenta" PoeticFeatures="espinhos em quincunce,esfericidade,porte sem idade" />
+  </object>
+  <object Name="Mechanical Urchins Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim ouriço mecânico" />
+    <part Name="Description" Short="" />
+    <xtagTextFragments Skin="carne linguenta" PoeticFeatures="espinhos em quincunce,esfericidade,porte sem idade" />
+  </object>
+  <object Name="Succulents Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim fractus" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Succulents Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim fractus mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Trees Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim árvore" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Mechanical Trees Cherub" Load="Merge">
+    <part Name="Render" DisplayName="querubim árvore mecânico" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Cherubic Bite" Load="Merge">
+    <part Name="Render" DisplayName="mordida querúbica" />
+  </object>
+  <object Name="Mechanical Cherubic Bite" Load="Merge">
+    <part Name="Render" DisplayName="{{c|mordida querúbica mecânica}}" />
+  </object>
+  <object Name="Cherubic Pistil" Load="Merge">
+    <part Name="Render" DisplayName="pistilo querúbico" />
+  </object>
+  <object Name="Mechanical Cherubic Pistil" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pistilo querúbico mecânico}}" />
+  </object>
+  <object Name="Cherubic Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra querúbica" />
+  </object>
+  <object Name="Cherubic Hand Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra querúbica" />
+  </object>
+  <object Name="Mechanical Cherubic Claw" Load="Merge">
+    <part Name="Render" DisplayName="{{c|garra querúbica mecânica}}" />
+  </object>
+  <object Name="Mechanical Cherubic Hand Claw" Load="Merge">
+    <part Name="Render" DisplayName="{{c|garra querúbica mecânica}}" />
+  </object>
+  <object Name="Cherubic Fist" Load="Merge">
+    <part Name="Render" DisplayName="punho querúbico" />
+  </object>
+  <object Name="Mechanical Cherubic Fist" Load="Merge">
+    <part Name="Render" DisplayName="{{c|punho querúbico mecânico}}" />
+  </object>
+  <object Name="Cherubic Nodule" Load="Merge">
+    <part Name="Render" DisplayName="nódulo querúbico" />
+  </object>
+  <object Name="Mechanical Cherubic Nodule" Load="Merge">
+    <part Name="Render" DisplayName="{{c|nódulo querúbico mecânico}}" />
+  </object>
+  <object Name="Cherubic Handle" Load="Merge">
+    <part Name="Render" DisplayName="alça querúbica" />
+  </object>
+  <object Name="Mechanical Cherubic Handle" Load="Merge">
+    <part Name="Render" DisplayName="{{c|alça querúbica mecânica}}" />
+  </object>
+  <object Name="Cherubic Strangle" Load="Merge">
+    <part Name="Render" DisplayName="estrangulamento querúbico" />
+  </object>
+  <object Name="Mechanical Cherubic Strangle" Load="Merge">
+    <part Name="Render" DisplayName="{{c|estrangulamento querúbico mecânico}}" />
+  </object>
+  <object Name="Cherubic Spines" Load="Merge">
+    <part Name="Render" DisplayName="espinhos querúbicos" />
+  </object>
+  <object Name="Mechanical Cherubic Spines" Load="Merge">
+    <part Name="Render" DisplayName="{{c|espinhos querúbicos mecânicos}}" />
+  </object>
+  <object Name="Cherubic Bark" Load="Merge">
+    <part Name="Render" DisplayName="casca querúbica" />
+  </object>
+  <object Name="Mechanical Cherubic Bark" Load="Merge">
+    <part Name="Render" DisplayName="{{c|casca querúbica mecânica}}" />
+  </object>
+  <object Name="Cherubic Spade" Load="Merge">
+    <part Name="Render" DisplayName="pá querúbica" />
+  </object>
+  <object Name="Mechanical Cherubic Spade" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pá querúbica mecânica}}" />
+  </object>
+  <object Name="Cherubic Bands" Load="Merge">
+    <part Name="Render" DisplayName="faixas querúbicas" />
+  </object>
+  <object Name="Mechanical Cherubic Bands" Load="Merge">
+    <part Name="Render" DisplayName="{{c|faixas querúbicas mecânicas}}" />
+  </object>
+  <object Name="Cherubic Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="pseudópode querúbico" />
+  </object>
+  <object Name="Mechanical Cherubic Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pseudópode querúbico mecânico}}" />
+  </object>
+  <object Name="Cherubic Foot" Load="Merge">
+    <part Name="Render" DisplayName="pé querúbico" />
+  </object>
+  <object Name="Mechanical Cherubic Foot" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pé querúbico mecânico}}" />
+  </object>
+  <object Name="Cherubic Kick" Load="Merge">
+    <part Name="Render" DisplayName="chute querúbico" />
+  </object>
+  <object Name="Mechanical Cherubic Kick" Load="Merge">
+    <part Name="Render" DisplayName="{{c|chute querúbico mecânico}}" />
+  </object>
+  <object Name="Cherubic Talons" Load="Merge">
+    <part Name="Render" DisplayName="unhas querúbicas" />
+  </object>
+  <object Name="Mechanical Cherubic Talons" Load="Merge">
+    <part Name="Render" DisplayName="{{c|unhas querúbicas mecânicas}}" />
+  </object>
+  <object Name="BaseNephal" Load="Merge">
+    <part Name="Render" DisplayName="nephal" />
+    <part Name="Honorifics" Ordinary="Girsh" />
+    <tag Name="StaticLikeReason" Value="algum motivo de que ninguém se lembra" />
+    <tag Name="StaticHateReason" Value="comer um de seus filhotes" />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Nephal_Weapon" Load="Merge">
+    <part Name="Render" DisplayName="garra" />
+  </object>
+  <object Name="ProjectileIrisdualBeam" Load="Merge">
+    <part Name="Render" DisplayName="{{rainbow|clarão de neon}}" />
+    <part Name="Projectile" PassByVerb="tremeluzir" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+  </object>
+  <object Name="Agolgot" Load="Merge">
+    <part Name="Render" DisplayName="Agolgot" />
+    <part Name="Description" Short="Uma criatura de imensidão sobe pela linha superior do olhar. A cabeça monstruosa e curvada é pontilhada de verrugas e sardas, e uma barbela encharcada chove molho pútrido no chão. Anos curvado sob encanamentos esmagaram a espinha diacalíptica =pronouns.possessive=, e a esponjosidade da matéria deixou =pronouns.objective= fervendo e enjoado do que o cerca. Por fim, a luz irisdual que se agita sob a pele de vidro-tx =pronouns.possessive= é filtrada num tom nauseante e irradia do corpo em espirais de lituus." />
+  </object>
+  <object Name="Nephal_Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra manchada" />
+  </object>
+  <object Name="Bethsaida" Load="Merge">
+    <part Name="Render" DisplayName="Bethsaida" />
+    <part Name="Description" Short="Uma criatura de imensidão sobe pela linha superior do olhar. Trapézios de couro incham com o bombeamento de capilares superbifurcados, vapor se agarra às narinas sem estrelas =pronouns.possessive=, e longas mãos-pés se bifurcam em uma centena de dígitos cada. Sobre as corcovas cruas do corpo =pronouns.possessive=, até o mais morto do crescimento da vida (cabelo, unhas) é avivado à ação e se contorce como larvas assustadas. Por fim, a luz irisdual que se agita sob a pele de vidro-tx =pronouns.possessive= é filtrada num tom visceral e irradia do corpo em espirais de lituus." />
+  </object>
+  <object Name="Nephal_Talon" Load="Merge">
+    <part Name="Render" DisplayName="garra fractal" />
+  </object>
+  <object Name="Rermadon" Load="Merge">
+    <part Name="Render" DisplayName="Rermadon" />
+    <part Name="Description" Short="Uma criatura de imensidão sobe pela linha superior do olhar. Gás estelar ferve dos espinhos de coral =pronouns.possessive=, e uma cauda alargada à largura de nadadeira pelas pressões seletivas das ondas d'água em torno do círculo unitário. Uma nuvem de fungos marinhos sufoca e estoura nas vastas brânquias sugadoras =pronouns.possessive=, e -- por fim -- a luz irisdual que se agita sob a pele de vidro-tx =pronouns.possessive= é filtrada num tom auroral e irradia do corpo em espirais de lituus." />
+  </object>
+  <object Name="Nephal_Tail" Load="Merge">
+    <part Name="Render" DisplayName="cauda com barbatanas" />
+  </object>
+  <object Name="Qas" Load="Merge">
+    <part Name="Render" DisplayName="Qas" />
+    <part Name="Description" Short="Uma criatura de imensidão sobe pela linha superior do olhar. A força quantizada moldou o focinho colossal =pronouns.possessive= numa forma quadrada sobrenatural, e madeixas de energia potencial lavam a cernelha =pronouns.possessive= num borrão sem sentido. Sob o barril curvado =pronouns.possessive=, joelhos elefantinos estão travados em ângulos retos. Por fim, a luz irisdual que se agita sob a pele de vidro-tx =pronouns.possessive= é filtrada num tom polar e irradia do corpo em espirais de lituus." />
+  </object>
+  <object Name="Nephal_Kick" Load="Merge">
+    <part Name="Render" DisplayName="chute desviante" />
+  </object>
+  <object Name="Qon" Load="Merge">
+    <part Name="Render" DisplayName="Qon" />
+    <part Name="Description" Short="Uma criatura de imensidão sobe pela linha superior do olhar. A garganta =pronouns.possessive=, encordoada como o Svy abraçado por árvores, buzina o Coronach dos Números por um bico monádico. As penas do gigantesco rabo de pipa =pronouns.possessive= iridescem em brilho do Fuso e se coesionam num quadro irritante de erro universal. Por fim, a luz irisdual que se agita sob a pele de vidro-tx =pronouns.possessive= é filtrada num tom deslumbrante e irradia do corpo em espirais de lituus." />
+  </object>
+  <object Name="Nephal_Flap" Load="Merge">
+    <part Name="Render" DisplayName="abas raspadoras" />
+  </object>
+  <object Name="Shugruith" Load="Merge">
+    <part Name="Render" DisplayName="Shug'ruith" />
+    <part Name="Description" Short="Uma criatura de imensidão sobe pela linha superior do olhar. Anéis de tripa de verme extrudada, de aço de túnel, arrotam pó de xisto como chuva de caverna, e uma colônia de espinhos estelares cresce no dorso-mundo inclinado =pronouns.possessive=. Numa coroa em volta da boca corroída =pronouns.possessive=, uma centena de olhos cresceu para beber cada fóton dos redutos cravejados e sem sol da terra de ontem. Por fim, a luz irisdual que se agita sob a pele de vidro-tx =pronouns.possessive= é filtrada num tom de fumaça e citrino e irradia do corpo em espirais de lituus." />
+    <part Name="Epithets" Primary="o Escavador" />
+  </object>
+  <object Name="Nephal_CordedTail" Load="Merge">
+    <part Name="Render" DisplayName="cauda encordoada" />
+  </object>
+  <object Name="BaseGirshCresh" Load="Merge">
+    <part Name="Render" DisplayName="cresh de girshinho" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="BaseVehicleGolem" Load="Merge">
+    <part Name="Render" DisplayName="golem" />
+    <part Name="Description" Short="▶Magnetized clay is knit together by circuitry that traces colossal and familiar features: =body.features=. A bright mixture of primordial soup and =catalyst= courses through =pronouns.possessive= glass arteries, and in its soft light =pronouns.possessive= posture evokes the presence of =atzmus.creature.an=. Diamondlike metachrome limbs are sculpted in the way of =armament.skill.snippet=, and in a position of prominence on =pronouns.possessive= body, =pronouns.subjective= =verb:bear:afterpronoun= the sacred amulet of =hamsa.an=." />
+  </object>
+  <object Name="Antelope Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de antílope" />
+  </object>
+  <object Name="Ape Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de símio" />
+  </object>
+  <object Name="Baboon Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de babuíno" />
+  </object>
+  <object Name="Baetyl Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de betilo" />
+  </object>
+  <object Name="Bat Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de morcego" />
+  </object>
+  <object Name="Bear Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de urso" />
+  </object>
+  <object Name="Bed Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de cama" />
+  </object>
+  <object Name="Bipedal Robot Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de robô bípede" />
+  </object>
+  <object Name="Bird Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de pássaro" />
+  </object>
+  <object Name="Bush Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de arbusto" />
+  </object>
+  <object Name="Cat Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de gato" />
+  </object>
+  <object Name="Chair Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de cadeira" />
+  </object>
+  <object Name="Clam Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de marisco" />
+  </object>
+  <object Name="Crab Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de caranguejo" />
+  </object>
+  <object Name="Cragmensch Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de cragmensch" />
+  </object>
+  <object Name="Crystal Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de cristal" />
+  </object>
+  <object Name="Dawnglider Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de planador-d'alva" />
+  </object>
+  <object Name="Dog Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de cão" />
+  </object>
+  <object Name="Door Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de porta" />
+  </object>
+  <object Name="Dromad Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de camelita" />
+  </object>
+  <object Name="Equine Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de equino" />
+  </object>
+  <object Name="Fish Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de peixe" />
+  </object>
+  <object Name="Flower Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de flor" />
+  </object>
+  <object Name="Fractus Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de fractus" />
+  </object>
+  <object Name="Frog Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de sapo" />
+  </object>
+  <object Name="Fungus Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de fungo" />
+  </object>
+  <object Name="Goat Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de cabra" />
+  </object>
+  <object Name="Goatfolk Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de homem-bode" />
+  </object>
+  <object Name="Hexapodal Robot Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de robô hexápode" />
+  </object>
+  <object Name="Hindren Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de hindren" />
+  </object>
+  <object Name="Hover Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de flutuador" />
+  </object>
+  <object Name="Human Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de humano" />
+  </object>
+  <object Name="Humanoid Robot Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de robô humanoide" />
+  </object>
+  <object Name="Infrastructure Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de infraestrutura" />
+  </object>
+  <object Name="Insect Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de inseto" />
+  </object>
+  <object Name="Iron Maiden Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de donzela de ferro" />
+  </object>
+  <object Name="Jelly Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de geleia" />
+  </object>
+  <object Name="Lichen Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de líquen" />
+  </object>
+  <object Name="Mopango Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de mopango" />
+  </object>
+  <object Name="Mopango Charioteer Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de mopango auriga" />
+  </object>
+  <object Name="Nest Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de ninho" />
+  </object>
+  <object Name="Oddity Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem esquisito" />
+  </object>
+  <object Name="Ooze Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de gosma" />
+  </object>
+  <object Name="Quadrupedal Robot Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de robô quadrúpede" />
+  </object>
+  <object Name="Reptile Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de réptil" />
+  </object>
+  <object Name="Root Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de raiz" />
+  </object>
+  <object Name="Slug Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de lesma" />
+  </object>
+  <object Name="Slynth Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de slynth" />
+  </object>
+  <object Name="Snail Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de caracol" />
+  </object>
+  <object Name="Snapjaw Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de estalaqueixo" />
+  </object>
+  <object Name="Spider Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de aranha" />
+  </object>
+  <object Name="Succulent Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de suculenta" />
+  </object>
+  <object Name="Svardym Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de svardym" />
+  </object>
+  <object Name="Swine Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de suíno" />
+  </object>
+  <object Name="Table Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de mesa" />
+  </object>
+  <object Name="Tortoise Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de tartaruga" />
+  </object>
+  <object Name="Tripedal Robot Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de robô trípede" />
+  </object>
+  <object Name="Tree Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de árvore" />
+  </object>
+  <object Name="Troll Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de troll" />
+  </object>
+  <object Name="Turret Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de torreta" />
+  </object>
+  <object Name="Urchin Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de ouriço" />
+  </object>
+  <object Name="Urshiib Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de urshiib" />
+  </object>
+  <object Name="Vine Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de vinha" />
+  </object>
+  <object Name="Wall Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de parede" />
+  </object>
+  <object Name="Wheeled Robot Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de robô de rodas" />
+  </object>
+  <object Name="Worm Golem" Load="Merge">
+    <part Name="Render" DisplayName="golem de verme" />
+  </object>
+  <object Name="Metachrome Weapon" Load="Merge">
+    <part Name="Render" DisplayName="arma de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="porrete de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Axe" Load="Merge">
+    <part Name="Render" DisplayName="machado de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="lâmina longa de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="adaga de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Hand Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="luva de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Hand Axe" Load="Merge">
+    <part Name="Render" DisplayName="pá de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Hand LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="lâmina de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Hand ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="ponta de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Face Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="molares de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Face Axe" Load="Merge">
+    <part Name="Render" DisplayName="tríades de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Face LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="colmilhos de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Face ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="presas de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Head Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="bulbo de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Head Axe" Load="Merge">
+    <part Name="Render" DisplayName="crista de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Head LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="proa de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Head ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="chifre de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Foot Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="cormo de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Foot Axe" Load="Merge">
+    <part Name="Render" DisplayName="pá de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Foot LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="lâmina de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Foot ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="ponta de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Arm Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="discos de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Arm Axe" Load="Merge">
+    <part Name="Render" DisplayName="cristas de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Arm LongBlade" Load="Merge">
+    <part Name="Render" DisplayName="escamas de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Arm ShortBlade" Load="Merge">
+    <part Name="Render" DisplayName="espinhos de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Body Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="faixas de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Body Axe" Load="Merge">
+    <part Name="Render" DisplayName="faixas cristadas de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Body LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="faixas laminadas de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Body ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="faixas pontudas de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Tail Cudgel" Load="Merge">
+    <part Name="Render" DisplayName="cauda de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Tail Axe" Load="Merge">
+    <part Name="Render" DisplayName="cauda cristada de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Tail LongBlades" Load="Merge">
+    <part Name="Render" DisplayName="cauda laminada de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Metachrome Tail ShortBlades" Load="Merge">
+    <part Name="Render" DisplayName="cauda pontuda de {{metachrome|metacromo}}" />
+  </object>
+  <object Name="Dromad" Load="Merge">
+    <part Name="Render" DisplayName="camelita" />
+    <part Name="Description" Short="Tinta atirada decora o dulla no pescoço longo =pronouns.possessive= num dos mil padrões do povo-camelo. As orelhas =pronouns.possessive= estão adornadas de argolas douradas, e os cílios escorrem pelo rosto =pronouns.possessive= como frondes de vinha-d'água. Nas costas =pronouns.possessive=, uma corcova de gordura úmida e saudável empurra o centro de massa =pronouns.possessive= rumo ao céu." />
+  </object>
+  <object Name="Dromad Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de camelita" />
+  </object>
+  <object Name="DromadTrader" Load="Merge">
+    <part Name="Render" DisplayName="mercador camelita" />
+  </object>
+  <object Name="HumanApothecary" Load="Merge">
+    <part Name="Description" Short="Ervas finas trituradas empoeiram os nós dos dedos, rombos como pilões, deste velho =pronouns.personTerm=." />
+  </object>
+  <object Name="HumanApothecary1" Load="Merge">
+    <part Name="Render" DisplayName="boticário humano" />
+  </object>
+  <object Name="HumanTinker" Load="Merge">
+    <part Name="Description" Short="Vergões vermelhos pontilham a pele =pronouns.possessive= onde o ferro de solda a mordiscou. Anéis de cinza mancham o avental =pronouns.possessive=, e os bolsos do colete =pronouns.possessive= brotam hastes finas como caules de vidro, fios de arame e rebites de metal." />
+  </object>
+  <object Name="HumanTinker1" Load="Merge">
+    <part Name="Render" DisplayName="funileiro humano" />
+  </object>
+  <object Name="BaseMerchant" Load="Merge">
+    <tag Name="LairName" Value="oficina" />
+    <tag Name="LairNameContext" Value="a oficina de =subject.refname:long:withTitles:LairName|strip=" />
+    <tag Name="LairPulldownMessage" Value="Você descobre uma oficina isolada. Quer investigar?" />
+    <tag Name="LairDiscoveredMessage" Value="Você descobre a oficina de =subject.refname:long:withTitles:LairName|strip=." />
+  </object>
+  <object Name="AppleMerchant" Load="Merge">
+    <part Name="Render" DisplayName="fazendeiro de maçãs" />
+    <part Name="Description" Short="=pronouns.This= =pronouns.personTerm= robusto e bigodudo =verb:vestir:afterpronoun= um avental branco manchado do suco de maçãs-estrela. O cabelo negro =pronouns.possessive= gruda na pele tostada da testa =pronouns.possessive=. Do antebraço esquerdo =pronouns.possessive= pende um trapo úmido, com o qual =pronouns.subjective= =verb:esfregar:afterpronoun= a sujeira das mãos =pronouns.possessive= a cada poucos instantes." />
+  </object>
+  <object Name="Bookbinder" Load="Merge">
+    <part Name="Render" DisplayName="encadernador" />
+    <part Name="Description" Short="Os óculos =pronouns.possessive= estão embaçados e as mãos =pronouns.possessive= estão manchadas de tinta." />
+  </object>
+  <object Name="Scribe" Load="Merge">
+    <part Name="Render" DisplayName="escriba" />
+    <part Name="Description" Short="Os óculos =pronouns.possessive= estão embaçados e as mãos =pronouns.possessive= estão manchadas de tinta." />
+    <tag Name="StaticLikeReason" Value="iluminar seus manuscritos" />
+    <tag Name="StaticHateReason" Value="recusar-se a iluminar seus manuscritos" />
+    <tag Name="LairName" Value="scriptorium" />
+    <tag Name="LairNameContext" Value="o scriptorium de =subject.refname:long:withTitles:LairName|strip=" />
+    <tag Name="LairPulldownMessage" Value="Você descobre um scriptorium isolado. Quer investigar?" />
+    <tag Name="LairDiscoveredMessage" Value="Você descobre o scriptorium de =subject.refname:long:withTitles:LairName|strip=." />
+  </object>
+  <object Name="Beekeeper" Load="Merge">
+    <part Name="Render" DisplayName="apicultor" />
+    <part Name="Description" Short="Abelhas esvoaçam em torno da aba do chapéu =pronouns.possessive=, puxado sobre a testa suada =pronouns.possessive=. O avental =pronouns.possessive= está manchado de gotas reluzentes de mel." />
+  </object>
+  <object Name="Apothecary" Load="Merge">
+    <part Name="Render" DisplayName="boticário" />
+    <part Name="Description" Short="Ervas finas trituradas empoeiram os nós dos dedos, rombos como pilões, deste velho =pronouns.personTerm=." />
+  </object>
+  <object Name="Kipper" Load="Merge">
+    <part Name="Render" DisplayName="defumador" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:amassar:afterpronoun= os restos de geleias e pastas contra o guarda-pó =pronouns.possessive=. Talos cortados de trigo-eca enfeitam sem querer as madeixas grisalhas =pronouns.possessive=. =pronouns.Subjective= =verb:cheirar:afterpronoun= a refeição de infância." />
+  </object>
+  <object Name="Vintner" Load="Merge">
+    <part Name="Render" DisplayName="vinicultor" />
+    <part Name="Description" Short="Dentes manchados de uva enchem a boca sorridente =pronouns.possessive=. =pronouns.Subjective= =verb:cantar:afterpronoun= os louvores da safra da família =pronouns.possessive=." />
+  </object>
+  <object Name="Shoemaker" Load="Merge">
+    <part Name="Render" DisplayName="sapateiro" />
+    <part Name="Description" Short="Mangas manchadas de suor se enfunam sob um avental de couro. =pronouns.Subjective= =verb:girar:afterpronoun= uma sovela entre os dedos =pronouns.possessive=." />
+    <tag Name="StaticLikeReason" Value="fazer-lhes sapatos artesanais" />
+    <tag Name="StaticHateReason" Value="recusar-se a fazer-lhes sapatos artesanais" />
+  </object>
+  <object Name="Hatter" Load="Merge">
+    <part Name="Render" DisplayName="chapeleiro" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:tecer:afterpronoun= uma correia de couro para o queixo entre os dedos =pronouns.possessive=. Peles de uma dúzia de animais pendem do ombro =pronouns.possessive=." />
+    <tag Name="StaticLikeReason" Value="fazer-lhes chapéus artesanais" />
+    <tag Name="StaticHateReason" Value="recusar-se a fazer-lhes chapéus artesanais" />
+  </object>
+  <object Name="Glover" Load="Merge">
+    <part Name="Render" DisplayName="luveiro" />
+    <part Name="Description" Short="Tiras de luva estão presas às costas das mãos =pronouns.possessive= com linha frouxa. =pronouns.Subjective= =verb:morder:afterpronoun= uma agulha para guardá-la." />
+    <tag Name="StaticLikeReason" Value="fazer-lhes luvas artesanais" />
+    <tag Name="StaticHateReason" Value="recusar-se a fazer-lhes luvas artesanais" />
+  </object>
+  <object Name="Chef" Load="Merge">
+    <part Name="Render" DisplayName="chef" />
+    <part Name="Description" Short="Pastas e geleias de várias cores sujam o avental =pronouns.possessive= como a paleta de um pintor. Farinha empoeira os nós largos dos dedos =pronouns.possessive=, que sovam massa." />
+    <tag Name="StaticLikeReason" Value="preparar-lhes uma refeição esplêndida" />
+    <tag Name="StaticHateReason" Value="recusar-se a cozinhar para eles" />
+    <tag Name="LairName" Value="cozinha" />
+    <tag Name="LairNameContext" Value="a cozinha de =subject.refname:long:withTitles:LairName|strip=" />
+    <tag Name="LairPulldownMessage" Value="Você descobre um domicílio isolado. Lufadas de ar doce e salgado escapam lá de dentro. Quer investigar?" />
+    <tag Name="LairDiscoveredMessage" Value="Você descobre a cozinha de =subject.refname:long:withTitles:LairName|strip=." />
+  </object>
+  <object Name="Haberdasher" Load="Merge">
+    <part Name="Render" DisplayName="armarinheiro" />
+    <part Name="Description" Short="Arame, barbante e linha se enredam de carretéis atados ao colete =pronouns.possessive=. =pronouns.Subjective= =verb:ostentar:afterpronoun= uma capa franzida de moda desconhecida." />
+    <tag Name="StaticLikeReason" Value="fazer-lhes capas artesanais" />
+    <tag Name="StaticHateReason" Value="recusar-se a fazer-lhes capas artesanais" />
+  </object>
+  <object Name="Armorer" Load="Merge">
+    <part Name="Render" DisplayName="couraceiro" />
+    <part Name="Description" Short="Pinças se prendem entre o avental chamuscado de fuligem =pronouns.possessive= e o barril do peito =pronouns.possessive=. =pronouns.Subjective= =verb:empunhar:afterpronoun= uma faca giratória e um martelo para trabalhar couro e metal." />
+    <tag Name="StaticLikeReason" Value="fazer-lhes armaduras artesanais" />
+    <tag Name="StaticHateReason" Value="recusar-se a fazer-lhes armaduras artesanais" />
+  </object>
+  <object Name="Gunsmith" Load="Merge">
+    <part Name="Render" DisplayName="armeiro" />
+    <part Name="Description" Short="A aba amassada de um chapéu manta os olhos =pronouns.possessive= e um coldre de couro cavalga o ombro =pronouns.possessive=. =pronouns.Subjective= =verb:rolar:afterpronoun= uma bala de chumbo sobre os nós coriáceos dos dedos =pronouns.possessive=." />
+    <tag Name="StaticLikeReason" Value="fazer-lhes uma arma de fogo artesanal" />
+    <tag Name="StaticHateReason" Value="recusar-se a fazer-lhes uma arma de fogo artesanal" />
+  </object>
+  <object Name="Grenadier" Load="Merge">
+    <part Name="Render" DisplayName="granadeiro" />
+    <part Name="Description" Short="Os dedos =pronouns.possessive= estão manchados de fuligem, a tinta do diabo. Cicatrizes se entrecruzam subindo pelos braços =pronouns.possessive=." />
+  </object>
+  <object Name="IchorMerchant" Load="Merge">
+    <part Name="Render" DisplayName="mercador de icor" />
+    <part Name="Description" Short="O avental =pronouns.possessive= está úmido da seiva de mil árvores. Os lábios =pronouns.possessive= estão pintados de aquarela. =pronouns.Subjective= =verb:torcer:afterpronoun= icor dos cabelos =pronouns.possessive=." />
+    <tag Name="LairName" Value="destilaria" />
+    <tag Name="LairNameContext" Value="a destilaria de =subject.refname:long:withTitles:LairName|strip=" />
+    <tag Name="LairPulldownMessage" Value="Você descobre uma destilaria isolada. Quer investigar?" />
+    <tag Name="LairDiscoveredMessage" Value="Você descobre a destilaria de =subject.refname:long:withTitles:LairName|strip=." />
+    <tag Name="StaticLikeReason" Value="destilar um líquido raro" />
+    <tag Name="StaticHateReason" Value="recusar-se a destilar um líquido raro" />
+  </object>
+  <object Name="Jeweler" Load="Merge">
+    <part Name="Render" DisplayName="joalheiro" />
+    <part Name="Description" Short="Um monóculo telescópico está preso ao olho =pronouns.possessive=, e =pronouns.subjective= =verb:apertar:afterpronoun= os olhos permanentemente. =pronouns.Subjective= =verb:girar:afterpronoun= uma pedra delicada em avaliação." />
+  </object>
+  <object Name="Gemcutter" Load="Merge">
+    <part Name="Render" DisplayName="lapidário" />
+    <part Name="Description" Short="Cicatrizes nas mãos =pronouns.possessive= indicam onde o rebolo cortou a pedra com gula e se banqueteou de lascas de carne." />
+    <tag Name="StaticLikeReason" Value="retratá-los de modo favorável em forma de estatueta" />
+    <tag Name="StaticHateReason" Value="retratá-los de modo desfavorável em forma de estatueta" />
+  </object>
+  <object Name="DiskMerchant" Load="Merge">
+    <part Name="Render" DisplayName="desenhista de esquemas" />
+    <part Name="Description" Short="Óculos repousam no nariz pontudo =pronouns.possessive=. As unhas =pronouns.possessive= estão empastadas de grafite, e resmas de papel milimetrado se espalham pelas escrivaninhas =pronouns.possessive=." />
+  </object>
+  <object Name="Gutsmonger" Load="Merge">
+    <part Name="Render" DisplayName="tripeiro" />
+    <part Name="Description" Short="Óculos de proteção esféricos manchados de sangue dão um aspecto de inseto ao rosto =pronouns.possessive=. O avental =pronouns.possessive= está manchado de um arco-íris de rosas, bronzeados e níquel -- a paleta das tripas de máquinas e de gente -- e fios sobressalentes saem disparados das mangas =pronouns.possessive= como punhos." />
+    <tag Name="LairName" Value="mercado de órgãos" />
+    <tag Name="LairNameContext" Value="o mercado de órgãos de =subject.refname:long:withTitles:LairName|strip=" />
+    <tag Name="LairPulldownMessage" Value="Você descobre um mercado de órgãos isolado. Quer investigar?" />
+    <tag Name="LairDiscoveredMessage" Value="Você descobre o mercado de órgãos de =subject.refname:long:withTitles:LairName|strip=." />
+    <tag Name="StaticLikeReason" Value="ter em estoque um implante raro" />
+    <tag Name="StaticHateReason" Value="recusar-se a vender um implante raro" />
+  </object>
+  <object Name="CrabFarmer" Load="Merge">
+    <part Name="Render" DisplayName="criador de caranguejos" />
+    <part Name="Description" Short="O criador de caranguejos se curva no calor. Um chapéu de couro surrado está puxado sobre os olhos =pronouns.possessive=, e o suor brilha nos tufos de pelo das bochechas =pronouns.possessive=. As mãos =pronouns.possessive= estão cobertas de lama e sal." />
+  </object>
+  <object Name="LeechFarmer" Load="Merge">
+    <part Name="Render" DisplayName="criador de sanguessugas" />
+    <part Name="Description" Short="O criador de sanguessugas se curva no calor. Um chapéu de couro surrado está puxado sobre os olhos =pronouns.possessive=, e o suor brilha nos tufos de pelo das bochechas =pronouns.possessive=. As mãos =pronouns.possessive= estão cobertas de lama, sangue e sal." />
+  </object>
+  <object Name="CatHerder" Load="Merge">
+    <part Name="Render" DisplayName="pastor de gatos" />
+    <part Name="Description" Short="O pastor de gatos se curva no calor. Um chapéu de couro surrado está puxado sobre os olhos =pronouns.possessive=, e o suor brilha nos tufos de pelo das bochechas =pronouns.possessive=. As mãos =pronouns.possessive= estão cobertas de lama, sal e pó cintilante de fibra óptica." />
+  </object>
+  <object Name="AmoebaFarmer" Load="Merge">
+    <part Name="Render" DisplayName="criador de amebas" />
+    <part Name="Description" Short="O criador de amebas se curva no calor. Um chapéu de couro surrado está puxado sobre os olhos =pronouns.possessive=, e o suor brilha nos tufos de pelo das bochechas =pronouns.possessive=. As mãos =pronouns.possessive= estão cobertas de lama, lodo e sal." />
+  </object>
+  <object Name="SnailFarmer" Load="Merge">
+    <part Name="Render" DisplayName="criador de caracóis" />
+    <part Name="Description" Short="O criador de caracóis se curva no calor. Um chapéu de couro surrado está puxado sobre os olhos =pronouns.possessive=, e o suor brilha nos tufos de pelo das bochechas =pronouns.possessive=. As mãos =pronouns.possessive= estão cobertas de lama, muco e sal." />
+  </object>
+  <object Name="GoatHerder" Load="Merge">
+    <part Name="Render" DisplayName="pastor de cabras" />
+    <part Name="Description" Short="O pastor de cabras se curva no calor. Um chapéu de couro surrado está puxado sobre os olhos =pronouns.possessive=, e o suor brilha nos tufos de pelo das bochechas =pronouns.possessive=. As mãos =pronouns.possessive= estão cobertas de lama e sal." />
+  </object>
+  <object Name="BeetleFarmer" Load="Merge">
+    <part Name="Render" DisplayName="criador de besouros" />
+    <part Name="Description" Short="O criador de besouros se curva no calor. Um chapéu de couro surrado está puxado sobre os olhos =pronouns.possessive=, e o suor brilha nos tufos de pelo das bochechas =pronouns.possessive=. As mãos =pronouns.possessive= estão cobertas de lama e sal." />
+  </object>
+  <object Name="ElderBob" Load="Merge">
+    <part Name="Render" DisplayName="Irudad" />
+    <part Name="Description" Short="Um sorriso caloroso se abre num rosto velho sardento de tempo e de um milhão de migalhas de sal. =pronouns.Subjective= =verb:encolher-se:afterpronoun= sob as costas curvadas e =verb:tamborilar:afterpronoun= o chão sob =pronouns.objective= com uma cauda curta coroada de farpas. Um segundo par de braços se ergue sobre a curva dos ombros =pronouns.possessive=, onde as mãos se encontram e os dedos se entrelaçam para formar outro rosto, este vazio e pré-histórico, sem boca e de olhos brancos como o deserto." />
+    <part Name="Honorifics" Primary="Ancião" />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Nima Ruda" Load="Merge">
+    <part Name="Render" DisplayName="Nima Ruda" />
+    <part Name="Description" Short="Olhos afiados de jade estão gastos pelos pés de galinha da meia-idade avançada, e seus lábios têm cicatrizes de queimaduras de gás. Subindo pelas costas e pelo pescoço estão os segmentos cravejados de uma grande cauda espiral com ferrão; uma gota de suco intestinal fumegante reluz na ponta." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Argyve" Load="Merge">
+    <part Name="Render" DisplayName="Argyve" />
+    <part Name="Description" Short="A nuvem de cogumelo de pelos da barba =pronouns.possessive= está empoada de todas as abrasões do mar de lixo: cal branca, ferro vermelho, filamento de ouro, aparas opalescentes do plastiglomerado. Juntas de cromo e pedaços de cristal de sucata estão presos aos bolsos que forram o tronco =pronouns.possessive=, e uma das sobrancelhas espessas =pronouns.possessive= está perpetuamente arqueada, embora se ignore se isso é sintoma de curiosidade insaciável ou de uma mutação na testa." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Ctesiphus" Load="Merge">
+    <part Name="Render" DisplayName="Ctesiphus" />
+    <part Name="Description" Short="Numa noite de fitas estreladas, um gato-raio atravessou o húmus pantanoso e vagou até Joppa. Os fazendeiros de vinha-d'água, despertos pelos gritos alegres de uma menina, se reuniram para celebrar o bom presságio e exaltar a generosidade da Lua-Besouro. Desde então, Ctesiphus =verb:passar= os dias enroscado à sombra das cabanas de canossalgue e vagando pelas trilhas de terra. Se for abordado com cuidado, =pronouns.subjective= =verb:acolher:afterpronoun= as mãos de amigos e forasteiros por igual.&#10;&#10;{{m|fosforescente}}" />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Tam" Load="Merge">
+    <part Name="Render" DisplayName="Tam" />
+    <part Name="Titles" Ordinary="mercador camelita" />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Mehmet" Load="Merge">
+    <part Name="Render" DisplayName="Mehmet" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:ser:afterpronoun= um homem talhado pelo vento com a postura de um ceifa-vinhas; a espinha =pronouns.possessive= está curvada para apontar o turquesa brilhante dos olhos =pronouns.possessive= no ângulo da lavra, e os quadris =pronouns.possessive= se projetam estranhamente para a frente com a folga de uma postura bem mais relaxada que a dele. Não fosse o sal na testa =pronouns.possessive= e os nós dos dedos cheios de cicatrizes, =pronouns.subjective= pareceria um Saad de mármore empoleirado sob uma tumba em ruínas." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="VillageZeroConvert" Load="Merge">
+    <part Name="Render" DisplayName="fazendeiro de vinha-d'água e convertido Mecanimista" />
+  </object>
+  <object Name="WatervineFarmerConvert" Load="Merge">
+    <part Name="Description" Short="O kufiya =pronouns.possessive= foi cortado e recosturado em capuz, e =pronouns.subjective= =verb:ajustar:afterpronoun= um saco de bolacha-de-vinha para imitar o hábito de ardósia do povo cromático. Um feixe de vinha-d'água atado com fio de cobre pende do quadril =pronouns.possessive=, e =pronouns.subjective= =verb:esfregar:afterpronoun= um polegar de unha salgada sobre um talismã de placa de circuito rachada." />
+  </object>
+  <object Name="PigFarmerConvert" Load="Merge">
+    <part Name="Render" DisplayName="criador de porcos e convertido Mecanimista" />
+    <part Name="Description" Short="O kufiya =pronouns.possessive= foi cortado e recosturado em capuz, e =pronouns.subjective= =verb:ajustar:afterpronoun= um saco de maçãs para imitar o hábito de ardósia do povo cromático. Um cajado de pastor embainhado em fio de cobre pende do quadril =pronouns.possessive=, e =pronouns.subjective= =verb:esfregar:afterpronoun= um polegar de unha salgada sobre um talismã de placa de circuito rachada." />
+  </object>
+  <object Name="CannibalConvert" Load="Merge">
+    <part Name="Render" DisplayName="canibal e convertido Mecanimista" />
+    <part Name="Description" Short="Um kufiya rasgado foi cortado e recosturado em capuz, e =pronouns.subjective= =verb:ajustar:afterpronoun= uma mochila para imitar o hábito de ardósia do povo cromático. Um osso humano embainhado em fio de cobre pende do quadril =pronouns.possessive=, e =pronouns.subjective= =verb:esfregar:afterpronoun= um polegar de unha salgada sobre um talismã de placa de circuito rachada." />
+  </object>
+  <object Name="IssachariConvert" Load="Merge">
+    <part Name="Render" DisplayName="saqueador Issachari e convertido Mecanimista" />
+    <part Name="Description" Short="O kufiya =pronouns.possessive= foi cortado e recosturado em capuz, e =pronouns.subjective= =verb:ajustar:afterpronoun= um estandarte esfarrapado para imitar o hábito de ardósia do povo cromático. Uma adaga de bronze embainhada em fio de cobre pende do quadril =pronouns.possessive=, e =pronouns.subjective= =verb:esfregar:afterpronoun= um polegar de unha salgada sobre um talismã de placa de circuito rachada." />
+  </object>
+  <object Name="Warden Yrame" Load="Merge">
+    <part Name="Render" DisplayName="Yrame" />
+    <part Name="Honorifics" Primary="Guardiã" />
+    <part Name="Description" Short="O grande Yrame desloca o peso =pronouns.possessive= entre as patas traseiras e dianteiras. =pronouns.Subjective= =verb:sacudir:afterpronoun= uma tempestade de caspa de ferrugem das pontas dos grandes chifres =pronouns.possessive=, e =pronouns.subjective= =verb:soprar:afterpronoun= um halo de ar gélido das mãos =pronouns.possessive= veiadas de geada." />
+    <tag Name="staticFaction1" Value="Joppa,friend,defender sua vila" />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="OasisGlowpad" Load="Merge">
+    <part Name="Render" DisplayName="folha-lume de cor estranha" />
+    <part Name="Description" Short="Um disco de folha reluz por veias luminosas, piscando neon em anúncio. Dispostos sobre a almofada úmida =pronouns.possessive= há um tesouro de mercadorias." />
+    <part Name="SecretObjectTalk" text="Uma folha-lume {{C|de cor estranha}}" message="Agora você sabe onde fica um mercador de folha-lume {{C|de cor estranha}}." />
+  </object>
+  <object Name="High Priest Eschelstadt" Load="Merge">
+    <part Name="Render" DisplayName="Eschelstadt II" />
+    <part Name="Titles" Primary="Sumo Sacerdote da Palafita" />
+    <part Name="Description" Short="O Onias veste trajes fluidos de regalia maquínica. Ele é a voz da Shekhinah, e por isso empunha o encanto das palavras para dar indícios de profundidade sobre a forma da Kasaphescence, e repete a história dos Pais que A transitaram do ideal ao material. Como cabeça coroada da sé das dunas brancas, ele conduz os sumos sacerdotes no traçado dos diagramas de circuito dos segundos Cânticos e modera suas divisões hermenêuticas." />
+    <part Name="Preacher" Prefix="O pregador diz: {{W|'" Frozen="Eschelstadt II, Sumo Sacerdote da Palafita, murmura de modo inaudível, envolto em gelo." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Warden Esthers" Load="Merge">
+    <part Name="Render" DisplayName="Esther" />
+    <part Name="Honorifics" Primary="Guardiãs" />
+    <part Name="Description" Short="Há um ditado entre os vinicultores que içam as velas rumo à Palafita: 'Uma rosa é bela; cinco é morte.' De fato, quando um único xale envolve seu rosto e as Esthers são uma só, há paz sob a Palafita. Mas quando suas irmãs se juntam a ela, e fitas escarlates se agitam no ar do deserto, há apenas sangue e justiça." />
+    <xtagGrammar Proper="true" />
+    <tag Name="SharesRecipeText" Value="Que cheiro saboroso! Ensine-me a preparar o prato favorito dos peregrinos da Palafita." />
+  </object>
+  <object Name="SixDayZealot" Load="Merge">
+    <part Name="Render" DisplayName="zelote da Palafita dos Seis Dias" />
+    <part Name="Description" Short="Engrenagens e rondures de todos os tamanhos estão grafadas nas margens do corpo =pronouns.possessive=, e os lábios =pronouns.possessive= tremem na recitação da liturgia cromática." />
+  </object>
+  <object Name="Lulihart" Load="Merge">
+    <part Name="Render" DisplayName="Lulihart" />
+    <part Name="Titles" Ordinary="pária hindren" />
+    <xtagGrammar Proper="true" />
+    <part Name="Description" Short="Há pouco mais no franzino cervino do que um feixe de membros esguios, pelo verde-pálido ralo e pele branca como dente. Apesar de ser uma das criaturas mais delicadas da duna, =pronouns.subjective= =verb:equilibrar-se:afterpronoun= sobre os cascos =pronouns.possessive= com serenidade tranquila." />
+  </object>
+  <object Name="Tszappur" Load="Merge">
+    <part Name="Render" DisplayName="Tszappur" />
+    <part Name="Titles" Primary="discípulo do Cordeiro Enrodilhado" />
+    <part Name="Description" Short="Dobras de tecido grosso de médico pendem do corpo flexível =pronouns.possessive= como o xale de um pistoleiro, e a aba amassada de um chapéu velho bloqueia o sol e a luz das estrelas." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Shem -1" Load="Merge">
+    <part Name="Render" DisplayName="{{c|Shem -1}}" />
+    <part Name="Description" Short="Shem aumentou o corpo =pronouns.possessive= além da forma básica do cromezinho soldando um casaco franzido e assimétrico de sucata. É grande e grandioso demais para a figura pequena =pronouns.possessive=, mas Shem anda arrastando os pés com confiança, como se =pronouns.subjective= esperasse crescer nele." />
+    <part Name="Memorial" Eulogies="Barathrumites::Você foi perfeito em cada iteração." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Otho" Load="Merge">
+    <part Name="Render" DisplayName="Otho" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:ficar:afterpronoun= de pé com tremenda importância e imobilidade, como se sobre algum vértice oculto mas vital do enclave.&#10;&#10;Em nome de Barathrum, =pronouns.subjective= =verb:ter:afterpronoun= conferido a =pronouns.reflexive= a tonsura da mordomia e raspado o cabelo do couro cabeludo =pronouns.possessive=. O focinho =pronouns.possessive= se estreita na proporção dos corredores apertados em torno =pronouns.objective=. O manto =pronouns.possessive= é impecavelmente limpo. Viadroides apitam e zunem para =pronouns.objective= com obediência ao passar arrastando-se." />
+    <tag Name="staticFaction3" Value=",dislike,recusar-lhes a entrada em Grit Gate" />
+    <tag Name="staticFaction2" Value=",dislike,recusar-lhes a entrada em Grit Gate" />
+    <tag Name="staticFaction1" Value=",dislike,recusar-lhes a entrada em Grit Gate" />
+    <xtagGrammar Proper="true" />
+  </object>
+  </objects>

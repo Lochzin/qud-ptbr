@@ -1,0 +1,10 @@
+{
+  "lovesick=": [
+    "=text|removeLastPeriod=, mas qual era o sentido?",
+    "=text= Mas =lover.refname:withDefiniteArticle:long:withTitles= não amava você, então que importância tinha?",
+    "Enquanto seu coração definhava, =text|initLower=",
+    "=text= Foi tudo para agradar =lover.refname:withDefiniteArticle:long:withTitles=. Tudo para agradar =lover.refname:withDefiniteArticle=.",
+    "=text.stutterize:{{emote|*sob*}}=",
+    "=text|removeLastPeriod=, e você chorou o tempo todo."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "placeNouns=": [
+    "=spice:commonPhrases.hearth.!random=",
+    "=spice:commonPhrases.shire.!random=",
+    "=spice:commonPhrases.bodyOfWater.!random=",
+    "=spice:history.regions.government.city-states.name.!random=",
+    "=spice:professions.!random.guildhall=",
+    "=spice:commonPhrases.farm.!random=",
+    "=spice:commonPhrases.shrine.!random="
+  ]
+}

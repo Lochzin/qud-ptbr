@@ -1,0 +1,29 @@
+# Trechos mantidos iguais ao original de propósito (só variáveis, identificadores técnicos, onomatopeias ou palavra igual em PT). Um por linha: arquivo #linha : trecho
+Strings.p02.xml #283 : <string Context="QudHistoryFactory Name Chance" ID="=article|spaceAfter==nameRoot|spaceAfter==spice:entity@sit
+Strings.p02.xml #284 : <string Context="QudHistoryFactory Name Chance" ID="=article|spaceAfter==spice:entity@siteTopology2.!random= =
+Strings.p03.xml #104 : <string Context="HistoricEvent VillageProverb proverb" ID="=spice:$element.!random|scanForAn|capitalize=.">=sp
+Strings.p03.xml #132 : <string Context="GameObject.GetDisplayName prepend article-like (indefinite)" ID="=article|spaceAfter==name=">
+Strings.p03.xml #133 : <string Context="GameObject.GetDisplayName prepend article-like (definite)" ID="=article|spaceAfter==name=">=a
+Strings.p04.xml #332 : <string Context="FindASiteDynamicQuestTemplate siteName" ID="=journalNote.the.location.of=">=journalNote.the.l
+Strings.p07.xml #125 : <string Context="CrypticParticleText" ID="{{c|'=CRYPTICWORD='}}">{{c|'=CRYPTICWORD='}}</string>
+Strings.p07.xml #432 : <string Context="ActivePartStatus" ID="NeedsSubject">NeedsSubject</string>
+Strings.p07.xml #437 : <string Context="ActivePartStatus" ID="NotHanging">NotHanging</string>
+Strings.p07.xml #438 : <string Context="ActivePartStatus" ID="SwitchedOff">SwitchedOff</string>
+Strings.p07.xml #439 : <string Context="ActivePartStatus" ID="RealityStabilized">RealityStabilized</string>
+Strings.p07.xml #440 : <string Context="ActivePartStatus" ID="LimbIncompatible">LimbIncompatible</string>
+Strings.p07.xml #441 : <string Context="ActivePartStatus" ID="PrimarySystemOffline">PrimarySystemOffline</string>
+Strings.p07.xml #442 : <string Context="ActivePartStatus" ID="ProcessInputMissing">ProcessInputMissing</string>
+Strings.p07.xml #443 : <string Context="ActivePartStatus" ID="ProcessInputInvalid">ProcessInputInvalid</string>
+Strings.p07.xml #445 : <string Context="ActivePartStatus" ID="LocallyDefinedFailure">LocallyDefinedFailure</string>
+Strings.p07.xml #483 : <string Context="AccelerativeTeleporter Techscan Failure" ID="NoGroundContact">NoGroundContact</string>
+Strings.p08.xml #149 : <string Context="KlanxGoals PaxKlanqMadness ParticleText" ID="KLANQ!">KLANQ!</string>
+Strings.p09.xml #151 : <string Context="Liquid Volume - Smeared liquid" ID="=volume.liquid.smear.adjectives#secondaries|spaceAfter==v
+Strings.p09.xml #481 : <string Context="ModExtradimensional DisplayName Adjective" ID="{{extradimensional|extradimensional}}" OrderAd
+Strings.p11.xml #279 : <string Context="Campfire RollIngredients ingredient name" ID="=ingredient.a.cookingIngredientName=">=ingredie
+Strings.p11.xml #416 : <string Context="Smashup Particle Text" ID="!!!">!!!</string>
+Strings.p12.xml #384 : <string Context="Settlements Generate Farm Name TitleFinal chance" ID="=article|spaceAfter==prefix|title= =suf
+Strings.p12.xml #515 : <string Context="XML stat / statline node - Unit pluralization template" ID="=unit|value.pluralize=">=unit|val
+WorldTerrain.xml #229 : <tag Name="IndefiniteArticle" Value="*delete" />
+Creatures.p04.xml: PronounSet "xe/xem/xyr" (3x) - conjunto de pronomes neutro inventado, igual de proposito
+HiddenObjects.p01.xml: PronounSet "qe/qem/qyr" (Ehalcodon) - idem
+HiddenObjects.p01.xml: Spoken Ionic Within Covalency Heart (zetachrome) - nome proprio, igual de proposito

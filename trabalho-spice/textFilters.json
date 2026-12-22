@@ -1,0 +1,53 @@
+{
+  "textFilters=": {
+    "angry": [
+      "NÃO!",
+      "ARGH!"
+    ],
+    "corvid": [
+      "{{emote|*CAAW*}}",
+      "{{emote|*CAAAAW*}}",
+      "{{emote|*CAAAAW*}}",
+      "{{emote|*CAAW*}}",
+      "{{emote|*CAAAAAAAAAAW*}}"
+    ],
+    "fish": [
+      "{{emote|*blub*}}",
+      "{{emote|*blub blub*}}",
+      "{{emote|*blub blub*}}",
+      "{{emote|*blub*}}",
+      "{{emote|*blub*}}",
+      "{{emote|*blub*}}"
+    ],
+    "frog": [
+      "{{emote|*crk*}}",
+      "{{emote|*crrk*}}",
+      "{{emote|*crrk*}}",
+      "{{emote|*crrrrrk*}}",
+      "{{emote|*crrrrrrrrrrrk*}}",
+      "{{emote|*CRRK*}}",
+      "{{emote|*reep*}}",
+      "{{emote|*reep*}}",
+      "{{emote|*reep*}}",
+      "{{emote|*reeeeep*}}",
+      "{{emote|*reeeeeeeeeeep*}}",
+      "{{emote|*bep*}}",
+      "{{emote|*rff*}}"
+    ],
+    "lallated": [
+      "=noise= =text= =noise=",
+      "=noise= =noise= =text=",
+      "=text=",
+      "=text=",
+      "=text= =noise= =noise="
+    ],
+    "waterbird": [
+      "{{emote|*HONK*}}",
+      "{{emote|*HONK*}}",
+      "{{emote|*HONK*}}",
+      "{{emote|*HOONK*}}",
+      "{{emote|*HOOOONK*}}",
+      "{{emote|*HOOOOOOOOOONK*}}"
+    ]
+  }
+}

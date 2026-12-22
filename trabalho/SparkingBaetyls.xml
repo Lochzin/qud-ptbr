@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sparkingbaetyls Lang="pt-BR" Encoding="utf-8">
+  <rewards>
+    <reward Name="MeleeWeapon" Description="UMA ARMA PODEROSA" />
+    <reward Name="Armor" Description="UMA VESTIMENTA ESPLÊNDIDA" />
+    <reward Name="MissileWeapon" Description="UM CANHÃO FLAMEJANTE" />
+    <reward Name="Artifact" Description="UMA ENGENHOCA PECULIAR" />
+    <reward Name="AttributePoints" Description="PROEZA AUMENTADA" />
+    <reward Name="MutationPoints" Description="PROEZA AUMENTADA" />
+    <reward Name="SkillPoints" Description="PERÍCIA APURADA" />
+    <reward Name="Reputation" Description="GRANDE RENOME" />
+  </rewards>
+</sparkingbaetyls>

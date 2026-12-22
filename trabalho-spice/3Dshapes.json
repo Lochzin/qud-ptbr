@@ -1,0 +1,22 @@
+{
+  "3Dshapes=": [
+    "prisma",
+    "toro",
+    "elipsoide",
+    "esfera",
+    "cubo",
+    "tetraedro",
+    "pirâmide",
+    "cilindro",
+    "cone",
+    "polígono",
+    "octaedro",
+    "icosaedro",
+    "dodecaedro",
+    "esferoide",
+    "hiperboloide",
+    "paraboloide",
+    "hosoedro",
+    "diedro"
+  ]
+}

@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<relics Lang="pt-BR" Encoding="utf-8">
+  <relictypemappings>
+    <relictypemapping Name="machado" Type="Axe" />
+    <relictypemapping Name="adaga" Type="ShortBlade" />
+    <relictypemapping Name="punhal" Type="ShortBlade" />
+    <relictypemapping Name="espada" Type="LongBlade" />
+    <relictypemapping Name="martelo" Type="Cudgel" />
+    <relictypemapping Name="maça" Type="Cudgel" />
+    <relictypemapping Name="martelos" Type="Cudgel" />
+    <relictypemapping Name="pomo" Type="Cudgel" />
+    <relictypemapping Name="elmo" Type="Head" />
+    <relictypemapping Name="capacete" Type="Head" />
+    <relictypemapping Name="armadura" Type="Body" />
+    <relictypemapping Name="colete" Type="Body" />
+    <relictypemapping Name="peitoral" Type="Body" />
+    <relictypemapping Name="máscara" Type="Face" />
+    <relictypemapping Name="bracelete" Type="Arm" />
+    <relictypemapping Name="par de botas" Type="Feet" />
+    <relictypemapping Name="bota" Type="Feet" />
+    <relictypemapping Name="botas" Type="Feet" />
+    <relictypemapping Name="manopla de ferro" Type="Hands" />
+    <relictypemapping Name="par de luvas" Type="Hands" />
+    <relictypemapping Name="luva" Type="Hands" />
+    <relictypemapping Name="luvas" Type="Hands" />
+    <relictypemapping Name="manopla" Type="Hands" />
+    <relictypemapping Name="manoplas" Type="Hands" />
+    <relictypemapping Name="orbe flutuante" Type="Floating" />
+    <relictypemapping Name="artefato" Type="Artifact" />
+    <relictypemapping Name="ferramenta estelar" Type="Artifact" />
+    <relictypemapping Name="rifle" Type="Rifle" />
+    <relictypemapping Name="arma longa" Type="Rifle" />
+    <relictypemapping Name="pistola" Type="Pistol" />
+    <relictypemapping Name="arma de fogo" Type="Pistol" />
+    <relictypemapping Name="arma curta" Type="Pistol" />
+    <relictypemapping Name="tratado" Type="Book" />
+    <relictypemapping Name="cronologia" Type="Book" />
+    <relictypemapping Name="filosofia" Type="Book" />
+    <relictypemapping Name="hipótese" Type="Book" />
+    <relictypemapping Name="relato" Type="Book" />
+    <relictypemapping Name="leitura de horóscopo" Type="Book" />
+    <relictypemapping Name="alegoria" Type="Book" />
+    <relictypemapping Name="verdade invernal" Type="Book" />
+    <relictypemapping Name="refeição" Type="Food" />
+    <relictypemapping Name="banquete" Type="Food" />
+    <relictypemapping Name="crânio" Type="Curio" />
+    <relictypemapping Name="dado de um lado" Type="Curio" />
+    <relictypemapping Name="dado de dois lados" Type="Curio" />
+    <relictypemapping Name="dado de três lados" Type="Curio" />
+    <relictypemapping Name="dado de quatro lados" Type="Curio" />
+    <relictypemapping Name="dado de cinco lados" Type="Curio" />
+    <relictypemapping Name="dado de seis lados" Type="Curio" />
+    <relictypemapping Name="dado de sete lados" Type="Curio" />
+    <relictypemapping Name="dado de oito lados" Type="Curio" />
+    <relictypemapping Name="dado de nove lados" Type="Curio" />
+    <relictypemapping Name="dado de dez lados" Type="Curio" />
+    <relictypemapping Name="dado de doze lados" Type="Curio" />
+    <relictypemapping Name="dado de vinte lados" Type="Curio" />
+    <relictypemapping Name="moeda" Type="Curio" />
+    <relictypemapping Name="escudo" Type="Shield" />
+  </relictypemappings>
+</relics>

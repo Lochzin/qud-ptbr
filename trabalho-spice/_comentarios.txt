@@ -1,0 +1,5 @@
+# Comentários // do HistorySpice.jsonc original (linha: texto). Não vão para o mod.
+1: // This file allows this style of comments!
+931: // for legacy reasons, this refers to a codepoint in CP437
+933: // the actual characters these "cultSymbols" represent: ⌠ßπΣσµτΦΘΩδ∞φεⁿ♂♀¶¥₧¿
+961: // "Telekinesis": [ "=cult=, the Mover", "Long-Arm =cult=" ],

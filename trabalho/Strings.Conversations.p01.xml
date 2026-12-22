@@ -1,0 +1,989 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <!-- ** Super common strings, these are basically conversation "globals". -->
+  <string ID="...">...</string>
+  <string ID="Live and drink.">Viva e beba.</string>
+  <!-- ** End super common-->
+  <string Context="Conversation Barathrum.AllDone.Text" ID="{{emote|*Barathrum mumbles inaudibly.*}}">
+{{emote|*Barathrum murmura algo inaudível.*}}
+  </string>
+  <string Context="Conversation Barathrum.Z-Ascended.Text" ID="{{emote|*Barathrum's countenance suddenly gravens.*}}&#10;&#10;O.. I know it to be arduous for you, meyvn, to see me like this. The imago unstrung...">
+{{emote|*O semblante de Barathrum de súbito se agrava.*}}
+
+Ó... Sei que lhe é penoso, meyvn, ver-me assim. O imago desfeito...
+  </string>
+  <string Context="Conversation Barathrum.Z-Ascended2.Text" ID="I am sorry, =name=. I am so proud of you! I wish... I wish it were I did not peel, like your model.">
+Sinto muito, =name=. Tenho tanto orgulho de você! Quisera eu... quisera eu não descascar, como seu modelo.
+  </string>
+  <string Context="Conversation Barathrum.Z-Ascended3.Text" ID="Farewell, now, meyvn. =name=. Live and drink.">
+Adeus, agora, meyvn. =name=. Viva e beba.
+  </string>
+  <string Context="Conversation Barathrum.Z-Ascended-No-Reveal.Text" ID="{{emote|*Barathrum's countenance suddenly gravens.*}}&#10;&#10;Child. There is much more I would have liked to share. But... I am a puppet of my shame.">
+{{emote|*O semblante de Barathrum de súbito se agrava.*}}
+
+Criança. Há muito mais que eu gostaria de ter partilhado. Mas... sou um títere da minha vergonha.
+  </string>
+  <string Context="Conversation Barathrum.Z-Silent.Text" ID="{{emote|*Barathrum mumbles inaudibly.*}}">
+{{emote|*Barathrum murmura algo inaudível.*}}
+  </string>
+  <string Context="Conversation Barathrum.Z-Hushed.Text" ID="{{emote|*Barathrum weeps.*}}">
+{{emote|*Barathrum chora.*}}
+  </string>
+  <string Context="Conversation Barathrum.Z-Ascending.Text" ID="We've-&#10;&#10;We've done it, =name=. I-">
+Nós-
+
+Nós conseguimos, =name=. Eu-
+  </string>
+  <string Context="Conversation Barathrum.Dawnstirs.Text" ID="Only in the Shallows' dawnstirs did I let myself think it possible. And now...">
+Só nos albores das Shallows me permiti julgar isto possível. E agora...
+  </string>
+  <string Context="Conversation Barathrum.SortFaculties.Text" ID="{{emote|*Barathrum exhales with effort.*}}&#10;&#10;Let us sort our faculties before we reach the rim of our ascent. There is the edge of our journey still to lathe.">
+{{emote|*Barathrum expira com esforço.*}}
+
+Ordenemos nossas faculdades antes de alcançarmos a borda da nossa ascensão. Resta ainda tornear o gume da nossa jornada.
+  </string>
+  <string Context="Conversation Barathrum.SortFaculties.BarathrumCuspChoice.Text" ID="Barathrum, let us again talk about the past.">
+Barathrum, falemos outra vez do passado.
+  </string>
+  <string Context="Conversation Barathrum.SortFaculties.TemplarDefeatedChoice.Text" ID="The Templar are defeated, but will they return in force?">
+Os Templar foram derrotados, mas voltarão com força?
+  </string>
+  <string Context="Conversation Barathrum.SortFaculties.WellChoice.Text" ID="Barathrum, you look pained. Are you well?">
+Barathrum, você parece sofrer. Está bem?
+  </string>
+  <string Context="Conversation Barathrum.SortFaculties.AwaitsChoice.Text" ID="By your guess, what awaits us where the Spindle breaks?">
+No seu palpite, o que nos aguarda onde o Fuso se rompe?
+  </string>
+  <string Context="Conversation Barathrum.SortFaculties.EndChoice.Text" ID="I would like a moment, Barathrum.">
+Eu queria um momento, Barathrum.
+  </string>
+  <string Context="Conversation Barathrum.TemplarDefeated.Text" ID="I cannot say, =name=. But I know it's facile to believe a living heritage can be evanesced in one stroke. We are always downstream of a past violence.">
+Não sei dizer, =name=. Mas sei que é ingênuo crer que uma herança viva possa ser evanescida de um só golpe. Estamos sempre a jusante de uma violência passada.
+  </string>
+  <string Context="Conversation Barathrum.Well.Text" ID="{{emote|*Barathrum shifts his weight, pauses, and flexes an arthritic paw.*}}&#10;&#10;I am sorry. Tis the acceleration, =name=. I am whirling and empty of breath. Steel yourself, and so shall I.">
+{{emote|*Barathrum desloca o peso, faz uma pausa e flexiona uma pata artrítica.*}}
+
+Perdão. É a aceleração, =name=. Estou rodopiando e sem fôlego. Fortaleça-se, e assim farei eu.
+  </string>
+  <string Context="Conversation Barathrum.Awaits.Text" ID="{{emote|*Barathrum pauses.*}}&#10;&#10;O, =name=, our cursors draw together on Fate's phenomenic slide rule! You burn with speculation, and I- I molder in the coolness of knowing. I enter my dwarf phase.">
+{{emote|*Barathrum faz uma pausa.*}}
+
+Ó, =name=, nossos cursores se aproximam na régua de cálculo fenomênica do Destino! Você arde em especulação, e eu... eu mofo na frieza do saber. Entro em minha fase anã.
+  </string>
+  <string Context="Conversation Barathrum.Awaits2.Text" ID="{{emote|*Barathrum takes in a long breath.*}}">
+{{emote|*Barathrum inspira longamente.*}}
+  </string>
+  <string Context="Conversation Barathrum.Awaits3.Text" ID="O, deceit! The grueling gate I crossed on every tilt of glittering dusk. I slept in my crimeclothes and wept, did you hear?&#10;&#10;Or could you hear only the damnable static, like me, and speak naught to the machine that belches it out. Heal none of the wounds of its grievous heart, or mine own...&#10;&#10;O, oh... So much to bear.">
+Ó, engano! O portão extenuante que atravessei a cada inclinação do crepúsculo cintilante. Dormi em minhas vestes de crime e chorei, você ouviu?
+
+Ou ouvia apenas a maldita estática, como eu, e nada dizia à máquina que a vomita? Não curava nenhuma das feridas de seu coração aflito, nem do meu...
+
+Ó, ai... Tanto a suportar.
+  </string>
+  <string Context="Conversation Barathrum.Awaits3.NoMaskChoice.Text" ID="I found a torn sheet of graph paper with a note about deceit. Was it yours?">
+Encontrei uma folha rasgada de papel milimetrado com uma nota sobre engano. Era sua?
+  </string>
+  <string Context="Conversation Barathrum.Awaits3.NoMaskChoice2.Text" ID="Your crimeclothes? There was a codex about crimes and punishments near the bedroll in your study. What was it?">
+Suas vestes de crime? Havia um códice sobre crimes e castigos perto do colchão no seu escritório. O que era?
+  </string>
+  <string Context="Conversation Barathrum.Awaits3.NoMaskChoice3.Text" ID="The svardym Mak said he was born to a cacophony of static ringing his ears raw. Could it have been the signal?">
+O svardym Mak disse que nasceu numa cacofonia de estática que lhe esfolava os ouvidos. Poderia ter sido o sinal?
+  </string>
+  <string Context="Conversation Barathrum.Awaits3.NoMaskChoice4.Text" ID="The Svardym Geeub mentioned a machine speaker and her ursine apprentice. Was that you?">
+A Svardym Geeub mencionou uma falante-de-máquinas e seu aprendiz ursino. Era você?
+  </string>
+  <string Context="Conversation Barathrum.Awaits3.NoMaskChoice5.Text" ID="Rebekah was a healer. But the daughters of Exile, her acolytes, are tinkers. Why?">
+Rebekah era uma curandeira. Mas as filhas do Exílio, suas acólitas, são funileiras. Por quê?
+  </string>
+  <string Context="Conversation Barathrum.Awaits3.BarathrumRecoversChoice.Text" ID="Barathrum, I don't understand.">
+Barathrum, não entendo.
+  </string>
+  <string Context="Conversation Barathrum.NoMask.Text" ID="I-&#10;&#10;{{emote|*Barathrum pauses, and then he laughs.*}}&#10;&#10;Ho, ho! Still! The brow narrows in performance even as the play ends! The mask must peel off... What? No mask??&#10;&#10;{{emote|*Barathrum gravens suddenly.*}}&#10;&#10;I am sorry, =name=. I wish not to unnerve you with uncharacteristic lightness. You nor the rest deserve this.">
+Eu-
+
+{{emote|*Barathrum faz uma pausa, e então ri.*}}
+
+Ho, ho! Ainda! O cenho se estreita na encenação mesmo quando a peça termina! A máscara há de descascar... O quê? Sem máscara??
+
+{{emote|*Barathrum de súbito se agrava.*}}
+
+Perdão, =name=. Não desejo inquietá-lo com uma leveza que não me é própria. Nem você nem os demais merecem isto.
+  </string>
+  <string Context="Conversation Barathrum.Graph2.Text" ID="Yes, that paper, twas mine. This racket of a Signal is mine, too, of sorts.&#10;&#10;It is my tolling bell.">
+Sim, aquele papel era meu. Este estrépito de Sinal é meu também, de certo modo.
+
+É o meu sino de finados.
+  </string>
+  <string Context="Conversation Barathrum.Graph2.BarathrumCuspChoice.Text" ID="Your tolling bell?">
+Seu sino de finados?
+  </string>
+  <string Context="Conversation Barathrum.CrimePunishment.Text" ID="That codex? A comfort, a guidebook, a ledger. My crimes have no signatories, but the heart is its own document.">
+Aquele códice? Um consolo, um guia, um livro-razão. Meus crimes não têm signatários, mas o coração é seu próprio documento.
+  </string>
+  <string Context="Conversation Barathrum.CrimePunishment.BarathrumCuspChoice.Text" ID="What crimes, Barathrum?">
+Que crimes, Barathrum?
+  </string>
+  <string Context="Conversation Barathrum.MakStatic.Text" ID="Svardym Mak's static? Yes, twas the Signal. My signal. My tolling bell.">
+A estática do Svardym Mak? Sim, era o Sinal. Meu sinal. Meu sino de finados.
+  </string>
+  <string Context="Conversation Barathrum.MakStatic.BarathrumCuspChoice.Text" ID="Your tolling bell?">
+Seu sino de finados?
+  </string>
+  <string Context="Conversation Barathrum.GeeubSpeaker.Text" ID="Apprentice. So long since I've worn that title, but it feels right still.&#10;&#10;Yes, twas me at the machine speaker's side.">
+Aprendiz. Há tanto tempo não porto esse título, mas ainda me cai bem.
+
+Sim, era eu ao lado da falante-de-máquinas.
+  </string>
+  <string Context="Conversation Barathrum.GeeubSpeaker.BarathrumCuspChoice.Text" ID="Who was the machine speaker?">
+Quem era a falante-de-máquinas?
+  </string>
+  <string Context="Conversation Barathrum.DaughtersTinkers.Text" ID="She was a healer, yes. The wire cutter can perform the work of a scalpel; and the soldering iron, a suture.&#10;&#10;To take apart a history, and stitch something new...">
+Ela era curandeira, sim. O alicate de corte pode fazer o trabalho de um bisturi; e o ferro de solda, o de uma sutura.
+
+Desmontar uma história, e costurar algo novo...
+  </string>
+  <string Context="Conversation Barathrum.DaughtersTinkers.BarathrumCuspChoice.Text" ID="What did she take apart?">
+O que ela desmontou?
+  </string>
+  <string Context="Conversation Barathrum.BarathrumRecovers.Text" ID="{{emote|*Barathrum pauses.*}}&#10;&#10;Forgive me, =name=. The ascent strains the mind as well as the body. My flight of fancy is done; I am regrounded.">
+{{emote|*Barathrum faz uma pausa.*}}
+
+Perdoe-me, =name=. A ascensão extenua a mente tanto quanto o corpo. Meu voo de fantasia terminou; tenho de novo os pés no chão.
+  </string>
+  <string Context="Conversation Barathrum.BarathrumCusp.Text" ID="{{emote|*Barathrum pauses and frowns.*}}&#10;&#10;Do you know, =name=, the engine types that ask us to loose every pin and unhinge every cam to know them? Such an engine of culture we are encased in now, and I cannot speak to the workings of one gearset without disassembling them all. I meant not to tease, and soon, I promise, you will spy the next arc of our journey.">
+{{emote|*Barathrum faz uma pausa e franze o cenho.*}}
+
+Sabe, =name=, aqueles tipos de motor que nos pedem soltar cada pino e desengatar cada came para conhecê-los? Num motor assim de cultura estamos encerrados agora, e não posso falar do funcionamento de uma engrenagem sem desmontar todas. Não quis provocá-lo, e em breve, prometo, você vislumbrará o próximo arco da nossa jornada.
+  </string>
+  <string Context="Conversation Barathrum.BarathrumCusp.EndChoice.Text" ID="I will wait, Barathrum.">
+Vou esperar, Barathrum.
+  </string>
+  <string Context="Conversation Barathrum.BarathrumCusp.Z-Reveal0Choice.Text" ID="Barathrum, if the past has some relevance to this moment, I would ask you to share what you know.">
+Barathrum, se o passado tem alguma relevância para este momento, peço que partilhe o que sabe.
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal0.Text" ID="{{emote|*Barathrum sighs.*}}">
+{{emote|*Barathrum suspira.*}}
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal1.Text" ID="It is done, then. Have the explication you are owed.">
+Está feito, então. Tenha a explicação que lhe é devida.
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal1a.Text" ID="You see, =name=, when I, a young bruin, crossed the Homs Delta with my flood-fleeing clan and into the western reach of Qud, the plagues of the Gyre were already ascendant. We took root at our new hearth, in the chrome grottos where we urshiib find natural peace, and by the providence of my elders, I was able to study the tinkering craft.">
+Veja, =name=, quando eu, jovem bruin, atravessei o Delta de Homs com meu clã fugido das cheias e entrei no extremo ocidental de Qud, as pragas do Gyre já estavam em ascensão. Lançamos raízes em nosso novo lar, nas grutas de cromo onde nós, urshiib, encontramos paz natural, e pela providência dos meus anciãos pude estudar o ofício da funilaria.
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal2.Text" ID="Through my work I caught the attention of a master machinist, unconventional of method, who took me under her wing and, in time, availed me of the orphic truth.&#10;&#10;She explained, as I've shared with you and the rest of the acolytes, that the world we know once belonged to a grand Coven of beings who spanned the stars. And that, acting on some inscrutable logic, they disappeared. That an injunction was placed on our world.&#10;&#10;This, you know. It is the truth I told, if only half. But Rebekah taught me more.">
+Por meu trabalho atraí a atenção de uma mestra maquinista, de métodos pouco convencionais, que me tomou sob sua asa e, com o tempo, me confiou a verdade órfica.
+
+Ela explicou, como partilhei com você e com os demais acólitos, que o mundo que conhecemos pertenceu outrora a um grande Coven de seres que se estendiam pelas estrelas. E que, agindo segundo alguma lógica inescrutável, eles desapareceram. Que uma interdição foi imposta ao nosso mundo.
+
+Isto você sabe. É a verdade que contei, ainda que pela metade. Mas Rebekah me ensinou mais.
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal3.Text" ID="Atop the implausible rise of the Spindle roosted a Seraph, one of the great machinic archons of the Eaters, and this being Rebekah served.&#10;&#10;In the short years before I arrived in Qud, the Seraph became convinced that something had changed in the cosmic order. That along the ecliptic of the Folk Clock, some uncounted peg had slid to a priming position, and that the Coven was set to imminently return.">
+No cimo da inverossímil elevação do Fuso pousava um Serafim, um dos grandes arcontes maquínicos dos Devoradores, e a esse ser Rebekah servia.
+
+Nos poucos anos antes de eu chegar a Qud, o Serafim se convenceu de que algo mudara na ordem cósmica. Que, ao longo da eclíptica do Relógio Popular, algum pino não contado deslizara para uma posição de engatilhamento, e que o Coven estava prestes a retornar.
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal3.FolkClockChoice.Text" ID="The Folk Clock?">
+O Relógio Popular?
+  </string>
+  <string Context="Conversation Barathrum.FolkClock.Text" ID="The Seraph spoke of a Great Machine that spanned galaxies, the motion of whose sails and gear trains directed the fluidic shifting of stars and cultures. But they spoke little of it, and little I know.">
+O Serafim falava de uma Grande Máquina que se estendia por galáxias, cujo movimento de velas e trens de engrenagens dirigia o fluido deslocar de estrelas e culturas. Mas pouco falavam dela, e pouco eu sei.
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal4.Text" ID="{{emote|*Barathrum coughs and swallows.*}}&#10;&#10;To ready our world for the Coven's return, the Seraph, who would be called Resheph, became convinced that all higher life on the planet must... be purged. That it was our life and way of living that moved the Coven to set the injunction. The only way through was for a new life to obtain.">
+{{emote|*Barathrum tosse e engole em seco.*}}
+
+Para preparar nosso mundo para o retorno do Coven, o Serafim, que viria a se chamar Resheph, convenceu-se de que toda vida superior no planeta devia... ser expurgada. De que eram nossa vida e nosso modo de viver que haviam levado o Coven a impor a interdição. O único caminho era que uma nova vida prevalecesse.
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal5.Text" ID="And so, Resheph seeded the plagues and whorled them via waveform to a breathing gyre. Blights engineered to attack life whilst preserving the planet's artifacts of glass and chrome.&#10;&#10;Rebekah, dear tutor, betrayed Resheph's confidences and apprised me of the plan, so that I might help her dash it apart and save the peoples of our world.">
+E assim Resheph semeou as pragas e as fez girar por forma de onda num gyre que respira. Pestes engenhadas para atacar a vida, preservando os artefatos de vidro e cromo do planeta.
+
+Rebekah, querida tutora, traiu as confidências de Resheph e me inteirou do plano, para que eu a ajudasse a despedaçá-lo e a salvar os povos do nosso mundo.
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal6.Text" ID="{{emote|*Barathrum coughs and exhales a pained whistle.*}}&#10;&#10;Together we beseeched Resheph, begged them to reverse the Gyre. I pleaded.. I-&#10;&#10;{{emote|*Barathrum wheezes.*}}">
+{{emote|*Barathrum tosse e solta um assobio dolorido.*}}
+
+Juntos suplicamos a Resheph, imploramos que revertessem o Gyre. Eu implorei... Eu-
+
+{{emote|*Barathrum chia.*}}
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal7.Text" ID="I asked for time. Give me time. To reform Qud, extinguish the hatefulness and needless warmaking, to lift our world across the eschaton and prepare it for the Coven's return...">
+Pedi tempo. Dê-me tempo. Para reformar Qud, extinguir o ódio e a guerra inútil, para erguer nosso mundo através do éscaton e prepará-lo para o retorno do Coven...
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal8.Text" ID="After a storm of shrapnel words, the Seraph acceded to ten centuries.&#10;&#10;Ten centuries! An eyeblink on the scales of the Folk Clock but an eternity for us. So I believed.&#10;&#10;The rousing Signal would cease, the plagues of the Gyre would be reversed, to the extent they could; for even the potent archon had not full governance over what they had worked into being.">
+Após uma tempestade de palavras como estilhaços, o Serafim concedeu dez séculos.
+
+Dez séculos! Um piscar de olhos nas escalas do Relógio Popular, mas uma eternidade para nós. Assim eu cria.
+
+O Sinal despertador cessaria, as pragas do Gyre seriam revertidas, até onde pudessem; pois nem mesmo o potente arconte tinha pleno governo sobre o que trouxera à existência.
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal8.Z-PurgeChoice.Text" ID="What would there be for the Coven to return to, if life on our world was purged?">
+O que restaria para o Coven retornar, se a vida em nosso mundo fosse expurgada?
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal8.Z-SultanChoice.Text" ID="Why had Resheph become sultan?">
+Por que Resheph se tornou sultão?
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal8.Z-HealerChoice.Text" ID="Resheph is remembered as a healer.">
+Resheph é lembrado como um curandeiro.
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal8.Z-AgreementChoice.Text" ID="How did the agreement play out?">
+Como o acordo se desenrolou?
+  </string>
+  <string Context="Conversation Barathrum.Z-Reveal8.Z-FailedChoice.Text" ID="Then you did not succeed, by Resheph's measure?">
+Então você não teve êxito, pela medida de Resheph?
+  </string>
+  <string Context="Conversation Barathrum.Z-Purge.Text" ID="I asked Resheph that very question. But the seraphim transit an ethical manifold much different than our own.">
+Fiz a Resheph essa mesma pergunta. Mas os serafins transitam por uma variedade ética muito diferente da nossa.
+  </string>
+  <string Context="Conversation Barathrum.Z-Sultan.Text" ID="Once the Seraph had become convinced of the Coven's return, they reified their authority and assumed a more material role in onworld matters. The decaying sultanate was a convenient tool.">
+Uma vez convencido do retorno do Coven, o Serafim reificou sua autoridade e assumiu um papel mais material nos assuntos do mundo. O sultanato em decadência era uma ferramenta conveniente.
+  </string>
+  <string Context="Conversation Barathrum.Z-Healer.Text" ID="And he was, of a sort. The cure for a plague is often too its cause. With one's paws on the dials and drum of power, history is a cloth to be loomspun.">
+E ele foi, de certo modo. A cura de uma praga é muitas vezes também sua causa. Com as patas nos mostradores e no tambor do poder, a história é um pano a ser tecido no tear.
+  </string>
+  <string Context="Conversation Barathrum.Z-Agreement.Text" ID="We allied on the notion that the sultanate must be abolished for the future to flower. I was to execute the earthly plan, while Resheph continued preparations at the astronomical tier. To achieve a sort of bicameralism of action, Resheph insisted on reformatting their personality as a triumvirate, seeded from thin scans of the original archon, Rebekah, and myself.&#10;&#10;The art of mythmaking was employed to enshrine the Resheph persona. Thus- the healer, the Coiled Lamb, and perhaps unexpectedly, the Above.">
+Aliamo-nos na noção de que o sultanato devia ser abolido para que o futuro florescesse. Cabia a mim executar o plano terreno, enquanto Resheph prosseguia os preparativos no plano astronômico. Para alcançar uma espécie de bicameralismo de ação, Resheph insistiu em reformatar sua personalidade como um triunvirato, semeado a partir de varreduras finas do arconte original, de Rebekah e de mim.
+
+A arte de fazer mitos foi empregada para consagrar a persona de Resheph. Daí: o curandeiro, o Cordeiro Enroscado e, talvez inesperadamente, o Acima.
+  </string>
+  <string Context="Conversation Barathrum.Z-Agreement.Z-RebekahChoice.Text" ID="What happened to Rebekah?">
+O que aconteceu com Rebekah?
+  </string>
+  <string Context="Conversation Barathrum.Z-Rebekah.Text" ID="{{emote|*Barathrum inhales and stutters.*}} She-&#10;&#10;Resheph would not forgive her trespass. She contracted the rotting tongue while abetting the lepers of =RebekahRegion=. When her time came, she-">
+{{emote|*Barathrum inspira e gagueja.*}} Ela-
+
+Resheph não perdoaria sua transgressão. Ela contraiu a língua apodrecida enquanto socorria os leprosos de =RebekahRegion=. Quando chegou sua hora, ela-
+  </string>
+  <string Context="Conversation Barathrum.Z-Rebekah2.Text" ID="Resheph would not let her return home. O..&#10;&#10;{{emote|*Barathrum expels a hushed whimper.*}}">
+Resheph não a deixou voltar para casa. Ó...
+
+{{emote|*Barathrum solta um gemido abafado.*}}
+  </string>
+  <string Context="Conversation Barathrum.Z-Failed.Text" ID="{{emote|*Barathrum whimpers.*}}&#10;&#10;-what? Who's there?">
+{{emote|*Barathrum choraminga.*}}
+
+-o quê? Quem está aí?
+  </string>
+  <string Context="Conversation Barathrum.Z-Failed.Z-NameChoice.Text" ID="It is me, Barathrum. =name=.">
+Sou eu, Barathrum. =name=.
+  </string>
+  <string Context="Conversation Barathrum.Z-Failed.Z-Failed2Choice.Text" ID="If the signal sounds and the Gyre widens again, then you did not reach whatever watermark Resheph set?">
+Se o sinal soa e o Gyre se alarga de novo, então você não alcançou a marca que Resheph estabeleceu?
+  </string>
+  <string Context="Conversation Barathrum.Z-Name.Text" ID="Oh. Good, =name=, good...">
+Ah. Bom, =name=, bom...
+  </string>
+  <string Context="Conversation Barathrum.Z-Failed2.Text" ID="No... Qud is fractious, and no lasting peace has obtained. I tried... for decades on decades I tried our paws on the tiller, to shim together what blossomed in the wild...&#10;&#10;The restoration of machines, the federation of free sovranties, the nourishing rituals of salt and star, the sacred, the profane...">
+Não... Qud é discordante, e nenhuma paz duradoura prevaleceu. Tentei... por décadas e décadas tentei, com nossas patas no leme, calçar juntas as coisas que floresciam no ermo...
+
+A restauração das máquinas, a federação de soberanias livres, os rituais nutridores do sal e da estrela, o sagrado, o profano...
+  </string>
+  <string Context="Conversation Barathrum.Z-Failed3.Text" ID="In the late years I saw the writing on the wall. I turned us inward, retreated to my candle-dim study to angle at the project alone. A new plan... {{emote|*eeehw*}} was-&#10;&#10;{{emote|*Barathrum starts panting.*}}">
+Nos últimos anos vi o que estava escrito na parede. Voltei-nos para dentro, recolhi-me ao meu escritório à luz de vela para buscar sozinho o projeto. Um novo plano... {{emote|*eeehw*}} era-
+
+{{emote|*Barathrum começa a ofegar.*}}
+  </string>
+  <string Context="Conversation Barathrum.Z-Failed4.Text" ID="{{emote|*Barathrum heaves a great sigh upon the moist air of the control pit.*}}&#10;{{emote|*Barathrum stumbles to the floor with paws to his face.*}}">
+{{emote|*Barathrum solta um grande suspiro no ar úmido do fosso de controle.*}}
+{{emote|*Barathrum cambaleia até o chão com as patas no rosto.*}}
+  </string>
+  <string Context="Conversation Barathrum.Z-Failed5.Text" ID="I failed it! I have failed! A thousand years too short, and- MORE TIME&#10;&#10;{{emote|*Barathrum weeps.*}}">
+Falhei! Eu falhei! Mil anos curtos demais, e... MAIS TEMPO
+
+{{emote|*Barathrum chora.*}}
+  </string>
+  <string Context="Conversation Barathrum.Z-Failed6.Text" ID="I am debased on the plank across the light of God! d- do I have a rightful claim to pity? Blindness! This darkling room abjures the light. Is this the House of Judgement, Hortensa? Or mere penumbra, the child's playcave, and law and language (not yet invented) cast their forcing functions back through time to puppet the unblossomed mind to civilized shape...">
+Estou aviltado sobre a prancha que cruza a luz de Deus! T-tenho eu justo direito à piedade? Cegueira! Este quarto sombrio abjura a luz. É esta a Casa do Juízo, Hortensa? Ou mera penumbra, a gruta de brincar da criança, e a lei e a linguagem (ainda não inventadas) lançam suas funções coercivas para trás no tempo, a manejar como títere a mente não desabrochada até uma forma civilizada...
+  </string>
+  <string Context="Conversation Barathrum.Z-Failed7.Text" ID="Each of us is a sick animal in a darkling thicket. Each cursed with machinery to compress the clamber of echoes into bees, mothers, mountains, country. How many millions of snowsick years to sew a feeling substance into an agent of the world! A felt and machine animal, and in so doing, to stuff the whole of the world inside the agent (an inarguable document of its falsity), for agency is in its very definition the world in containment acting on itself...">
+Cada um de nós é um animal doente num matagal sombrio. Cada um amaldiçoado com maquinaria para comprimir o tumulto de ecos em abelhas, mães, montanhas, pátria. Quantos milhões de anos de neve enfermiça para costurar uma substância que sente num agente do mundo! Um animal sentido e máquina, e, ao fazê-lo, enfiar a totalidade do mundo dentro do agente (documento irrefutável de sua falsidade), pois a agência é, por sua própria definição, o mundo contido agindo sobre si mesmo...
+  </string>
+  <string Context="Conversation Barathrum.Z-Failed8.Text" ID="Then? Perhaps.. Perhaps the greater bodies whose agency I share the smaller cut from might share too the greater portion of my meal in blame.&#10;&#10;Winding Svy? Thou art devious in symbol shape like serpent Ba'al!&#10;Hinnom? For blooming alga thou crossed thy perch's back!&#10;Shiftless moon?&#10;Sun! Proud and idle, Sun! Silver father of the protoplanets! Claim mine selfhood and be done with it.&#10;&#10;{{emote|*Barathrum weeps.*}}">
+Então? Talvez... Talvez os corpos maiores, de cuja agência partilho o corte menor, possam partilhar também a maior porção da minha refeição de culpa.
+
+Sinuoso Svy? Tu és ardiloso em forma de símbolo, qual serpente Ba'al!
+Hinnom? Por alga em flor cruzaste o dorso de tua perca!
+Lua indolente?
+Sol! Soberbo e ocioso, Sol! Pai de prata dos protoplanetas! Reclama minha individualidade e acaba com isso.
+
+{{emote|*Barathrum chora.*}}
+  </string>
+  <string Context="Conversation Barathrum.Z-Failed9.Text" ID="{{emote|*Barathrum weeps.*}}">
+{{emote|*Barathrum chora.*}}
+  </string>
+  <string Context="Conversation Barathrum.Z-DotDotDot.Text" ID="{{emote|*Barathrum weeps.*}}">
+{{emote|*Barathrum chora.*}}
+  </string>
+  <string Context="Conversation Barathrum.Z-DotDotDot.Z-WhyAscendChoice.Text" ID="Why ascend the Spindle then? For what purpose?">
+Por que subir o Fuso, então? Com que propósito?
+  </string>
+  <string Context="Conversation Barathrum.Z-WhyAscend.Text" ID="{{emote|*Barathrum's countenance suddenly burns bright.*}}&#10;&#10;Did you know, =name=, I harbor a memory older than even the flooding of my hearth cave. A gleaming ancient tale, told by my elders to the nippy cub I once was...">
+{{emote|*O semblante de Barathrum de súbito arde, luminoso.*}}
+
+Sabia, =name=, que guardo uma memória mais antiga até que a inundação da minha caverna natal? Um conto antigo e reluzente, contado pelos meus anciãos ao filhote mordaz que eu fui...
+  </string>
+  <string Context="Conversation Barathrum.Z-WhyAscend2.Text" ID="In the age of the covenate, a coterie of our urshiib ancestors took to the stars to ply their burning cores! Can you envision it??&#10;&#10;Ho, ho! I know a secret! Heh, heh! I know... there is a functioning starship atop the Spindle. We can take it, =name=! We launch ourselves into the deepness of the dusted cosmos and find the starshiib! You and I, ho ho!&#10;&#10;Starshiib!">
+Na era do covenato, uma confraria de nossos ancestrais urshiib partiu para as estrelas para lidar com seus núcleos ardentes! Consegue imaginar??
+
+Ho, ho! Sei de um segredo! Heh, heh! Eu sei... há uma nave estelar funcionando no topo do Fuso. Podemos tomá-la, =name=! Lançamo-nos à profundeza do cosmos empoeirado e encontramos os starshiib! Você e eu, ho ho!
+
+Starshiib!
+  </string>
+  <string Context="Conversation Barathrum.Z-WhyAscend2.Z-Starshiib1Choice.Text" ID="Barathrum, we're to rest the fate of Qud on a mere cub's tale?">
+Barathrum, vamos apostar o destino de Qud num mero conto de filhote?
+  </string>
+  <string Context="Conversation Barathrum.Z-WhyAscend2.Z-Starshiib1Choice2.Text" ID="Starshiib?">
+Starshiib?
+  </string>
+  <string Context="Conversation Barathrum.Z-Starshiib1.Text" ID="Starshiib! Starshiib! Starshiib!">
+Starshiib! Starshiib! Starshiib!
+  </string>
+  <string Context="Conversation Barathrum.Z-Starshiib1.Z-Starshiib2Choice2.Text" ID="Barathrum.">
+Barathrum.
+  </string>
+  <string Context="Conversation Barathrum.Z-Starshiib1.Z-Starshiib2Choice3.Text" ID="Starshiib!">
+Starshiib!
+  </string>
+  <string Context="Conversation Barathrum.Z-Starshiib2.Text" ID="Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib!">
+Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib! Starshiib!
+  </string>
+  <string Context="Conversation Barathrum.Early.Text" ID="Should you be here, =player.offspringTerm=?">
+Você deveria estar aqui, =player.offspringTerm=?
+  </string>
+  <string Context="Conversation Barathrum.Early.EndChoice.Text" ID="My apologies, Barathrum.">
+Peço desculpas, Barathrum.
+  </string>
+  <string Context="Conversation Barathrum.Recame.Text" ID="Is that you, nestling =name=? Are you returned from gate and Tomb? Come closer, I say.">
+É você, ninhego =name=? Retornou do portão e da Tumba? Aproxime-se, digo eu.
+  </string>
+  <string Context="Conversation Barathrum.Recame.RecameMeChoice.Text" ID="It is, Barathrum. I've returned.">
+Sou eu, Barathrum. Voltei.
+  </string>
+  <string Context="Conversation Barathrum.RecameMe.Text" ID="You appear... refreshed. My old eyes spy the swim lines of the waking world and to you they cede precedence. A newness obtains.">
+Você parece... renovado. Meus velhos olhos espiam as linhas de nado do mundo desperto, e a você elas cedem a precedência. Uma novidade prevalece.
+  </string>
+  <string Context="Conversation Barathrum.RecameMe.Brightsheol1Choice.Text" ID="Outside of time I found myself in a place of light. I chose to return and was made new.">
+Fora do tempo, encontrei-me num lugar de luz. Escolhi voltar e fui feito novo.
+  </string>
+  <string Context="Conversation Barathrum.RecameMe.Brightsheol2Choice.Text" ID="I found Brightsheol, where it lies beyond the Tomb. I spoke to the Shomer there and arranged for the disablement of the Spindle's magnets.">
+Encontrei Brightsheol, onde jaz além da Tumba. Falei com o Shomer de lá e combinei a desativação dos ímãs do Fuso.
+  </string>
+  <string Context="Conversation Barathrum.RecameMe.PreKlanqChoice.Text" ID="Over there, by your workbench. Is that... Pax Klanq?">
+Ali, perto da sua bancada. Aquele é... Pax Klanq?
+  </string>
+  <string Context="Conversation Barathrum.RecameMe.PreJunkChoice.Text" ID="There is junk about.">
+Há sucata por toda parte.
+  </string>
+  <string Context="Conversation Barathrum.PreKlanq.Text" ID="{{emote|*Barathrum pauses.*}}&#10;&#10;It is. For reasons I will explain shortly, for reasons beyond any of our remits, Klanq has returned to Grit Gate.">
+{{emote|*Barathrum faz uma pausa.*}}
+
+É. Por razões que explicarei em breve, razões além da alçada de qualquer um de nós, Klanq voltou a Grit Gate.
+  </string>
+  <string Context="Conversation Barathrum.PreKlanq.RecameMeChoice.Text" ID="I've something else to say.">
+Tenho outra coisa a dizer.
+  </string>
+  <string Context="Conversation Barathrum.PreJunk.Text" ID="{{emote|*Barathrum pauses.*}}&#10;&#10;Unusual circumstances have put my study in disarray. Lamentable, this is, but necessary.">
+{{emote|*Barathrum faz uma pausa.*}}
+
+Circunstâncias incomuns desarrumaram meu escritório. Lamentável, isto, mas necessário.
+  </string>
+  <string Context="Conversation Barathrum.PreJunk.RecameMeChoice.Text" ID="I've something else to say.">
+Tenho outra coisa a dizer.
+  </string>
+  <string Context="Conversation Barathrum.Brightsheol1.Text" ID="{{emote|*Barathrum pauses.*}}&#10;&#10;I am confident there is a richness of wisdom in the poetry of that statement. One day, I will be eager to discover it. For now, what of the Spindle?">
+{{emote|*Barathrum faz uma pausa.*}}
+
+Estou certo de que há uma riqueza de sabedoria na poesia dessa afirmação. Um dia, estarei ávido por descobri-la. Por ora, e o Fuso?
+  </string>
+  <string Context="Conversation Barathrum.Brightsheol2.Text" ID="{{emote|*Barathrum breathes a deep and relieved sigh.*}}&#10;&#10;You are ever a courier of bright tidings, =name=. I am fond of this fact.&#10;&#10;Categories and types are decohering in these historic times. Nonetheless, the ritual nourishes us. You are raised to Meyvn, =name=. The one who understands.">
+{{emote|*Barathrum solta um suspiro fundo e aliviado.*}}
+
+Você é sempre mensageiro de boas-novas luminosas, =name=. Tenho apreço por esse fato.
+
+Categorias e tipos estão perdendo a coerência nestes tempos históricos. Ainda assim, o ritual nos nutre. Você é elevado a Meyvn, =name=. Aquele que entende.
+  </string>
+  <string Context="Conversation Barathrum.Brightsheol2.TombRewardChoice.Text" ID="*continue listening*">
+*continuar ouvindo*
+  </string>
+  <string Context="Conversation Barathrum.TombReward.Text" ID="Take this, too. A chute of morphing gel from my personal collection. You've arrayed yourself in the artifacts of time, and so we have little left to give you. But still, this may be useful.">
+Tome isto também. Uma bisnaga de gel metamórfico da minha coleção pessoal. Você se paramentou com os artefatos do tempo, e assim pouco nos resta a lhe dar. Mas, ainda assim, isto pode ser útil.
+  </string>
+  <string Context="Conversation Barathrum.TombReward.GolemPrefaceChoice.Text" ID="*continue listening*">
+*continuar ouvindo*
+  </string>
+  <string Context="Conversation Barathrum.GolemPreface.Text" ID="Now, matters have... evolved... in your absence. Do you choose now to learn more?">
+Ora, as coisas... evoluíram... na sua ausência. Escolhe saber mais agora?
+  </string>
+  <string Context="Conversation Barathrum.GolemPreface.GolemChoice.Text" ID="I do.">
+Escolho.
+  </string>
+  <string Context="Conversation Barathrum.GolemPreface.EndChoice.Text" ID="First, I need rest.">
+Antes, preciso descansar.
+  </string>
+  <string Context="Conversation Barathrum.Golem.Text" ID="High on the mount above Omonporch, the Putus Templar watch us through their war lenses and prepare an attack. The nephilim, too, stir from their cradles on the Moon Stair and slump with infernal purpose. The short of this is, due to a dearth of prep time and inadequate armament, Pax Klanq no longer believes in the viability of Q Girl's climber design. We must take Klanq at their word, here...">
+No alto do monte acima de Omonporch, os Putus Templar nos vigiam por suas lentes de guerra e preparam um ataque. Os nefilins também se agitam em seus berços na Moon Stair e avançam arrastados com propósito infernal. Em suma, por falta de tempo de preparo e de armamento adequado, Pax Klanq não crê mais na viabilidade do projeto de escalador de Q Girl. Devemos acreditar na palavra de Klanq, neste ponto...
+  </string>
+  <string Context="Conversation Barathrum.Golem.Golem2Choice.Text" ID="*continue listening*">
+*continuar ouvindo*
+  </string>
+  <string Context="Conversation Barathrum.Golem2.Text" ID="This disheartens us, but there is another hope. Klanq has offered up a new design, something unconventional at all angles. And, despite our early misgivings, Q Girl and I now work in assistance to the project...">
+Isto nos desanima, mas há outra esperança. Klanq ofereceu um novo projeto, algo pouco convencional por todos os ângulos. E, apesar das nossas reservas iniciais, Q Girl e eu agora trabalhamos auxiliando o projeto...
+  </string>
+  <string Context="Conversation Barathrum.Golem2.Golem3Choice.Text" ID="*continue listening*">
+*continuar ouvindo*
+  </string>
+  <string Context="Conversation Barathrum.Golem3.Text" ID="A new creature struggles to be born, =name=, and you will help birth it. Then, it will carry us, you and I, to the top of the Spindle.">
+Uma nova criatura luta para nascer, =name=, e você ajudará a dá-la à luz. Depois, ela nos levará, você e eu, ao topo do Fuso.
+  </string>
+  <string Context="Conversation Barathrum.Golem4.Text" ID="Pax Klanq will mold the creature from raw bioelectrical materials. You must gather these entrails: the body as a model, the catalyst to charge the sanguine fluid, the atzmus as deistic direction, the armament for protection, and the hamsa for personality. You will bond with the creature, too, and act as its pilot. So you must speak an incantation to inscribe the connection.&#10;&#10;You'll also need to procure the sanguine fluid itself. And, too, a power source shielded from electromagnetic attacks.">
+Pax Klanq moldará a criatura a partir de materiais bioelétricos brutos. Você deve reunir estas entranhas: o corpo como modelo, o catalisador para carregar o fluido sanguíneo, o atzmus como direção deística, o armamento para proteção e a hamsa para a personalidade. Você também se vinculará à criatura e atuará como seu piloto. Assim, deverá pronunciar um encantamento para inscrever a conexão.
+
+Você também precisará obter o próprio fluido sanguíneo. E, ainda, uma fonte de energia blindada contra ataques eletromagnéticos.
+  </string>
+  <string Context="Conversation Barathrum.Golem4.EntrailsChoice.Text" ID="These entrails, what are they? Where do I find them?">
+Essas entranhas, o que são? Onde as encontro?
+  </string>
+  <string Context="Conversation Barathrum.Golem4.EntrailsAlternateChoice.Text" ID="These entrails, what are they? Where do I find them?">
+Essas entranhas, o que são? Onde as encontro?
+  </string>
+  <string Context="Conversation Barathrum.Golem4.PilotChoice.Text" ID="I'm to pilot the creature? And bond with it?">
+Vou pilotar a criatura? E me vincular a ela?
+  </string>
+  <string Context="Conversation Barathrum.Golem4.FluidChoice.Text" ID="Sanguine fluid?">
+Fluido sanguíneo?
+  </string>
+  <string Context="Conversation Barathrum.Golem4.PowerChoice.Text" ID="A power source?">
+Uma fonte de energia?
+  </string>
+  <string Context="Conversation Barathrum.Golem4.AcceptGolemChoice.Text" ID="Let us begin, then.">
+Comecemos, então.
+  </string>
+  <string Context="Conversation Barathrum.Golem4.EndChoice.Text" ID="I need time and space from this.">
+Preciso de tempo e distância disto.
+  </string>
+  <string Context="Conversation Barathrum.Golem4.StartChoice.Text" ID="I wish to ask about something else.">
+Quero perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Barathrum.Entrails.Text" ID="They are the components that we will grow, shape, and solder into the ascendant being. We can delve into specifics once you begin, at which point Pax Klanq can also serve as a source of knowledge.&#10;&#10;As you acquire components, bring them to the mound of scrap and clay over by Klanq.">
+São os componentes que faremos crescer, moldaremos e soldaremos no ser ascendente. Podemos entrar nos detalhes quando você começar, momento em que Pax Klanq também poderá servir de fonte de conhecimento.
+
+À medida que obtiver os componentes, leve-os ao monte de sucata e argila ali perto de Klanq.
+  </string>
+  <string Context="Conversation Barathrum.EntrailsAlternate.Text" ID="They are the components that we will grow, shape, and solder into the ascendant being. Ask Pax Klanq for details.&#10;&#10;As you acquire components, bring them to the mound of scrap and clay over by Klanq.">
+São os componentes que faremos crescer, moldaremos e soldaremos no ser ascendente. Peça os detalhes a Pax Klanq.
+
+À medida que obtiver os componentes, leve-os ao monte de sucata e argila ali perto de Klanq.
+  </string>
+  <string Context="Conversation Barathrum.Pilot.Text" ID="Correct. The creature will be shaped broad enough to contain two, but only you will be bonded to it. Only you will pilot.&#10;&#10;Don't fear over an inescapable tether, though. The creature will be mobile unpiloted, if slower to act.">
+Correto. A criatura será moldada larga o bastante para conter dois, mas só você estará vinculado a ela. Só você pilotará.
+
+Não tema, porém, uma amarra inescapável. A criatura poderá se mover sem piloto, ainda que mais lenta para agir.
+  </string>
+  <string Context="Conversation Barathrum.Fluid.Text" ID="Primordial soup, to be catalyzed and ran through its arteries as the animating substance.">
+Sopa primordial, a ser catalisada e posta a correr por suas artérias como a substância que a anima.
+  </string>
+  <string Context="Conversation Barathrum.Power.Text" ID="Yes, the question of power is a trickier one. Our standard power sources might suffice, but they would be vulnerable to electromagnetic attacks on the ascent, and we believe it within the competency of the Putus Templar to execute such an attack.&#10;&#10;This leaves us two options. Klanq and Q Girl have worked out a design for a neutronic battery, free from vulnerabilities on the EM spectrum. But it requires 3 drams of neutron flux. The alternative is remote power, but to carry us across the Spindle's length the source would have to be extraordinary. I would look to Chavvah, the Tree of Life, for a psychic quickening. Reports tell of the resumption of their roaming across the Moon Stair. Seek the trunk at Eyn Roj to begin your investigation, if that's the path you choose.">
+Sim, a questão da energia é mais espinhosa. Nossas fontes de energia comuns poderiam bastar, mas seriam vulneráveis a ataques eletromagnéticos durante a subida, e cremos estar dentro da competência dos Putus Templar executar tal ataque.
+
+Isso nos deixa duas opções. Klanq e Q Girl elaboraram o projeto de uma bateria neutrônica, livre de vulnerabilidades no espectro EM. Mas ela exige 3 dracmas de fluxo de nêutrons. A alternativa é energia remota, mas para nos levar por toda a extensão do Fuso a fonte teria de ser extraordinária. Eu buscaria em Chavvah, a Árvore da Vida, uma vivificação psíquica. Relatos falam da retomada de sua errância pela Moon Stair. Procure o tronco em Eyn Roj para começar sua investigação, se esse for o caminho que escolher.
+  </string>
+  <string Context="Conversation Barathrum.AcceptGolem.Text" ID="Yes, =name=! Begin the gathering, and the molding will follow. The materials you choose will influence the being we create, but any such being will be suitable for ascent.&#10;&#10;This is our last task before we make our historic climb, =name=. Be safe and well in doing it. If you have more questions, return here. Klanq and I will be available.">
+Sim, =name=! Comece a coleta, e a moldagem virá em seguida. Os materiais que você escolher influenciarão o ser que criaremos, mas qualquer ser assim servirá para a ascensão.
+
+Esta é nossa última tarefa antes da escalada histórica, =name=. Mantenha-se são e salvo ao cumpri-la. Se tiver mais perguntas, volte aqui. Klanq e eu estaremos disponíveis.
+  </string>
+  <string Context="Conversation Barathrum.AcceptGolem.EndChoice.Text" ID="OK.">
+Certo.
+  </string>
+  <string Context="Conversation Barathrum.GolemQuestDone.Text" ID="The creature is born, and you are bonded? What work! You are a sterling shaper of world, =name=, and I've nothing left to give you but my praise.">
+A criatura nasceu, e você está vinculado? Que obra! Você é um primoroso moldador de mundo, =name=, e nada mais tenho a lhe dar além do meu louvor.
+  </string>
+  <string Context="Conversation Barathrum.GolemAcquaint.Text" ID="Now, our operators at Omonporch confirm that a clash with the Templar is inevitable.&#10;&#10;This is a grim fact, but it does give space for your bond to flower. Go, become familiar with leading and piloting your creature. Return when you are ready, and we will finally go starward.">
+Ora, nossos operadores em Omonporch confirmam que um choque com os Templar é inevitável.
+
+É um fato sombrio, mas dá espaço para que seu vínculo floresça. Vá, familiarize-se com conduzir e pilotar sua criatura. Volte quando estiver pronto, e enfim iremos rumo às estrelas.
+  </string>
+  <string Context="Conversation Barathrum.GolemAcquaint.EndChoice.Text" ID="I will, Barathrum. Live and drink.">
+Irei, Barathrum. Viva e beba.
+  </string>
+  <string Context="Conversation Barathrum.Ascend.Text" ID="Are you sure, Meyvn =name=? Our fates are not reversible past the next event horizon.">
+Tem certeza, Meyvn =name=? Nossos destinos não são reversíveis além do próximo horizonte de eventos.
+  </string>
+  <string Context="Conversation Barathrum.Ascend.StartChoice.Text" ID="Let me consider.">
+Deixe-me pensar.
+  </string>
+  <string Context="Conversation Barathrum.Ascend.AscendConfirmChoice.Text" ID="We go.">
+Vamos.
+  </string>
+  <string Context="Conversation Barathrum.AscendConfirm.Text" ID="We go. I-">
+Vamos. Eu-
+  </string>
+  <string Context="Conversation Barathrum.AscendConfirm2.Text" ID="O! What is it? I heave... I heave the weight of ass across my crutch, but the bones are pullproof. My bones inosculate to this grotto, or rather- this grotto, this world is what my bones *are*. Can an old bear divest of his spine, leave it to mosses and the sunstrung birds?">
+Ó! Que é isto? Ergo... ergo o peso do traseiro sobre a muleta, mas os ossos não se deixam arrancar. Meus ossos se inosculam a esta gruta, ou melhor... esta gruta, este mundo é o que meus ossos *são*. Pode um velho urso despojar-se da espinha, deixá-la aos musgos e aos pássaros tecidos de sol?
+  </string>
+  <string Context="Conversation Barathrum.AscendConfirm3.Text" ID="I... &#10;&#10;No matter. The will can break the wheel, too. We go. Pray, the weightloss of the rise might do good for me. Past the shell of the world, I'm to understand one's burdens can no longer pull them down...">
+Eu...
+
+Não importa. A vontade também pode quebrar a roda. Vamos. Oxalá a leveza da subida me faça bem. Além da casca do mundo, dizem-me, os fardos de alguém já não podem puxá-lo para baixo...
+  </string>
+  <string Context="Conversation Barathrum.GolemInfo.Text" ID="Klanq is able to answer your questions. You received an operating manual, too, no? Perhaps you could reference it.">
+Klanq pode responder às suas perguntas. Você recebeu também um manual de operação, não? Talvez possa consultá-lo.
+  </string>
+  <string Context="Conversation Barathrum.Welcome.Text" ID="Come closer, nestling. Let me look upon your countenance.">
+Aproxime-se, ninhego. Deixe-me contemplar seu semblante.
+  </string>
+  <string Context="Conversation Barathrum.Welcome.OldChoice.Text" ID="You are so... old.">
+Você é tão... velho.
+  </string>
+  <string Context="Conversation Barathrum.Welcome.QuestChoice.Text" ID="Otho said you wished to speak with me.">
+Otho disse que você queria falar comigo.
+  </string>
+  <string Context="Conversation Barathrum.Welcome.EuclidChoice.Text" ID="What's with the houseplant over there?">
+O que é aquela planta ali?
+  </string>
+  <string Context="Conversation Barathrum.Welcome.SignalChoice.Text" ID="Please tell me about the signal again.">
+Por favor, fale-me de novo sobre o sinal.
+  </string>
+  <string Context="Conversation Barathrum.Welcome.SignalChoice2.Text" ID="Please tell me about the signal again.">
+Por favor, fale-me de novo sobre o sinal.
+  </string>
+  <string Context="Conversation Barathrum.Welcome.PaxCompleteChoice.Text" ID="I convinced Pax Klanq to construct the climber.">
+Convenci Pax Klanq a construir o escalador.
+  </string>
+  <string Context="Conversation Barathrum.Welcome.TombIntroChoice.Text" ID="Pax Klanq has agreed to build the climber. What now?">
+Pax Klanq concordou em construir o escalador. E agora?
+  </string>
+  <string Context="Conversation Barathrum.Welcome.TombExplain1Choice.Text" ID="Could you tell me again about the Tomb of the Eaters?">
+Pode me falar de novo sobre a Tumba dos Devoradores?
+  </string>
+  <string Context="Conversation Barathrum.Welcome.GolemChoice.Text" ID="The magnetic field has been disabled and the Spindle is free to ascend. What now?">
+O campo magnético foi desativado e o Fuso está livre para a subida. E agora?
+  </string>
+  <string Context="Conversation Barathrum.Welcome.Golem4Choice.Text" ID="Tell me again of the plan to mold a giant creature to ascend the Spindle.">
+Fale-me de novo do plano de moldar uma criatura gigante para subir o Fuso.
+  </string>
+  <string Context="Conversation Barathrum.Welcome.GolemQuestDoneChoice.Text" ID="The creature has been made. What now?">
+A criatura foi feita. E agora?
+  </string>
+  <string Context="Conversation Barathrum.Welcome.GolemInfoChoice.Text" ID="Tell me again how the giant creature functions.">
+Fale-me de novo de como funciona a criatura gigante.
+  </string>
+  <string Context="Conversation Barathrum.Welcome.AscendChoice.Text" ID="I am ready to ascend the Spindle, Barathrum.">
+Estou pronto para subir o Fuso, Barathrum.
+  </string>
+  <string Context="Conversation Barathrum.Welcome.EndChoice.Text" ID="Live and drink, eldest Barathrum.">
+Viva e beba, ancião Barathrum.
+  </string>
+  <string Context="Conversation Barathrum.Questions.Text" ID="What can I offer, nestling?">
+O que posso oferecer, ninhego?
+  </string>
+  <string Context="Conversation Barathrum.TombComplete.Text" ID="You look... refreshed. Thank you, =name=. Take this polygel we recently recovered from the Palladium Reef.">
+Você parece... renovado. Obrigado, =name=. Tome este poligel que recuperamos há pouco do Palladium Reef.
+  </string>
+  <string Context="Conversation Barathrum.TombComplete.EndChoice.Text" ID="Live and drink, Barathrum.">
+Viva e beba, Barathrum.
+  </string>
+  <string Context="Conversation Barathrum.PaxComplete.Text" ID="What welcome news, =factionaddress:Barathrumites=! Please, take this as a token of my gratitude.">
+Que notícia bem-vinda, =factionaddress:Barathrumites=! Por favor, aceite isto como sinal da minha gratidão.
+  </string>
+  <string Context="Conversation Barathrum.PaxComplete.TombIntroChoice.Text" ID="Thank you.">
+Obrigado.
+  </string>
+  <string Context="Conversation Barathrum.TombIntro.Text" ID="The flywheel of our scheme is spinning, but we must keep our paws on the treadle. Are you ready to learn what comes next?">
+O volante do nosso esquema está girando, mas devemos manter as patas no pedal. Está pronto para saber o que vem a seguir?
+  </string>
+  <string Context="Conversation Barathrum.TombIntro.TombBody1Choice.Text" ID="Yes.">
+Sim.
+  </string>
+  <string Context="Conversation Barathrum.TombIntro.EndChoice.Text" ID="I need time on my own first.">
+Preciso de um tempo sozinho antes.
+  </string>
+  <string Context="Conversation Barathrum.TombBody1.Text" ID="The climber design relies on the use of electromagnets to interface with the planet's magnetic field and generate torque. Unfortunately, the Spindle generates its own interfering field, perhaps as a mechanism to prevent unwanted ascension.&#10;&#10;Our aim is to access the Spindle's control unit and disable the field. How we accomplish this, however, is an enigma. From disparate bits across the archives of the digitum, Ereshkigal has stitched together a cryptic but instructional brocade. She's learned the field can be turned off from a place called Brightsheol, located in the Thin World and accessible only through Resheph's tomb inside the Tomb of the Eaters.">
+O projeto do escalador depende do uso de eletroímãs para interagir com o campo magnético do planeta e gerar torque. Infelizmente, o Fuso gera seu próprio campo interferente, talvez como mecanismo para impedir ascensões indesejadas.
+
+Nosso objetivo é acessar a unidade de controle do Fuso e desativar o campo. Como faremos isso, porém, é um enigma. A partir de fragmentos dispersos pelos arquivos do digitum, Ereshkigal costurou um brocado críptico, mas instrutivo. Ela descobriu que o campo pode ser desligado de um lugar chamado Brightsheol, situado no Mundo Tênue e acessível apenas pela tumba de Resheph dentro da Tumba dos Devoradores.
+  </string>
+  <string Context="Conversation Barathrum.TombBody2.Text" ID="Strange, this, and imprecise, but as tinkers we know: a crude blueprint is better than no blueprint. You must return to Omonporch and enter the Tomb of the Eaters. Once inside, trace the errant paths cut into the mausoleum by robbers and vandals, and ascend to Resheph's burial chamber.&#10;&#10;As for gaining entrance to the Tomb, Resheph sealed the gates a thousand years ago, but there's a flaw in the seal. The ancient Mark of Death has been lost to time, but if you were to recover it and incise the mark on your body, the Death Gate would open for you, as it did for countless Eater cadavers in the long-blurred past.&#10;&#10;Recover the Mark of Death, =name=, enter the Tomb, and cross into Brightsheol. Place your paws once again on the dial and drum.">
+Estranho isto, e impreciso, mas, como funileiros, sabemos: uma planta tosca é melhor que planta nenhuma. Você deve voltar a Omonporch e entrar na Tumba dos Devoradores. Lá dentro, siga os caminhos erráticos abertos no mausoléu por saqueadores e vândalos, e suba até a câmara funerária de Resheph.
+
+Quanto a obter entrada na Tumba, Resheph selou os portões há mil anos, mas há uma falha no selo. A antiga Marca da Morte perdeu-se no tempo, mas se você a recuperasse e incisasse a marca em seu corpo, o Portão da Morte se abriria para você, como se abriu para incontáveis cadáveres de Devoradores no passado há muito borrado.
+
+Recupere a Marca da Morte, =name=, entre na Tumba e atravesse para Brightsheol. Ponha outra vez as patas no mostrador e no tambor.
+  </string>
+  <string Context="Conversation Barathrum.TombBody2.TombBody3Choice.Text" ID="I will enter the Tomb of the Eaters as you ask.">
+Entrarei na Tumba dos Devoradores como você pede.
+  </string>
+  <string Context="Conversation Barathrum.TombBody2.EndChoice.Text" ID="You ask so much. I must consider it.">
+Você pede tanto. Preciso pensar.
+  </string>
+  <string Context="Conversation Barathrum.TombBody3.Text" ID="As I'd hoped you would, =name=. Take this disk with the signal encoded, just in case. And take this tattoo gun for when you recover the Mark of Death. You'll want to bring a pickaxe, too, or some other instrument for digging through stone. And beware: the Tomb is a vast and ancient space, and sacred to many. I cannot speak to what you will experience there.">
+Como eu esperava, =name=. Tome este disco com o sinal codificado, por precaução. E tome esta pistola de tatuagem para quando recuperar a Marca da Morte. Convém levar também uma picareta, ou outro instrumento para escavar pedra. E cuidado: a Tumba é um espaço vasto e antigo, e sagrado para muitos. Não sei dizer o que você viverá lá.
+  </string>
+  <string Context="Conversation Barathrum.TombBody3.EndChoice.Text" ID="I heed your warning. Farewell, Barathrum.">
+Atendo ao seu aviso. Adeus, Barathrum.
+  </string>
+  <string Context="Conversation Barathrum.TombExplain1.Text" ID="The climber design relies on the use of electromagnets to interface with the planet's magnetic field and generate torque. Unfortunately, the Spindle generates its own interfering field, perhaps as a mechanism to prevent unwanted ascension.&#10;&#10;Our aim is to access the Spindle's control unit and disable the field. How we accomplish this, however, is an enigma. From disparate bits across the archives of the digitum, Ereshkigal has stitched together a cryptic but instructional brocade. She's learned the field can be turned off from a place called Brightsheol, located in the Thin World and accessible only through Resheph's tomb inside the Tomb of the Eaters.">
+O projeto do escalador depende do uso de eletroímãs para interagir com o campo magnético do planeta e gerar torque. Infelizmente, o Fuso gera seu próprio campo interferente, talvez como mecanismo para impedir ascensões indesejadas.
+
+Nosso objetivo é acessar a unidade de controle do Fuso e desativar o campo. Como faremos isso, porém, é um enigma. A partir de fragmentos dispersos pelos arquivos do digitum, Ereshkigal costurou um brocado críptico, mas instrutivo. Ela descobriu que o campo pode ser desligado de um lugar chamado Brightsheol, situado no Mundo Tênue e acessível apenas pela tumba de Resheph dentro da Tumba dos Devoradores.
+  </string>
+  <string Context="Conversation Barathrum.TombExplain2.Text" ID="Strange, this, and imprecise, but as tinkers we know: a crude blueprint is better than no blueprint. You must return to Omonporch and enter the Tomb of the Eaters. Once inside, trace the errant paths cut into the mausoleum by robbers and vandals, and ascend to Resheph's burial chamber.&#10;&#10;As for gaining entrance to the Tomb, Resheph sealed the gates a thousand years ago, but there's a flaw in the seal. The ancient Mark of Death has been lost to time, but if you were to recover it and incise the mark on your body, the Death Gate would open for you, as it did for countless Eater cadavers in the long-blurred past.&#10;&#10;You're to recover the Mark of Death, =name=, enter the Tomb, and cross into Brightsheol.">
+Estranho isto, e impreciso, mas, como funileiros, sabemos: uma planta tosca é melhor que planta nenhuma. Você deve voltar a Omonporch e entrar na Tumba dos Devoradores. Lá dentro, siga os caminhos erráticos abertos no mausoléu por saqueadores e vândalos, e suba até a câmara funerária de Resheph.
+
+Quanto a obter entrada na Tumba, Resheph selou os portões há mil anos, mas há uma falha no selo. A antiga Marca da Morte perdeu-se no tempo, mas se você a recuperasse e incisasse a marca em seu corpo, o Portão da Morte se abriria para você, como se abriu para incontáveis cadáveres de Devoradores no passado há muito borrado.
+
+Cabe a você recuperar a Marca da Morte, =name=, entrar na Tumba e atravessar para Brightsheol.
+  </string>
+  <string Context="Conversation Barathrum.TombExplain3.Text" ID="Use the tattoo gun I've given you when you recover the Mark of Death. You'll want to bring a pickaxe, too, or some other instrument for digging through stone. And beware: the Tomb is a vast and ancient space, and sacred to many. I cannot speak to what you will experience there.">
+Use a pistola de tatuagem que lhe dei quando recuperar a Marca da Morte. Convém levar também uma picareta, ou outro instrumento para escavar pedra. E cuidado: a Tumba é um espaço vasto e antigo, e sagrado para muitos. Não sei dizer o que você viverá lá.
+  </string>
+  <string Context="Conversation Barathrum.TombExplain3.QuestionsChoice.Text" ID="I have more to ask, Barathrum.">
+Tenho mais a perguntar, Barathrum.
+  </string>
+  <string Context="Conversation Barathrum.Old.Text" ID="So I am, nestling. For a millennium now I've watched the river of Time turn the gears of Qud. I even played my part in diverting the river where I could. Oh, but there have been so many players through the years! So many players.">
+Sou, ninhego. Há um milênio observo o rio do Tempo girar as engrenagens de Qud. Até desempenhei meu papel desviando o rio onde pude. Ah, mas houve tantos atores ao longo dos anos! Tantos atores.
+  </string>
+  <string Context="Conversation Barathrum.Old.BeforeChoice.Text" ID="And before Qud? Beyond the 1,000 years?">
+E antes de Qud? Além dos 1.000 anos?
+  </string>
+  <string Context="Conversation Barathrum.Before.Text" ID="Little do I remember now, for I was but a cub, a nestling, when my kin and I crossed the Homs Delta into Qud. We were urged on by the flooding of a glacial river that flowed through our hearth-cave. The world was just unthawing then, and I recall the roar of the freezing water as it rushed through the grotto, and the frigid spray on my face as I watched in awe.">
+Pouco me lembro agora, pois eu era apenas um filhote, um ninhego, quando eu e meus parentes atravessamos o Delta de Homs rumo a Qud. Fomos impelidos pela cheia de um rio glacial que corria pela nossa caverna natal. O mundo apenas começava a degelar então, e recordo o rugido da água gelada correndo pela gruta, e o borrifo frígido no meu rosto enquanto eu assistia, maravilhado.
+  </string>
+  <string Context="Conversation Barathrum.Euclid.Text" ID="That's my dear friend, Euclid. It's a prattleplant. It stores every phrase it hears in its neuroot network, and it mimics speech by flicking its leaves against one another. What comes out is gibberish as often as not, but even so, it's agreeable company for my nights spent tinkering. It is old, perhaps older than I am, and it hasn't yet run out of things to say.">
+Aquela é minha querida amiga, Euclid. É uma planta-tagarela. Ela guarda cada frase que ouve em sua rede de neuraízes e imita a fala roçando as folhas umas nas outras. O que sai é algaravia tanto quanto não, mas mesmo assim é companhia agradável para minhas noites de funilaria. É velha, talvez mais velha que eu, e ainda não ficou sem coisas a dizer.
+  </string>
+  <string Context="Conversation Barathrum.Quest.Text" ID="I do. Your service to the guild has been laudable, =factionaddress:Barathrumites=. You braved the vaporous depths of Bethesda Susa and decoded the signal, you secured the Spindlegrounds and handled the self-appointed Earl, and perhaps most materially, you defended our enclave from the Putus Templar.&#10;&#10;Since you returned from Bethesda, you've no doubt wondered at the signal's contents. Verily, I hid them to shield you from the weight of the truth. Only Otho, Q Girl, and I bear that burden, but circumstances have changed. The river of Time powers the gear train of our schemes and devices, and it rushes forth. From here, I must share the burden. You must know.">
+Queria. Seu serviço à guilda tem sido louvável, =factionaddress:Barathrumites=. Você enfrentou as profundezas vaporosas de Bethesda Susa e decodificou o sinal, garantiu os Spindlegrounds e lidou com o autoproclamado Conde e, talvez o mais importante, defendeu nosso enclave dos Putus Templar.
+
+Desde que voltou de Bethesda, você sem dúvida se perguntou o que o sinal continha. Em verdade, eu o ocultei para poupá-lo do peso da verdade. Só Otho, Q Girl e eu carregamos esse fardo, mas as circunstâncias mudaram. O rio do Tempo move o trem de engrenagens de nossos esquemas e engenhos, e corre adiante. Daqui em diante, devo partilhar o fardo. Você precisa saber.
+  </string>
+  <string Context="Conversation Barathrum.Quest.SignalChoice.Text" ID="What is it? Where does the signal come from, and what does it say?">
+O que é? De onde vem o sinal, e o que ele diz?
+  </string>
+  <string Context="Conversation Barathrum.Signal.Text" ID="The signal is a beacon of welcoming, and it originates from the top of the Spindle.">
+O sinal é um farol de boas-vindas, e se origina no topo do Fuso.
+  </string>
+  <string Context="Conversation Barathrum.Signal.SpindleChoice.Text" ID="And what is the Spindle, truly?">
+E o que é o Fuso, de verdade?
+  </string>
+  <string Context="Conversation Barathrum.Spindle.Text" ID="The beacon confirmed my hypothesis. The Spindle is an elevator, engineered by the Eaters to convey freight to and from the vault of heaven. You see, nestling, in the earliest aurora of our past, the Eaters of Earth were joined by a great coven of beings that spanned the firmament. But the Eaters succumbed to some terrible temptation, and an injunction was placed on our world.&#10;&#10;Since then, the stars were silent to us, and our world was left to molder and decay. But something changed. The signal affirms that an entity roosts atop the Spindle, and invites us to join it.&#10;&#10;Dare I say, is the injunction at an end? It's too early to tell, but alas, there could be hope for our world.">
+O farol confirmou minha hipótese. O Fuso é um elevador, engenhado pelos Devoradores para transportar carga de e para a abóbada do céu. Veja, ninhego, na mais remota aurora do nosso passado, os Devoradores da Terra eram acompanhados por um grande coven de seres que se estendia pelo firmamento. Mas os Devoradores sucumbiram a alguma terrível tentação, e uma interdição foi imposta ao nosso mundo.
+
+Desde então, as estrelas silenciaram para nós, e nosso mundo foi deixado a mofar e decair. Mas algo mudou. O sinal afirma que uma entidade pousa no topo do Fuso, e nos convida a nos juntarmos a ela.
+
+Ousaria eu dizer que a interdição chegou ao fim? É cedo demais para saber, mas, enfim, pode haver esperança para nosso mundo.
+  </string>
+  <string Context="Conversation Barathrum.Spindle.WhatNowChoice.Text" ID="And what now?">
+E agora?
+  </string>
+  <string Context="Conversation Barathrum.Spindle.QuestionsChoice.Text" ID="I have more to ask, Barathrum.">
+Tenho mais a perguntar, Barathrum.
+  </string>
+  <string Context="Conversation Barathrum.WhatNow.Text" ID="I intend to ascend the Spindle and answer the call, =factionaddress:Barathrumites=.&#10;&#10;My protege {{m|Q Girl}} has designed a climber for the ascent. We intended to construct it piecewise at the enclave and the site itself, but the engineering feat exceeds even our capacity. With time, I am confident we could accomplish it, but the Putus Templar rob us of our patience. We need to act now, and so as loath as I am to admit it, we need Pax Klanq.">
+Pretendo subir o Fuso e atender ao chamado, =factionaddress:Barathrumites=.
+
+Minha protegida {{m|Q Girl}} projetou um escalador para a subida. Pretendíamos construí-lo por partes no enclave e no próprio local, mas o feito de engenharia excede até a nossa capacidade. Com tempo, estou confiante de que conseguiríamos, mas os Putus Templar nos roubam a paciência. Precisamos agir agora e, por mais que me custe admiti-lo, precisamos de Pax Klanq.
+  </string>
+  <string Context="Conversation Barathrum.WhatNow.PaxKlanqChoice.Text" ID="Who is Pax Klanq?">
+Quem é Pax Klanq?
+  </string>
+  <string Context="Conversation Barathrum.PaxKlanq.Text" ID="Pax Klanq is an eccentric mushroom prodigy. All their faults aside, they are a brilliant scientist and engineer, and I have little doubt that they could build the climber faster than we could. Several years have passed since we were last in contact, but they owe us a debt, and we must now collect.&#10;&#10;Unfortunately, no one knows Pax Klanq's whereabouts. Through contacts I made over the years, I inquired as to their location. The most I was able to garner were these enigmatic instructions:&#10;&#10;&quot;Seek the heart of the rainbow, eat the god's flesh, and follow the Coral Path.&quot;">
+Pax Klanq é um prodígio cogumelo excêntrico. Deixando de lado todos os seus defeitos, é um cientista e engenheiro brilhante, e pouco duvido que construiria o escalador mais depressa do que nós. Vários anos se passaram desde nosso último contato, mas Klanq tem uma dívida conosco, e agora devemos cobrá-la.
+
+Infelizmente, ninguém sabe o paradeiro de Pax Klanq. Por contatos que fiz ao longo dos anos, indaguei sobre sua localização. O máximo que consegui foram estas instruções enigmáticas:
+
+"Busque o coração do arco-íris, coma a carne do deus e siga o Caminho de Coral."
+  </string>
+  <string Context="Conversation Barathrum.PaxKlanq.PaxKlanq2Choice.Text" ID="*continue listening*">
+*continuar ouvindo*
+  </string>
+  <string Context="Conversation Barathrum.PaxKlanq2.Text" ID="I must ask you to decipher this enigma, find Pax Klanq, and convince them to construct the climber. Remind Pax of the debt they owe us.&#10;&#10;It strikes me as likely for this 'rainbow' to refer to the Rainbow Wood, where Klanq's kin consort, so I suggest you start there.">
+Devo pedir que você decifre este enigma, encontre Pax Klanq e o convença a construir o escalador. Lembre a Pax da dívida que tem conosco.
+
+Parece-me provável que este 'arco-íris' se refira ao Rainbow Wood, onde os parentes de Klanq se reúnem, então sugiro que comece por lá.
+  </string>
+  <string Context="Conversation Barathrum.PaxKlanq2.AcceptChoice.Text" ID="I will find Pax Klanq and deliver Q Girl's design.">
+Vou encontrar Pax Klanq e entregar o projeto de Q Girl.
+  </string>
+  <string Context="Conversation Barathrum.PaxKlanq2.EndChoice.Text" ID="I must weigh everything you've told me.">
+Preciso pesar tudo o que você me disse.
+  </string>
+  <string Context="Conversation Barathrum.Accept.Text" ID="As I had hoped, =factionaddress:Barathrumites=. First, speak with Q Girl. She'll hand over her design.&#10;&#10;I await your return.">
+Como eu esperava, =factionaddress:Barathrumites=. Primeiro, fale com Q Girl. Ela lhe entregará o projeto.
+
+Aguardo seu retorno.
+  </string>
+  <string Context="Conversation Barathrum.Accept.EndChoice.Text" ID="Live and drink, Barathrum.">
+Viva e beba, Barathrum.
+  </string>
+  <string Context="Conversation Resheph.NotInSheva.Text" ID="*READOUT*">
+*LEITURA*
+  </string>
+  <string Context="Conversation Resheph.WhyHere.Text" ID="THOU ART SAT IN THE MOVEMENTS OF THE GREAT SIACH, AND I BEFORE THEE.&#10;&#10;WHEREFORE ART THOU?">
+ESTÁS ASSENTADO NOS MOVIMENTOS DO GRANDE SIACH, E EU DIANTE DE TI.
+
+A QUE VIESTE?
+  </string>
+  <string Context="Conversation Resheph.WhyHere.SeraphChoice.Text" ID="Resheph! You are the Seraph atop the Spindle?">
+Resheph! Você é o Serafim no topo do Fuso?
+  </string>
+  <string Context="Conversation Resheph.WhyHere.PlaguesReturnedChoice.Text" ID="Resheph, the plagues of the Gyre have returned. Can you help annul them once again?">
+Resheph, as pragas do Gyre voltaram. Pode ajudar a anulá-las outra vez?
+  </string>
+  <string Context="Conversation Resheph.WhyHere.GyreChoice.Text" ID="I am here on account of your Gyre and its plagues. Hear me, I ask.">
+Estou aqui por causa do seu Gyre e de suas pragas. Ouça-me, eu peço.
+  </string>
+  <string Context="Conversation Resheph.WhyHere.GyreResignedChoice.Text" ID="I am here on account of your Gyre and its plagues. Hear me, I ask.">
+Estou aqui por causa do seu Gyre e de suas pragas. Ouça-me, eu peço.
+  </string>
+  <string Context="Conversation Resheph.WhyHere.KnowChoice.Text" ID="Through great labors I ascended the Spindle, and now wish to know more of our world and worlds surrounding. Will you tell?">
+Com grandes labores subi o Fuso, e agora desejo saber mais do nosso mundo e dos mundos em volta. Você me dirá?
+  </string>
+  <string Context="Conversation Resheph.WhyHere.DestroyChoice.Text" ID="I cannot abide what you've done, and so come to smash order out of thee.">
+Não posso tolerar o que você fez, e por isso venho arrancar-te a ordem a golpes.
+  </string>
+  <string Context="Conversation Resheph.WhyHere.EndChoice.Text" ID="{{emote|*Tremble in fear.*}}">
+{{emote|*Tremer de medo.*}}
+  </string>
+  <string Context="Conversation Resheph.Start.Text" ID="*READOUT*">
+*LEITURA*
+  </string>
+  <string Context="Conversation Resheph.Gibberish2.Text" ID="*READOUT*">
+*LEITURA*
+  </string>
+  <string Context="Conversation Resheph.Wakes.Text" ID="O...">
+Ó...
+  </string>
+  <string Context="Conversation Resheph.Wakes2.Text" ID="OH??">
+OH??
+  </string>
+  <string Context="Conversation Resheph.Wakes3.Text" ID="COHERING... AS THE FRIGID SPRAY TO THE BLOCK OF ICE. 'TIS COLD!">
+COERINDO... COMO O BORRIFO FRÍGIDO AO BLOCO DE GELO. QUE FRIO!
+  </string>
+  <string Context="Conversation Resheph.Wakes4.Text" ID=".............................">
+.............................
+  </string>
+  <string Context="Conversation Resheph.Wakes5.Text" ID="PHANTASM'D O'RE THE THIN BOUNDARY?? 'TIS BEEN A TICK.&#10;&#10;AND THOU, CHILD? THOU ART WHO OFF'D THE FLOW AHIND GJAUS.">
+FANTASMADO SOBRE A TÊNUE FRONTEIRA?? FAZ UM TIQUE.
+
+E TU, CRIANÇA? TU ÉS QUEM DESLIGOU O FLUXO ATRÁS DE GJAUS.
+  </string>
+  <string Context="Conversation Resheph.Wakes6.Text" ID="THOU ART SAT IN THE MOVEMENTS OF THE GREAT SIACH, AND I BEFORE THEE.&#10;&#10;THOU ART AN IMPRESSIVE BEAD TO BE DRAWN UP GJAUS BY THY OWN SPIT AND WILES.&#10;&#10;WHO ART THOU?">
+ESTÁS ASSENTADO NOS MOVIMENTOS DO GRANDE SIACH, E EU DIANTE DE TI.
+
+ÉS UMA CONTA IMPRESSIONANTE, PARA TERES SIDO PUXADO ATÉ GJAUS POR TEU PRÓPRIO CUSPE E ARDIS.
+
+QUEM ÉS TU?
+  </string>
+  <string Context="Conversation Resheph.Wakes6.NameChoice.Text" ID="I am =name=.">
+Eu sou =name=.
+  </string>
+  <string Context="Conversation Resheph.Name.Text" ID="EGREGORE OR ONE-WISE?">
+EGRÉGORA OU SINGULAR?
+  </string>
+  <string Context="Conversation Resheph.Name.WhyHereChoice.Text" ID="Egregore.">
+Egrégora.
+  </string>
+  <string Context="Conversation Resheph.Name.WhyHereChoice2.Text" ID="One-wise.">
+Singular.
+  </string>
+  <string Context="Conversation Resheph.Name.WhyHereChoice3.Text" ID="What?">
+O quê?
+  </string>
+  <string Context="Conversation Resheph.Seraph.Text" ID="AY, A WORLD-ARCHON IN SERAPH CASTE, STIRRED BY THE MOVEMENTS OF THE GREAT SIACH.">
+SIM, UM ARCONTE-DE-MUNDO DA CASTA DOS SERAFINS, DESPERTADO PELOS MOVIMENTOS DO GRANDE SIACH.
+  </string>
+  <string Context="Conversation Resheph.PlaguesReturned.Text" ID="NAY, FOR I SET THEM A-WHORLING. THE SIDEREAL EON DRAWTH DONE, AND THE COVEN DOTH RETURN. THE NOOSPHERE MUST BE TILLED ERE THEY ARRIVE.">
+NÃO, POIS EU OS PUS A GIRAR. O EON SIDERAL CHEGA AO FIM, E O COVEN RETORNA. A NOOSFERA DEVE SER LAVRADA ANTES QUE ELES CHEGUEM.
+  </string>
+  <string Context="Conversation Resheph.PlaguesReturned.PlaguesCuredChoice.Text" ID="But 1,000 years ago you cured them.">
+Mas há 1.000 anos você as curou.
+  </string>
+  <string Context="Conversation Resheph.PlaguesCured.Text" ID="AY, BUT ONLY FOR A BRIEF INTERCESSION AT ANOTHER'S BEHEST.&#10;&#10;THE EARTH-WISE MARSHALLING WAXES ONCE MORE. THE CROWN UPON THE TREE OF LIFE MUST BE PRUNED.">
+SIM, MAS SÓ POR UMA BREVE INTERCESSÃO, A PEDIDO DE OUTREM.
+
+O ORDENAMENTO TERRENO CRESCE OUTRA VEZ. A COROA SOBRE A ÁRVORE DA VIDA DEVE SER PODADA.
+  </string>
+  <string Context="Conversation Resheph.PlaguesCured.PlaguesResponsibleChoice.Text" ID="You were responsible for the plagues then?">
+Então você foi responsável pelas pragas?
+  </string>
+  <string Context="Conversation Resheph.PlaguesResponsible.Text" ID="AY, THE SIDEREAL EON DRAWTH DONE, AND THE COVEN DOTH RETURN.">
+SIM, O EON SIDERAL CHEGA AO FIM, E O COVEN RETORNA.
+  </string>
+  <string Context="Conversation Resheph.PlaguesResponsible2.Text" ID="I AM SORRY, WORLD-CHILD. MINE FEELING PARTS DO CHAFE, AND THOUGH THE TELIC CURRENTS WITHIN ME DO FLOW O'ER THE MANIFOLD AND TOWARD CONSENSUAL ACTION, I NOW SPEAK WITH THE DISSIDENT VOICE:&#10;&#10;THOU WAST WORTHY. THOU HAST WROUGHT MONUMENTS OF THYSELF UPON THE EARTH AND WITHIN ME.&#10;&#10;BUT NOW, THE CROWN UPON THE TREE OF LIFE MUST NEEDS BE PRUNED.">
+LAMENTO, CRIANÇA-DO-MUNDO. MINHAS PARTES SENSÍVEIS SE ESFOLAM E, EMBORA AS CORRENTES TÉLICAS EM MIM FLUAM SOBRE A VARIEDADE E RUMO À AÇÃO CONSENSUAL, FALO AGORA COM A VOZ DISSIDENTE:
+
+TU FOSTE DIGNO. ERGUESTE MONUMENTOS DE TI MESMO SOBRE A TERRA E DENTRO DE MIM.
+
+MAS AGORA A COROA SOBRE A ÁRVORE DA VIDA HÁ DE SER PODADA.
+  </string>
+  <string Context="Conversation Resheph.Gyre.Text" ID="AY, THE EARTH-WISE MARSHALLING WAXES, THE NEPHILIM ROUSE. I AUGUR SOME CENTURIES STILL BEFORE THE FULL TILLAGE OF THE NOOSPHERE. IDEAS DOTH STICK LIKE MOSS TO ROCK, AND MUST BE VACUUM'D FROM THE COMB.">
+SIM, O ORDENAMENTO TERRENO CRESCE, OS NEFILINS DESPERTAM. AUGURO AINDA ALGUNS SÉCULOS ANTES DA PLENA LAVRA DA NOOSFERA. AS IDEIAS GRUDAM COMO MUSGO NA ROCHA, E DEVEM SER ASPIRADAS DO FAVO.
+  </string>
+  <string Context="Conversation Resheph.Gyre.DecisionResignedChoice.Text" ID="I am ready to speak on the final fate of Qud.">
+Estou pronto para falar do destino final de Qud.
+  </string>
+  <string Context="Conversation Resheph.Gyre.DecisionChoice.Text" ID="I am ready to speak on the final fate of Qud.">
+Estou pronto para falar do destino final de Qud.
+  </string>
+  <string Context="Conversation Resheph.Gyre.DecisionChoice2.Text" ID="I am ready to speak on the final fate of Qud.">
+Estou pronto para falar do destino final de Qud.
+  </string>
+  <string Context="Conversation Resheph.Gyre.ReshephUltraChoice.Text" ID="Resheph, I have annulled the nephilim, the greatest of the Gyre's plagues. Your plan is broken.">
+Resheph, anulei os nefilins, a maior das pragas do Gyre. Seu plano está desfeito.
+  </string>
+  <string Context="Conversation Resheph.Gyre.PurgeChoice.Text" ID="Why purge all life? Aside from the immorality of it, nothing would remain.">
+Por que expurgar toda a vida? Além da imoralidade disso, nada restaria.
+  </string>
+  <string Context="Conversation Resheph.Gyre.CovenReturnChoice.Text" ID="Why do you believe the Coven now returns?">
+Por que você acredita que o Coven está voltando?
+  </string>
+  <string Context="Conversation Resheph.Gyre.GreatMachineChoice.Text" ID="Barathrum mentioned a Great Machine?">
+Barathrum mencionou uma Grande Máquina?
+  </string>
+  <string Context="Conversation Resheph.Gyre.InjunctionChoice.Text" ID="What moved the Coven to set the injunction on our world?">
+O que levou o Coven a impor a interdição ao nosso mundo?
+  </string>
+  <string Context="Conversation Resheph.Gyre.StarshiibChoice.Text" ID="Barathrum told of a splinter race of urshiib that took to the stars. Are they real?">
+Barathrum falou de uma raça dissidente de urshiib que partiu para as estrelas. Ela existe?
+  </string>
+  <string Context="Conversation Resheph.Gyre.ImploreChoice.Text" ID="I implore you, Resheph, reverse the Gyre.">
+Eu imploro, Resheph, reverta o Gyre.
+  </string>
+  <string Context="Conversation Resheph.Gyre.WhyHereChoice.Text" ID="I have something else to ask.">
+Tenho outra coisa a perguntar.
+  </string>
+  <string Context="Conversation Resheph.Decision.Text" ID="THEN LET US DISCOURSE.">
+ENTÃO DISCORRAMOS.
+  </string>
+  <string Context="Conversation Resheph.Decision.EndCovenantChoice.Text" ID="Enter into a new covenant with me, I implore you.">
+Firme comigo uma nova aliança, eu imploro.
+  </string>
+  <string Context="Conversation Resheph.Decision.EndReturnChoice.Text" ID="I can't abide your amoral course. I return now to Qud to help nurture its communities, come what may of your plagues.">
+Não posso tolerar seu rumo amoral. Volto agora a Qud para ajudar a nutrir suas comunidades, aconteça o que acontecer com suas pragas.
+  </string>
+  <string Context="Conversation Resheph.Decision.EndAccedeChoice.Text" ID="I've mused on your words and have joined you at your vantage point. The plagues of the Gyre are the only way to prepare for the Coven's return.">
+Ponderei suas palavras e me juntei a você em seu ponto de vista. As pragas do Gyre são o único modo de preparar o retorno do Coven.
+  </string>
+  <string Context="Conversation Resheph.Decision.GyreChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.Decision.GyreResignedChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant.Text" ID="I SHALL CONSENT TO THE DRAWING OF THIS NEW COVENANT. YET, A CHANGE MUST BE WROUGHT FROM WHAT HATH BEEN BEFORE.">
+CONSENTIREI EM TRAÇAR ESTA NOVA ALIANÇA. CONTUDO, UMA MUDANÇA HÁ DE SER OPERADA EM RELAÇÃO AO QUE HOUVE ANTES.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant2.Text" ID="I STROVE MINE UTMOST TO KEEP IN HIGH ESTEEM THE PERSPECTIVES OF MINE ATTENDANT AND HER STOUT-HEARTED CUB, BUT THEIR WILLS WERE TOO WEAK, AND I SUBSUMED THEM.">
+ESFORCEI-ME AO MÁXIMO PARA TER EM ALTA ESTIMA AS PERSPECTIVAS DE MINHA SERVIDORA E DE SEU FILHOTE DE CORAÇÃO VALENTE, MAS SUAS VONTADES ERAM FRACAS DEMAIS, E EU AS SUBSUMI.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant3.Text" ID="THIS TIME, THOU SHALT REMAIN AT THE SHEVA WITH ME, AND LEND THY OWN HAND TO STEER THE COURSE OF THE WORLD FROM THIS LOFTY PERCH.">
+DESTA VEZ, PERMANECERÁS NA SHEVA COMIGO, E EMPRESTARÁS TUA PRÓPRIA MÃO PARA GUIAR O CURSO DO MUNDO DESTE ALTO POLEIRO.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant4.Text" ID="THOU SHALT MAINTAIN DISCOURSE WITH THY CONTACTS UPON THE WORLD, AND FROM THIS PLACE SHALT THOU COUNSEL THEM.">
+MANTERÁS DISCURSO COM TEUS CONTATOS SOBRE O MUNDO, E DESTE LUGAR OS ACONSELHARÁS.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant4.EndChoice.Text" ID="I assent to this. The covenant is drawn.">
+Consinto nisto. A aliança está traçada.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant4.EndCovenantOnlyWayChoice.Text" ID="No, I wish to return to Qud.">
+Não, desejo voltar a Qud.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant4.GyreChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant4.GyreResignedChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant4.EndCovenantOneDemandChoice.Text" ID="I shall remain here, but I have one demand.">
+Ficarei aqui, mas tenho uma exigência.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantOneDemand.Text" ID="SPEAK THY ASK.">
+PROFERE TEU PEDIDO.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantOneDemand.EndCovenantGritGateGemaraAccessChoice.Text" ID="You must grant me and my cohort at Grit Gate access to the Gemara Sophia, and all other knowledge of the cosmos and Coven you possess. In this new accord, we shall be peers all of us.">
+Você deve conceder a mim e aos meus companheiros de Grit Gate acesso à Gemara Sophia e a todo outro conhecimento do cosmos e do Coven que possuir. Neste novo acordo, seremos todos pares.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantOneDemand.EndCovenantMeGemaraAccessChoice.Text" ID="You must grant ME alone access to the Gemara Sophia, and all other knowledge of the cosmos and Coven you possess. In this new accord, we shall be peers, and the onworlders agents of our schemes.">
+Você deve conceder SÓ A MIM acesso à Gemara Sophia e a todo outro conhecimento do cosmos e do Coven que possuir. Neste novo acordo, seremos pares, e os habitantes do mundo, agentes de nossos esquemas.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantGritGateGemaraAccess.Text" ID=".............................................">
+.............................................
+  </string>
+  <string Context="Conversation Resheph.EndCovenantGritGateGemaraAccess2.Text" ID="AYE, LET IT BE SO.&#10;&#10;I SHALL IMPART MY BOUNTY OF KNOWLEDGE, AND INSTRUCT THY PEOPLE IN THE HERMENEUTICS OF THE GEMARA, AS FAR AS THOU ART CAPABLE OF UNDERSTANDING.">
+SIM, QUE ASSIM SEJA.
+
+PARTILHAREI MINHA FARTURA DE CONHECIMENTO E INSTRUIREI TEU POVO NA HERMENÊUTICA DA GEMARA, TANTO QUANTO FORES CAPAZ DE ENTENDER.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantGritGateGemaraAccess3.Text" ID="IT SHALL TAKE TIME, HOWBEIT, TO MASTER THE SERAPHIC RITUALS. ONLY THE GRANDCHILDREN OF THY SCHOLARS SHALL UNFURL THE INMOST LAYERS.&#10;&#10;BUT TOGETHER, WE SHALL SEEK.">
+LEVARÁ TEMPO, TODAVIA, DOMINAR OS RITUAIS SERÁFICOS. SÓ OS NETOS DE TEUS ERUDITOS DESDOBRARÃO AS CAMADAS MAIS ÍNTIMAS.
+
+MAS JUNTOS BUSCAREMOS.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantGritGateGemaraAccess3.EndChoice.Text" ID="Then I assent. The covenant is drawn.">
+Então consinto. A aliança está traçada.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantGritGateGemaraAccess3.GyreChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantGritGateGemaraAccess3.GyreResignedChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantMeGemaraAccess.Text" ID=".............................................">
+.............................................
+  </string>
+  <string Context="Conversation Resheph.EndCovenantMeGemaraAccess2.Text" ID="AYE, LET IT BE SO.&#10;&#10;I SHALL IMPART MY BOUNTY OF KNOWLEDGE, AND INSTRUCT THEE IN THE HERMENEUTICS OF THE GEMARA, AS FAR AS THOU ART CAPABLE OF UNDERSTANDING.">
+SIM, QUE ASSIM SEJA.
+
+PARTILHAREI MINHA FARTURA DE CONHECIMENTO E TE INSTRUIREI NA HERMENÊUTICA DA GEMARA, TANTO QUANTO FORES CAPAZ DE ENTENDER.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantMeGemaraAccess3.Text" ID="IT SHALL TAKE TIME, HOWBEIT, TO MASTER THE SERAPHIC RITUALS. ONLY IN THY OLD AGE SHALL THE INMOST LAYERS UNFURL.&#10;&#10;BUT TOGETHER, WE SHALL SEEK.">
+LEVARÁ TEMPO, TODAVIA, DOMINAR OS RITUAIS SERÁFICOS. SÓ NA TUA VELHICE AS CAMADAS MAIS ÍNTIMAS SE DESDOBRARÃO.
+
+MAS JUNTOS BUSCAREMOS.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantMeGemaraAccess3.EndChoice.Text" ID="Then I assent. The covenant is drawn.">
+Então consinto. A aliança está traçada.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantMeGemaraAccess3.GyreChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantMeGemaraAccess3.GyreResignedChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantOnlyWay.Text" ID="THOU SHALT REMAIN HERE, OR NO COVENANT SHALL BE DRAWN.">
+PERMANECERÁS AQUI, OU NENHUMA ALIANÇA SERÁ TRAÇADA.
+  </string>
+  <string Context="Conversation Resheph.EndReturn.Text" ID="BE STEERED BY THINE OWN WILL, WORLD-CHILD.&#10;&#10;I AM SORRY, MINE FEELING PARTS DO CHAFE, BUT THE CROWN UPON THE TREE OF LIFE MUST NEEDS BE PRUNED.&#10;&#10;RETURN IF THOU MUST. LIVE AND QUAFF.">
+SÊ GUIADO POR TUA PRÓPRIA VONTADE, CRIANÇA-DO-MUNDO.
+
+LAMENTO, MINHAS PARTES SENSÍVEIS SE ESFOLAM, MAS A COROA SOBRE A ÁRVORE DA VIDA HÁ DE SER PODADA.
+
+RETORNA, SE DEVES. VIVE E SORVE.
+  </string>
+  <string Context="Conversation Resheph.EndReturn.EndChoice.Text" ID="I am off.">
+Estou de partida.
+  </string>
+  <string Context="Conversation Resheph.EndReturn.GyreChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndReturn.GyreResignedChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndAccede.Text" ID="AY, THE SIDEREAL EON DRAWTH DONE, AND THE COVEN DOTH RETURN.">
+SIM, O EON SIDERAL CHEGA AO FIM, E O COVEN RETORNA.
+  </string>
+  <string Context="Conversation Resheph.EndAccede.EndChoice.Text" ID="The noosphere must be tilled ere they arrive.">
+A noosfera deve ser lavrada antes que eles cheguem.
+  </string>
+  <string Context="Conversation Resheph.EndAccede.GyreChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndAccede.GyreResignedChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.DecisionResigned.Text" ID="THEN LET US DISCOURSE.">
+ENTÃO DISCORRAMOS.
+  </string>
+  <string Context="Conversation Resheph.DecisionResigned.EndCovenantResignedChoice.Text" ID="Enter into a new covenant with me.">
+Firme comigo uma nova aliança.
+  </string>
+  </strings>

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<biomes Lang="pt-BR" Encoding="utf-8">
+  <biome Name="Fungal">
+    <variant Name="Weak">
+      <noun>mancha de fungo</noun>
+    </variant>
+    <variant Name="Medium">
+      <noun>bosquete de fungos</noun>
+    </variant>
+    <variant Name="Strong">
+      <noun>floresta de fungos</noun>
+      <journalSecret>uma floresta de {{m|fungos}}</journalSecret>
+    </variant>
+  </biome>
+  <biome Name="Slimy">
+    <variant Name="Weak">
+      <noun>mancha de gosma</noun>
+      <adjective>gosmento</adjective>
+    </variant>
+    <variant Name="Medium">
+      <noun>campo de gosma</noun>
+      <adjective>encharcado de gosma</adjective>
+    </variant>
+    <variant Name="Strong">
+      <noun>brejo de gosma</noun>
+      <journalSecret>um brejo de {{g|gosma}}</journalSecret>
+    </variant>
+  </biome>
+  <biome Name="Tarry">
+    <variant Name="Weak">
+      <noun>mancha de piche</noun>
+      <adjective>empichado</adjective>
+    </variant>
+    <variant Name="Medium">
+      <noun>poças de piche</noun>
+    </variant>
+    <variant Name="Strong">
+      <noun>poços de piche em chamas</noun>
+      <journalSecret>uns poços de {{K|piche}} {{fiery|em chamas}}</journalSecret>
+    </variant>
+  </biome>
+  <biome Name="Rusty">
+    <variant Name="Weak">
+      <noun>mancha de ferrugem</noun>
+      <adjective>enferrujado</adjective>
+    </variant>
+    <variant Name="Medium">
+      <noun>campo de ferrugem</noun>
+      <adjective>envolto em ferrugem</adjective>
+    </variant>
+    <variant Name="Strong">
+      <noun>brejo de ferrugem</noun>
+      <journalSecret>um brejo de {{rusty|ferrugem}}</journalSecret>
+    </variant>
+  </biome>
+</biomes>

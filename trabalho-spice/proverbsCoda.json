@@ -1,0 +1,19 @@
+{
+  "proverbsCoda=": [
+    "=spice:instancesOf.bless.!random= =sacredThing=",
+    "=spice:instancesOf.curse.!random= =profaneThing=",
+    "só quem é =spice:personNouns.!random|article= pode conhecer =sacredThing=",
+    "=valuedOre= nada valem diante de =sacredThing=",
+    "plante sementes em =arableLand= e colha =sacredThing=",
+    "quem é =spice:personNouns.!random|article= =spice:adjectives.!random= conhece a =spice:commonPhrases.sanctity.!random= de =sacredThing=",
+    "quem é =spice:personNouns.!random|article= =spice:adjectives.!random= conhece a =spice:commonPhrases.profanity.!random= de =profaneThing=",
+    "=activity= leva a =profaneThing=",
+    "=activity= não é caminho para =spice:instancesOf.bless.!random= =sacredThing=",
+    "receba os forasteiros =villageActivity=, mas ensine-lhes a =spice:commonPhrases.sanctity.!random= de =sacredThing=",
+    "receba os forasteiros =villageActivity=, mas ensine-lhes a =spice:commonPhrases.profanity.!random= de =profaneThing=",
+    "conhecer =sacredThing= é conhecer =spice:nouns.!random|article=",
+    "=sacredThing= não se compara a =sacredThing=",
+    "assim como =spice:nouns.!random|article= é para =spice:personNouns.!random|article=, assim é =sacredThing= para nós",
+    "=sacredThing= habita em =spice:commonPhrases.hearth.!random|article="
+  ]
+}

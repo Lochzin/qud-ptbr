@@ -1,0 +1,564 @@
+{
+  "commonPhrases": {
+    "farm=": [
+      "fazenda",
+      "sítio",
+      "propriedade rural",
+      "chácara",
+      "terreno",
+      "gleba"
+    ],
+    "starapplefarm=": [
+      "=^:farm.!random=",
+      "pomar",
+      "bosque"
+    ],
+    "pigfarm=": [
+      "=^:farm.!random=",
+      "criadouro",
+      "pasto"
+    ],
+    "shire=": [
+      "condado",
+      "confins",
+      "sebe",
+      "sulco",
+      "lar",
+      "baluarte",
+      "alcance"
+    ],
+    "secluded=": [
+      "recluso",
+      "quieto",
+      "pequeno",
+      "remoto"
+    ],
+    "spouse=": [
+      "cônjuge",
+      "consorte",
+      "parceiro",
+      "companheiro"
+    ],
+    "spouseByGender=": {
+      "male": [
+        "marido"
+      ],
+      "female": [
+        "esposa"
+      ],
+      "default": [
+        "=spice:commonPhrases.spouse.!random="
+      ],
+      "_failureredirect": "spice.commonPhrases.spouseByGender.default"
+    },
+    "marriage=": [
+      "casamento",
+      "união",
+      "laço",
+      "enlace",
+      "matrimônio",
+      "núpcias",
+      "consórcio",
+      "noivado",
+      "amor",
+      "deleite",
+      "devoção"
+    ],
+    "gift=": [
+      "presente",
+      "favor",
+      "concessão",
+      "dote",
+      "dádiva"
+    ],
+    "inHonorOf=": [
+      "em honra da =^:occasion.!random=",
+      "para honrar a =^:occasion.!random=",
+      "para demonstrar apreço",
+      "em celebração à =^:occasion.!random=",
+      "para celebrar a =^:occasion.!random="
+    ],
+    "occasion=": [
+      "ocasião",
+      "cerimônia",
+      "festividade",
+      "união"
+    ],
+    "picks=": [
+      "escolhe",
+      "seleciona",
+      "peneira",
+      "colhe"
+    ],
+    "bodyOfWater=": [
+      "mar",
+      "oceano",
+      "lago",
+      "lagoa",
+      "tanque",
+      "cisterna",
+      "trago",
+      "salmoura",
+      "marulho"
+    ],
+    "larvae=": [
+      "alevinos",
+      "vermes",
+      "bichos",
+      "gusanos",
+      "besouros"
+    ],
+    "adventurer=": [
+      "aventureiro",
+      "andarilho",
+      "viajante",
+      "vagante",
+      "nômade",
+      "amigo"
+    ],
+    "hunter=": [
+      "espreitador",
+      "assassino"
+    ],
+    "entropist=": [
+      "entropista"
+    ],
+    "puff=": [
+      "baforada",
+      "sopro",
+      "narigada",
+      "fungada"
+    ],
+    "cooking=": [
+      "cozinhando",
+      "assando",
+      "preparando infusões",
+      "tostando",
+      "ensopando",
+      "selando",
+      "estufando",
+      "fervendo",
+      "conservando em salmoura",
+      "fermentando",
+      "fritando",
+      "gratinando",
+      "cozinhando no vapor",
+      "grelhando"
+    ],
+    "recipes=": [
+      "receitas",
+      "pratos",
+      "refeições",
+      "comida",
+      "iguarias",
+      "petiscos",
+      "culinária",
+      "cozinha",
+      "rancho",
+      "quitutes",
+      "mistura",
+      "víveres",
+      "fartura",
+      "cardápios",
+      "comeres",
+      "porções"
+    ],
+    "door=": [
+      "porta",
+      "portal",
+      "entrada",
+      "saída",
+      "portão",
+      "escotilha"
+    ],
+    "object=": [
+      "objeto"
+    ],
+    "trekked=": [
+      "trilhou",
+      "viajou",
+      "percorreu",
+      "navegou"
+    ],
+    "yearsAgo=": [
+      "anos atrás",
+      "além do abismo do tempo",
+      "de volta quando a musa estava perpetuamente madura",
+      "antes de o primeiro =spice:personNouns.!random= vagar por Qud",
+      "no início dos dias após o reinado de Resheph",
+      "há muito tempo",
+      "quando os =^:larvae.!random= saíram rastejando pela primeira vez de =spice:placeNouns.!random="
+    ],
+    "practice=": [
+      "prática",
+      "arte"
+    ],
+    "people=": [
+      "povo",
+      "gente",
+      "comunidades",
+      "parentela",
+      "famílias",
+      "parentes"
+    ],
+    "grave=": [
+      "profunda",
+      "grave",
+      "jubilosa",
+      "sincera"
+    ],
+    "reverence=": [
+      "reverência",
+      "admiração",
+      "adoração",
+      "veneração",
+      "devoção",
+      "piedade",
+      "deificação",
+      "afeição",
+      "estima"
+    ],
+    "sacred=": [
+      "sagrado",
+      "santo",
+      "divino",
+      "consagrado",
+      "angelical",
+      "abençoado",
+      "piedoso",
+      "puro",
+      "santificado",
+      "venerável"
+    ],
+    "wisdom=": [
+      "sabedoria",
+      "ciência",
+      "iluminação"
+    ],
+    "curse=": [
+      "amaldiçoar",
+      "importunar",
+      "castigar",
+      "atormentar"
+    ],
+    "plague=": [
+      "praga",
+      "maldição",
+      "aflição"
+    ],
+    "woe=": [
+      "desgraça",
+      "miséria",
+      "melancolia",
+      "angústia",
+      "agonia",
+      "tristeza",
+      "vergonha",
+      "tortura"
+    ],
+    "supports=": [
+      "apoia",
+      "protege",
+      "promove",
+      "defende",
+      "aclama"
+    ],
+    "profane=": [
+      "profanar",
+      "zombar de",
+      "desprezar",
+      "violar",
+      "blasfemar contra"
+    ],
+    "misuse=": [
+      "mau uso",
+      "abuso",
+      "perversão"
+    ],
+    "profanity=": [
+      "profanidade",
+      "obscenidade",
+      "blasfêmia",
+      "impiedade",
+      "irreverência"
+    ],
+    "harm=": [
+      "prejudicar",
+      "abusar de",
+      "minar",
+      "lesar"
+    ],
+    "sanctity=": [
+      "santidade",
+      "divindade",
+      "pureza",
+      "bondade",
+      "=^:wisdom.!random=",
+      "virtude"
+    ],
+    "greetingFriend=": [
+      "amigo",
+      "=^:adventurer.!random="
+    ],
+    "listen=": [
+      "escutem",
+      "atentem",
+      "ouçam-me",
+      "atentem ao que digo"
+    ],
+    "learning=": [
+      "aprendendo",
+      "descobrindo",
+      "ouvindo falar de",
+      "conhecendo"
+    ],
+    "kin=": [
+      "parentes",
+      "gente",
+      "estirpe",
+      "povo",
+      "aparentados",
+      "tribo",
+      "clã"
+    ],
+    "clan=": [
+      "povo",
+      "clã",
+      "tribo",
+      "sociedade"
+    ],
+    "ways=": [
+      "costumes",
+      "usos",
+      "cultura",
+      "hábitos",
+      "prioridades",
+      "modos"
+    ],
+    "composed=": [
+      "compôs",
+      "inventou",
+      "forjou",
+      "imaginou",
+      "consagrou"
+    ],
+    "rituals=": [
+      "rituais",
+      "ritos",
+      "ritos de passagem",
+      "costumes",
+      "práticas",
+      "cerimônias"
+    ],
+    "services=": [
+      "serviços",
+      "serviço",
+      "auxílio",
+      "trabalho",
+      "labor"
+    ],
+    "helping=": [
+      "ajudando",
+      "auxiliando",
+      "socorrendo"
+    ],
+    "task=": [
+      "tarefa",
+      "incumbência",
+      "serviço",
+      "projeto",
+      "encargo",
+      "empreitada"
+    ],
+    "learned=": [
+      "soube",
+      "determinou",
+      "descobriu",
+      "apurou",
+      "deduziu"
+    ],
+    "learnedOf=": [
+      "soube de",
+      "ouviu falar de",
+      "descobriu",
+      "tomou conhecimento de",
+      "deparou-se com"
+    ],
+    "visited=": [
+      "visitou",
+      "=^:trekked.!random= até"
+    ],
+    "saw=": [
+      "viu",
+      "encontrou",
+      "descobriu"
+    ],
+    "retrieve=": [
+      "recuperar",
+      "encontrar",
+      "resgatar",
+      "buscar",
+      "salvar",
+      "adquirir",
+      "obter",
+      "providenciar",
+      "arranjar"
+    ],
+    "traveling=": [
+      "viajando",
+      "visitando",
+      "vagando"
+    ],
+    "interesting=": [
+      "interessante",
+      "intrigante",
+      "encantador",
+      "fascinante"
+    ],
+    "shrine=": [
+      "relíquia",
+      "santuário",
+      "altar"
+    ],
+    "blessing=": [
+      "bênção",
+      "honra",
+      "graça",
+      "mercê",
+      "consolação",
+      "dádiva"
+    ],
+    "despicable=": [
+      "desprezível",
+      "ignóbil",
+      "vil",
+      "miserável",
+      "repugnante",
+      "abjeto",
+      "infame",
+      "medonho"
+    ],
+    "horror=": [
+      "horror",
+      "abominação",
+      "vergonha",
+      "anátema",
+      "atrocidade"
+    ],
+    "greatly=": [
+      "imensamente",
+      "poderosamente",
+      "muito",
+      "enormemente"
+    ],
+    "find=": [
+      "encontrar",
+      "localizar",
+      "identificar"
+    ],
+    "treasures=": [
+      "tesouros",
+      "segredos",
+      "riquezas",
+      "pérolas",
+      "mistérios"
+    ],
+    "hold=": [
+      "guardar",
+      "esconder",
+      "conter"
+    ],
+    "suspiciously=": [
+      "desconfiadamente",
+      "timidamente",
+      "cautelosamente",
+      "cuidadosamente",
+      "ansiosamente"
+    ],
+    "plan=": [
+      "plano",
+      "esquema",
+      "ideia",
+      "estratagema",
+      "ardil",
+      "artimanha"
+    ],
+    "enacting=": [
+      "pondo em prática",
+      "pondo em movimento",
+      "colocando em ação"
+    ],
+    "trek=": [
+      "viajar",
+      "caminhar",
+      "percorrer",
+      "ir",
+      "trilhar",
+      "vaguear"
+    ],
+    "gather=": [
+      "reunir-se",
+      "juntar-se",
+      "habitar juntos",
+      "agrupar-se",
+      "congregar-se",
+      "viver juntos"
+    ],
+    "gathering=": [
+      "reunião",
+      "conclave",
+      "congregação",
+      "povoado",
+      "bando",
+      "rebanho",
+      "sociedade"
+    ],
+    "love=": [
+      "amar",
+      "reverenciar",
+      "honrar",
+      "adorar",
+      "estimar",
+      "venerar",
+      "prezar",
+      "valorizar",
+      "prestar homenagem a"
+    ],
+    "abhor=": [
+      "abominar",
+      "detestar",
+      "denunciar",
+      "desprezar",
+      "desonrar"
+    ],
+    "congregated=": [
+      "congregaram-se",
+      "reuniram-se",
+      "aglomeraram-se",
+      "aglutinaram-se"
+    ],
+    "forever=": [
+      "para sempre",
+      "por todos os tempos",
+      "agora e sempre",
+      "em perpetuidade"
+    ],
+    "hark=": [
+      "ouçam",
+      "atentem",
+      "atenção",
+      "deem ouvidos",
+      "=^:adventurer.!random="
+    ],
+    "kind=": [
+      "gentil",
+      "afável",
+      "cortês",
+      "cordial",
+      "suave",
+      "benevolente",
+      "indulgente",
+      "amável"
+    ]
+  }
+}

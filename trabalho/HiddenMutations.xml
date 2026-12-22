@@ -1,0 +1,501 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mutations Lang="pt-BR" Encoding="utf-8" Hidden="true" ExcludeFromPool="true">
+  <category Name="Physical">
+    <mutation Name="Dark Vision" DisplayName="Visão no Escuro" BearerDescription="os que veem no escuro">
+      <description>
+                    <p>Você enxerga no escuro.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Heightened Smell" DisplayName="Olfato Aguçado" BearerDescription="os de olfato aguçado">
+      <description>
+                    <p>Você é dotado de um olfato excepcionalmente aguçado.</p>
+                </description>
+      <leveltext>
+                    <p>Você detecta a presença de criaturas a uma distância de normalmente até <stat Name="Radius" Unit="quadrado" />, conforme o terreno.</p>
+                    <switch Name="LevelMatch">
+                        <case Value="true"><p>Chance de identificar criaturas próximas detectadas</p></case>
+                        <default><p>{{rules|Maior chance de identificar criaturas próximas detectadas}}</p></default>
+                    </switch>
+                </leveltext>
+    </mutation>
+    <mutation Name="Gills" DisplayName="Guelras" BearerDescription="os que têm guelras" />
+    <mutation Name="Infiltrate" DisplayName="Infiltrar" BearerDescription="os que se infiltram">
+      <description>
+                    <p>Você se teletransporta e leva criaturas consigo.</p>
+                </description>
+      <leveltext>
+                    <p>Você se teletransporta para um local próximo e leva consigo todos num raio de <stat Name="TeleportRadius" />.</p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Heat Absorption" DisplayName="Absorção de Calor" BearerDescription="os que absorvem calor">
+      <description>
+                    <p>Você se regenera absorvendo calor.</p>
+                </description>
+      <leveltext>
+                    <p>Imune a dano de calor</p>
+                    <switch Name="HealFactor">
+                        <case Value="0" />
+                        <default><p>Sempre que sofreria dano de calor, você se cura em <stat Name="HealFactor" />% desse dano em vez disso.</p></default>
+                    </switch>
+                </leveltext>
+    </mutation>
+    <mutation Name="Wall Climber" DisplayName="Escalador de Paredes" BearerDescription="os escaladores de paredes">
+      <description>
+                    <p>Você pode se mover pelas paredes, e só pelas paredes.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Spider Webs" DisplayName="Teias de Aranha" BearerDescription="os tecelões de teias">
+      <description />
+      <leveltext>
+                    <p>Você tem duas fiandeiras com que tece uma seda pegajosa.</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Frost Webs" DisplayName="Teias de Geada" BearerDescription="os tecelões de teias de geada">
+      <description>
+                    <p>Você enche uma área próxima de teias geladas.</p>
+                    <br />
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <statline Name="Area" DisplayName="Área" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Acid Slime Glands" DisplayName="Glândulas de Gosma Ácida" BearerDescription="os cuspidores de ácido">
+      <description>
+                    <p>Você cospe uma poça de ácido corrosivo.</p>
+                    <br />
+                    <p>Cobre a área de gosma ácida.</p>
+                    <statline Name="Area" DisplayName="Área" />
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Sticky Tongue" DisplayName="Língua Pegajosa" BearerDescription="os de língua pegajosa">
+      <description>
+                    <p>Você captura presas com sua língua pegajosa.</p>
+                </description>
+      <leveltext>
+                    <p>Você puxa a criatura mais próxima para si.</p>
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Spore Puff" DisplayName="Baforada de Esporos" BearerDescription="os que soltam baforadas de esporos">
+      <description>
+                    <p>Você solta baforadas como ninguém.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Magnetic Pulse" DisplayName="Pulso Magnético" BearerDescription="os que emitem pulsos magnéticos">
+      <description>
+                    <p>Você emite pulsos magnéticos poderosos.</p>
+                </description>
+      <leveltext>
+                    <p>Após uma rodada de preparo, você emite um pulso de raio <stat Name="Range" /> que tenta puxar objetos de metal para você, inclusive equipamento de metal usado por criaturas.</p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Urchin Belching" DisplayName="Arroto de Ouriços" BearerDescription="os que arrotam ouriços">
+      <description>
+                    <p>Você arrota ouriços variados.</p>
+                </description>
+      <leveltext>
+                    <p>Você arrota ouriços numa área próxima.</p>
+                    <statline Name="Amount" DisplayName="Número de ouriços" />
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <statline Name="Radius" DisplayName="Raio" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Waveform" DisplayName="Forma de Onda" BearerDescription="os que disparam ao longo de uma forma de onda">
+      <description>
+                    <p>Você dispara ao longo de uma forma de onda.</p>
+                </description>
+      <leveltext>
+                    <p>Você dispara numa direção, causando dano às criaturas que atravessa.</p>
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <statline Name="Damage" DisplayName="Dano" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Multiple Horns" DisplayName="Chifres Múltiplos" BearerDescription="os de muitos chifres">
+      <description>
+                    <p>Vários chifres despontam da sua cabeça.</p>
+                </description>
+      <leveltext>
+                    <p>20% de chance de chifrar o oponente num ataque corpo a corpo</p>
+                    <statline Name="Damage" DisplayName="Incremento de dano" />
+                    <switch Name="LevelMatch">
+                        <case Value="true"><p>As chifradas podem causar sangramento</p></case>
+                        <default><p>{{rules|Maior dificuldade do teste contra sangramento e maior intensidade}}</p></default>
+                    </switch>
+                    <p>+<stat Name="AV" /> AV</p>
+                    <p>Não pode usar elmos</p>
+                    <p>Pode lançar-se numa investida destrutiva após uma rodada de preparo.</p>
+                    <statline Name="Distance" DisplayName="Distância da investida" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Astral" DisplayName="Astral" BearerDescription="os astrais">
+      <description>
+                    <p>Você vive num plano alternativo da realidade.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Decarbonizer" DisplayName="Descarbonizador" BearerDescription="os que extraem carbono">
+      <description>
+                    <p>Você extrai carbono da matéria viva.</p>
+                </description>
+      <leveltext>
+                    <p>Dispara, após 3 rodadas de preparo, um feixe que desmembra os alvos.</p>
+                    <statline Name="BeamDistance" DisplayName="Distância do feixe" Unit="espaço" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Lithifying Gaze" DisplayName="Olhar Litificante" BearerDescription="os que petrificam com o olhar">
+      <description>
+                    <p>Você transforma as coisas em pedra com o olhar.</p>
+                </description>
+      <leveltext>
+                    <p>Você pode fitar a <stat Name="Range" Unit="quadrado" /> após um preparo de <stat Name="Delay" /> rodadas e transformar os alvos em pedra.</p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Crungling Gaze" DisplayName="Olhar Crunglinho" BearerDescription="os que provocam sonhos com o olhar">
+      <description>
+                    <p>Você provoca sonhos acordados com o olhar.</p>
+                </description>
+      <leveltext>
+                    <p>Você pode fitar a <stat Name="Range" Unit="quadrado" /> após um preparo de <stat Name="Delay" /> rodadas e mandar o alvo para um sonho acordado.</p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Liquid Font" DisplayName="Fonte de Líquido" BearerDescription="os que vertem fluidos">
+      <description>
+                    <p>Você verte fluidos como ninguém.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Irisdual Beam" DisplayName="Feixe Irisdual" BearerDescription="os que mudam feixes como quem muda de pele">
+      <description>
+                    <p>Você muda de pele em feixes poderosos por todo o espectro da luz e da matéria.</p>
+                </description>
+      <leveltext>
+                    <p>Dispara <stat Name="Beams" Unit="feixe" /> contra inimigos aleatórios a cada rodada por <stat Name="Duration" /></p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Bilge Sphincter" DisplayName="Esfíncter de Sentina" BearerDescription="os de esfíncter de sentina">
+      <description>
+                    <p>Você tem uma mangueira de sentina estrangulada por um esfíncter, com a qual sorve líquidos próximos e os jorra nos inimigos, às vezes derrubando-os.</p>
+                </description>
+      <leveltext>
+                    <p>+6 de Força</p>
+                    <p>+1 AV</p>
+                    <p>+100 de Resistência ao Ácido</p>
+                    <p>+300 de reputação com os moluscos</p>
+                    <p>O esfíncter de sentina funciona como arma corpo a corpo.</p>
+                    <p>+50 de velocidade de movimento ao passar por quadrados com 200+ dracmas de líquido</p>
+                    <p>Você pode jorrar líquido do seu quadrado numa área próxima.</p>
+                    <statline Name="Range" DisplayName="Alcance do jorro" />
+                    <statline Name="Area" DisplayName="Área do jorro" />
+                    <p>Chance de o jorro derrubar os alvos: teste de Força/Agilidade contra o nível do personagem</p>
+                    <statline Name="Cooldown" DisplayName="Recarga do jorro" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Crystallinity" DisplayName="Cristalinidade" BearerDescription="os cristalinos">
+      <description>
+                    <p>Você é um ser cristalino.</p>
+                </description>
+      <leveltext>
+                    <p>+4 AV</p>
+                    <p>-50 de Resistência Elétrica</p>
+                    <p>25% de chance de refratar ataques baseados em luz</p>
+                    <p>Efeitos que criam clones não biológicos seus produzem o dobro.</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Fear Aura" DisplayName="Aura de Medo" BearerDescription="os de ares pavorosos">
+      <description>
+                    <p>Você assusta as criaturas ao seu redor.</p>
+                    <br />
+                    <p>Você faz criaturas adjacentes fugirem aterrorizadas.</p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                    <p>Além disso, às vezes você assusta criaturas passivamente.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Burrowing" DisplayName="Escavação" BearerDescription="os que escavam o subsolo">
+      <description>
+                    <p>Você pode viajar pelo subsolo escavando.</p>
+                </description>
+      <leveltext>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Liquid Spitter" DisplayName="Cuspidor de Líquido" BearerDescription="os cuspidores de líquido">
+      <description>
+                    <p>Você cospe uma poça de <stat Name="Liquid" />.</p>
+                    <br />
+                    <statline Name="Area" DisplayName="Área" />
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Freezing Ultraray" DisplayName="Ultrarraio Congelante" BearerDescription="os de mãos congeladas">
+      <description>
+                    <p>Você emite jatos de gelo pela boca.</p>
+                </description>
+      <leveltext>
+                    <p>Emite um raio de <stat Name="Range" /> quadrados de gelo na direção que você escolher.</p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                    <statline Name="Damage" DisplayName="Dano" />
+                    <p>Não pode usar acessórios de rosto</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Defensive Chromatophores" DisplayName="Cromatóforos Defensivos" BearerDescription="os que cintilam">
+      <description>
+                    <p>Em situações estressantes, você cintila.</p>
+                </description>
+      <leveltext>
+                    <p>Você não pode agir enquanto cintila.</p>
+                    <p>Confunde criaturas hostis próximas conforme o grau de Confusão <stat Name="ConfusionRank" />.</p>
+                    <statline Name="Duration" DisplayName="Duração" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Fire Breath" DisplayName="Sopro de Fogo" BearerDescription="os que cospem fogo">
+      <description>
+                    <p>Você cospe fogo.</p>
+                </description>
+      <leveltext>
+                    <p>Cospe fogo num cone.</p>
+                    <statline Name="Damage" DisplayName="Dano" />
+                    <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+                    <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                    <switch Name="LevelMatch">
+                        <case Value="true" />
+                        <default><p>{{rules|Temperatura maior}}</p></default>
+                    </switch>
+                </leveltext>
+    </mutation>
+    <mutation Name="Ice Breath" DisplayName="Sopro de Gelo" BearerDescription="os que sopram gelo">
+      <description>
+                    <p>Você sopra gelo.</p>
+                </description>
+      <leveltext>
+                    <p>Sopra gelo num cone.</p>
+                    <statline Name="Damage" DisplayName="Dano" />
+                    <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+                    <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                    <switch Name="LevelMatch">
+                        <case Value="true" />
+                        <default><p>{{rules|Temperatura menor}}</p></default>
+                    </switch>
+                </leveltext>
+    </mutation>
+    <mutation Name="Normality Breath" DisplayName="Sopro de Normalidade" BearerDescription="os que sopram normalidade">
+      <description>
+                    <p>Você sopra gás de normalidade.</p>
+                </description>
+      <leveltext>
+                    <p>Sopra gás de normalidade num cone.</p>
+                    <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+                    <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Corrosive Breath" DisplayName="Sopro Corrosivo" BearerDescription="os de sopro corrosivo">
+      <description>
+                    <p>Você sopra gás corrosivo.</p>
+                </description>
+      <leveltext>
+                    <p>Sopra gás corrosivo num cone.</p>
+                    <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+                    <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Confusing Breath" DisplayName="Sopro Confusor" BearerDescription="os de sopro confusor">
+      <description>
+                    <p>Você sopra gás confusor.</p>
+                </description>
+      <leveltext>
+                    <p>Sopra gás confusor num cone.</p>
+                    <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+                    <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Stun Breath" DisplayName="Sopro Atordoante" BearerDescription="os de sopro atordoante">
+      <description>
+                    <p>Você sopra gás atordoante.</p>
+                </description>
+      <leveltext>
+                    <p>Sopra gás atordoante num cone.</p>
+                    <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+                    <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Poison Breath" DisplayName="Sopro Venenoso" BearerDescription="os de sopro venenoso">
+      <description>
+                    <p>Você sopra gás venenoso.</p>
+                </description>
+      <leveltext>
+                    <p>Sopra gás venenoso num cone.</p>
+                    <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+                    <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Sleep Breath" DisplayName="Sopro Sonífero" BearerDescription="os de sopro embalador">
+      <description>
+                    <p>Você sopra gás sonífero.</p>
+                </description>
+      <leveltext>
+                    <p>Sopra gás sonífero num cone.</p>
+                    <statline Name="ConeLength" DisplayName="Comprimento do cone" Unit="quadrado" />
+                    <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Plasma Emission" DisplayName="Emissão de Plasma" BearerDescription="os que emitem plasma">
+      <description>
+                    <p>Você libera uma rajada de <stat Name="GasName" /> ao seu redor.</p>
+                </description>
+      <leveltext>
+                    <p>Libera gás por <stat Name="Duration" /></p>
+                    <switch Name="LevelMatch">
+                        <case Value="raise"><p>{{rules|Aumenta: <stat Name="LevelEffectDescription" />}}</p></case>
+                        <case Value="lower"><p>{{rules|Diminui: <stat Name="LevelEffectDescription" />}}</p></case>
+                    </switch>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Poison Gas Generation" DisplayName="Geração de Gás Venenoso" BearerDescription="os que expelem gás venenoso">
+      <description>
+                    <p>Você libera uma rajada de <stat Name="GasName" /> ao seu redor.</p>
+                </description>
+      <leveltext>
+                    <p>Libera gás por <stat Name="Duration" /></p>
+                    <switch Name="LevelMatch">
+                        <case Value="raise"><p>{{rules|Aumenta: <stat Name="LevelEffectDescription" />}}</p></case>
+                        <case Value="lower"><p>{{rules|Diminui: <stat Name="LevelEffectDescription" />}}</p></case>
+                    </switch>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Defoliant Generation" DisplayName="Geração de Desfolhante" BearerDescription="os que expelem desfolhante">
+      <description>
+                    <p>Você libera uma rajada de <stat Name="GasName" /> ao seu redor.</p>
+                </description>
+      <leveltext>
+                    <p>Libera gás por <stat Name="Duration" /></p>
+                    <switch Name="LevelMatch">
+                        <case Value="raise"><p>{{rules|Aumenta: <stat Name="LevelEffectDescription" />}}</p></case>
+                        <case Value="lower"><p>{{rules|Diminui: <stat Name="LevelEffectDescription" />}}</p></case>
+                    </switch>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Fungicide Generation" DisplayName="Geração de Fungicida" BearerDescription="os que expelem fungicida">
+      <description>
+                    <p>Você libera uma rajada de <stat Name="GasName" /> ao seu redor.</p>
+                </description>
+      <leveltext>
+                    <p>Libera gás por <stat Name="Duration" /></p>
+                    <switch Name="LevelMatch">
+                        <case Value="raise"><p>{{rules|Aumenta: <stat Name="LevelEffectDescription" />}}</p></case>
+                        <case Value="lower"><p>{{rules|Diminui: <stat Name="LevelEffectDescription" />}}</p></case>
+                    </switch>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Confusion Gas Generation" DisplayName="Geração de Gás Confusor" BearerDescription="os que expelem gás confusor">
+      <description>
+                    <p>Você libera uma rajada de <stat Name="GasName" /> ao seu redor.</p>
+                </description>
+      <leveltext>
+                    <p>Libera gás por <stat Name="Duration" /></p>
+                    <switch Name="LevelMatch">
+                        <case Value="raise"><p>{{rules|Aumenta: <stat Name="LevelEffectDescription" />}}</p></case>
+                        <case Value="lower"><p>{{rules|Diminui: <stat Name="LevelEffectDescription" />}}</p></case>
+                    </switch>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Normality Gas Generation" DisplayName="Geração de Gás de Normalidade" BearerDescription="os que expelem gás de normalidade">
+      <description>
+                    <p>Você libera uma rajada de <stat Name="GasName" /> ao seu redor.</p>
+                </description>
+      <leveltext>
+                    <p>Libera gás por <stat Name="Duration" /></p>
+                    <switch Name="LevelMatch">
+                        <case Value="raise"><p>{{rules|Aumenta: <stat Name="LevelEffectDescription" />}}</p></case>
+                        <case Value="lower"><p>{{rules|Diminui: <stat Name="LevelEffectDescription" />}}</p></case>
+                    </switch>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Glitter Dust Generation" DisplayName="Geração de Purpurina" BearerDescription="os que expelem purpurina">
+      <description>
+                    <p>Você libera uma rajada de <stat Name="GasName" /> ao seu redor.</p>
+                </description>
+      <leveltext>
+                    <p>Libera gás por <stat Name="Duration" /></p>
+                    <switch Name="LevelMatch">
+                        <case Value="raise"><p>{{rules|Aumenta: <stat Name="LevelEffectDescription" />}}</p></case>
+                        <case Value="lower"><p>{{rules|Diminui: <stat Name="LevelEffectDescription" />}}</p></case>
+                    </switch>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+  </category>
+  <category Name="Mental">
+    <mutation Name="Invisibility" DisplayName="Invisibilidade" BearerDescription="os invisíveis">
+      <description>
+                    <p>Você não pode ser visto.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Interdiction" DisplayName="Interdição" BearerDescription="os que interditam">
+      <description />
+      <leveltext />
+    </mutation>
+    <mutation Name="Ley Shifting" DisplayName="Desvio de Ley" BearerDescription="os que desviam o espaço-tempo">
+      <description>
+                    <p>Você desvia o espaço-tempo na região.</p>
+                    <br />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Quantum Fugue" DisplayName="Fuga Quântica" BearerDescription="os fugitivos quânticos" />
+    <mutation Name="Reflect Shame" DisplayName="Refletir Vergonha" BearerDescription="os que refletem a vergonha">
+      <description>
+                    <p>Você reflete o semblante vergonhoso das criaturas próximas.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Repelling Force" DisplayName="Força Repulsora" BearerDescription="os repulsores">
+      <description>
+                    <p>Você invoca uma força repulsora na área ao redor, arremessando os inimigos para trás.</p>
+                </description>
+      <leveltext>
+                    <statline Name="Area" DisplayName="Área" />
+                    <switch Name="LevelMatch">
+                        <case Value="true"><p>As criaturas são empurradas para longe do centro da explosão.</p></case>
+                        <default><p>{{rules|Força de empurrão maior}}</p></default>
+                    </switch>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+  </category>
+</mutations>

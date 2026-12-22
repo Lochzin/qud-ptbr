@@ -1,0 +1,13 @@
+{
+  "temperaments=": {
+    "Angry": {
+      "synonym": [
+        "ira",
+        "fúria"
+      ],
+      "action": [
+        "=spice:instancesOf.disparaged.!random="
+      ]
+    }
+  }
+}

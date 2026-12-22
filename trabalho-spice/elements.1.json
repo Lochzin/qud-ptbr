@@ -1,0 +1,650 @@
+{
+  "elements": {
+    "glass=": {
+      "@professions": [
+        "glassblower",
+        "window maker"
+      ],
+      "materials": [
+        "vidro",
+        "areia"
+      ],
+      "adjectives": [
+        "vitrificado",
+        "manchado",
+        "límpido",
+        "prismático"
+      ],
+      "nouns": [
+        "prisma",
+        "vidro",
+        "espelho"
+      ],
+      "nounsPlural": [
+        "prismas",
+        "vidros",
+        "espelhos"
+      ],
+      "practices": [
+        "contemplando espelhos",
+        "tingindo vidro",
+        "soprando vidro",
+        "enterrando prismas sob a terra"
+      ],
+      "murdermethods": [
+        "aprisionando =spice:pronouns.object.!random= em um prisma",
+        "com uma adaga feita de =^:materials.!random="
+      ],
+      "inspirationsVerbPhrase": [
+        "viu o reflexo =spice.entity:possessivePronoun= em um rio",
+        "sonhou que =spice.entity:subjectPronoun= estava =^:practices.!random="
+      ],
+      "quality": [
+        "rosto transparente",
+        "cabelo arenoso",
+        "olhos espelhados",
+        "reputação de assassinar alguém =^:murdermethods.!random="
+      ],
+      "babeTrait": [
+        "com a boca cheia de =^:materials.!random=",
+        "com =^:nounsPlural.!random= sobre os olhos",
+        "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+      ],
+      "ravaging": [
+        "estilhaçando todo o vidro das casas"
+      ],
+      "ruinReason": "devastado por tempestades torrenciais de vidro",
+      "ruinDescription": "colinas varridas por vidro",
+      "thingsTheyDid": [
+        "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+      ],
+      "mythicalEvent": [
+        "um(a) =var= se estilhaçou em todos os lares",
+        "um(a) famoso(a) =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= obra sobre um(a) lendário(a) =var="
+      ],
+      "weddingConditions": [
+        "em uma catedral de vitrais",
+        "em um salão de espelhos",
+        "dentro de um prisma colossal",
+        "durante uma tempestade torrencial de vidro"
+      ],
+      "mythicalBattleVista": [
+        "velado sob uma lúnula =var="
+      ]
+    },
+    "jewels=": {
+      "@professions": [
+        "jeweler",
+        "geologist"
+      ],
+      "materials": [
+        "joias",
+        "cristal",
+        "rubi",
+        "safira",
+        "esmeralda",
+        "ágata",
+        "jaspe",
+        "gemas",
+        "peridoto"
+      ],
+      "adjectives": [
+        "cravejado",
+        "reluzente",
+        "radiante",
+        "lustroso",
+        "lúcido",
+        "cintilante"
+      ],
+      "nouns": [
+        "joia",
+        "rubi",
+        "safira",
+        "esmeralda",
+        "ágata",
+        "pedra de jaspe",
+        "gema",
+        "ametista",
+        "peridoto"
+      ],
+      "nounsPlural": [
+        "joias",
+        "rubis",
+        "safiras",
+        "esmeraldas",
+        "ágatas",
+        "pedras de jaspe",
+        "gemas",
+        "ametistas",
+        "peridotos"
+      ],
+      "practices": [
+        "adornando-se com joias",
+        "engastando uma joia em =spice:jewelry.!random|article=",
+        "minerando =^:nounsPlural.!random=",
+        "acumulando =^:nounsPlural.!random="
+      ],
+      "murdermethods": [
+        "aprisionando =spice:pronouns.object.!random= em =^:nouns.!random|article=",
+        "com uma adaga feita de =^:materials.!random="
+      ],
+      "inspirationsVerbPhrase": [
+        "deparou com um tesouro de =^:nounsPlural.!random= =^:adjectives.!random=",
+        "sonhou que =spice.entity:subjectPronoun= estava =^:practices.!random="
+      ],
+      "quality": [
+        "olhos =^:adjectives.!random=",
+        "reputação de assassinar alguém =^:murdermethods.!random=",
+        "rosto =^:adjectives.!random="
+      ],
+      "babeTrait": [
+        "com a boca cheia de =^:materials.!random=",
+        "com =^:nounsPlural.!random= sobre os olhos",
+        "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+      ],
+      "ravaging": [
+        "saqueando todas as joias das casas"
+      ],
+      "ruinReason": "eriçado de geodos carnívoros",
+      "ruinDescription": "geodos devoradores de homens",
+      "thingsTheyDid": [
+        "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+      ],
+      "mythicalEvent": [
+        "=spice:commonPhrases.epic.!random|article= =var= foi descoberto(a)",
+        "um(a) famoso(a) =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= obra sobre um(a) lendário(a) =var="
+      ],
+      "weddingConditions": [
+        "adornado com =^:nounsPlural.!random= e =^:nounsPlural.!random=",
+        "dentro de um(a) =^:nouns.!random= colossal",
+        "em uma catedral ornamentada com =^:nounsPlural.!random=",
+        "Com a água na cintura em um lago de =^:materials.!random="
+      ],
+      "mythicalBattleVista": [
+        "banhado em luz =var="
+      ]
+    },
+    "stars=": {
+      "@professions": [
+        "astrologist",
+        "astronomer",
+        "stargazer"
+      ],
+      "materials": [
+        "poeira estelar",
+        "meteorito",
+        "partículas de luz",
+        "luz das estrelas"
+      ],
+      "adjectives": [
+        "brilhante",
+        "radiante",
+        "luminoso",
+        "reluzente",
+        "incandescente"
+      ],
+      "nouns": [
+        "meteorito",
+        "partícula de luz",
+        "estrela em uma garrafa",
+        "telescópio"
+      ],
+      "nounsPlural": [
+        "poeira estelar",
+        "meteoritos",
+        "partículas de luz",
+        "estrelas em garrafas",
+        "telescópios"
+      ],
+      "practices": [
+        "contemplando o céu noturno",
+        "adorando as estrelas",
+        "esboçando as constelações",
+        "acumulando =^:nounsPlural.!random="
+      ],
+      "murdermethods": [
+        "aprisionando =spice:pronouns.object.!random= em =^:nouns.!random|article=",
+        "com uma adaga feita de =^:materials.!random=",
+        "prevendo =spice:pronouns.possessive.!random= ruína"
+      ],
+      "inspirationsVerbPhrase": [
+        "avistou um objeto não identificado no céu noturno",
+        "testemunhou uma estrela cadente",
+        "deparou com um tesouro de =^:nounsPlural.!random= =^:adjectives.!random=",
+        "sonhou que =spice.entity:subjectPronoun= estava =^:practices.!random="
+      ],
+      "quality": [
+        "olhos =^:adjectives.!random=",
+        "reputação de assassinar alguém =^:murdermethods.!random=",
+        "rosto =^:adjectives.!random="
+      ],
+      "babeTrait": [
+        "com a boca cheia de =^:materials.!random=",
+        "com =^:nounsPlural.!random= sobre os olhos",
+        "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+      ],
+      "ravaging": [
+        "fazendo chover meteoros do céu sobre os povoados"
+      ],
+      "ruinReason": "devastado por poeira estelar em brasa",
+      "ruinDescription": "orvalho estelar fumegante",
+      "thingsTheyDid": [
+        "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+      ],
+      "mythicalEvent": [
+        "as estrelas se alinharam formando uma constelação em forma de =var=",
+        "um(a) famoso(a) =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= obra sobre um(a) lendário(a) =var="
+      ],
+      "weddingConditions": [
+        "enquanto recitava as propriedades da estrela favorita =spice.entity:possessivePronoun=",
+        "dentro de um(a) =^:nouns.!random= colossal",
+        "em uma catedral ornamentada com =^:nounsPlural.!random=",
+        "Com a água na cintura em um lago de =^:materials.!random="
+      ],
+      "mythicalBattleVista": [
+        "banhado em luz =var="
+      ]
+    },
+    "time=": {
+      "@professions": [
+        "historian",
+        "scribe"
+      ],
+      "materials": [
+        "engrenagens minúsculas",
+        "o próprio tempo",
+        "o tecido do tempo"
+      ],
+      "adjectives": [
+        "perpétuo",
+        "ilimitado",
+        "periódico",
+        "rítmico",
+        "orbital"
+      ],
+      "nouns": [
+        "relógio em miniatura",
+        "momento do tempo escolhido arbitrariamente",
+        "ampulheta",
+        "relógio atômico"
+      ],
+      "nounsPlural": [
+        "relógios em miniatura",
+        "segundos esquecidos da própria vida",
+        "ampulhetas",
+        "relógios atômicos"
+      ],
+      "practices": [
+        "observando a areia escorrer por uma ampulheta",
+        "adorando o passado, o presente e o futuro",
+        "parando o tempo",
+        "acumulando =^:nounsPlural.!random="
+      ],
+      "murdermethods": [
+        "aprisionando =spice:pronouns.object.!random= em =^:nouns.!random|article=",
+        "com uma adaga feita de =^:materials.!random=",
+        "deixando a entropia banquetear-se com =spice:pronouns.possessive.!random= carne"
+      ],
+      "inspirationsVerbPhrase": [
+        "caiu em um poço e viveu cem vidas",
+        "deparou com um rio que corria ao contrário",
+        "deparou com um tesouro de =^:nounsPlural.!random= =^:adjectives.!random=",
+        "sonhou que =spice.entity:subjectPronoun= estava =^:practices.!random="
+      ],
+      "quality": [
+        "olhos =^:adjectives.!random=",
+        "reputação de assassinar alguém =^:murdermethods.!random=",
+        "rosto =^:adjectives.!random="
+      ],
+      "babeTrait": [
+        "com a boca cheia de =^:materials.!random=",
+        "com =^:nounsPlural.!random= sobre os olhos",
+        "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+      ],
+      "ravaging": [
+        "realizando ataques à meia-noite contra as vilas"
+      ],
+      "ruinReason": "repleto de portais perdidos para outros lugares e tempos",
+      "ruinDescription": "bordas da realidade em desgaste",
+      "thingsTheyDid": [
+        "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+      ],
+      "mythicalEvent": [
+        "um(a) =var= parou de funcionar em todos os lares",
+        "um(a) famoso(a) =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= obra sobre um(a) lendário(a) =var="
+      ],
+      "weddingConditions": [
+        "em uma cerimônia que durou um ano inteiro",
+        "dentro de um(a) =^:nouns.!random= colossal",
+        "em uma catedral ornamentada com =^:nounsPlural.!random=",
+        "Com a água na cintura em um lago de =^:materials.!random="
+      ],
+      "mythicalBattleVista": [
+        "com movimentos graciosos e =var="
+      ]
+    },
+    "salt=": {
+      "@professions": [
+        "cook"
+      ],
+      "materials": [
+        "sal",
+        "água salobra"
+      ],
+      "adjectives": [
+        "salobro",
+        "salpicado de sal",
+        "dessecado"
+      ],
+      "nouns": [
+        "pitada de sal",
+        "dose de salmoura",
+        "raiz de tempero",
+        "folha"
+      ],
+      "nounsPlural": [
+        "sal",
+        "salmoura",
+        "temperos",
+        "folhas"
+      ],
+      "practices": [
+        "temperando comida",
+        "jejuando de água"
+      ],
+      "murdermethods": [
+        "sorvendo a umidade da pele dele",
+        "despejando sal nos olhos dele",
+        "envenenando =spice:pronouns.possessive.!random= água"
+      ],
+      "inspirationsVerbPhrase": [
+        "atravessou uma salina sem vida e tropeçou em um monólito misterioso",
+        "sonhou que =spice.entity:subjectPronoun= estava =^:practices.!random="
+      ],
+      "quality": [
+        "olhos =^:adjectives.!random=",
+        "reputação de assassinar alguém =^:murdermethods.!random=",
+        "rosto =^:adjectives.!random="
+      ],
+      "babeTrait": [
+        "com a boca cheia de =^:materials.!random=",
+        "com =^:nounsPlural.!random= sobre os olhos",
+        "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+      ],
+      "ravaging": [
+        "semeando sal nos campos"
+      ],
+      "ruinReason": "evaporado de toda umidade",
+      "ruinDescription": "deserto seco até os ossos",
+      "thingsTheyDid": [
+        "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+      ],
+      "mythicalEvent": [
+        "o gosto de =var= encheu a boca de todos",
+        "um(a) famoso(a) =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= obra sobre um(a) lendário(a) =var="
+      ],
+      "weddingConditions": [
+        "após se abster de beber água por =spice:instancesOf.twoToTen.!random= dias",
+        "dentro de um(a) =^:nouns.!random= colossal",
+        "em uma catedral ornamentada com =^:nounsPlural.!random=",
+        "Com a água na cintura em um lago de =^:materials.!random="
+      ],
+      "mythicalBattleVista": [
+        "mascando a folha =var="
+      ]
+    },
+    "ice=": {
+      "@professions": [
+        "geologist",
+        "stargazer",
+        "astronomer",
+        "glassblower",
+        "winter eremite"
+      ],
+      "materials": [
+        "gelo",
+        "neve",
+        "geada",
+        "escarcha"
+      ],
+      "adjectives": [
+        "gélido",
+        "geado",
+        "gelado",
+        "enregelante",
+        "glacial",
+        "invernal"
+      ],
+      "nouns": [
+        "bloco de gelo",
+        "geleira em miniatura",
+        "floco de neve",
+        "pingente de gelo"
+      ],
+      "nounsPlural": [
+        "blocos de gelo",
+        "geleiras em miniatura",
+        "flocos de neve",
+        "pingentes de gelo"
+      ],
+      "practices": [
+        "enterrando-se até o pescoço na neve",
+        "esculpindo gelo",
+        "envolvendo coisas em gelo",
+        "fazendo uma jornada espiritual pela tundra",
+        "criando pele mais grossa de tanto viver na neve"
+      ],
+      "murdermethods": [
+        "aprisionando =spice:pronouns.object.!random= em =^:nouns.!random|article=",
+        "com uma adaga feita de =^:materials.!random=",
+        "deixando =spice:pronouns.object.!random= continuar vivendo em um universo onde a morte térmica é inevitável"
+      ],
+      "inspirationsVerbPhrase": [
+        "fez uma jornada solitária por uma tundra sem vida",
+        "sonhou que =spice.entity:subjectPronoun= estava =^:practices.!random="
+      ],
+      "quality": [
+        "olhos =^:adjectives.!random=",
+        "reputação de assassinar alguém =^:murdermethods.!random=",
+        "rosto =^:adjectives.!random="
+      ],
+      "babeTrait": [
+        "com a boca cheia de =^:materials.!random=",
+        "com =^:nounsPlural.!random= sobre os olhos",
+        "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+      ],
+      "ravaging": [
+        "roubando óleo das lamparinas de calor das vilas"
+      ],
+      "ruinReason": "devastado por ventos gelados",
+      "ruinDescription": "ventanias cortantes",
+      "thingsTheyDid": [
+        "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+      ],
+      "mythicalEvent": [
+        "a neve caiu por toda parte",
+        "um(a) famoso(a) =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= obra sobre um(a) lendário(a) =var="
+      ],
+      "weddingConditions": [
+        "em plena nudez sob temperaturas congelantes",
+        "dentro de um(a) =^:nouns.!random= colossal",
+        "em uma catedral ornamentada com =^:nounsPlural.!random=",
+        "Com a água na cintura em um lago de =^:materials.!random="
+      ],
+      "mythicalBattleVista": [
+        "no ar rarefeito e =var="
+      ]
+    },
+    "scholarship=": {
+      "@professions": [
+        "scholar",
+        "scribe",
+        "philosopher",
+        "scientist",
+        "historian"
+      ],
+      "materials": [
+        "tinta",
+        "ferramentas de mecanismo de relojoaria",
+        "discos de dados"
+      ],
+      "adjectives": [
+        "filosófico",
+        "perspicaz",
+        "inquisitivo"
+      ],
+      "nouns": [
+        "pena",
+        "tinteiro",
+        "pergaminho"
+      ],
+      "nounsPlural": [
+        "penas",
+        "tinteiros",
+        "pergaminhos"
+      ],
+      "practices": [
+        "contemplando o significado das coisas",
+        "tomando medidas"
+      ],
+      "murdermethods": [
+        "enchendo-o de desespero existencial",
+        "inventando e soltando besouros mecânicos",
+        "apagando-o dos anais da história"
+      ],
+      "inspirationsVerbPhrase": [
+        "contemplou a natureza das coisas em solidão",
+        "sonhou que =spice.entity:subjectPronoun= estava =^:practices.!random="
+      ],
+      "quality": [
+        "olhos =^:adjectives.!random=",
+        "reputação de assassinar alguém =^:murdermethods.!random=",
+        "rosto =^:adjectives.!random="
+      ],
+      "babeTrait": [
+        "com a boca cheia de =^:materials.!random=",
+        "com =^:nounsPlural.!random= sobre os olhos",
+        "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+      ],
+      "ravaging": [
+        "sequestrando as crianças mais inteligentes das casas"
+      ],
+      "ruinReason": "repleto de livros queimados e discos de dados corroídos",
+      "ruinDescription": "corrupção de dados",
+      "thingsTheyDid": [
+        "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+      ],
+      "mythicalEvent": [
+        "um colégio foi fundado",
+        "um(a) famoso(a) =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= obra sobre um(a) lendário(a) =var="
+      ],
+      "weddingConditions": [
+        "enquanto recitava o tratado favorito =spice.entity:possessivePronoun=",
+        "dentro de um(a) =^:nouns.!random= colossal",
+        "em uma catedral ornamentada com =^:nounsPlural.!random=",
+        "Com a água na cintura em um lago de =^:materials.!random="
+      ],
+      "mythicalBattleVista": [
+        "de olhos =var= bem abertos"
+      ]
+    },
+    "might=": {
+      "@professions": [
+        "soldier",
+        "gladiator"
+      ],
+      "materials": [
+        "zetacromo",
+        "cristaço",
+        "ferro",
+        "diamante",
+        "osso"
+      ],
+      "adjectives": [
+        "poderoso",
+        "colossal",
+        "dominante",
+        "potente",
+        "imponente"
+      ],
+      "nouns": [
+        "espada",
+        "maça",
+        "machado",
+        "manopla de ferro",
+        "crânio",
+        "martelo",
+        "pomo",
+        "elmo",
+        "peitoral",
+        "manopla",
+        "bota"
+      ],
+      "nounsPlural": [
+        "espadas",
+        "armas de fogo",
+        "maças",
+        "machados",
+        "manoplas de ferro",
+        "crânios",
+        "martelos",
+        "pomos",
+        "ossos",
+        "elmos",
+        "peitorais",
+        "manoplas",
+        "botas"
+      ],
+      "practices": [
+        "esmagando coisas em pedaços",
+        "partindo crânios",
+        "fazendo exigências",
+        "impondo a própria vontade",
+        "ouvindo as lamentações dos inimigos",
+        "pesando itens numa balança e esmagando a balança por não gostar do resultado"
+      ],
+      "murdermethods": [
+        "com =^:nouns.!random|article= feito de =^:materials.!random=",
+        "sufocando a vida de =spice:pronouns.object.!random=",
+        "massacrando =spice:pronouns.possessive.!random= clã inteiro"
+      ],
+      "inspirationsVerbPhrase": [
+        "entrou em uma briga de taverna",
+        "atravessou um campo de crânios e ossos",
+        "sonhou que =spice.entity:subjectPronoun= estava =^:practices.!random="
+      ],
+      "quality": [
+        "olhos =^:adjectives.!random=",
+        "reputação de assassinar alguém =^:murdermethods.!random=",
+        "rosto =^:adjectives.!random="
+      ],
+      "babeTrait": [
+        "com a boca cheia de =^:materials.!random=",
+        "com =^:nounsPlural.!random= sobre os olhos",
+        "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+      ],
+      "ravaging": [
+        "arrasando as casas até o chão",
+        "regozijando-se especialmente com as lamentações"
+      ],
+      "ruinReason": "repleto de escombros esmagados",
+      "ruinDescription": "montes de lixo",
+      "thingsTheyDid": [
+        "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+      ],
+      "mythicalEvent": [
+        "uma grande batalha foi vencida",
+        "um(a) famoso(a) =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= obra sobre um(a) lendário(a) =var="
+      ],
+      "weddingConditions": [
+        "após assassinar um inimigo =^:murdermethods.!random=",
+        "dentro de um(a) =^:nouns.!random= colossal",
+        "em uma catedral ornamentada com =^:nounsPlural.!random=",
+        "Com a água na cintura em um lago de =^:materials.!random="
+      ],
+      "mythicalBattleVista": [
+        "assomando com presença =var="
+      ]
+    }
+  }
+}

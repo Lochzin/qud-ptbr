@@ -1,0 +1,400 @@
+<?xml version='1.0' encoding='utf-8'?>
+<worlds Lang="pt-BR" Encoding="utf-8">
+  <world Name="ThinWorld" Load="Merge" DisplayName="Mundo Tênue" />
+  <world Name="Tzimtzlum" Load="Merge" DisplayName="Tzimtzlum" />
+  <world Name="Interior" Load="Merge" DisplayName="Interior">
+    <cell Name="Golem" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Poço de controle" NameContext="Golem" />
+    </cell>
+    <cell Name="TempleMechaMkI" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Poço de controle" NameContext="Mecha-templo mk I" />
+    </cell>
+    <cell Name="TempleMechaMkII" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Poço de controle" NameContext="Mecha-templo mk II" />
+    </cell>
+    <cell Name="Mover" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Átrio" NameContext="Mover" />
+    </cell>
+    <cell Name="ShevaStarship" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Êxodo" NameContext="Starfarer's Quay" />
+    </cell>
+    <cell Name="ShevaStarCarousel" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="vqvtl 3" NameContext="Starfarer's Quay" />
+    </cell>
+    <cell Name="Coda" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Coda" />
+    </cell>
+  </world>
+  <world Name="JoppaWorld" Load="Merge" DisplayName="Qud">
+    <cell Name="DefaultJoppaCell" Load="Merge">
+      <zone Level="0-9" x="0-2" y="0-2" Load="Merge" Name="céu aberto" IndefiniteArticle="o" />
+      <zone Level="11-20" x="0-2" y="0-2" Load="Merge" Name="cavernas subterrâneas" />
+      <zone Level="21-30" x="0-2" y="0-2" Load="Merge" Name="cavernas subterrâneas" />
+      <zone Level="31-40" x="0-2" y="0-2" Load="Merge" Name="cavernas subterrâneas" />
+      <zone Level="41-49" x="0-2" y="0-2" Load="Merge" Name="cavernas subterrâneas" />
+    </cell>
+    <cell Name="WaterCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre um rio de sal" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="rio de sal" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="rio subterrâneo" />
+    </cell>
+    <cell Name="LakeHinnomCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre o Lago Hinnom" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="Lago Hinnom" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="cavernas sob o Lago Hinnom" />
+    </cell>
+    <cell Name="PalladiumReefCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre o Palladium Reef" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="Palladium Reef" IndefiniteArticle="o" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="recife subterrâneo" />
+    </cell>
+    <cell Name="YdFreeholdCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre o Yd Freehold" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="arredores" NameContext="o Yd Freehold" IndefiniteArticle="os" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Yd Freehold" IndefiniteArticle="o" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="recife subterrâneo" />
+      <zone Level="11" x="1" y="1" Load="Merge" ProperName="true" Name="Yd Freehold" />
+    </cell>
+    <cell Name="MoonStairCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre o Moon Stair" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="Moon Stair" IndefiniteArticle="a" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="escada subterrânea" />
+    </cell>
+    <cell Name="EynRojCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre Eyn Roj" IndefiniteArticle="o" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Eyn Roj" />
+      <zone Level="11-15" x="1" y="1" Load="Merge" ProperName="false" Name="raízes cristalinas" />
+      <zone Level="16-40" x="1" y="1" Load="Merge" ProperName="false" Name="raízes cristalinas" />
+      <zone Level="41-48" x="1" y="1" Load="Merge" ProperName="false" Name="raízes cristalinas" />
+      <zone Level="49" x="1" y="1" Load="Merge" ProperName="false" Name="raízes cristalinas" />
+    </cell>
+    <cell Name="FlowerfieldCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre os campos de flores" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="campos de flores" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="campos de flores subterrâneos" />
+    </cell>
+    <cell Name="WatervineCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre o pântano salgado" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="pântano salgado" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="pântano salgado subterrâneo" />
+    </cell>
+    <cell Name="SaltMarsh" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre o pântano salgado" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="pântano salgado" />
+    </cell>
+    <cell Name="Jungle" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre a selva" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="selva" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="selva subterrânea" />
+    </cell>
+    <cell Name="DeepJungle" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre a selva profunda" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="selva profunda" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="selva profunda subterrânea" />
+    </cell>
+    <cell Name="Fungal" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre o Rainbow Wood" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Rainbow Wood" IndefiniteArticle="a" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="" NameContext="o Rainbow Wood" />
+    </cell>
+    <cell Name="Fungal Outskirts" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre o Rainbow Wood" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Rainbow Wood" IndefiniteArticle="a" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="" NameContext="o Rainbow Wood" />
+    </cell>
+    <cell Name="DesertCanyon" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre o cânion do deserto" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="cânion do deserto" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="cânion do deserto subterrâneo" />
+    </cell>
+    <cell Name="Hills" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre as colinas" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="colinas" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="colinas subterrâneas" />
+    </cell>
+    <cell Name="Mountains" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre as montanhas" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="montanhas" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="montanhas subterrâneas" />
+    </cell>
+    <cell Name="SaltDesertCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre o deserto de sal" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="deserto de sal" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="deserto de sal subterrâneo" />
+    </cell>
+    <cell Name="SixDayStilt" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre o Stiltgrounds" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="" NameContext="O Stiltgrounds" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Palafita dos Seis Dias" />
+    </cell>
+    <cell Name="Kyakukya" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre Kyakukya" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="arredores" NameContext="Kyakukya" IndefiniteArticle="os" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Kyakukya" />
+    </cell>
+    <cell Name="Joppa" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre Joppa" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="arredores" NameContext="Joppa" IndefiniteArticle="os" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Joppa" />
+      <zone Level="11" x="1" y="1" Load="Merge" Name="túnel alagado" />
+      <zone Level="12" x="1" y="1" Load="Merge" Name="túnel alagado" />
+      <zone Level="13" x="1" y="1" Load="Merge" Name="túnel alagado" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="túnel alagado" />
+      <zone Level="14" x="1" y="0" Load="Merge" Name="túnel alagado" />
+    </cell>
+    <cell Name="JoppaRuins" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre Joppa" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="arredores" NameContext="Joppa" IndefiniteArticle="os" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Joppa" />
+      <zone Level="11" x="1" y="1" Load="Merge" Name="túnel alagado" />
+      <zone Level="12" x="1" y="1" Load="Merge" Name="túnel alagado" />
+      <zone Level="13" x="1" y="1" Load="Merge" Name="túnel alagado" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="túnel alagado" />
+      <zone Level="14" x="1" y="0" Load="Merge" Name="túnel alagado" />
+    </cell>
+    <cell Name="Rustwell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre os Poços de Ferrugem" IndefiniteArticle="o" />
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Rustwell" />
+      <zone Level="11" x="1" y="1" Load="Merge" Name="Rustwell" />
+      <zone Level="12" x="1" y="1" Load="Merge" Name="Rustwell" />
+      <zone Level="13" x="1" y="1" Load="Merge" Name="Rustwell" />
+    </cell>
+    <cell Name="Gritgate" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre Grit Gate" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="arredores" NameContext="Grit Gate" IndefiniteArticle="os" />
+      <zone Level="10" x="1" y="1" Load="Merge" NameContext="Grit Gate" />
+      <zone Level="11-29" x="0-2" y="0-2" Load="Merge" Name="túneis inferiores" NameContext="Grit Gate" />
+      <zone Level="12" x="1" y="0" Load="Merge" Name="túneis inferiores" NameContext="Grit Gate" />
+      <zone Level="12" x="1" y="1" Load="Merge" Name="túneis inferiores" NameContext="Grit Gate" />
+      <zone Level="13" x="1" y="1" Load="Merge" Name="nível de entrada" NameContext="Grit Gate" />
+      <zone Level="13" x="2" y="0" Load="Merge" ProperName="true" Name="Grit Gate" />
+      <zone Level="13" x="1" y="0" Load="Merge" ProperName="true" Name="Grit Gate" />
+      <zone Level="14" x="1" y="0" Load="Merge" ProperName="true" Name="Gabinete de Barathrum" NameContext="Grit Gate" />
+      <zone Level="15" x="1" y="0" Load="Merge" Name="túneis inferiores" NameContext="Grit Gate" />
+    </cell>
+    <cell Name="Golgotha" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre Golgotha" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" NameContext="Golgotha" />
+      <zone Level="10" x="1" y="1" Load="Merge" NameContext="Golgotha" />
+      <zone Level="11-14" x="1" y="1" Load="Merge" Name="calhas de lixo" NameContext="Golgotha" />
+      <zone Level="15" x="1" y="1" Load="Merge" ProperName="true" Name="Cloaca" NameContext="Golgotha" />
+      <zone Level="16-20" x="1" y="1" Load="Merge" Name="cavernas subterrâneas" />
+      <zone Level="21-30" x="1" y="1" Load="Merge" Name="cavernas subterrâneas" />
+      <zone Level="31-40" x="1" y="1" Load="Merge" Name="cavernas subterrâneas" />
+      <zone Level="41-49" x="1" y="1" Load="Merge" Name="cavernas subterrâneas" />
+    </cell>
+    <cell Name="rusted archway" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre um arco enferrujado" IndefiniteArticle="o" />
+      <zone Level="10" x="1" y="1" Load="Merge" NameContext="um arco enferrujado" />
+      <zone Level="11-13" x="1" y="1" Load="Merge" Name="" NameContext="um arco enferrujado" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="" NameContext="um arco enferrujado" />
+    </cell>
+    <cell Name="Asphalt Mines" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre as Minas de Asfalto" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" NameContext="as Minas de Asfalto" />
+      <zone Level="10" x="1" y="1" Load="Merge" NameContext="as Minas de Asfalto" />
+      <zone Level="11-14" x="0-2" y="0-2" Load="Merge" Name="poços superiores" NameContext="as Minas de Asfalto" />
+      <zone Level="15" x="0-2" y="0-2" Load="Merge" Name="poços intermediários" NameContext="as Minas de Asfalto" />
+      <zone Level="16-18" x="0-2" y="0-2" Load="Merge" Name="poços intermediários" NameContext="as Minas de Asfalto" />
+      <zone Level="19-22" x="0-2" y="0-2" Load="Merge" Name="poços profundos" NameContext="as Minas de Asfalto" />
+      <zone Level="23-27" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Darkunder" NameContext="as Minas de Asfalto" />
+      <zone Level="28" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Cidade dos Ossos" NameContext="as Minas de Asfalto" />
+      <zone Level="29" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Grande Mar" NameContext="as Minas de Asfalto" />
+      <zone Level="30-35" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Túneis de Ur" NameContext="as Minas de Asfalto" />
+      <zone Level="36-40" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="Vastidão Turbilhonante" NameContext="as Minas de Asfalto" />
+      <zone Level="40" x="1" y="1" Load="Merge" ProperName="true" Name="Vastidão Turbilhonante" NameContext="as Minas de Asfalto" />
+    </cell>
+    <cell Name="Bethesda Susa" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre Bethesda Susa" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="arredores" NameContext="Bethesda Susa" IndefiniteArticle="os" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Bethesda Susa" />
+      <zone Level="11-26" x="1" y="1" Load="Merge" Name="túneis" NameContext="Bethesda Susa" />
+      <zone Level="11" x="1" y="0" Load="Merge" Name="passagem do rio" NameContext="Bethesda Susa" />
+      <zone Level="11" x="1" y="1" Load="Merge" Name="cais em ruínas" NameContext="Bethesda Susa" />
+      <zone Level="11" x="1" y="2" Load="Merge" Name="passagem do rio" NameContext="Bethesda Susa" />
+      <zone Level="12" x="1" y="1" Load="Merge" Name="poças de cura" NameContext="Bethesda Susa" />
+      <zone Level="13" x="1" y="1" Load="Merge" Name="poças de cura" NameContext="Bethesda Susa" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="poças de cura" NameContext="Bethesda Susa" />
+      <zone Level="15" x="1" y="1" Load="Merge" Name="ala abandonada" NameContext="Bethesda Susa" />
+      <zone Level="16-17" x="1" y="1" Load="Merge" Name="ala em ruínas" NameContext="Bethesda Susa" />
+      <zone Level="18" x="1" y="1" Load="Merge" Name="ala em ruínas" NameContext="Bethesda Susa" />
+      <zone Level="19-20" x="1" y="1" Load="Merge" Name="ala em ruínas" NameContext="Bethesda Susa" />
+      <zone Level="21" x="1" y="1" Load="Merge" Name="ala abandonada" NameContext="Bethesda Susa" />
+      <zone Level="22" x="1" y="1" Load="Merge" Name="ala abandonada" NameContext="Bethesda Susa" />
+      <zone Level="23" x="1" y="1" Load="Merge" Name="ala de cibernética" NameContext="Bethesda Susa" />
+      <zone Level="24" x="1" y="1" Load="Merge" ProperName="true" Name="Cryobarrio" NameContext="Bethesda Susa" />
+      <zone Level="25" x="1" y="1" Load="Merge" ProperName="true" Name="Cryobarrio" NameContext="Bethesda Susa" />
+      <zone Level="26" x="1" y="1" Load="Merge" ProperName="true" Name="Templo da Rocha" NameContext="Bethesda Susa" />
+      <zone Level="27-30" x="1" y="1" Load="Merge" Name="cavernas subterrâneas" />
+      <zone Level="31-40" x="1" y="1" Load="Merge" Name="cavernas subterrâneas" />
+      <zone Level="41-49" x="1" y="1" Load="Merge" Name="cavernas subterrâneas" />
+    </cell>
+    <cell Name="BananaGrove" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre um bananal" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="bananal" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="bananal subterrâneo" />
+    </cell>
+    <cell Name="TheSpindle" Load="Merge">
+      <zone Level="0-9" x="0-2" y="0-2" Load="Merge" Name="céu ao redor do Fuso" IndefiniteArticle="o" />
+      <zone Level="11" x="0-2" y="0-2" Load="Merge" Name="Catacumbas do Povo" NameContext="a Tumba dos Devoradores" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="nervura estrutural" NameContext="a Tumba dos Devoradores" />
+      <zone Level="10" x="1" y="2" Load="Merge" Name="Grande Vestíbulo" NameContext="a Tumba dos Devoradores" />
+      <zone Level="10" x="0" y="2" Load="Merge" Name="Grande Vestíbulo" NameContext="a Tumba dos Devoradores" />
+      <zone Level="10" x="0" y="0" Load="Merge" Name="Grande Vestíbulo" NameContext="a Tumba dos Devoradores" />
+      <zone Level="10" x="0" y="1" Load="Merge" Name="Grande Vestíbulo" NameContext="a Tumba dos Devoradores" />
+      <zone Level="10" x="2" y="0" Load="Merge" Name="corredor de acesso" NameContext="a Tumba dos Devoradores" />
+      <zone Level="10" x="2" y="2" Load="Merge" Name="corredor de acesso" NameContext="a Tumba dos Devoradores" />
+      <zone Level="9" x="0" y="0-2" Load="Merge" Name="Columbário: Proprietários e Mutadores" NameContext="a Tumba dos Devoradores" />
+      <zone Level="9" x="1-2" y="0" Load="Merge" Name="Crematório" NameContext="a Tumba dos Devoradores" />
+      <zone Level="9" x="1-2" y="2" Load="Merge" Name="Crematório" NameContext="a Tumba dos Devoradores" />
+      <zone Level="9" x="2" y="1" Load="Merge" Name="Sala de Máquinas do Crematório" NameContext="a Tumba dos Devoradores" />
+      <zone Level="8" x="0-2" y="0-2" Load="Merge" Name="Criptas Inferiores: Guerreiros e Tutores" NameContext="a Tumba dos Devoradores" />
+      <zone Level="8" x="1" y="1" Load="Merge" Name="Canal do Fuso" IndefiniteArticle="o" />
+      <zone Level="7" x="0-2" y="0-2" Load="Merge" Name="Criptas Superiores: Sacerdotes e Famílias Reais" NameContext="a Tumba dos Devoradores" />
+      <zone Level="7" x="1" y="1" Load="Merge" Name="Canal do Fuso" IndefiniteArticle="o" />
+      <zone Level="6" x="0-2" y="0-2" Load="Merge" Name="nervura estrutural" NameContext="a Tumba dos Devoradores" />
+      <zone Level="6" x="0" y="2" Load="Merge" Name="Via Liminar" NameContext="a Tumba dos Devoradores" />
+      <zone Level="5" x="0" y="2" Load="Merge" Name="Tumba de =sultan:1=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="5" x="0" y="1" Load="Merge" Name="Tumba de =sultan:1=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="5" x="0" y="0" Load="Merge" Name="Tumba de =sultan:1=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="5" x="1" y="0" Load="Merge" Name="Tumba de =sultan:1=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="5" x="2" y="0" Load="Merge" Name="Tumba de =sultan:1=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="5" x="2" y="1" Load="Merge" Name="Tumba de =sultan:1=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="5" x="2" y="2" Load="Merge" Name="Tumba de =sultan:1=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="4" x="0" y="2" Load="Merge" Name="Tumba de =sultan:2=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="4" x="0" y="1" Load="Merge" Name="Tumba de =sultan:2=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="4" x="0" y="0" Load="Merge" Name="Tumba de =sultan:2=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="4" x="1" y="0" Load="Merge" Name="Tumba de =sultan:2=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="4" x="2" y="0" Load="Merge" Name="Tumba de =sultan:2=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="4" x="2" y="1" Load="Merge" Name="Tumba de =sultan:2=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="4" x="2" y="2" Load="Merge" Name="Tumba de =sultan:2=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="3" x="0" y="2" Load="Merge" Name="Tumba de =sultan:3=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="3" x="0" y="1" Load="Merge" Name="Tumba de =sultan:3=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="3" x="0" y="0" Load="Merge" Name="Tumba de =sultan:3=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="3" x="1" y="0" Load="Merge" Name="Tumba de =sultan:3=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="3" x="2" y="0" Load="Merge" Name="Tumba de =sultan:3=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="3" x="2" y="1" Load="Merge" Name="Tumba de =sultan:3=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="3" x="2" y="2" Load="Merge" Name="Tumba de =sultan:3=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="2" x="0" y="2" Load="Merge" Name="Tumba de =sultan:4=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="2" x="0" y="1" Load="Merge" Name="Tumba de =sultan:4=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="2" x="0" y="0" Load="Merge" Name="Tumba de =sultan:4=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="2" x="1" y="0" Load="Merge" Name="Tumba de =sultan:4=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="2" x="2" y="0" Load="Merge" Name="Tumba de =sultan:4=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="2" x="2" y="1" Load="Merge" Name="Tumba de =sultan:4=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="2" x="2" y="2" Load="Merge" Name="Tumba de =sultan:4=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="1" x="0" y="2" Load="Merge" Name="Tumba de =sultan:5=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="1" x="0" y="1" Load="Merge" Name="Tumba de =sultan:5=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="1" x="0" y="0" Load="Merge" Name="Tumba de =sultan:5=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="1" x="1" y="0" Load="Merge" Name="Tumba de =sultan:5=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="1" x="2" y="0" Load="Merge" Name="Tumba de =sultan:5=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="1" x="2" y="1" Load="Merge" Name="Tumba de =sultan:5=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="1" x="2" y="2" Load="Merge" Name="Tumba de =sultan:5=" NameContext="a Tumba dos Devoradores" />
+      <zone Level="0" x="0" y="2" Load="Merge" Name="tumba inacabada" NameContext="a Tumba dos Devoradores" />
+      <zone Level="0" x="0" y="1" Load="Merge" Name="tumba inacabada" NameContext="a Tumba dos Devoradores" />
+      <zone Level="0" x="0" y="0" Load="Merge" Name="tumba inacabada" NameContext="a Tumba dos Devoradores" />
+      <zone Level="0" x="1" y="0" Load="Merge" Name="tumba inacabada" NameContext="a Tumba dos Devoradores" />
+      <zone Level="0" x="2" y="0" Load="Merge" Name="tumba inacabada" NameContext="a Tumba dos Devoradores" />
+      <zone Level="0" x="2" y="1" Load="Merge" Name="tumba inacabada" NameContext="a Tumba dos Devoradores" />
+      <zone Level="0" x="2" y="2" Load="Merge" Name="tumba inacabada" NameContext="a Tumba dos Devoradores" />
+      <zone Level="0-14" x="1" y="1" Load="Merge" Name="Canal do Fuso" IndefiniteArticle="o" />
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Câmara da Ascensão" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="Baía da Amarra" IndefiniteArticle="a" />
+      <zone Level="0-5" x="1" y="2" Load="Merge" Name="céu ao redor do Fuso" IndefiniteArticle="o" />
+    </cell>
+    <cell Name="Omonporch" Load="Merge">
+      <zone Level="6-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre Omonporch" IndefiniteArticle="o" />
+      <zone Level="0-5" x="1" y="0" Load="Merge" Name="céu sobre Omonporch" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="" NameContext="Omonporch" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="bananal subterrâneo" />
+      <zone Level="10" x="1" y="0" Load="Merge" Name="Arcada até os Portões Gêmeos" NameContext="Omonporch" />
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Corte dos Sultões" NameContext="Omonporch" />
+      <zone Level="10" x="0" y="0" Load="Merge" ProperName="true" Name="Ezra" />
+    </cell>
+    <cell Name="Redrock" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre Pedra Vermelha" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="arredores" NameContext="Pedra Vermelha" IndefiniteArticle="os" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="Pedra Vermelha" />
+      <zone Level="11" x="1" y="1" Load="Merge" Name="" NameContext="Pedra Vermelha" />
+      <zone Level="12" x="1" y="1" Load="Merge" Name="" NameContext="Pedra Vermelha" />
+      <zone Level="13" x="1" y="1" Load="Merge" Name="" NameContext="Pedra Vermelha" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="" NameContext="Pedra Vermelha" />
+      <zone Level="14" x="1" y="2" Load="Merge" Name="" NameContext="Pedra Vermelha" />
+    </cell>
+    <cell Name="JoppaRedrockChannel" Load="Merge">
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="pântano salgado" />
+      <zone Level="14" x="1" y="0" Load="Merge" Name="túnel alagado" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="túnel alagado" />
+      <zone Level="14" x="1" y="2" Load="Merge" Name="túnel alagado" />
+    </cell>
+    <cell Name="RuinsCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre umas ruínas" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="ruínas" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="ruínas subterrâneas" />
+      <zone Level="16-20" x="0-2" y="0-2" Load="Merge" Name="ruínas subterrâneas" />
+      <zone Level="21-30" x="0-2" y="0-2" Load="Merge" Name="ruínas subterrâneas" />
+      <zone Level="31-40" x="0-2" y="0-2" Load="Merge" Name="ruínas subterrâneas" />
+    </cell>
+    <cell Name="BaroqueRuinsCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre umas ruínas barrocas" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="ruínas barrocas" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="ruínas barrocas subterrâneas" />
+      <zone Level="16-30" x="0-2" y="0-2" Load="Merge" Name="ruínas barrocas subterrâneas" />
+      <zone Level="31-40" x="0-2" y="0-2" Load="Merge" Name="ruínas barrocas subterrâneas" />
+    </cell>
+    <cell Name="JoppaTutorialArea" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="céu sobre o pântano salgado" IndefiniteArticle="o" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="pântano salgado" />
+      <zone Level="10" x="1" y="1" Load="Merge" Name="pântano salgado" />
+      <zone Level="10" x="1" y="0" Load="Merge" Name="pântano salgado" />
+      <zone Level="11" x="1" y="1" Load="Merge" Name="pântano salgado" />
+      <zone Level="11" x="1" y="0" Load="Merge" Name="pântano salgado" />
+    </cell>
+  </world>
+  <world Name="NorthSheva" Load="Merge" DisplayName="O North Sheva">
+    <cell Name="DefaultNorthShevaCell" Load="Merge">
+      <zone Level="0-9" x="0-2" y="0-2" Load="Merge" Name="órbita alta" />
+    </cell>
+    <cell Name="ArrivariumCell" Load="Merge">
+      <zone Level="10" x="1" y="0" Load="Merge" Name="Arrivarium" NameContext="o North Sheva" />
+    </cell>
+    <cell Name="EarthGateCell" Load="Merge">
+      <zone Level="10" x="1" y="0" Load="Merge" Name="Portão da Terra" NameContext="o North Sheva" IndefiniteArticle="o" />
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Muralha Negra" NameContext="o North Sheva" IndefiniteArticle="a" />
+      <zone Level="10" x="1" y="2" Load="Merge" Name="Muralha Negra" NameContext="o North Sheva" IndefiniteArticle="a" />
+    </cell>
+    <cell Name="TifaretCell" Load="Merge">
+      <zone Level="10" x="1" y="2" Load="Merge" Name="Escada Rasa" NameContext="o North Sheva" />
+      <zone Level="9" x="1" y="2" Load="Merge" Name="Escada Rasa" NameContext="o North Sheva" />
+      <zone Level="8" x="1" y="2" Load="Merge" Name="Ponte dos Eidolons" NameContext="o North Sheva" />
+      <zone Level="8" x="2" y="2" Load="Merge" Name="Ponta de Tifaret" NameContext="o North Sheva" />
+    </cell>
+    <cell Name="ArkStopCell" Load="Merge">
+      <zone Level="10" x="1" y="0" Load="Merge" Name="Arca do Norte" NameContext="o North Sheva" IndefiniteArticle="a" />
+      <zone Level="10" x="0" y="0" Load="Merge" Name="Arca do Norte" NameContext="o North Sheva" IndefiniteArticle="a" />
+    </cell>
+    <cell Name="ArkArchCell" Load="Merge">
+      <zone Level="10" x="1" y="2" Load="Merge" Name="Arco Protetor" NameContext="a Arca do Norte" />
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Arco Protetor" NameContext="a Arca do Norte" />
+      <zone Level="10" x="1" y="0" Load="Merge" Name="Arco Protetor" NameContext="a Arca do Norte" />
+    </cell>
+    <cell Name="ArkSiachCell" Load="Merge">
+      <zone Level="10" x="1" y="2" Load="Merge" Name="O Grande Siach" NameContext="a Arca do Norte" />
+      <zone Level="10" x="2" y="2" Load="Merge" Name="espaço esculpido em madeira" NameContext="a Arca do Norte" IndefiniteArticle="um" />
+    </cell>
+    <cell Name="QuayStopCell" Load="Merge">
+      <zone Level="10" x="2" y="2" Load="Merge" Name="Starfarer's Quay" NameContext="o North Sheva" />
+    </cell>
+    <cell Name="QuayCellSurface" Load="Merge">
+      <zone Level="10" x="0" y="2" Load="Merge" Name="charnecas do norte" NameContext="Starfarer's Quay" />
+    </cell>
+    <cell Name="QuayCell" Load="Merge">
+      <zone Level="10" x="0" y="0" Load="Merge" Name="charnecas do norte" NameContext="Starfarer's Quay" />
+      <zone Level="10" x="0" y="1" Load="Merge" Name="charnecas do norte" NameContext="Starfarer's Quay" />
+    </cell>
+    <cell Name="StarOrchidTempleCell" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" Name="Templo da Orquídea Estelar" />
+      <zone Level="9" x="1" y="1" Load="Merge" Name="Templo da Orquídea Estelar" />
+      <zone Level="8" x="1" y="1" Load="Merge" Name="Templo da Orquídea Estelar" />
+    </cell>
+  </world>
+</worlds>

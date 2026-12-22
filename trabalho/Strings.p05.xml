@@ -1,0 +1,553 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:estão interessados:está interessado= em trocar segredos sobre =sultanTerm|plural= que admiram ou desprezam e em ouvir fofocas a respeito deles.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in trading secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">Eles também se interessam em trocar segredos sobre =sultanTerm|plural= que admiram ou desprezam e em ouvir fofocas sobre eles mesmos.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:estão interessados:está interessado= em saber sobre =sultanTerm|plural= que admiram ou desprezam e em ouvir fofocas a respeito deles.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in learning about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">Eles também se interessam em aprender sobre =sultanTerm|plural= que admiram ou desprezam e em ouvir fofocas sobre eles mesmos.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:estão interessados:está interessado= em compartilhar segredos sobre =sultanTerm|plural= que admiram ou desprezam e em ouvir fofocas a respeito deles.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in sharing secrets about =sultanTerm|plural= they admire or despise and hearing gossip that's about them.">Eles também se interessam em compartilhar segredos sobre =sultanTerm|plural= que admiram ou desprezam e em ouvir fofocas sobre eles mesmos.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in hearing gossip that's about them.">=faction.FormattedName|rules= =faction.ifPlural:estão interessados:está interessado= em ouvir fofocas a respeito deles.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in hearing gossip that's about them.">Eles também se interessam em ouvir fofocas sobre eles mesmos.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in trading secrets about =sultanTerm|plural= they admire or despise.">=faction.FormattedName|rules= =faction.ifPlural:estão interessados:está interessado= em trocar segredos sobre =sultanTerm|plural= que admiram ou desprezam.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in trading secrets about =sultanTerm|plural= they admire or despise.">Eles também se interessam em trocar segredos sobre =sultanTerm|plural= que admiram ou desprezam.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in learning about =sultanTerm|plural= they admire or despise.">=faction.FormattedName|rules= =faction.ifPlural:estão interessados:está interessado= em saber sobre =sultanTerm|plural= que admiram ou desprezam.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in learning about =sultanTerm|plural= they admire or despise.">Eles também se interessam em aprender sobre =sultanTerm|plural= que admiram ou desprezam.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="=faction.FormattedName|rules= =faction.ifPlural:are:is= interested in sharing secrets about =sultanTerm|plural= they admire or despise.">=faction.FormattedName|rules= =faction.ifPlural:estão interessados:está interessado= em compartilhar segredos sobre =sultanTerm|plural= que admiram ou desprezam.</string>
+  <string Context="Faction Secret Description Extra (fragment)" ID="They're also interested in sharing secrets about =sultanTerm|plural= they admire or despise.">Eles também se interessam em compartilhar segredos sobre =sultanTerm|plural= que admiram ou desprezam.</string>
+  <string Context="Faction Secret Description (extras)" ID="=fragments.join: =">=fragments.join: =</string>
+  <string Context="Faction Default Rank Term" ID="rank">posto</string>
+  <string Context="Faction FormattedName" ID="=withArticle.if:the ==displayName=">=withArticle.if:the ==displayName=</string>
+  <string Context="Faction Heirloom Name" ID="=spice:elements.$element.adjectives.!random= =spice:itemTypes.$type.!random= of =namedRuin=">=spice:itemTypes.$type.!random= =spice:elements.$element.adjectives.!random= de =namedRuin=</string>
+  <string Context="Faction Heirloom Article" ID="the">o(a)</string>
+  <string Context="Faction Heirloom Name" ID="=spice:history.relics.names.!random=">=spice:history.relics.names.!random=</string>
+  <string Context="Faction Worshippable Name" ID="=subject.worshippedAs=">=subject.worshippedAs=</string>
+  <string Context="Faction Memorial Name" ID="=subject.refname:Memorial:long|strip=">=subject.refname:Memorial:long|strip=</string>
+  <string Context="FactionInterest" ID="all sorts of gossip">todo tipo de fofoca</string>
+  <string Context="FactionInterest" ID="all sultans">todos os sultões</string>
+  <string Context="FactionInterest" ID="technology">tecnologia</string>
+  <string Context="FactionInterest" ID="the locations of becoming nooks">a localização de nichos do devir</string>
+  <string Context="FactionInterest" ID="the locations of all settlements">a localização de todos os assentamentos</string>
+  <string Context="FactionInterest" ID="the locations of Consortium merchants">a localização de mercadores do Consórcio</string>
+  <string Context="FactionInterest" ID="all underground locations">todos os locais subterrâneos</string>
+  <string Context="FactionInterest" ID="locations in the mountains">locais nas montanhas</string>
+  <string Context="FactionInterest" ID="locations in the jungle">locais na selva</string>
+  <string Context="FactionInterest" ID="locations in the banana grove">locais no bananal</string>
+  <string Context="FactionInterest" ID="locations in the salt dunes">locais nas dunas de sal</string>
+  <string Context="FactionInterest" ID="locations in the salt marsh">locais no pântano salgado</string>
+  <string Context="FactionInterest" ID="locations in the desert canyons">locais nos cânions do deserto</string>
+  <string Context="FactionInterest" ID="locations in the flower fields">locais nos campos de flores</string>
+  <string Context="FactionInterest" ID="the locations of fungus forests">a localização de florestas de fungos</string>
+  <string Context="FactionInterest" ID="locations around Lake Hinnom">locais ao redor do Lago Hinnom</string>
+  <string Context="FactionInterest" ID="locations in the Palladium Reef">locais no Recife de Paládio</string>
+  <string Context="FactionInterest" ID="locations in the Moon Stair">locais na Moon Stair</string>
+  <string Context="FactionInterest" ID="the locations of Girsh lairs">a localização de covis Girsh</string>
+  <string Context="FactionInterest" ID="books">livros</string>
+  <string Context="FactionInterest" ID="the locations of ruins">a localização de ruínas</string>
+  <string Context="FactionInterest" ID="the locations of historic sites">a localização de sítios históricos</string>
+  <string Context="FactionInterest" ID="the locations of other dromad merchants">a localização de outros mercadores camelita</string>
+  <string Context="FactionInterest" ID="the locations of dromad merchants">a localização de mercadores camelita</string>
+  <string Context="FactionInterest" ID="the locations of other merchants">a localização de outros mercadores</string>
+  <string Context="FactionInterest" ID="the locations of merchants">a localização de mercadores</string>
+  <string Context="FactionInterest" ID="the locations of slime bogs">a localização de lodaçais de gosma</string>
+  <string Context="FactionInterest" ID="the locations of rust bogs">a localização de lodaçais de ferrugem</string>
+  <string Context="FactionInterest" ID="the locations of oddities">a localização de curiosidades</string>
+  <string Context="FactionInterest" ID="all weep locations">todos os locais de minadouros</string>
+  <string Context="FactionInterest" ID="cooking recipes">receitas culinárias</string>
+  <string Context="FactionInterest" ID="the location of Stopsvalinn">a localização de Stopsvalinn</string>
+  <string Context="FactionInterest" ID="the locations of storied items">a localização de itens lendários</string>
+  <string Context="FactionInterest" ID="locations along mountain streams">locais ao longo de riachos de montanha</string>
+  <string Context="FactionInterest" ID="the darkling star">a estrela sombria</string>
+  <string Context="FactionInterest" ID="Resheph's healer Rebekah">Rebekah, a curandeira de Resheph</string>
+  <string Context="FactionInterest" ID="sultan tomb inscriptions">inscrições tumulares dos sultões</string>
+  <string Context="FactionInterest" ID="the location of the ancestral bracelet Kindrish">a localização do bracelete ancestral Kindrish</string>
+  <string Context="FactionInterest" ID="the location of ichor merchants">a localização de mercadores de icor</string>
+  <string Context="FactionInterest" ID="the location of girsh nephilim">a localização dos nefilins girsh</string>
+  <string Context="FactionInterest" ID="everything">tudo</string>
+  <string Context="FactionInterest (should never be used except mods, and river is untranslated)" ID="locations along the River =@river|capitalize=">locais ao longo do rio =@river|capitalize=</string>
+  <string Context="FactionInterest (should never be used except mods, and river is untranslated)" ID="locations in the River =@river|capitalize='s duskwaters">locais nas águas crepusculares do rio =@river|capitalize='s</string>
+  <string Context="FactionInterest" ID="the locations of =subject.name|plural|possessive= =subject.lair|plural=">a localização de =subject.lair|plural= de =subject.name|plural|possessive=</string>
+  <string Context="FactionInterest" ID="gossip that's about them">fofocas sobre eles mesmos</string>
+  <string Context="FactionInterest" ID="gossip that's about =faction.formattedName=">fofocas sobre =faction.formattedName=</string>
+  <string Context="FactionInterest" ID="gossip that's about =faction=">fofocas sobre =faction=</string>
+  <string Context="FactionInterest" ID="the locations of Putus Templar enclaves">a localização dos enclaves dos Putus Templar</string>
+  <string Context="FactionInterest" ID="Oboroqoru's lair">o covil de Oboroqoru</string>
+  <string Context="FactionInterest" ID="the locations of cat lairs">a localização de covis de felinos</string>
+  <string Context="FactionInterest" ID="the locations of insect lairs">a localização de covis de insetos</string>
+  <string Context="FactionInterest" ID="the locations of ape lairs">a localização de covis de símios</string>
+  <string Context="FactionInterest" ID="the locations of baboon lairs">a localização de covis de babuínos</string>
+  <string Context="FactionInterest" ID="the locations of humanoid lairs">a localização de covis de humanoides</string>
+  <string Context="FactionInterest" ID="the locations of robot lairs">a localização de covis de robôs</string>
+  <string Context="FactionInterest" ID="the locations of flower lairs">a localização de covis de flores</string>
+  <string Context="FactionInterest" ID="the locations of bird lairs">a localização de covis de aves</string>
+  <string Context="FactionInterest" ID="the locations of fish lairs">a localização de covis de peixes</string>
+  <string Context="FactionInterest" ID="the locations of frog lairs">a localização de covis de sapos</string>
+  <string Context="FactionInterest" ID="the locations of winged mammal lairs">a localização de covis de mamíferos alados</string>
+  <string Context="FactionInterest" ID="the locations of other ape lairs">a localização de outros covis de símios</string>
+  <string Context="FactionInterest" ID="the locations of other baboon lairs">a localização de outros covis de babuínos</string>
+  <string Context="FactionInterest (should never be used except mods, and tagList is untranslated)" ID="the locations of other =@tagList.join: |pluralize=">os locais de outros =@tagList.join: |pluralize=</string>
+  <string Context="FactionInterest" ID="the locations of their forts">a localização de seus fortes</string>
+  <string Context="FactionInterest" ID="the locations of snapjaw forts">a localização de fortes de estalaqueixos</string>
+  <string Context="FactionInterest" ID="the locations of pig farms">a localização de criações de porcos</string>
+  <string Context="FactionInterest" ID="the locations of apple farms">a localização de pomares de maçã</string>
+  <string Context="FactionInterest" ID="the locations of humanoid settlements">a localização de assentamentos humanoides</string>
+  <string Context="FactionInterest" ID="the locations of goatfolk settlements">a localização de assentamentos de homens-bode</string>
+  <string Context="FactionInterest" ID="the locations of =liquid.name|strip= weeps">a localização de minadouros de =liquid.name|strip=</string>
+  <string Context="FactionInterest" ID="the locations of humanoid merchants">a localização de mercadores humanoides</string>
+  <string Context="FactionInterest (should never be used except mods, and tagList is untranslated)" ID="the locations of =@tagList.join: |pluralize=">os locais de =@tagList.join: |pluralize=</string>
+  <string Context="Factions Loading Status Bar" ID="Loading Factions.xml">Carregando Factions.xml</string>
+  <string Context="Reputation SetFactionRank Promoted capitalize" ID="You are promoted to the =faction.rankTerm= of =faction.rank#rank|capitalize.if#capitalize=.">Você é promovido ao posto de =faction.rankTerm= de =faction.rank#rank|capitalize.if#capitalize=.</string>
+  <string Context="Reputation Modify WithBecauseTarget" ID="Because they =becauseVerb= =object.refname:long:withTitles:withIndefiniteArticle|strip=, your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=.">Porque eles =becauseVerb= =object.refname:long:withTitles:withIndefiniteArticle|strip=, sua reputação com =faction.the.name|color:C= =amount.sign:diminuiu:aumentou= em =amount.abs|color.sign#amount= para =newRep|color#repColor=.</string>
+  <string Context="Reputation Modify NoBecauseTarget" ID="Your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=.">Sua reputação com =faction.the.name|color:C= =amount.sign:diminuiu:aumentou= em =amount.abs|color.sign#amount= para =newRep|color#repColor=.</string>
+  <string Context="Reputation Modify BecameLoved" ID="You are now {{=repColor=|loved}} by =faction.the.name|color:C=.">Agora você é {{=repColor=|amado}} por =faction.por.the.name|color:C=.</string>
+  <string Context="Reputation Modify BecameLiked" ID="You are now {{=repColor=|favored}} by =faction.the.name|color:C=.">Agora você é {{=repColor=|favorecido}} por =faction.por.the.name|color:C=.</string>
+  <string Context="Reputation Modify BecameIndifferent" ID="=faction.The.name= =faction.ifPlural:are:is= now {{=repColor=|indifferent}} to you.">=faction.The.name= agora =faction.ifPlural:têm:tem= {{=repColor=|indiferença}} por você.</string>
+  <string Context="Reputation Modify BecameDisliked" ID="You are now {{=repColor=|disliked}} by =faction.the.name|color:C=.">Agora você é {{=repColor=|malvisto}} por =faction.por.the.name|color:C=.</string>
+  <string Context="Reputation Modify BecameHated" ID="You are now {{=repColor=|despised}} by =faction.the.name|color:C=.">Agora você é {{=repColor=|desprezado}} por =faction.por.the.name|color:C=.</string>
+  <string Context="Reputation Modify BecameLoved Accomplishment Basic Text" ID="You became loved among =faction.the.name= and were treated as one of their own.">Você conquistou o carinho de =faction.de.the.name= e foi tratado como um dos seus.</string>
+  <string Context="Reputation Modify BecameLoved Accomplishment Mural" ID="While wandering around =player.zone.prosaic|initLowerIfArticle=, =name= stumbled upon a clan of =faction.the.name= performing a secret ritual. Because of =player.possessive= =spice:elements.$domain.quality.!random=, they accepted =player.objective= and taught =player.objective= their secrets.">Ao vagar por =player.zone.prosaic|initLowerIfArticle=, =name= tropeçou num clã de =faction.de.the.name= realizando um ritual secreto. Em razão de =spice:elements.$domain.quality.!random=, eles aceitaram =player.objective= e lhe ensinaram seus segredos.</string>
+  <string Context="Reputation Modify BecameLoved Accomplishment Gospel" ID="Deep in the wilds of =player.zone.prosaic|initLowerIfArticle=, =name= stumbled upon a clan of =faction.the.name= performing a secret ritual. Because of =player.possessive= =spice:elements.$domain.quality.!random=, they accepted =player.objective= and taught =player.objective= their secrets.">No fundo dos ermos de =player.zone.prosaic|initLowerIfArticle=, =name= tropeçou num clã de =faction.de.the.name= realizando um ritual secreto. Em razão de =spice:elements.$domain.quality.!random=, eles aceitaram =player.objective= e lhe ensinaram seus segredos.</string>
+  <string Context="Bodies Loading Status Bar" ID="Loading Bodies.xml">Carregando Bodies.xml</string>
+  <string Context="BodyPart Cybernetics Install Message" ID="You installed =cybernetic.isPlural:some:a= cybernetic =cybernetic.basename= and came one step closer to the Grand Unification.">Você instalou =cybernetic.isPlural:some:a= =cybernetic.basename= cibernético(a) e chegou um passo mais perto da Grande Unificação.</string>
+  <string Context="BodyPart Cybernetics Install Mural" ID="Gaze upon the sublime body of =name=! See the glistening =cybernetic.basename=!">Contemplai o corpo sublime de =name=! Vede o(a) =cybernetic.basename= reluzente!</string>
+  <string Context="BodyPart Cybernetics Install Gospel" ID="While wandering around =player.terrain.t=, =name= stumbled upon a clan of machine folk. Because of =player.name's|strip= =spice:elements.$element.quality.!random=, they accepted =player.objective= into their fold and helped =player.objective= Become by installing =cybernetic.a.name|strip=.">Enquanto vagava por =player.terrain.t=, =name= deparou com um clã de gente-máquina. Por causa de =spice:elements.$element.quality.!random= =player.name's|strip=, eles acolheram =player.objective= em seu meio e ajudaram =player.objective= a Se Tornar instalando =cybernetic.a.name|strip=.</string>
+  <string Context="BodyPart Equip Fail Too Large" ID="This item is too large for you to equip.">Este item é grande demais para você equipar.</string>
+  <string Context="BodyPart Equip Fail Too Small" ID="This item is too small for you to equip.">Este item é pequeno demais para você equipar.</string>
+  <string Context="BodyPart Equip Need Another Slot" ID="You need =hasAny.if:another:a= free =slotType= slot to equip that!">Você precisa de =hasAny.if:another:a= espaço livre de =slotType= para equipar isso!</string>
+  <string Context="BodyPart Equip Need Slots" ID="You need another =shortBy.cardinal= free =slotType= slots to equip that!">Você precisa de mais =shortBy.cardinal= espaços livres de =slotType= para equipar isso!</string>
+  <string Context="BodyPart Equip Need Slot" ID="You need another free =bodyPartType.type= slot to equip that!">Você precisa de mais um espaço livre de =bodyPartType.type= para equipar isso!</string>
+  <string Context="BodyPart Equip Need Slots" ID="You need another =shortBy.cardinal= free =bodyPartType.type= slots to equip that!">Você precisa de mais =shortBy.cardinal= espaços livres de =bodyPartType.type= para equipar isso!</string>
+  <string Context="BodyPart Preferred Switch in Combat" ID="You can't switch primary limbs in combat.">Você não pode trocar de membro principal em combate.</string>
+  <string Context="BodyPart Preferred Switch Cannot be Primary" ID="This body part cannot be set as your primary.">Esta parte do corpo não pode ser definida como principal.</string>
+  <string Context="BodyPart Drop Held Item" ID="=subject.The.name's= =object.name= =object.verb:fall= to the ground.">O item =object.name= =subject.the.name's= =object.verb:cair= no chão.</string>
+  <string Context="Baetyl Loading Status Bar" ID="Loading SparkingBaetyls.xml">Carregando SparkingBaetyls.xml</string>
+  <string Context="CreatureRegionSpice builder - description postifx" ID="Time in =locale= has altered =pronouns.possessive= features -- =fragments.commaList= -- and given them =cast=.">O tempo em =locale= alterou os traços =pronouns.possessive= -- =fragments.commaList= -- e lhes conferiu =cast=.</string>
+  <string Context="Roboticized ObjectBuilder - Prefix Name default" ID="{{c|mechanical}}">{{c|mecânico}}</string>
+  <string Context="Roboticized ObjectBuilder - Postfix Description default" ID="There is a low, persistent hum emanating outward.">Um zumbido baixo e persistente emana dele.</string>
+  <string Context="Tattooed Apply Text" ID="=markovTattoo|initLower=">=markovTattoo|initLower=</string>
+  <string Context="Calendar Month" ID="Nivvun Ut">Nivvun Ut</string>
+  <string Context="Calendar Month" ID="Iyur Ut">Iyur Ut</string>
+  <string Context="Calendar Month" ID="Simmun Ut">Simmun Ut</string>
+  <string Context="Calendar Month" ID="Tuum Ut">Tuum Ut</string>
+  <string Context="Calendar Month" ID="Ubu Ut">Ubu Ut</string>
+  <string Context="Calendar Month" ID="Uulu Ut">Uulu Ut</string>
+  <string Context="Calendar Month" ID="Ut yara Ux">Ut yara Ux</string>
+  <string Context="Calendar Month" ID="Tishru i Ux">Tishru i Ux</string>
+  <string Context="Calendar Month" ID="Tishru ii Ux">Tishru ii Ux</string>
+  <string Context="Calendar Month" ID="Kisu Ux">Kisu Ux</string>
+  <string Context="Calendar Month" ID="Tebet Ux">Tebet Ux</string>
+  <string Context="Calendar Month" ID="Shwut Ux">Shwut Ux</string>
+  <string Context="Calendar Month" ID="Uru Ux">Uru Ux</string>
+  <string Context="Calendar MarginaliaTime" ID="On the =time.day= of =time.month=">No =time.day= de =time.month=</string>
+  <string Context="Calendar Day" ID="=time.day=">=time.day=</string>
+  <string Context="Calendar TimeOfDay" ID="Beetle Moon Zenith">Zênite da Lua do Besouro</string>
+  <string Context="Calendar TimeOfDay" ID="Waning Beetle Moon">Lua do Besouro Minguante</string>
+  <string Context="Calendar TimeOfDay" ID="The Shallows">Os Baixios</string>
+  <string Context="Calendar TimeOfDay" ID="Harvest Dawn">Aurora da Colheita</string>
+  <string Context="Calendar TimeOfDay" ID="Waxing Salt Sun">Sol de Sal Crescente</string>
+  <string Context="Calendar TimeOfDay" ID="High Salt Sun">Alto Sol de Sal</string>
+  <string Context="Calendar TimeOfDay" ID="Waning Salt Sun">Sol de Sal Minguante</string>
+  <string Context="Calendar TimeOfDay" ID="Hindsun">Pós-sol</string>
+  <string Context="Calendar TimeOfDay" ID="Jeweled Dusk">Crepúsculo Joiado</string>
+  <string Context="Calendar TimeOfDay" ID="Waxing Beetle Moon">Lua do Besouro Crescente</string>
+  <string Context="Calendar TimeOfDay default" ID="Zero Hour">Hora Zero</string>
+  <string Context="autoActDescription (verb gerund)" ID="exploring">explorando</string>
+  <string Context="autoActDescription (verb gerund)" ID="waiting">esperando</string>
+  <string Context="autoActDescription (verb gerund)" ID="digging">cavando</string>
+  <string Context="autoActDescription (verb gerund)" ID="gathering">coletando</string>
+  <string Context="autoActDescription (verb gerund)" ID="resting">descansando</string>
+  <string Context="autoActDescription (verb gerund)" ID="attacking">atacando</string>
+  <string Context="autoActDescription (verb gerund)" ID="moving">movendo-se</string>
+  <string Context="AutoAct Interrupt Message" ID="You stop =autoActDescription= because =because=.">Você para de =autoActDescription= porque =because=.</string>
+  <string Context="AutoAct Interrupt 'because' (clause)" ID="your spacetime context is incoherent">seu contexto espaço-temporal está incoerente</string>
+  <string Context="AutoAct Interrupt 'because' (clause)" ID="you can go no further">você não pode ir mais longe</string>
+  <string Context="AutoAct Interrupt 'because' (clause)" ID="something is wrong with the spacetime connectivity of your environment">há algo errado com a conectividade espaço-temporal do seu ambiente</string>
+  <string Context="AutoAct interrupt 'because' (clause)" ID="the direction you seem to be trying to go makes no sense">a direção para onde você parece tentar ir não faz sentido</string>
+  <string Context="AutoAct interrupt 'because' (clause)" ID="you cannot keep =object.the.name= open">você não consegue deixar aberto =object.the.name=</string>
+  <string Context="AutoAct interrupt 'because' (clause)" ID="you cannot open =object.the.name=">você não consegue abrir =object.the.name=</string>
+  <string Context="AutoAct interrupt 'because' clause" ID="you cannot seem to make any progress">você parece não conseguir avançar</string>
+  <string Context="AutoAct interrupt 'because' (clause)" ID="=subject.does:are= in the way">=subject.does:estar= no caminho</string>
+  <string Context="AutoAct interrupt 'because' clause" ID="you tried to move but stayed in the same place">você tentou se mover, mas ficou no mesmo lugar</string>
+  <string Context="Cloning - Renaming a proper name" ID="clone of =subject.refname:withIndefiniteArticle=">clone de =subject.refname:withIndefiniteArticle=</string>
+  <string Context="Cloning detach message log" ID="=subject.A.name= =subject.verb:detach= from =object.the.name=!">=subject.A.name= se =subject.verb:desprender= =object.de.the.name=!</string>
+  <string Context="Cloning Accomplishment" ID="On the =day= of =month=, you multiplied.">No =day= de =month=, você se multiplicou.</string>
+  <string Context="Cloning Accomplishment muralText" ID="In the month of =month= of =year=, =player.name= immaculately birthed =player.reflexive=.">No mês de =month= de =year=, =player.name= gerou imaculadamente uma cópia de si.</string>
+  <string Context="Cloning Accomplishment gospelText" ID="In =year=, while traveling near =landmark.nearest=, =name= created a simulacrum of =player.reflexive= for the purpose of faking chariot accidents.">Em =year=, ao viajar perto de =landmark.nearest=, =name= criou um simulacro de si para forjar acidentes de carruagem.</string>
+  <string Context="ComputePower Rules Line - Increases" ID="Compute power on the local lattice increases this item's effectiveness.">O poder de computação na malha local aumenta a eficácia deste item.</string>
+  <string Context="ComputePower Rules Line - Decreases" ID="Compute power on the local lattice decreases this item's effectiveness.">O poder de computação na malha local diminui a eficácia deste item.</string>
+  <string Context="Cybernetics Chargen uninstall warning" ID="{{rules|Destroyed when uninstalled}}">{{rules|Destruído ao ser removido}}</string>
+  <string Context="Cybernetics Chargen LP cost" ID="{{rules|=blueprint.intpart:CyberneticsBaseItem:Cost=}}">{{rules|=blueprint.intpart:CyberneticsBaseItem:Cost=}}</string>
+  <string Context="Cybernetics Chargen no cyber line one" ID="{{rules|+1 Toughness}}">{{rules|+1 Vigor}}</string>
+  <string Context="Cybernetics Chargen no cyber line two" ID="{{R|-2 License Tier (down to 0)}}">{{R|-2 Nível de Licença (até 0)}}</string>
+  <string Context="Cybernetics Debug Wish 'implant'" ID="No blueprint by the name '=name=' could be found.">Nenhum blueprint com o nome '=name=' foi encontrado.</string>
+  <string Context="Cybernetics Debug Wish 'implant'" ID="The blueprint '=blueprint.name=' is not a cybernetic.">O blueprint '=blueprint.name=' não é cibernético.</string>
+  <string Context="Cybernetics Debug Wish 'implant'" ID="No body part by the name '=slot=' could be found.">Nenhuma parte do corpo com o nome '=slot=' foi encontrada.</string>
+  <string Context="Cybernetics Debug Wish 'implant'" ID="Your =part.ordinalName= =part.isPlural:are:is= implanted with =cybernetic.name=!">Seu membro (=part.ordinalName=) =part.isPlural:estão:está= com o implante =cybernetic.name=!</string>
+  <string Context="DifficultyEvaluation Impossible" ID="Impossible">Impossível</string>
+  <string Context="DifficultyEvaluation Very Tough" ID="Very Tough">Muito difícil</string>
+  <string Context="DifficultyEvaluation Tough" ID="Tough">Difícil</string>
+  <string Context="DifficultyEvaluation Average" ID="Average">Média</string>
+  <string Context="DifficultyEvaluation Easy" ID="Easy">Fácil</string>
+  <string Context="DifficultyEvaluation Trivial" ID="Trivial">Trivial</string>
+  <string Context="Disarm Message Log" ID="=subject.Does:disarm= =object.the.name= of =object.its.item#weapon=!">=subject.Does:desarmar= =object.the.name=, tirando =object.its.item#weapon=!</string>
+  <string Context="Firefighting Can't Reach" ID="You cannot reach =object.the.name:withTitles=!">Você não consegue alcançar =object.the.name:withTitles=!</string>
+  <string Context="Firefighting Rolls On Ground" ID="=subject.Does:roll= on the ground!">=subject.Does:rolar= no chão!</string>
+  <string Context="Firefighting Dodge Fail" ID="=subject.Does:try= to beat at the flames on =object.the.name=, but =object.it.does:dodge=!">=subject.Does:tentar= abafar as chamas =object.em.the.name=, mas =object.it.does:desviar=!</string>
+  <string Context="Firefighting Phase Difference" ID="=subject.Does:try= to beat at the flames on =object.the.name=, but =subject.their= =hands.name= pass through =object.them=!">=subject.Does:tentar= abafar as chamas =object.em.the.name=, mas as =hands.name= =subject.possessiveAfter:p= atravessam =object.the.name=!</string>
+  <string Context="Firefighting On Self" ID="=subject.Does:beat= at the flames with =subject.its= =hands.name=!">=subject.Does:bater= nas chamas com as =hands.name= =subject.possessiveAfter:p=!</string>
+  <string Context="Firefighting On Other" ID="=subject.Does:beat= at the flames on =object.the.name= with =subject.its= =hands.name=!">=subject.Does:bater= nas chamas =object.em.the.name= com as =hands.name= =subject.possessiveAfter:p=!</string>
+  <string Context="Firefighting No Hands" ID="You have no hands to beat at the flames with!">Você não tem mãos para abafar as chamas!</string>
+  <string Context="Firefighting No Hands - Flying" ID="You have no hands to beat at the flames with, and cannot roll on the ground because you are flying!">Você não tem mãos para abafar as chamas e não pode rolar no chão porque está voando!</string>
+  <string Context="Firefighting No Hands - Different Phase" ID="You have no hands to beat at the flames with, and cannot roll on the ground because you are phased out!">Você não tem mãos para abafar as chamas e não pode rolar no chão porque está fora de fase!</string>
+  <string Context="Firefighting No Hands, Roll On Ground Confirmation" ID="You have no hands to beat at the flames with. Do you want to roll on the ground to try to put them out?">Você não tem mãos para abafar as chamas. Quer rolar no chão para tentar apagá-las?</string>
+  <string Context="Firefighting Rolling On the Ground" ID="=subject.Does:roll= on the ground!">=subject.Does:rolar= no chão!</string>
+  <string Context="ItemNaming RelicStyleName with Zone" ID="The =spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =zone.relic.name|titleCaseWithArticle=">O(A) =spice:itemTypes.$itemType.!random|title= =spice:elements.$element.adjectives.!random|title= de =zone.relic.name|titleCaseWithArticle=</string>
+  <string Context="ItemNaming RelicStyleName" ID="=spice:history.relics.names.!random=">=spice:history.relics.names.!random=</string>
+  <string Context="MatterPhase" ID="solid">sólido</string>
+  <string Context="MatterPhase" ID="liquid">líquido</string>
+  <string Context="MatterPhase" ID="gas">gasoso</string>
+  <string Context="MatterPhase" ID="plasma">plasma</string>
+  <string Context="Generic nothing error popup message" ID="Nothing happens.">Nada acontece.</string>
+  <string Context="Statistic Modification" ID="=subject.They= =subject.ternaryVerb#positive:gain:lose:afterpronoun= {{rules|=value=}} =stat.name=!">=subject.They= =subject.ternaryVerb#positive:ganhar:perder:afterpronoun= {{rules|=value=}} =stat.name=!</string>
+  <string Context="Saving Throw Vs Axe" ID="Axe skills">perícias de Machado</string>
+  <string Context="Saving Throw Vs Beam" ID="energy beams">feixes de energia</string>
+  <string Context="Saving Throw Vs Blade" ID="bladed weapons">armas de lâmina</string>
+  <string Context="Saving Throw Vs Bleeding" ID="bleeding">sangramento</string>
+  <string Context="Saving Throw Vs Contact" ID="contact agents">agentes de contato</string>
+  <string Context="Saving Throw Vs Cudgel" ID="Cudgel skills">perícias de Porrete</string>
+  <string Context="Saving Throw Vs Decarbonizer" ID="Decarbonizer attacks">ataques de Descarbonizador</string>
+  <string Context="Saving Throw Vs Disarm" ID="disarmament">desarme</string>
+  <string Context="Saving Throw Vs Disease Onset" ID="disease onset">manifestação de doenças</string>
+  <string Context="Saving Throw Vs Drag" ID="being dragged">ser arrastado</string>
+  <string Context="Saving Throw Vs EMP" ID="electromagnetic pulses">pulsos eletromagnéticos</string>
+  <string Context="Saving Throw Vs Escape" ID="being captured">ser capturado</string>
+  <string Context="Saving Throw Vs Fungal" ID="fungal infestation">infestação fúngica</string>
+  <string Context="Saving Throw Vs Gas" ID="gases">gases</string>
+  <string Context="Saving Throw Vs Gaze" ID="gaze effects">efeitos de olhar</string>
+  <string Context="Saving Throw Vs Grab" ID="being grabbed">ser agarrado</string>
+  <string Context="Saving Throw Vs HookAndDrag" ID="Hook and Drag">Fisgar e Arrastar</string>
+  <string Context="Saving Throw Vs Hologram" ID="holographic effects">efeitos holográficos</string>
+  <string Context="Saving Throw Vs Inhaled" ID="inhaled toxins">toxinas inaladas</string>
+  <string Context="Saving Throw Vs Injected" ID="injected toxins">toxinas injetadas</string>
+  <string Context="Saving Throw Vs Knockdown" ID="knockdown">derrubada</string>
+  <string Context="Saving Throw Vs LatchOn" ID="being latched onto">ser agarrado com força</string>
+  <string Context="Saving Throw Vs Lithofex" ID="Lithofex attacks">ataques de Litófex</string>
+  <string Context="Saving Throw Vs LongBlades" ID="Long Blades skills">perícias de Lâmina Longa</string>
+  <string Context="Saving Throw Vs Move" ID="forced movement">movimento forçado</string>
+  <string Context="Saving Throw Vs Onset" ID="the initial onset of disease">a manifestação inicial de doenças</string>
+  <string Context="Saving Throw Vs Phase" ID="phase effects">efeitos de fase</string>
+  <string Context="Saving Throw Vs Pistol" ID="Pistol skills">perícias de Pistola</string>
+  <string Context="Saving Throw Vs Restraint" ID="being restrained">ser contido</string>
+  <string Context="Saving Throw Vs Rifle" ID="Bow and Rifle skills">perícias de Arco e Rifle</string>
+  <string Context="Saving Throw Vs RobotStop" ID="adversarial signage">sinalização adversária</string>
+  <string Context="Saving Throw Vs ShieldSlam" ID="Shield Slam">Pancada de Escudo</string>
+  <string Context="Saving Throw Vs ShortBlades" ID="Short Blades skills">perícias de Lâmina Curta</string>
+  <string Context="Saving Throw Vs Sleep" ID="forced sleep">sono forçado</string>
+  <string Context="Saving Throw Vs Slip" ID="slipping">escorregões</string>
+  <string Context="Saving Throw Vs SlogGlands" ID="the bilge sphincter">o Esfíncter de Sentina</string>
+  <string Context="Saving Throw Vs Stoning" ID="petrification">petrificação</string>
+  <string Context="Saving Throw Vs Stuck" ID="becoming stuck">ficar preso</string>
+  <string Context="Saving Throw Vs Stun" ID="being stunned">ser atordoado</string>
+  <string Context="Saving Throw Vs StunningForce" ID="Stunning Force">Força Atordoante</string>
+  <string Context="Saving Throw Vs Swipe" ID="Swipe">Talho</string>
+  <string Context="Saving Throw Vs Taunt" ID="taunting">provocações</string>
+  <string Context="Saving Throw Vs Tinkering" ID="Tinkering effects">efeitos de Funilaria</string>
+  <string Context="Saving Throw Vs Verbal" ID="speech effects">efeitos de fala</string>
+  <string Context="Saving Throw Vs Web" ID="webbing">teias</string>
+  <string Context="Saving Throw Vs (liquid)" ID="effects of =liquid.name|strip=">efeitos de =liquid.name|strip=</string>
+  <string Context="Saving Throw Vs (_default_)" ID="=vs.saveThrowVersusDefault=">=vs.saveThrowVersusDefault=</string>
+  <string Context="Saving Throw Vs (List)" ID="=list.andList=">=list.andList=</string>
+  <string Context="Saving Throw Description: Immune" ID="Immune to =type.saveBonusTypeDescription=">Imune a =type.saveBonusTypeDescription=</string>
+  <string Context="Saving Throw Description: Highlight Number, no type specified" ID="{{rules|=bonus.signed=}} to saves">{{rules|=bonus.signed=}} nos testes de resistência</string>
+  <string Context="Saving Throw Description: no type specified" ID="=bonus.signed= to saves">=bonus.signed= nos testes de resistência</string>
+  <string Context="Saving Throw Description: Highlight Number" ID="{{rules|=bonus.signed=}} to saves vs. =type.saveBonusTypeDescription=">{{rules|=bonus.signed=}} nos testes de resistência contra =type.saveBonusTypeDescription=</string>
+  <string Context="Saving Throw Description: Highlight Number" ID="=bonus.signed= to saves vs. =type.saveBonusTypeDescription=">=bonus.signed= nos testes de resistência contra =type.saveBonusTypeDescription=</string>
+  <string Context="StyledStatus Format angry" ID="=name|angry=: =value|angry=">=name|angry=: =value|angry=</string>
+  <string Context="StyledStatus Format plain" ID="=name=: =value=">=name=: =value=</string>
+  <string Context="StyledStatus Format ooc" ID="{{rules|=name=: =value=}}">{{rules|=name=: =value=}}</string>
+  <string Context="StyledStatus Format tech" ID="{{C|[=name=: =value=]}}">{{C|[=name=: =value=]}}</string>
+  <string Context="StyledStatus Format bio override value 'Operational'" ID="Healthy">Saudável</string>
+  <string Context="StyledStatus Format bio" ID="{{g|[=name=: =value=]}}">{{g|[=name=: =value=]}}</string>
+  <string Context="StyledStatus Format structure" ID="{{Y|[=name=: =value=]}}">{{Y|[=name=: =value=]}}</string>
+  <string Context="mutationbgone wish - popup title" ID="Choose a mutation for me to gobble up!">Escolha uma mutação para eu devorar!</string>
+  <string Context="mutationbgone wish - no mutation error" ID="Huh? Get some mutations first if you want me to eat them!">Hã? Arrume algumas mutações primeiro se quer que eu as coma!</string>
+  <string Context="mutationbgone:mutation wish - not found" ID="Didn't find that one. Try again?">Não encontrei essa. Tentar de novo?</string>
+  <string Context="mutationbgone - success message" ID="Om nom nom! =mutation.name:withAnnotations= is gone! {{w|*belch*}}">Nhac nhac nhac! =mutation.name:withAnnotations= sumiu! {{w|*arroto*}}</string>
+  <string Context="ConversationDelegate gain XP message log popup" ID="=subject.Does:gain= =xp|rules= XP!">=subject.Does:ganhar= =xp|rules= XP!</string>
+  <string Context="Journal Revealed from conversation" ID=" {{K|-learned from =faction.the.name=}}" Value=" {{K|-aprendido com =faction.the.name=}}" />
+  <string ID="Loading Conversations.xml">Carregando Conversations.xml</string>
+  <string Context="Conversation Choice - End tag" ID="{{K|[End]}}">{{K|[Fim]}}</string>
+  <string Context="Converstaion AddSlynthCandidate Tag" ID="{{W|[confirm =sanctuary= as a sanctuary option]}}">{{W|[confirmar =sanctuary= como opção de santuário]}}</string>
+  <string Context="Conversation AddSlynthCandidate Popup" ID="=sanctuary|capitalize= =plural.if:are:is= now a sanctuary option for the slynth.">=sanctuary|capitalize= =plural.if:são:é= agora uma opção de santuário para os slynth.</string>
+  <string Context="Conversation BuildGolem Tag" ID="{{W|[Build Golem]}}">{{W|[Construir golem]}}</string>
+  <string Context="Conversation ChavvahAttune Accomplishment" ID="You touched the chiming rock and attuned to Chavvah, the Tree of Life.">Você tocou a rocha que badala e sintonizou-se com Chavvah, a Árvore da Vida.</string>
+  <string Context="Conversation CrossIntoBrightsheol Tag" ID="{{M|[lesser victory]}}">{{M|[vitória menor]}}</string>
+  <string Context="Conversation GiveArtifact Tag" ID="{{g|[give artifact]}}">{{g|[dar artefato]}}</string>
+  <string Context="Conversation GiveArtifact - Error Popup" ID="You have no artifacts to give.">Você não tem artefatos para dar.</string>
+  <string Context="Conversation GiveArtifact - Pick Artifact Title" ID="Choose an artifact to give.">Escolha um artefato para dar.</string>
+  <string Context="Conversation GiveArtifact - Error Popup" ID="You can't give that object.">Você não pode dar esse objeto.</string>
+  <string Context="Conversation GiveReshephSecret Tag" ID="{{g|[Share secrets from Resheph's life]}}">{{g|[Compartilhar segredos da vida de Resheph]}}</string>
+  <string Context="Conversation GiveReshephSecret No secrets to share popup" ID="You do not have any unshared secrets about the life of Resheph.">Você não tem segredos não compartilhados sobre a vida de Resheph.</string>
+  <string Context="Conversation GiveReshephSecret Popup Title" ID="Choose secrets about the life of Resheph to share.">Escolha segredos sobre a vida de Resheph para compartilhar.</string>
+  <string Context="Conversation GiveReshephSecret Popup" ID="You muse over the =numShared.pluralize:secret= with =object.name|strip= and gain some insight.">Você reflete sobre =numShared.pluralize:o segredo:os segredos= com =object.name|strip= e ganha algum discernimento.</string>
+  <string Context="Converation GiveReshephSecret XP popup" ID="You gain {{C|=xp=}} XP.">Você ganha {{C|=xp=}} XP.</string>
+  <string Context="Conversation GlotrotFilter" ID="=GlotrotWord=.">=GlotrotWord=.</string>
+  <string Context="Conversation HaveItem Failure Message" ID="You do not have =amount.threshold:2:enough ==object.name|strip|amount.pluralize=.">Você não tem =amount.threshold:2:o suficiente ==object.name|strip|amount.pluralize=.</string>
+  <string Context="KithAndKin Thief Name - conversations =thiefName=" ID="a kendren">um kendren</string>
+  <string Context="KithAndKin Thief Name - conversations =thiefName=" ID="Eskhind">Eskhind</string>
+  <string Context="KithAndKin Thief Name - conversations =thiefName=" ID="Kesehind">Kesehind</string>
+  <string Context="KithAndKin Thief Name - conversations =thiefName=" ID="Keh">Keh</string>
+  <string Context="Conversation Water Ritual - Failure Popup" ID="You don't have a high enough reputation with =faction.the.name=.">Você não tem reputação alta o bastante com =faction.the.name=.</string>
+  <string Context="LibrarianGiveBook Event Tag" ID="{{g|[Give Books]}}">{{g|[Dar livros]}}</string>
+  <string Context="LibrarianGiveBook XP Text" ID=" [=xpAmount|color:C= XP]" Value=" [=xpAmount|color:C= XP]" />
+  <string Context="LibrarianGiveBook Only Important Books" ID="You only have books you've marked important. Unmark any you wish to donate.">Você só tem livros marcados como importantes. Desmarque os que quiser doar.</string>
+  <string Context="LibrarianGiveBook No Books" ID="You have no books to give.">Você não tem livros para dar.</string>
+  <string Context="LibrarianGiveBook Popup" ID="Choose books to give.">Escolha livros para dar.</string>
+  <string Context="LibrarianGiveBook Text" ID="=subject.A.name:noConfusion:baseOnly|strip= provided you with insightful commentary on =object.name:single:withTitles|strip=.">=subject.A.name:noConfusion:baseOnly|strip= lhe deu comentários perspicazes sobre =object.name:single:withTitles|strip=.</string>
+  <string Context="LibrarianGiveBook Mural" ID="Remember the kindness of =name=, who patiently taught =object.name:single:withTitles|strip= to =subject.their= simple pupil, =pupil.a.name:noConfusion:baseOnly|strip=.">Lembrem-se da bondade de =name=, que ensinou pacientemente =object.name:single:withTitles|strip= ao simples pupilo =subject.possessiveAfter=, =pupil.a.name:noConfusion:baseOnly|strip=.</string>
+  <string Context="LibrarianGiveBook Gospel" ID="At a remote library near the Six Day Stilt, =name= met with the =pupil.creatureType= librarian Sheba Hagadias and together they wrote an exegesis on the book =object.name:single:withTitles|strip=.">Numa biblioteca remota perto da Palafita dos Seis Dias, =name= reuniu-se com =pupil.creatureType= bibliotecário Sheba Hagadias, e juntos escreveram uma exegese do livro =object.name:single:withTitles|strip=.</string>
+  <string Context="LibrarianGiveBook Popup" ID="=subject.The.name:noConfusion:baseOnly|strip= =subject.verb:provide= some insightful commentary on =listed.makeAndList=.">=subject.The.name:noConfusion:baseOnly|strip= =subject.verb:fornecer= alguns comentários perspicazes sobre =listed.makeAndList=.</string>
+  <string Context="Conversation Globals - begin trade option" ID="{{g|[begin trade]}}">{{g|[começar a negociar]}}</string>
+  <string Context="WaterRitual BecauseVerb fragment" ID="love">amam</string>
+  <string Context="WaterRitual BecauseVerb fragment" ID="regard">estimam</string>
+  <string Context="WaterRitual BecauseVerb fragment" ID="admire">admiram</string>
+  <string Context="WaterRitual BecauseVerb fragment" ID="dislike">desgostam de</string>
+  <string Context="WaterRitual BecauseVerb fragment" ID="despise">desprezam</string>
+  <string Context="Adjusted Effect DisplayName" ID="{{g|adjusted}}">{{g|ajustado}}</string>
+  <string Context="AmbientRealityStabilized Effect DisplayName" ID="{{Y|astral friction}}">{{Y|fricção astral}}</string>
+  <string Context="AmbientRealityStabilized Effect StateDescription" ID="{{Y|subject to astral friction}}">{{Y|sujeito à fricção astral}}</string>
+  <string Context="AmbientRealityStabilized Effect Removal Popup" ID="The astral friction diffuses.">A fricção astral se dissipa.</string>
+  <string Context="AnemoneEffect Effect DisplayName" ID="{{r|anticoagulated}}">{{r|anticoagulado}}</string>
+  <string Context="AshPoison Effect DisplayName" ID="{{K|choking on ash}}">{{K|sufocando com cinzas}}</string>
+  <string Context="AshPoison Effect StateDescription" ID="{{K|choked by ash}}">{{K|sufocado por cinzas}}</string>
+  <string Context="AshPoison Effect Companion Status" ID="choking on ash">sufocando com cinzas</string>
+  <string Context="AshPoison Effect Recuperating" ID="=subject.Does:are= no longer choking!">=subject.T= =subject.verb:parar= de engasgar!</string>
+  <string Context="Asleep Effect Player Message Log" ID="You are asleep.">Você está dormindo.</string>
+  <string Context="Asleep Effect DisplayName" ID="{{c|asleep}}">{{c|dormindo}}</string>
+  <string Context="Asleep Effect DisplayName SleepMode" ID="{{c|sleep mode}}">{{c|modo de repouso}}</string>
+  <string Context="Asleep Effect Apply SleepMode Message Log" ID="=subject.Does:enter= {{C|sleep mode}}.">=subject.Does:entrar= em {{C|modo de suspensão}}.</string>
+  <string Context="Asleep Effect Apply Message Log" ID="=subject.Does:fall= {{C|asleep}}.">=subject.Does:cair= {{C|no sono}}.</string>
+  <string Context="Asleep Effect Remove SleepMode Message Log" ID="=subject.Does:exit= sleep mode.">=subject.Does:sair= do modo de suspensão.</string>
+  <string Context="Asleep Effect Remove Message Log" ID="=subject.Does:wake= up.">=subject.Does:acordar=.</string>
+  <string Context="Asleep Effect Companion Status" ID="asleep">dormindo</string>
+  <string Context="Asleep Effect WakeSleeper SleepMode Message Log" ID="=subject.Does:press= =object.the.name's:withTitles= activation panel.">=subject.Does:pressionar= o painel de ativação =object.the.name's:withTitles=.</string>
+  <string Context="Asleep Effect WakeSleeper Message Log" ID="=subject.Doesly:gently:shake= =object.the.name= awake.">=subject.Doesly:gentilmente:sacudir= =object.the.name= até que acorde.</string>
+  <string Context="Asleep Effect WakeSleeper Fail Message Log" ID="You can't figure out how to wake =object.the.name=.">Você não consegue descobrir como acordar =object.the.name=.</string>
+  <string Context="Asleep Effect Woken SleepMode Message Log" ID="=subject.Does:exit= sleep mode by emergency interrupt.">=subject.Does:sair= do modo de suspensão por interrupção de emergência.</string>
+  <string Context="Asleep Effect Woken Message Log" ID="=subject.Does:wake= up in a daze.">=subject.Does:acordar= num torpor.</string>
+  <string Context="Asleep Effect GetSleepMessage Telepathy Rare outcome" ID="=MARKOVPARAGRAPH|trim|subject.dreamspeak=">=MARKOVPARAGRAPH|trim|subject.dreamspeak=</string>
+  <string Context="Asleep Effect GetSleepMessage Telepathy Common outcome" ID="=MARKOVSENTENCE|trim|subject.dreamspeak=">=MARKOVSENTENCE|trim|subject.dreamspeak=</string>
+  <string Context="Asleep Effect GetSleepMessage SleepMode" ID="=subject.Does:are= utterly unresponsive.">=subject.Does:ficar= totalmente sem reação.</string>
+  <string Context="Asleep Effect GetSleepMessage" ID="=subject.Does:snore= loudly.">=subject.Does:roncar= alto.</string>
+  <string Context="AxonsInflated Effect DisplayName" ID="{{g|hyper-responsive}}">{{g|hiper-responsivo}}</string>
+  <string Context="AxonsInflated Effect Apply Player Message" ID="The hurdles that separate the will and the way begin to collapse.">Os obstáculos que separam a vontade e o caminho começam a ruir.</string>
+  <string Context="AxonsDeflated Effect DisplayName" ID="{{r|sluggish}}">{{r|lerdo}}</string>
+  <string Context="AxonsDeflated Effect Apply Player Message" ID="You start to feel sluggish.">Você começa a se sentir lerdo.</string>
+  <string Context="BasiliskPoison Effect DisplayName" ID="{{K|stony}}">{{K|pétreo}}</string>
+  <string Context="BasiliskPoison Effect Worsen Player Message" ID="You feel stiff as a stone.">Você se sente rígido como pedra.</string>
+  <string Context="BasiliskPoison Effect Recuperating" ID="=subject.Does:feel= less stiff.">=subject.Does:sentir= menos rigidez.</string>
+  <string Context="Beguiled Effect DisplayName" ID="{{m|beguiled}}">{{m|seduzido}}</string>
+  <string Context="Beguiled Effect GetDescription" ID="{{m|beguiled}}">{{m|seduzido}}</string>
+  <string Context="Beguiled Effect Apply Message Log" ID="=subject.Does:ogle= =object.the.name= lovingly.">=subject.Does:olhar= =object.the.name= com ar apaixonado.</string>
+  <string Context="Beguiled Effect Journal Accomplishment" ID="=beguiled.A.name= ogled you lovingly after you employed your charm.">=beguiled.A.name= olhou você apaixonadamente depois que você empregou seu charme.</string>
+  <string Context="Beguiled Effect Journal Accomplishment Mural" ID="The storied eroticism of =player.name= became intimately known to =beguiled.a.name=.">O lendário erotismo de =player.name= tornou-se intimamente conhecido de =beguiled.a.name=.</string>
+  <string Context="Beguiled Effect Journal Accomplishment Gospel" ID="=spice:elements.$domain.weddingConditions.!random|capitalize=, =player.name= cemented =player.possessiveAdjective= friendship with =beguiled.the.faction:base= by marrying =beguiled.a.name=.">=spice:elements.$domain.weddingConditions.!random|capitalize=, =player.name= selou =player.possessiveAdjective= amizade com =beguiled.the.faction:base= ao se casar com =beguiled.a.name=.</string>
+  <string Context="Beguiled Effect Remove Message Log" ID="=subject.Does:lose= interest in =object.the.name=.">=subject.Does:perder= o interesse =object.em.the.name=.</string>
+  <string Context="Berserk Effect DisplayName" ID="berserk">em fúria</string>
+  <string Context="Berserker Effect Duration Player Message Log" ID="=duration.things:turn remains:turns remain= until your berserker rage ends.">=duration.things:turno restante:turnos restantes= até sua fúria berserker acabar.</string>
+  <string Context="Blaze_Tonic Effect GetDescription" ID="{{blaze|blaze}} tonic">tônico {{blaze|labareda}}</string>
+  <string Context="Blaze_Tonic Effect Apply Player Popup" ID="Your stomach swells with a burning sensation.">Seu estômago incha com uma sensação de queimação.</string>
+  <string Context="Blaze_Tonic Effect Remove Player Message Log" ID="The =tonic.description= burns out of your system.">O =tonic.description= queima e sai do seu organismo.</string>
+  <string Context="Blaze_Tonic Effect Expire Player Popup" ID="You start to cool off.">Você começa a esfriar.</string>
+  <string Context="Blaze_Tonic Effect Overdose Mutant Player Popup" ID="Your mutant physiology reacts adversely to the tonic. You erupt into flames!">Sua fisiologia mutante reage mal ao tônico. Você irrompe em chamas!</string>
+  <string Context="Blaze_Tonic Effect Overdose True Kin Player Popup" ID="The tonics you ingested react adversely to each other. You erupt into flames!">Os tônicos que você ingeriu reagem mal entre si. Você irrompe em chamas!</string>
+  <string Context="Blind Effect DisplayName" ID="{{K|blind}}">{{K|cego}}</string>
+  <string Context="BlinkingTicSickness Effect DisplayName" ID="{{B|acute blinking tic}}">{{B|tique de piscar agudo}}</string>
+  <string Context="BlinkingTicSickness Effect GetDescription" ID="{{B|blinking}}">{{B|piscando}}</string>
+  <string Context="BlinkingTicSickness Effect Player Teleport Message Log" ID="You lurch suddenly!">Você dá um solavanco repentino!</string>
+  <string Context="BoostedImmunity Effect DisplayName" ID="{{G|boosted immunity}}">{{G|imunidade reforçada}}</string>
+  <string Context="BoostStatistic Effect DisplayName" ID="boosted =stat.name=">=stat.name= reforçado(a)</string>
+  <string Context="BoostStatistic Effect Apply Player Message Log Increase" ID="Your =stat.title= increases.">Seu(Sua) =stat.title= aumenta.</string>
+  <string Context="BoostStatistic Effect Apply Player Message Log Decrease" ID="Your =stat.title= decreases.">Seu(Sua) =stat.title= diminui.</string>
+  <string Context="BoostStatistic Effect Remove Player Message Log" ID="Your =stat.title= returns to normal.">Seu(Sua) =stat.title= volta ao normal.</string>
+  <string Context="BrainBrineCurse Effect Gain Skill Player Popup" ID="You learn the skill =skill.name|color:C=!">Você aprende a perícia =skill.name|color:C=!</string>
+  <string Context="BrainBrineCurse Effect Gain Mutation Player Popup" ID="You gained the mutation =mutation.name|color:G=!">Você ganhou a mutação =mutation.name|color:G=!</string>
+  <string Context="BrainBrineCurse Effect Gain Mutation Fail Player Popup" ID="Your mind begins to morph but the physiology of your brain restricts it.">Sua mente começa a se transformar, mas a fisiologia do seu cérebro a restringe.</string>
+  <string Context="BrainBrineCurse Effect Gain Defect Player Popup" ID="You gained the defect =mutation.name|color:R=!">Você ganhou o defeito =mutation.name|color:R=!</string>
+  <string Context="BrainBrineCurse Effect Gain Defect Fail Player Popup" ID="Your mind begins to morph but the physiology of your brain restricts it.">Sua mente começa a se transformar, mas a fisiologia do seu cérebro a restringe.</string>
+  <string Context="BrainBrineCurse Effect Start Player Popup" ID="You shake the water from your addled brain, but someone else's thoughts have already taken root.">Você sacode a água do seu cérebro atordoado, mas os pensamentos de outra pessoa já criaram raízes.</string>
+  <string Context="Broken Effect DisplayName" ID="{{r|broken}}">{{r|quebrado}}</string>
+  <string Context="Broken Effect Particle Text" ID="*=subject.name:withTitles|strip= broken*">*=subject.name:withTitles|strip= avariou*</string>
+  <string Context="Broken Effect DisplayName Tag" ID="[{{r|broken}}]" OrderAdjust="20">[{{r|quebrado}}]</string>
+  <string Context="Broken Effect Equip Fail Player Message" ID="You can't equip =object.the.name=, =object.itis= broken!">Você não pode equipar =object.the.name=, =object.itis= quebrado!</string>
+  <string Context="Budding Effect DisplayName" ID="{{r|budding}}">{{r|brotando}}</string>
+  <string Context="Budding Effect GetDescription" ID="{{r|budding}}">{{r|brotando}}</string>
+  <string Context="Budding Effect StateDescription" ID="{{r|about to bud}}">{{r|prestes a brotar}}</string>
+  <string Context="Budding Effect Apply Has Back Message Log" ID="A grotesque protuberance swells from =subject.poss#back= as =subject.it.does:begin= to bud!">Uma protuberância grotesca incha =subject.poss#back= enquanto =subject.it.does:começar= a brotar!</string>
+  <string Context="Budding Effect Apply No Back Message Log" ID="A grotesque protuberance swells from =subject.the.name= as =subject.it.does:begin= to bud!">Uma protuberância grotesca incha =subject.em.the.name= enquanto =subject.it.does:começar= a brotar!</string>
+  <string Context="Budding Effect Remove Has Back Message Log" ID="The grotesque protuberance on =subject.poss#back= subsides.">A protuberância grotesca em =subject.poss:em#back= desaparece.</string>
+  <string Context="Budding Effect Remove No Back Message Log" ID="=subject.Poss:grotesque protuberance= subsides.">Desaparece =subject.Poss:protuberância grotesca=.</string>
+  <string Context="Burning Effect DisplayName" ID="{{R|burning}}">{{R|queimando}}</string>
+  <string Context="Burning Effect StateDescription" ID="{{R|on fire}}">{{R|em chamas}}</string>
+  <string Context="Burning Effect Player AutoAct Interrupt 'because' (clause)" ID="you caught fire">você pegou fogo</string>
+  <string Context="Burning Effect Follower Visible AutoAct Interrupt 'because' (clause)" ID="you see =object.the.name:baseOnly= catch fire">você vê =object.the.name:baseOnly= pegar fogo</string>
+  <string Context="Burning Effect Follower Audible AutoAct Interrupt 'because' (clause)" ID="you hear =object.the.name:baseOnly= catch fire =object.to.the.direction=">você ouve =object.the.name:baseOnly= pegar fogo =object.to.the.direction=</string>
+  <string Context="Burning Effect Companion Status" ID="on fire" OrderAdjust="50">em chamas</string>
+  <string Context="Burrowed Effect CannotDoWhileBurrowed Fail" ID="You cannot do that while burrowed.">Você não pode fazer isso enquanto está enterrado.</string>
+  <string Context="Burrowed Effect DisplayName" ID="{{w|burrowed}}">{{w|enterrado}}</string>
+  <string Context="Burrowed Effect Apply" ID="=subject.Does:burrow= into the ground.">=subject.T= se =subject.verb:enterrar= no chão.</string>
+  <string Context="Burrowed Effect End Ability Name" ID="Stop Burrowing">Parar de escavar</string>
+  <string Context="Burrowed Effect Travel Fail" ID="You cannot travel long distances while burrowed.">Você não pode viajar longas distâncias enquanto está enterrado.</string>
+  <string Context="Burrowed Effect Remove Damaged" ID="=subject.Does:are= forced to the surface.">=subject.T= =subject.verb:vir= à superfície à força.</string>
+  <string Context="Burrowed Effect Emerge" ID="=subject.Does:emerge= from the ground.">=subject.Does:emergir= do chão.</string>
+  <string Context="CoatedInPlasma Effect Display Name" ID="{{coated in plasma|coated in plasma}}">{{coated in plasma|coberto de plasma}}</string>
+  <string Context="Confused Effect Apply" ID="=subject.Does:become= confused!">=subject.Does:entrar= em confusão!</string>
+  <string Context="Confused Effect Companion Status" ID="confused" OrderAdjust="80">confuso</string>
+  <string Context="Confused Effect Conversation Telepathy" ID="=subject.The.name's:withTitles= mind is in disarray.">A mente =subject.the.name's:withTitles= está em desordem.</string>
+  <string Context="Confused Effect Conversation" ID="=subject.Does:don't= seem to understand you.">=subject.T= não =subject.verb:parecer= entender você.</string>
+  <string Context="ContainedAcidEating Effect DisplayName" ID="{{Y|sizzling}}">{{Y|chiando}}</string>
+  <string Context="ContainedAcidEating Effect DisplayName Adjective" ID="{{Y|sizzling}}" OrderAdjust="0">{{Y|chiando}}</string>
+  <string Context="ContainedStaticGlitching Effect DisplayName" ID="{{entropic|glitching}}">{{entropic|falhando}}</string>
+  <string Context="CookingDomainAcid_UnitResist Description - Amount known" ID="=bonus.signed= Acid Resistance">=bonus.signed= de Resistência a Ácido</string>
+  <string Context="CookingDomainAcid_UnitResist Description" ID="+10-15 Acid Resistance">+10-15 de Resistência a Ácido</string>
+  <string Context="CookingDomainAgility_LargeAgilityBuff_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= +8 Agility for 50 turns.">=subject.it.does:ganhar= +8 de Agilidade por 50 turnos.</string>
+  <string Context="CookingDomainAgility_LargeAgilityBuff_ProceduralCookingTriggeredAction Notification" ID="=subject.does:assume= a limber pose.">=subject.does:assumir= uma pose ágil.</string>
+  <string Context="CookingDomainAgility_Shank_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:shank= =subject.their= opponent.">=subject.it.does:esfaquear= o oponente.</string>
+  <string Context="CookingDomainAgility_Shank_ProceduralCookingTriggeredAction Notification" ID="=subject.does:perform= an act of nimble violence.">=subject.does:cometer= um ato de violência ágil.</string>
+  <string Context="CookingDomainAgility_OnPerformCriticalHit Description" ID="whenever =subject.thisCreature= =subject.verb:perform= a critical hit,">sempre que =subject.thisCreature= =subject.verb:realizar= um acerto crítico,</string>
+  <string Context="CookingDomainAgility_UnitAgility Description" ID="+4 Agility">+4 de Agilidade</string>
+  <string Context="CookingDomainArmor_LargeAVBuff_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= +6 AV for 50 turns.">=subject.it.does:ganhar= +6 de AV por 50 turnos.</string>
+  <string Context="CookingDomainArmor_LargeAVBuff_ProceduralCookingTriggeredAction Notification" ID="=subject.does:stiffen=.">=subject.does:enrijecer=.</string>
+  <string Context="CookingDomainArmor_OnPenetration Description" ID="whenever =subject.thisCreature= =subject.verb:suffer= =tier|article=X or greater physical penetration,">sempre que =subject.thisCreature= =subject.verb:sofrer= =tier|article=X ou mais de penetração física,</string>
+  <string Context="CookingDomainArmor_UnitAV Description" ID="+2 AV">+2 de AV</string>
+  <string Context="CookingDomainArtifact_IdentifyAllInZone_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:identify= all artifacts on the local map.">=subject.it.does:identificar= todos os artefatos no mapa local.</string>
+  <string Context="CookingDomainArtifact_IdentifyAllInZone_ProceduralCookingTriggeredAction Message log" ID="=subject.Does:flush= with understanding of =object.a.name=.">=subject.Does:corar= ao compreender =object.a.name=.</string>
+  <string Context="CookingDomainArtifact_OnIdentify Description" ID="whenever =subject.thisCreature= =subject.verb:identify= an artifact,">sempre que =subject.thisCreature= =subject.verb:identificar= um artefato,</string>
+  <string Context="CookingDomainAttributes_UnitPermanentAllStats_25Percent Description" ID="Nothing happened.">Nada aconteceu.</string>
+  <string Context="CookingDomainAttributes_UnitPermanentAllStats_25Percent Description" ID="=bonus.signed= to all six attributes permanently">=bonus.signed= em todos os seis atributos, permanentemente</string>
+  <string Context="CookingDomainAttributes_UnitPermanentAllStats_25Percent Description - Unrolled" ID="25% chance to gain +1 Strength, Agility, Toughness, Intelligence, Willpower, and Ego permanently.">25% de chance de ganhar +1 de Força, Agilidade, Vigor, Inteligência, Vontade e Ego permanentemente.</string>
+  <string Context="CookingDomainAttributes_UnitPermanentAllStats_25Percent Journal Accomplishment" ID="You rejoiced in a drop of nectar.">Você se regozijou com uma gota de néctar.</string>
+  <string Context="CookingDomainAttributes_UnitPermanentAllStats_25Percent Journal muralText" ID="=name= the Eater supped on royal nectar and metamorphosed into Godhead.">=name=, o Comedor, sorveu o néctar real e metamorfoseou-se em Divindade.</string>
+  <string Context="CookingDomainAttributes_UnitPermanentAllStats_25Percent Journal gospelText" ID="While traveling through =terrain.t=, =name= stopped at a tavern near =landmark.nearest=. There =subject.they= wisely declined to play a game of dice and instead supped on a nourishing serving of Eaters' nectar.">Ao viajar por =terrain.por.the.name=, =name= parou numa taverna perto de =landmark.nearest=. Ali =subject.they= recusou sabiamente jogar uma partida de dados e preferiu sorver uma porção nutritiva de néctar dos Comedores.</string>
+  <string Context="NoThirst_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:don't= thirst for the next 12 hours.">=subject.it.does:ficar= sem sede pelas próximas 12 horas.</string>
+  <string Context="NoThirst_ProceduralCookingTriggeredAction_Effect Details" ID="=subject.it.does:don't= thirst.">=subject.it.does:ficar= sem sede.</string>
+  <string Context="OnDrinkWaterProceduralCookingTrigger Description" ID="whenever =subject.thisCreature= =subject.verb:drink= freshwater, there's a 25% chance">sempre que =subject.thisCreature= =subject.verb:beber= água fresca, há 25% de chance</string>
+  <string Context="ProceduralCookingEffectUnit_LessThirst Description" ID="=subject.thisCreature= =subject.verb:thirst= at half rate.">Reduz pela metade o ritmo em que =subject.thisCreature= =subject.verb:sentir= sede.</string>
+  <string Context="BasicCookingEffect WellFedMessage" ID="You eat the meal. It's tastier than usual.">Você come a refeição. Está mais gostosa que o normal.</string>
+  <string Context="BasicCookingEffect DisplayName" ID="{{W|well fed}}">{{W|bem alimentado}}</string>
+  <string Context="BasicTriggeredCookingEffect WellFedMessage" ID="You eat the meal. It's tastier than usual.">Você come a refeição. Está mais gostosa que o normal.</string>
+  <string Context="BasicTriggeredCookingEffect DisplayName" ID="{{W|well fed}}">{{W|bem alimentado}}</string>
+  <string Context="BasicTriggeredCookingEffect Description" ID="{{w|metabolized effect}}">{{w|efeito metabolizado}}</string>
+  <string Context="BasicCookingEffect_Regeneration Details" ID="+10% to natural healing rate">+10% na taxa de cura natural</string>
+  <string Context="BasicCookingEffect_Regeneration Popup" ID="=message=&#10;&#10;{{W|+10% to natural healing rate for the rest of the day}}" Value="=message=&#10;&#10;{{W|+10% na taxa de cura natural pelo resto do dia}}" />
+  <string Context="BasicCookingEffect_ToHit Details" ID="+1 to hit">+1 de acerto</string>
+  <string Context="BasicCookingEffect_ToHit Popup" ID="=message=&#10;&#10;{{W|+1 to hit for the rest of the day}}" Value="=message=&#10;&#10;{{W|+1 de acerto pelo resto do dia}}" />
+  <string Context="BasicCookingEffect_RandomStat Details" ID="=amount.signed= =stat.Name=">=amount.signed= de =stat.Name=</string>
+  <string Context="BasicCookingEffect_RandomStat Popup" ID="=message=&#10;&#10;{{W|=amount.signed= =stat.Name= for the rest of the day}}" Value="=message=&#10;&#10;{{W|=amount.signed= de =stat.Name= pelo resto do dia}}" />
+  <string Context="BasicCookingEffect_Hitpoints Details" ID="+10% hit points">+10% de pontos de vida</string>
+  <string Context="BasicCookingEffect_Hitpoints Details Amount Known" ID="=amount.signed= =amount.pluralize:hit point=">=amount.signed= =amount.pluralize:ponto de vida:pontos de vida=</string>
+  <string Context="BasicCookingEffect_Hitpoints Popup" ID="=message=&#10;&#10;{{W|=amount.signed= =amount.pluralize:hit point= for the rest of the day}}" Value="=message=&#10;&#10;{{W|=amount.signed= =amount.pluralize:ponto de vida:pontos de vida= pelo resto do dia}}" />
+  <string Context="BasicCookingEffect_MA Details" ID="+1 MA">+1 de MA</string>
+  <string Context="BasicCookingEffect_Hitpoints Popup" ID="=message=&#10;&#10;{{W|+1 MA for the rest of the day}}" Value="=message=&#10;&#10;{{W|+1 de MA pelo resto do dia}}" />
+  <string Context="BasicCookingEffect_MS Details" ID="+6% Move Speed">+6% de Velocidade de Movimento</string>
+  <string Context="BasicCookingEffect_MS Details - Amount known" ID="=amount.signed= Move Speed">=amount.signed= de Velocidade de Movimento</string>
+  <string Context="BasicCookingEffect_MS Popup" ID="=message=&#10;&#10;{{W|=amount.signed= move speed for the rest of the day}}" Value="=message=&#10;&#10;{{W|=amount.signed= de velocidade de movimento pelo resto do dia}}" />
+  <string Context="BasicCookingEffect_Quickness Details" ID="+3% Quickness">+3% de Rapidez</string>
+  <string Context="BasicCookingEffect_Quickness Details - Amount known" ID="=amount.signed= Quickness">=amount.signed= de Rapidez</string>
+  <string Context="BasicCookingEffect_Quickness Popup" ID="=message=&#10;&#10;{{W|=amount.signed= quickness for the rest of the day}}" Value="=message=&#10;&#10;{{W|=amount.signed= de rapidez pelo resto do dia}}" />
+  <string Context="BasicTriggeredCookingStatEffect Details" ID="=amount.signed= =stat.Name=">=amount.signed= de =stat.Name=</string>
+  <string Context="CookingDomainCloning_UnitMultipleClones" ID="Causes =subject.thisCreature= to multiply 1 to 3 times.">Faz com que =subject.thisCreature= se multiplique de 1 a 3 vezes.</string>
+  <string Context="CookingDomainCold_FreezingHandsCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:emit= a ray of frost per Freezing Ray at rank 5-6.">=subject.it.does:emitir= um raio de gelo como o Raio Congelante no grau 5-6.</string>
+  <string Context="CookingDomainCold_FreezingHandsCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:emit= a powerful ray of frost.">=subject.does:emitir= um poderoso raio de gelo.</string>
+  <string Context="CookingDomainCold_CryokinesisCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:freeze= an area per Cryokinesis at rank 5-6.">=subject.it.does:congelar= uma área como a Criocinese no grau 5-6.</string>
+  <string Context="CookingDomainCold_CryokinesisCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:freeze= an area with cryokinesis.">=subject.does:congelar= uma área com criocinese.</string>
+  <string Context="CookingDomainCold_ColdResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 40-50 Cold Resist for 6 hours.">=subject.it.does:ganhar= 40-50 de Resistência ao Frio por 6 horas.</string>
+  <string Context="CookingDomainCold_ColdResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= fortified against the cold.">=subject.does:ganhar= proteção contra o frio.</string>
+  <string Context="CookingDomainCold_LargeColdResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 125-175 Cold Resist for 6 hours.">=subject.it.does:ganhar= 125-175 de Resistência ao Frio por 6 horas.</string>
+  <string Context="CookingDomainCold_LargeColdResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= impervious to cold.">=subject.does:ganhar= imunidade ao frio.</string>
+  <string Context="CookingDomainCold_OnSlowedByCold Description" ID="whenever =subject.thisCreature= =subject.verb:are= slowed by cold,">sempre que =subject.thisCreature= =subject.verb:sofrer= lentidão causada pelo frio,</string>
+  <string Context="CookingDomainCold_OnDealingColdDamage Description" ID="whenever =subject.thisCreature= =subject.verb:deal= cold damage, there's a 25% chance">sempre que =subject.thisCreature= =subject.verb:causar= dano de frio, há 25% de chance</string>
+  <string Context="CookingDomainCold_UnitResist Description - Values known" ID="=bonus.signed= Cold Resistance">=bonus.signed= de Resistência ao Frio</string>
+  <string Context="CookingDomainCold_UnitResist Description" ID="+10-15 Cold Resistance">+10-15 de Resistência ao Frio</string>
+  <string Context="CookingDomainDarkness_UnitDV Description" ID="+4 DV">+4 de DV</string>
+  <string Context="CookingDomainDensity_UnitPermanentAV Description" ID="{{R|CRITICAL GRAVITATIONAL COLLAPSE}}">{{R|COLAPSO GRAVITACIONAL CRÍTICO}}</string>
+  <string Context="CookingDomainDensity_UnitPermanentAV Description" ID="+1 AV permanently">+1 de AV permanentemente</string>
+  <string Context="CookingDomainDensity_UnitPermanentAV Description - Unknown roll" ID="+1 AV permanently. Small chance of gravitational collapse.">+1 de AV permanentemente. Pequena chance de colapso gravitacional.</string>
+  <string Context="CookingDomainDensity_UnitPermanentAV Accomplishment" ID="You became denser.">Você ficou mais denso.</string>
+  <string Context="CookingDomainDensity_UnitPermanentAV Accomplishment" ID="On the =day= of =month=, =name= uncorked the cosmic wine and imbibed the forbidden starjuice. O, the mass within!">No =day= de =month=, =name= desarrolhou o vinho cósmico e bebeu o sumo estelar proibido. Ó, a massa interior!</string>
+  <string Context="CookingDomainDensity_UnitPermanentAV Accomplishment" ID="Somewhere in =terrain.t=, =name= had a dream that =subject.subjective= imbibed a dram of starjuice. =spice:commonPhrases.fromThenOn.!random|capitalize=, =subject.subjective= always kept some stars in a bottle on =subject.possessive= person.">Em algum lugar =terrain.em.the.name=, =name= sonhou que =subject.subjective= bebia um dracma de suco de estrelas. =spice:commonPhrases.fromThenOn.!random|capitalize=, =subject.subjective= sempre guardou algumas estrelas numa garrafa consigo.</string>
+  <string Context="CookingDomainDissociation_UnitOtherBodyBonus Description" ID="As long as your body isn't your own, you gain =bonus.signed= Quickness.">Enquanto seu corpo não for seu, você ganha =bonus.signed= de Rapidez.</string>
+  <string Context="CookingDomainDissociation_UnitOtherBodyBonus Description - Unknown roll" ID="As long as your body isn't your own, you gain +40-70 Quickness.">Enquanto seu corpo não for seu, você ganha +40-70 de Rapidez.</string>
+  <string Context="CookingDomainElectric_EMP_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:release= an electromagnetic pulse at rank =tier=.">=subject.it.does:liberar= um pulso eletromagnético no grau =tier=.</string>
+  <string Context="CookingDomainElectric_EMP_ProceduralCookingTriggeredAction Description - unknown roll" ID="=subject.it.does:release= an electromagnetic pulse at rank 8-9.">=subject.it.does:liberar= um pulso eletromagnético no grau 8-9.</string>
+  <string Context="CookingDomainElectric_EMP_ProceduralCookingTriggeredAction Notification" ID="=subject.does:release= a powerful electromagnetic pulse.">=subject.does:liberar= um poderoso pulso eletromagnético.</string>
+  <string Context="CookingDomainElectric_Discharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:release= an electrical discharge per Electrical Generation at rank =tier=.">=subject.it.does:liberar= uma descarga elétrica como a Geração Elétrica no grau =tier=.</string>
+  <string Context="CookingDomainElectric_Discharge_ProceduralCookingTriggeredAction Description - unknown rolls" ID="=subject.it.does:release= an electrical discharge per Electrical Generation at rank 5-6.">=subject.it.does:liberar= uma descarga elétrica como a Geração Elétrica no grau 5-6.</string>
+  <string Context="CookingDomainElectric_Discharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:release= a powerful electrical discharge.">=subject.does:liberar= uma poderosa descarga elétrica.</string>
+  <string Context="CookingDomainElectric_SmallElectricResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 40-50 Electric Resist for 6 hours.">=subject.it.does:ganhar= 40-50 de Resistência Elétrica por 6 horas.</string>
+  <string Context="CookingDomainElectric_SmallElectricResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= fortified against electrical damage.">=subject.does:ganhar= proteção contra dano elétrico.</string>
+  <string Context="CookingDomainElectric_LargeElectricResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 125-175 Electric Resist for 50 turns.">=subject.it.does:ganhar= 125-175 de Resistência Elétrica por 50 turnos.</string>
+  <string Context="CookingDomainElectric_LargeElectricResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= impervious to electrical damage.">=subject.does:ganhar= imunidade a dano elétrico.</string>
+  <string Context="CookingDomainElectric_OnElectricDamaged Description" ID="whenever =subject.thisCreature= =subject.verb:take= electric damage, there's a 50% chance">sempre que =subject.thisCreature= =subject.verb:sofrer= dano elétrico, há 50% de chance</string>
+  <string Context="CookingDomainElectric_OnDealingElectricDamage Description" ID="whenever =subject.thisCreature= =subject.verb:deal= electric damage, there's a 25% chance">sempre que =subject.thisCreature= =subject.verb:causar= dano elétrico, há 25% de chance</string>
+  <string Context="CookingDomainElectric_ResistUnit Description" ID="=bonus.signed= Electric Resistance">=bonus.signed= de Resistência Elétrica</string>
+  <string Context="CookingDomainElectric_ResistUnit Description - unknown rolls" ID="+10-15 Electric Resist">+10-15 de Resistência Elétrica</string>
+  <string Context="CookingDomainElectric_ExtraResistUnit Description" ID="=bonus.signed= Electric Resistance">=bonus.signed= de Resistência Elétrica</string>
+  <string Context="CookingDomainElectric_ExtraResistUnit Description - unknown rolls" ID="+50-75 Electric Resist">+50-75 de Resistência Elétrica</string>
+  <string Context="CookingDomainFear_Intimidate_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:intimidate= creatures around =subject.them=.">=subject.it.does:intimidar= criaturas ao redor =subject.de.the.name=.</string>
+  <string Context="CookingDomainFear_Intimidate_ProceduralCookingTriggeredAction Notification" ID="=subject.does:intimidate= everyone around =subject.them=.">=subject.does:intimidar= todos ao redor =subject.de.the.name=.</string>
+  <string Context="CookingDomainFear_FearImmunity_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:become= immune to fear for 6 hours.">=subject.it.does:ficar= imune ao medo por 6 horas.</string>
+  <string Context="CookingDomainFear_FearImmunity_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= immune to fear.">=subject.does:ficar= imune ao medo.</string>
+  <string Context="CookingDomainFear_FearImmunity_ProceduralCookingTriggeredActionEffect Details" ID="Immune to fear.">Imune ao medo.</string>
+  <string Context="CookingDomainFear_OnFeared Description" ID="whenever =subject.thisCreature= =subject.verb:become= afraid,">sempre que =subject.thisCreature= =subject.verb:ficar= com medo,</string>
+  <string Context="CookingDomainFear_OnEatLah Description" ID="whenever =subject.thisCreature= =subject.verb:eat= a dreadroot tuber or lah petal,">sempre que =subject.thisCreature= =subject.verb:comer= um tubérculo de raiz-pavor ou uma pétala de lah,</string>
+  <string Context="CookingDomainFear_UnitBonusMA Description" ID="+2 MA">+2 de MA</string>
+  <string Context="CookingDomainFear_UnitIntimidate Description" ID="Can use =skillName=.">Pode usar =skillName=.</string>
+  <string Context="CookingDomainFear_UnitIntimidate Description - Bonus" ID="=bonus.signed= bonus on Ego roll when using Intimidate.">=bonus.signed= de bônus na rolagem de Ego ao usar Intimidar.</string>
+  <string Context="CookingDomainFear_UnitIntimidate Description - Roll unknown" ID="Can use =skillName=. If =subject.they= =subject.verb:already:have= =skillName=, gain a =bonus.signed= bonus on the Ego roll when using =skillName=.">Pode usar =skillName=. Se =subject.they= =subject.verb:ter= =skillName= de antemão, ganha um bônus de =bonus.signed= no teste de Ego ao usar =skillName=.</string>
+  <string Context="CookingDomainFear_UnitIntimidate Description - Roll unknown" ID="Can use =skillName=.">Pode usar =skillName=.</string>
+  <string Context="CookingDomainHeat_FlamingHandsCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:emit= a ray of flame per Flaming Ray at rank 5-6.">=subject.it.does:emitir= um raio de chamas como o Raio Flamejante no grau 5-6.</string>
+  <string Context="CookingDomainHeat_FlamingHandsCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:emit= a powerful ray of flame.">=subject.does:emitir= um poderoso raio de chamas.</string>
+  <string Context="CookingDomainHeat_PyrokinesisCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:toast= an area per Pyrokinesis at rank 5-6.">=subject.it.does:tostar= uma área como a Pirocinese no grau 5-6.</string>
+  <string Context="CookingDomainHeat_PyrokinesisCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:toast= an area with pyrokinesis.">=subject.does:tostar= uma área com pirocinese.</string>
+  <string Context="CookingDomainHeat_HeatResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 40-50 Heat Resist for 6 hours.">=subject.it.does:ganhar= 40-50 de Resistência ao Calor por 6 horas.</string>
+  <string Context="CookingDomainHeat_HeatResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= fortified against the heat.">=subject.does:ganhar= proteção contra o calor.</string>
+  <string Context="CookingDomainHeat_LargeHeatResist_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= 125-175 Heat Resist for 50 turns.">=subject.it.does:ganhar= 125-175 de Resistência ao Calor por 50 turnos.</string>
+  <string Context="CookingDomainHeat_LargeHeatResist_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= impervious to the heat.">=subject.does:ganhar= imunidade ao calor.</string>
+  <string Context="CookingDomainHeat_OnEnflamed Description" ID="whenever =subject.thisCreature= =subject.verb:are= set on fire,">sempre que =subject.thisCreature= =subject.verb:pegar= fogo,</string>
+  <string Context="CookingDomainHeat_OnDealingHeatDamage Description" ID="whenever =subject.thisCreature= =subject.verb:deal= fire damage, there's a 10% chance">sempre que =subject.thisCreature= =subject.verb:causar= dano de fogo, há 10% de chance</string>
+  <string Context="CookingDomainHeat_UnitResist Description" ID="=bonus.signed= Heat Resistance">=bonus.signed= de Resistência ao Calor</string>
+  <string Context="CookingDomainHeat_UnitResist Description - Unknown roll" ID="+10-15 Heat Resistance">+10-15 de Resistência ao Calor</string>
+  <string Context="CookingDomainFungus_SporeImmunity_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:are= immune to fungal spores for 6 hours.">=subject.it.does:ficar= imune a esporos fúngicos por 6 horas.</string>
+  <string Context="CookingDomainFungus_SporeImmunity_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= impervious to fungal spores.">=subject.does:ganhar= imunidade a esporos fúngicos.</string>
+  <string Context="CookingDomainFungus_SporeImmunity_ProceduralCookingTriggeredActionEffect Details" ID="Immune to fungal spores.">Imune a esporos fúngicos.</string>
+  <string Context="CookingDomainFungus_OnItchy Description" ID="whenever =subject.thisCreature= =subject.verb:get= itchy skin,">sempre que =subject.thisCreature= =subject.verb:sentir= coceira na pele,</string>
+  <string Context="CookingDomainFungus_OnItchy Description" ID="whenever =subject.thisCreature= =subject.verb:eat= a mushroom,">sempre que =subject.thisCreature= =subject.verb:comer= um cogumelo,</string>
+  <string Context="CookingDomainFungus_FungusReputationUnit Description" ID="+300 reputation with fungi">+300 de reputação com os fungos</string>
+  <string Context="CookingDomainFungus_FungusResistUnit Description" ID="75% chance that itchy skin doesn't develop into a fungal infection">75% de chance de a coceira na pele não evoluir para uma infecção fúngica</string>
+  <string Context="CookingDomainHP_HealToFull_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:heal= to full 15% of the time.">=subject.it.does:recuperar= toda a saúde em 15% das vezes.</string>
+  <string Context="CookingDomainHP_HealToFull_ProceduralCookingTriggeredAction Notification" ID="=subject.does:heal= to full.">=subject.does:recuperar= toda a saúde.</string>
+  <string Context="CookingDomainHP_IncreaseHP_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:get= =bonus.signed=% max HP for 1 hour.">=subject.it.does:ganhar= =bonus.signed=% de HP máx. por 1 hora.</string>
+  <string Context="CookingDomainHP_IncreaseHP_ProceduralCookingTriggeredAction Description - unknown rolls" ID="=subject.it.does:get= +30-40% max HP for 1 hour.">=subject.it.does:ganhar= +30-40% de HP máx. por 1 hora.</string>
+  <string Context="CookingDomainHP_IncreaseHP_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= heartier.">=subject.does:ganhar= mais robustez.</string>
+  <string Context="CookingDomainHP_IncreaseHP_ProceduralCookingTriggeredActionEffect Details" ID="=bonus.signed=% max HP">=bonus.signed=% de HP máximo</string>
+  <string Context="CookingDomainHP_OnDamaged Description" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's =tier.a.number=% chance">sempre que =subject.thisCreature= =subject.verb:sofrer= dano, há =tier.a.number=% de chance</string>
+  <string Context="CookingDomainHP_OnDamaged Description - Unknown rolls" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's an 8-10% chance">sempre que =subject.thisCreature= =subject.verb:sofrer= dano, há 8-10% de chance</string>
+  <string Context="CookingDomainHP_OnDamagedMidTier Description - Unknown rolls" ID="whenever =subject.thisCreature= =subject.verb:take= damage, there's a 12-15% chance">sempre que =subject.thisCreature= =subject.verb:sofrer= dano, há 12-15% de chance</string>
+  <string Context="CookingDomainHP_OnLowHealth Description" ID="whenever =subject.thisCreature= =subject.verb:drop= below 20% HP,">sempre que =subject.thisCreature= =subject.verb:cair= abaixo de 20% de HP,</string>
+  <string Context="CookingDomainHP_OnLowHealthMidTier Description" ID="whenever =subject.thisCreature= =subject.verb:drop= below 30% HP,">sempre que =subject.thisCreature= =subject.verb:cair= abaixo de 30% de HP,</string>
+  <string Context="CookingDomainHP_UnitHP Description" ID="=tier.signed=% max HP">=tier.signed=% de HP máximo</string>
+  <string Context="CookingDomainHP_UnitHP Description - Unknown rolls" ID="+10-15% max HP">+10-15% de HP máximo</string>
+  <string Context="CookingDomainLove_BeguilingCharge_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:beguile= a creature as per Beguiling at rank 7-8 for the duration of this effect.">=subject.it.does:seduzir= uma criatura como a Sedução no grau 7-8 pela duração deste efeito.</string>
+  <string Context="CookingDomainLove_BeguilingCharge_ProceduralCookingTriggeredAction Notification" ID="=subject.does:feel= the swell of love inside.">=subject.does:sentir= a onda de amor por dentro.</string>
+  <string Context="CookingDomainLove_OnGainFollower Description" ID="whenever =subject.thisCreature= =subject.verb:gain= a new follower,">sempre que =subject.thisCreature= =subject.verb:ganhar= um novo seguidor,</string>
+  <string Context="CookingDomainLove_UnitEgo Description" ID="+4 Ego">+4 de Ego</string>
+  <string Context="CookingDomainMedicinal_RemoveIll_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:are= cured of the Ill status effect.">=subject.it.does:perder= o efeito de status Doente.</string>
+  <string Context="CookingDomainMedicinal_RemoveIll_ProceduralCookingTriggeredAction Notification" ID="=subject.does:feel= better.">=subject.does:sentir= melhora.</string>
+  <string Context="CookingDomainMedicinal_RemoveDiseaseOnset_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:are= cured of an incubating disease with a 25% chance.">=subject.it.does:eliminar= de si uma doença em incubação, com 25% de chance.</string>
+  <string Context="CookingDomainMedicinal_RemoveDiseaseOnset_ProceduralCookingTriggeredAction Notification" ID="=subject.does:feel= like =subject.they= might be fighting off any ailments =subject.it.does:have=.">=subject.does:sentir= como se =subject.they= estivesse combatendo qualquer mal que =subject.it.does:ter=.</string>
+  <string Context="CookingDomainMedicinal_DiseaseImmunity_ProceduralCookingTriggeredAction Description" ID="=subject.they= can't acquire new diseases for 6 hours.">=subject.they= não pode contrair novas doenças por 6 horas.</string>
+  <string Context="CookingDomainMedicinal_DiseaseImmunity_ProceduralCookingTriggeredAction Notification" ID="=subject.does:become= impervious to disease.">=subject.does:ganhar= imunidade a doenças.</string>
+  <string Context="CookingDomainMedicinal_DiseaseImmunity_ProceduralCookingTriggeredActionEffect Details" ID="Immune to disease onset.">Imune à manifestação de doenças.</string>
+  <string Context="CookingDomainMedicinal_OnEatYuckwheat Description" ID="whenever =subject.thisCreature= =subject.verb:eat= an unfermented yuckwheat stem,">sempre que =subject.thisCreature= =subject.verb:comer= um caule de trigo-eca não fermentado,</string>
+  <string Context="CookingDomainMedicinal_OnDrinkHoney Description" ID="whenever =subject.thisCreature= =subject.verb:drink= honey,">sempre que =subject.thisCreature= =subject.verb:beber= mel,</string>
+  </strings>

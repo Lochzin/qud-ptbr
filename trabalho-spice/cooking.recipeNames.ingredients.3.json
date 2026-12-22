@@ -1,0 +1,542 @@
+{
+  "cooking": {
+    "recipeNames": {
+      "ingredients": {
+        "ElderPoisonBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de veneno",
+            "de toxina"
+          ],
+          "adj2": [
+            "letal",
+            "intoxicante",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "veneno",
+            "pasta concentrada de glândula de barba-de-fel",
+            "barba-de-fel anciã"
+          ],
+          "noun": [
+            "veneno",
+            "toxina",
+            "barba-de-fel anciã"
+          ]
+        },
+        "SleepBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de sono"
+          ],
+          "adj2": [
+            "que dá sono",
+            "de preguiça",
+            "cochilante",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "pasta de glândula de barba-de-sonho",
+            "barba-de-sonho"
+          ],
+          "noun": [
+            "sono",
+            "barba-de-sonho"
+          ]
+        },
+        "ElderSleepBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de sono"
+          ],
+          "adj2": [
+            "que dá sono",
+            "de preguiça",
+            "cochilante",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "pasta concentrada de glândula de barba-de-sonho",
+            "barba-de-sonho anciã"
+          ],
+          "noun": [
+            "sono",
+            "barba-de-sonho anciã"
+          ]
+        },
+        "StunBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de atordoamento",
+            "de quietude"
+          ],
+          "adj2": [
+            "atordoante",
+            "imóvel",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "pasta de glândula de barba-quieta",
+            "barba-quieta"
+          ],
+          "noun": [
+            "barba-quieta"
+          ]
+        },
+        "ElderStunBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de atordoamento",
+            "de quietude"
+          ],
+          "adj2": [
+            "atordoante",
+            "imóvel",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "pasta concentrada de glândula de barba-quieta",
+            "barba-quieta anciã"
+          ],
+          "noun": [
+            "barba-quieta anciã"
+          ]
+        },
+        "ConfusionBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de labirinto",
+            "de enigma"
+          ],
+          "adj2": [
+            "desconcertante",
+            "intrigante",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "pasta de glândula de barba-de-labirinto",
+            "barba-de-labirinto"
+          ],
+          "noun": [
+            "barba-de-labirinto"
+          ]
+        },
+        "ElderConfusionBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de labirinto",
+            "de enigma"
+          ],
+          "adj2": [
+            "desconcertante",
+            "intrigante",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "pasta concentrada de glândula de barba-de-labirinto",
+            "barba-de-labirinto anciã"
+          ],
+          "noun": [
+            "barba-de-labirinto anciã"
+          ]
+        },
+        "cider=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de sidra",
+            "de especiarias"
+          ],
+          "adj2": [
+            "de fermentação",
+            "com especiarias",
+            "fragrante",
+            "de quentão",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "sidra",
+            "especiarias"
+          ],
+          "noun": [
+            "sidra",
+            "especiaria"
+          ]
+        },
+        "convalessence=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de frescor",
+            "de frio",
+            "de convalescência",
+            "de bálsamo"
+          ],
+          "adj2": [
+            "refrescante",
+            "de baixa temperatura",
+            "revigorante",
+            "convalescente"
+          ],
+          "nounPlural": [
+            "convalescência",
+            "bálsamo",
+            "elixir"
+          ],
+          "noun": [
+            "convalescência",
+            "bálsamo",
+            "elixir"
+          ]
+        },
+        "honey=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "doce",
+            "de mel"
+          ],
+          "adj2": [
+            "doce",
+            "com mel",
+            "de doçura",
+            "de textura pegajosa",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "mel"
+          ],
+          "noun": [
+            "mel"
+          ]
+        },
+        "salt=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de sal",
+            "de salmoura"
+          ],
+          "adj2": [
+            "com sal a mais",
+            "em salmoura",
+            "com sal",
+            "de dar água na boca",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "sal"
+          ],
+          "noun": [
+            "sal"
+          ]
+        },
+        "asphalt=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de piche",
+            "de asfalto"
+          ],
+          "adj2": [
+            "com piche",
+            "de textura pegajosa",
+            "de viscosidade",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "piche",
+            "asfalto",
+            "cola"
+          ],
+          "noun": [
+            "piche",
+            "asfalto",
+            "cola"
+          ]
+        },
+        "lava=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de lava",
+            "de brasa",
+            "flamejante",
+            "na chapa",
+            "na brasa",
+            "quente"
+          ],
+          "adj2": [
+            "de brasa",
+            "flamejante",
+            "na chapa",
+            "na brasa",
+            "de magma",
+            "em fusão",
+            "quente",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "lava",
+            "magma",
+            "fumaça"
+          ],
+          "noun": [
+            "lava",
+            "magma",
+            "fumaça"
+          ]
+        },
+        "slime=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de gosma"
+          ],
+          "adj2": [
+            "com gosma",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "gosma"
+          ],
+          "noun": [
+            "gosma"
+          ]
+        },
+        "goo=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de grude"
+          ],
+          "adj2": [
+            "com grude",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "grude"
+          ],
+          "noun": [
+            "grude"
+          ]
+        },
+        "sludge=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de lodo"
+          ],
+          "adj2": [
+            "com lodo",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "lodo"
+          ],
+          "noun": [
+            "lodo"
+          ]
+        },
+        "ooze=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de limo"
+          ],
+          "adj2": [
+            "escorrente",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "limo"
+          ],
+          "noun": [
+            "limo"
+          ]
+        },
+        "acid=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de ácido"
+          ],
+          "adj2": [
+            "de acidez",
+            "dissolvente",
+            "de efeito corrosivo",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "ácido"
+          ],
+          "noun": [
+            "ácido"
+          ]
+        },
+        "algae=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de alga",
+            "de lama",
+            "de kelp",
+            "de alga marinha"
+          ],
+          "adj2": [
+            "algal",
+            "com lama",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "algas",
+            "lama",
+            "kelp",
+            "algas marinhas"
+          ],
+          "noun": [
+            "alga",
+            "lama",
+            "kelp",
+            "alga marinha"
+          ]
+        },
+        "neutronflux=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de nêutron",
+            "de fluxo"
+          ],
+          "adj2": [
+            "de alta densidade",
+            "instável",
+            "de massa compacta",
+            "de muito peso",
+            "de matéria degenerada",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "fluxo",
+            "nêutrons"
+          ],
+          "noun": [
+            "fluxo",
+            "nêutron"
+          ]
+        },
+        "cloning=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "em dobro",
+            "em triplo",
+            "de clone"
+          ],
+          "adj2": [
+            "clonal",
+            "de textura homogênea",
+            "de cozimento duplo",
+            "de cozimento triplo",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "poção de clonagem"
+          ],
+          "noun": [
+            "poção de clonagem"
+          ]
+        },
+        "Starch=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de amido"
+          ],
+          "adj2": [
+            "rico em amido",
+            "vivaz",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "amido"
+          ],
+          "noun": [
+            "amido"
+          ]
+        },
+        "Lignin=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de lignina"
+          ],
+          "adj2": [
+            "de lignina",
+            "natural",
+            "vitalizante"
+          ],
+          "nounPlural": [
+            "lignina"
+          ],
+          "noun": [
+            "lignina"
+          ]
+        }
+      }
+    }
+  }
+}

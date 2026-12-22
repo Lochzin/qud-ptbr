@@ -1,0 +1,478 @@
+# en<TAB>pt  — textos escritos direto no C# do jogo (0.3.8d). Substituição literal (maiúsculas contam), aplicada no texto final pelo PosTexto.Fixos.
+# Fragmentos terminam em espaço quando o resto da frase é montado pelo jogo (nome do objeto etc.). Não use códigos de cor no meio sem necessidade.
+You note the location of 	Você anota a localização de 
+You have no 	Você não tem 
+You cannot reach 	Você não consegue alcançar 
+Your companion, 	Seu companheiro, 
+You make some progress understanding 	Você progride um pouco na compreensão de 
+You don't have enough servings of 	Você não tem porções suficientes de 
+You don't have enough 	Você não tem o suficiente de 
+You do not have enough 	Você não tem o suficiente de 
+You are paralyzed!	Você está paralisado!
+You are {{C|paralyzed}}	Você está {{C|paralisado}}
+You cannot do that while submerged.	Você não pode fazer isso submerso.
+You cannot do that while swimming.	Você não pode fazer isso nadando.
+You cannot do that while wading.	Você não pode fazer isso vadeando.
+You cannot do that while engulfed by 	Você não pode fazer isso enquanto está engolido por 
+Your mental attack does not affect 	Seu ataque mental não afeta 
+You think you broke 	Você acha que quebrou 
+You slew 	Você matou 
+You don't penetrate 	Você não penetra 
+You hear a shloop and then a hitch. Nothing happens.	Você ouve um chlop e depois um estalo. Nada acontece.
+You cooled into a block of shale.	Você esfriou até virar um bloco de xisto.
+You can't remove 	Você não pode remover 
+You harvest 	Você colhe 
+You dump the 	Você despeja o(a) 
+You must have a long blade equipped to switch stances.	Você precisa ter uma lâmina longa equipada para mudar de postura.
+You must be in a long blade stance to use that ability.	Você precisa estar em uma postura de lâmina longa para usar essa habilidade.
+You can't deploy there!	Você não pode instalar isso aí!
+You must wait 	Você precisa esperar 
+You don't have a missile weapon equipped that uses that ammunition.	Você não tem uma arma de projéteis equipada que use essa munição.
+You don't have 	Você não tem 
+You do not have a thrown weapon equipped.	Você não tem uma arma de arremesso equipada.
+You do not have 	Você não tem 
+You realize 	Você percebe 
+You gain access to every schematic of 	Você ganha acesso a todos os esquemas de 
+You gain access to the 	Você ganha acesso à árvore de perícias 
+ skill tree.	.
+You gain the skill 	Você ganha a perícia 
+You gain 	Você ganha 
+You gained the mutation 	Você ganhou a mutação 
+You gained the defect 	Você ganhou o defeito 
+You gained 	Você ganhou 
+You learn the skill 	Você aprende a perícia 
+You were crushed under the weight of a thousand suns.	Você foi esmagado sob o peso de mil sóis.
+You hit something 	Você acerta algo 
+You hit 	Você acerta 
+You miss with 	Você erra com 
+You return to the ground.	Você volta ao chão.
+You start to metabolize the meal, gaining the following effect for the rest of the day:	Você começa a metabolizar a refeição, ganhando o seguinte efeito pelo resto do dia:
+You receive tinkering bits 	Você recebe bits de funilaria 
+You receive 	Você recebe 
+You cannot give 	Você não pode dar 
+You can't equip 	Você não pode equipar 
+You can't auto-equip 	Você não pode equipar automaticamente 
+The tonics you ingested react adversely to each other. Aaaaaaaaargh!	Os tônicos que você ingeriu reagem mal entre si. Aaaaaaaaargh!
+Your mutant physiology reacts adversely to the tonic. Aaaaaaaaargh!	Sua fisiologia mutante reage mal ao tônico. Aaaaaaaaargh!
+Your mutant physiology reacts adversely to the tonic. 	Sua fisiologia mutante reage mal ao tônico. 
+Your skin starts to knot and misshape.	Sua pele começa a se atar e se deformar.
+Your skin shrivels and dimples.	Sua pele murcha e enruga.
+Your skin flattens out and stretches tautly around your body once again.	Sua pele se alisa e se estica firmemente ao redor do corpo mais uma vez.
+Your genome destabilizes and you gain a new mutation:	Seu genoma se desestabiliza e você ganha uma nova mutação:
+Your genome destabilizes and you gain a new defect:	Seu genoma se desestabiliza e você ganha um novo defeito:
+You cannot alter spacetime through the normality lattice in the local region	Você não pode alterar o espaço-tempo através da treliça de normalidade da região local
+You are puzzled by 	Você está intrigado com 
+You imbued 	Você imbuiu 
+You imbue 	Você imbui 
+You read 	Você lê 
+You were consumed whole by 	Você foi engolido inteiro por 
+You spot a {{w|dromad}} caravan.	Você avista uma caravana de {{w|dromedários}}.
+You slot 	Você encaixa 
+You can't recoil yet.	Você ainda não pode recuar.
+You rifle through 	Você revira 
+You repair 	Você conserta 
+You cannot repair 	Você não pode consertar 
+You are out of phase with 	Você está fora de fase com 
+Your lunge passes through 	Sua estocada atravessa 
+You crossed into Brightsheol.	Você atravessou para Brightsheol.
+You need to reload! (	Você precisa recarregar! (
+You may fire missile weapons through the forcefield.	Você pode disparar armas de projéteis através do campo de força.
+You strain to part the veil of time in order to use psychometry on 	Você se esforça para afastar o véu do tempo e usar psicometria em 
+You do not budge.	Você não se move.
+You can gaze 	Você pode encarar 
+You see in the dark.	Você enxerga no escuro.
+You need 	Você precisa de 
+You pony up 	Você desembolsa 
+You learn to cook 	Você aprende a cozinhar 
+You ended the game.	Você encerrou o jogo.
+You've been recalled to a resting place.	Você foi chamado de volta a um local de repouso.
+You were not recalled as you're already in a resting place.	Você não foi chamado de volta porque já está em um local de repouso.
+You feel unsettlingly ambivalent.	Você se sente inquietantemente ambivalente.
+You drank the bright cream of the Palladium Reef and were quickened.	Você bebeu o creme brilhante do Recife de Paládio e se acelerou.
+You cannot find a path toward the 	Você não encontra um caminho em direção a 
+You cannot find a path to 	Você não encontra um caminho até 
+You can only set your checkpoint in settlements.	Você só pode definir seu ponto de controle em assentamentos.
+You can only restore your checkpoint outside settlements.	Você só pode restaurar seu ponto de controle fora de assentamentos.
+You haven't found any points of interest nearby.	Você não encontrou nenhum ponto de interesse por perto.
+You cannot examine things while you are enraged.	Você não pode examinar coisas enquanto está enfurecido.
+You cannot examine things while you are confused.	Você não pode examinar coisas enquanto está confuso.
+You are promoted to the 	Você foi promovido a 
+You became loved among 	Você passou a ser amado entre 
+Your worship of 	Sua adoração a 
+Your blasphemy against 	Sua blasfêmia contra 
+You are not a mobile creature.	Você não é uma criatura móvel.
+You are carrying too much to move!	Você carrega peso demais para se mover!
+You are a wall-dwelling creature and may only move onto walls.	Você é uma criatura que vive em paredes e só pode se mover para paredes.
+You are an aquatic creature and may not move onto land!	Você é uma criatura aquática e não pode ir para a terra!
+You are stopped short by 	Você é detido por 
+You can't budge 	Você não consegue mover 
+You cannot go that way.	Você não pode ir por aí.
+Your Ego is increased by 	Seu Ego aumenta em 
+Your Ego is decreased by 	Seu Ego diminui em 
+Your Intelligence is increased by 	Sua Inteligência aumenta em 
+Your Willpower is increased by 	Sua Vontade aumenta em 
+Your mind winks out of existence.	Sua mente se apaga da existência.
+Your mind winked out of existence.	Sua mente se apagou da existência.
+You die! (good job)	Você morre! (bom trabalho)
+You toggle 	Você alterna 
+You start calling 	Você passa a chamar 
+You started calling 	Você passou a chamar 
+You exploded.	Você explodiu.
+You have no devices that use energy cells.	Você não tem dispositivos que usem células de energia.
+You have received a new quest, 	Você recebeu uma nova missão, 
+You have failed the quest 	Você falhou na missão 
+You have failed the step, 	Você falhou na etapa, 
+You have completed the quest 	Você concluiu a missão 
+You have finished the step, 	Você concluiu a etapa, 
+You journeyed to 	Você viajou para 
+You stop 	Você para de 
+You can't fly underground!	Você não pode voar no subsolo!
+You begin flying!	Você começa a voar!
+You begin using an additional flight capability.	Você começa a usar uma capacidade de voo adicional.
+You cease using one of your flight capabilities.	Você deixa de usar uma de suas capacidades de voo.
+You fall to the ground!	Você cai no chão!
+You have no ammunition to supply 	Você não tem munição para abastecer 
+You swell with the inspiration to name an item.	Você se enche de inspiração para nomear um item.
+You swell with the inspiration to name your 	Você se enche de inspiração para nomear o(a) 
+You named 	Você nomeou 
+You name 	Você nomeia 
+You select the name '	Você escolhe o nome '
+You sense a diminutive presence nearby.	Você sente uma presença diminuta por perto.
+You sense a shadowy presence nearby.	Você sente uma presença sombria por perto.
+You discover the abandoned village of 	Você descobre a vila abandonada de 
+You discover the village of 	Você descobre a vila de 
+You can't leave the golem while it is ascending.	Você não pode sair do golem enquanto ele ascende.
+You can't pilot the golem while it is ascending.	Você não pode pilotar o golem enquanto ele ascende.
+You are fleeing from 	Você está fugindo de 
+You muse over the secret	Você medita sobre o segredo
+You contracted 	Você contraiu 
+You've contracted 	Você contraiu 
+You are too far from 	Você está longe demais de 
+You don't have enough skill points.	Você não tem pontos de perícia suficientes.
+You can't be mutated.	Você não pode sofrer mutação.
+You can't gain 	Você não pode ganhar 
+You press 	Você pressiona 
+You gently shake 	Você sacode gentilmente 
+{{G|Your hearts restart!}}	{{G|Seus corações voltam a bater!}}
+{{G|Your heart restarts!}}	{{G|Seu coração volta a bater!}}
+You feel shaken and infirm.	Você se sente abalado e debilitado.
+You are crippled for 	Você está aleijado por 
+Your feverish feeling is getting worse.	Sua sensação febril está piorando.
+You feel feverish.	Você sente febre.
+You feel less feverish.	Você sente menos febre.
+Your feverish feeling eases up a bit.	Sua sensação febril diminui um pouco.
+You have the feeling of waking from a dream.	Você tem a sensação de acordar de um sonho.
+You woke from a long, convincing dream and returned to your life as the 	Você acordou de um longo e convincente sonho e voltou à sua vida como 
+You're going to collapse from exhaustion in 	Você vai desabar de exaustão em 
+You can't fly right now.	Você não pode voar agora.
+You can't fly while overburdened.	Você não pode voar sobrecarregado.
+You feel a cool swelling as your organs start to glow through your skin.	Você sente um inchaço frio enquanto seus órgãos começam a brilhar através da pele.
+You feel awfully frigid.	Você sente um frio terrível.
+Your muscles bulge grotesquely.	Seus músculos incham grotescamente.
+Your muscles deflate to their usual size.	Seus músculos murcham até o tamanho normal.
+You resist 	Você resiste a 
+You recognize the area and stop being lost!	Você reconhece a área e deixa de estar perdido!
+You regain your bearings.	Você se reorienta.
+You are lost!	Você está perdido!
+Your heart swells with a burning sensation.	Seu coração incha com uma sensação ardente.
+Your heart rate slows again.	Seus batimentos desaceleram novamente.
+Your hearts begin to beat faster and your pupils dilate.	Seus corações começam a bater mais rápido e suas pupilas se dilatam.
+Your heart begins to beat faster and your pupils dilate.	Seu coração começa a bater mais rápido e suas pupilas se dilatam.
+Your heart rate returns to normal and your pupils shrink.	Seus batimentos voltam ao normal e suas pupilas se contraem.
+You stop meditating and feel refreshed.	Você para de meditar e se sente revigorado.
+You stop meditating.	Você para de meditar.
+You start to prowl.	Você começa a rondar.
+You convinced 	Você convenceu 
+You feel a psychic thud as 	Você sente um baque psíquico quando 
+You feel a psychic whiff as 	Você sente um sopro psíquico quando 
+You rebuked 	Você repreendeu 
+You were reduced to dust.	Você foi reduzido a pó.
+You feel a soothing tingle in your chest as your wounds start to close.	Você sente um formigamento reconfortante no peito enquanto suas feridas começam a se fechar.
+Your mind clouds over once again.	Sua mente se nubla mais uma vez.
+Your body flushes with adrenaline!	Seu corpo é inundado de adrenalina!
+Your adrenaline level returns to normal!	Seu nível de adrenalina volta ao normal!
+You wake in a fitful start.	Você acorda num sobressalto agitado.
+You froze.	Você congelou.
+You identify 	Você identifica 
+You now understand 	Você agora compreende 
+You discover something about 	Você descobre algo sobre 
+Your health has dropped below 	Sua saúde caiu abaixo de 
+You got it!	Você conseguiu!
+You ate it!	Você comeu!
+You drop 	Você larga 
+You are covered in sticky goop!	Você está coberto de gosma pegajosa!
+You have no items that can be magnetized.	Você não tem itens que possam ser magnetizados.
+You have lost the use of your 	Você perdeu o uso de 
+You have recovered the use of your 	Você recuperou o uso de 
+You can't seem to make out what 	Você não consegue entender o que 
+You cannot seem to engage 	Você não consegue iniciar conversa com 
+You can sense nothing from 	Você não sente nada de 
+You sense only hostility from 	Você sente apenas hostilidade de 
+You cannot seem to make contact with 	Você não consegue fazer contato com 
+You were resorbed into the Mass Mind.	Você foi reabsorvido pela Mente em Massa.
+You are staggered by 	Você é desnorteado por 
+sitting on 	sentado em 
+lying on 	deitado em 
+enclosed in 	dentro de 
+engulfed by 	engolido por 
+ [toggled off]	 [desligado]
+ {{g|[toggled on]}}	 {{g|[ligado]}}
+ [astrally tethered]}}	 [preso astralmente]}}
+ failed catastrophically.	 falhou catastroficamente.
+ utterly unresponsive.	 totalmente sem resposta.
+ damage per turn.	 de dano por turno.
+A grotesque protuberance swells from 	Uma protuberância grotesca incha em 
+The protuberance on 	A protuberância em 
+ cold damage on hit.	 de dano de frio ao acertar.
+ electrical damage on hit.	 de dano elétrico ao acertar.
+ heat damage on hit.	 de dano de calor ao acertar.
+ of fresh water to even up the trade. Agreed?	 de água fresca para equilibrar a troca. Combinado?
+ of fresh water to even up the trade.	 de água fresca para equilibrar a troca.
+ of fresh water to even up the trade!	 de água fresca para equilibrar a troca!
+ of fresh water.	 de água fresca.
+Are you sure you want to target 	Tem certeza de que quer mirar em 
+ loosens and breaks away.	 se solta e se desprende.
+Are you sure you want to delete this entry?	Tem certeza de que quer apagar esta entrada?
+Are you sure you want to discard your changes?	Tem certeza de que quer descartar suas alterações?
+Are you sure you want to restore your checkpoint?	Tem certeza de que quer restaurar seu ponto de controle?
+Are you sure you want to go to the world map?	Tem certeza de que quer ir para o mapa-múndi?
+Are you sure you want to save and quit?	Tem certeza de que quer salvar e sair?
+Do you want to save first?	Quer salvar antes?
+Are you sure you want to drain 	Tem certeza de que quer drenar 
+Are you sure you want to spend 	Tem certeza de que quer gastar 
+Do you want to empty 	Quer esvaziar 
+Do you want to stop travelling?	Quer parar de viajar?
+Do you want to wait until the ascent is done?	Quer esperar até a ascensão terminar?
+Select a destination	Selecione um destino
+ again to confirm.	 novamente para confirmar.
+Choose a random name from your own culture.	Escolha um nome aleatório da sua própria cultura.
+Choose a random name from 	Escolha um nome aleatório de 
+Enter a new name for 	Digite um novo nome para 
+Enter a name.	Digite um nome.
+Choose an item	Escolha um item
+Moving at full speed.	Movendo-se à velocidade máxima.
+There's nothing there to lunge at.	Não há nada ali para atingir com a estocada.
+There's nothing there you can lunge at.	Não há nada ali que você possa atingir com a estocada.
+Ground material splinters and opens onto a void.	O material do chão se estilhaça e se abre para um vazio.
+Cannot wear helmets\n	Não pode usar elmos\n
+ too busy to have a conversation with you.	 ocupado demais para conversar com você.
+ too busy to trade with you.	 ocupado demais para negociar com você.
+Interfacing with nervous system...................\n	Conectando ao sistema nervoso...................\n
+Are you sapient?	Você é senciente?
+Compute power on the local lattice reduces this item's cooldown.	O poder de computação da treliça local reduz o tempo de recarga deste item.
+Compute power on the local lattice increases this item's range.	O poder de computação da treliça local aumenta o alcance deste item.
+The injection fails.	A injeção falha.
+Something went wrong.	Algo deu errado.
+An image of 	Uma imagem de 
+ no more ammo!	 sem munição!
+ in a vital area.	 em uma área vital.
+ to the ground!	 ao chão!
+ to the ground.	 ao chão.
+ tears itself apart!	 se despedaça!
+ right now.	 agora.
+ due to your level.	 devido ao seu nível.
+The sprayer head won't move.	O bico do pulverizador não se move.
+Save As...	Salvar como...
+Select All	Selecionar tudo
+Select Folder	Selecionar pasta
+Overwrite file?	Sobrescrever arquivo?
+Delete file?	Excluir arquivo?
+Delete Folder?	Excluir pasta?
+Storage space is running low. Please make more space to avoid loss of data.	O espaço de armazenamento está acabando. Libere espaço para evitar perda de dados.
+Can't take actions.	Não pode agir.
+[ {{w|Control Mapping}} ]	[ {{w|Mapeamento de Controles}} ]
+[{{W|?}}] Help	[{{W|?}}] Ajuda
+[ &WHelp Index&y ]	[ &WÍndice de Ajuda&y ]
+[ &YChange Pronoun Set&y ]	[ &YAlterar Conjunto de Pronomes&y ]
+[ &WCharacter Creation &y- &YChoose Gender and Pronoun Set&y ]	[ &WCriação de Personagem &y- &YEscolha o Gênero e o Conjunto de Pronomes&y ]
+[ &WCharacter Creation &y- &YChoose Gender&y ]	[ &WCriação de Personagem &y- &YEscolha o Gênero&y ]
+ past 	 passando 
+Your hearts restart!	Seus corações voltam a bater!
+Your heart restarts!	Seu coração volta a bater!
+[toggled off]	[desligado]
+[toggled on]	[ligado]
+[astrally tethered]	[preso astralmente]
+
+# ---- 0.3.8e: combate (padrões de estrutura) ----
+You critically hit 	Você acerta criticamente 
+ with your bare hands	 com as próprias mãos
+ barehanded	 de mãos nuas
+You block with 	Você bloqueia com 
+You stagger 	Você desnorteia 
+ with your shield block!	 com o bloqueio do seu escudo!
+You fail to deal damage with your attack! [	Você não consegue causar dano com seu ataque! [
+Your shot goes wild!	Seu tiro se desvia!
+ goes wild!	 se desvia!
+Something hits 	Algo acerta 
+You hit something 	Você acerta algo 
+You do not have an appropriate missile weapon equipped!	Você não tem uma arma de projéteis apropriada equipada!
+ missile weapon equipped!	 arma de projéteis equipada!
+You may only select a visible square!	Você só pode selecionar um quadrado visível!
+You may only select an explored square!	Você só pode selecionar um quadrado explorado!
+Select Fire Mode	Selecione o modo de tiro
+Fire Missile Weapon	Disparar arma de projéteis
+*critical hit*	*golpe crítico*
+*block (	*bloqueio (
+*stunned*	*atordoado*
+*made save vs. stun*	*passou na salvaguarda contra atordoamento*
+*remains stunned*	*continua atordoado*
+{{C|1}} turn)	{{C|1}} turno)
+}} turns)	}} turnos)
+ to penetrate your armor	 para penetrar sua armadura
+# ---- 0.3.8e: descrições de armas e efeitos ----
+\nWeapon Class: Pistol	\nClasse de arma: Pistola
+\nWeapon Class: Bows && Rifles	\nClasse de arma: Arcos e rifles
+\nWeapon Class: Heavy Weapon	\nClasse de arma: Arma pesada
+\nWeapon Class: 	\nClasse de arma: 
+\nAccuracy: Very High	\nPrecisão: Muito alta
+\nAccuracy: High	\nPrecisão: Alta
+\nAccuracy: Medium	\nPrecisão: Média
+\nAccuracy: Low	\nPrecisão: Baixa
+\nAccuracy: Very Low	\nPrecisão: Muito baixa
+\nMultiple ammo used per shot: 	\nMunição usada por disparo: 
+\nMultiple projectiles per shot: 	\nProjéteis por disparo: 
+\nSpray fire: This item can be fired while adjacent to multiple enemies without risk of the shot going wild.	\nFogo em leque: este item pode ser disparado ao lado de vários inimigos sem risco de o tiro se desviar.
+\n-25 move speed	\n-25 de velocidade de movimento
+Slightly improves natural healing rate.\n-6 DV.\nMust spend a turn to stand up before moving.	Melhora um pouco a taxa de cura natural.\n-6 DV.\nPrecisa gastar um turno para se levantar antes de se mover.
+Unconscious.\n-12 DV.\nAttackers receive +4 to penetration rolls.\nWill wake up dazed if damage is taken.	Inconsciente.\n-12 DV.\nAtacantes recebem +4 nas rolagens de penetração.\nAcorda atordoado se sofrer dano.
+Cannot fall asleep.	Não consegue adormecer.
+Blocks all incoming melee attacks.	Bloqueia todos os ataques corpo a corpo recebidos.
+Will prefer to attack creatures who are bleeding.	Prefere atacar criaturas que estão sangrando.
+Dies when any attribute reaches zero.	Morre quando qualquer atributo chega a zero.
+Doesn't regenerate hit points.	Não regenera pontos de vida.
+Healing effects are only half as effective.	Efeitos de cura são apenas metade tão eficazes.
+5% HP healed per turn.	5% de PV curados por turno.
+ bleeding damage per turn.	 de dano de sangramento por turno.
+Doesn't function properly and can't be equipped.\nWill erode into dust if rusted again.	Não funciona direito e não pode ser equipado.\nVai se desfazer em pó se enferrujar de novo.
+# ---- 0.3.8e: lote B (mensagens visíveis) ----
+Poisonous goo burns your eyes.	A gosma venenosa queima seus olhos.
+Brightness burns your mouth, but you cannot be roused any higher.	O brilho queima sua boca, mas você não consegue se agitar mais.
+Brightness burns your mouth.	O brilho queima sua boca.
+Resting until party healed...	Descansando até o grupo se curar...
+Resting until healed...	Descansando até se curar...
+Your stomach swells with a burning sensation.	Seu estômago incha com uma sensação ardente.
+Your healing is interrupted!	Sua cura foi interrompida!
+The poison begins to abate, but you still feel nauseous.	O veneno começa a ceder, mas você ainda sente náusea.
+You have contracted glotrot! Your tongue begins to bleed as the muscle rots away.	Você contraiu glotrot! Sua língua começa a sangrar enquanto o músculo apodrece.
+Your tongue begins to bleed as the muscle rots away.	Sua língua começa a sangrar enquanto o músculo apodrece.
+You have wilted! You'll move and regenerate slower until you eat or bask in the sunlight again.	Você murchou! Você se moverá e regenerará mais devagar até comer ou se banhar de sol de novo.
+You hear a muffled grunting coming from inside the block of ice.	Você ouve um grunhido abafado vindo de dentro do bloco de gelo.
+One dram of {{neutronic|neutron}} flux evaporates from your inventory.	Um dracma de fluxo de {{neutronic|nêutrons}} evapora do seu inventário.
+You fell apart.	Você se desmantelou.
+You step on 	Você pisa em 
+Your health is too weak to do that.	Sua saúde está fraca demais para isso.
+Your regenerative metabolism cures you of	Seu metabolismo regenerativo cura você de
+Equipped: 	Equipado: 
+ unequipped.	 desequipado.
+Quick Drop	Largar rápido
+Buy Mutation	Comprar mutação
+You cannot give 	Você não pode dar 
+You do not have 1 dram of 	Você não tem 1 dracma de 
+Your type of creature may not buy 	Sua espécie de criatura não pode comprar 
+ mutation points to buy a new 	 pontos de mutação para comprar um novo 
+ bleeding damage per turn.	 de dano de sangramento por turno.
+
+# ---- regras regex (re:padrão<TAB>substituição, sintaxe .NET) ----
+re:\bcritically hits? you\b	acerta você criticamente
+re:\bhits? you\b	acerta você
+re: for (\S*\d+\S*) damage	 causando $1 de dano
+re:(?<=de dano| \(x\d+\)(?:\}\})?|acerta você) with 	 com 
+re:\bfails? to deal damage with 	não consegue causar dano com 
+re:\b(?:do|does)n't penetrate your armor	não penetra sua armadura
+# ---- 0.3.8f: pendências de combate / mortes ----
+ to flinch out of the way of	 se esquivar de
+ to flinch away, but	 recuar, mas
+, but it's too wide	, mas é largo demais
+ is too wide	 é largo demais
+frozen to death	congelado até a morte
+plasma-burned to death	queimado por plasma até a morte
+illuminated to death	iluminado até a morte
+lased to death	morto a laser
+bled to death	sangrou até a morte
+pricked to death	picado até a morte
+bitten to death	mordido até a morte
+died of poison	morreu envenenado
+died of asphyxiation	morreu asfixiado
+killed by 	morto por 
+You were killed by 	Você foi morto por 
+You died.	Você morreu.
+You died and were entombed in the burial chamber of Resheph, the Last Sultan.	Você morreu e foi sepultado na câmara funerária de Resheph, o Último Sultão.
+You were entombed in the burial chamber of Resheph, the Last Sultan.	Você foi sepultado na câmara funerária de Resheph, o Último Sultão.
+ hit you with 	 acerta você com 
+ misses you	 erra você
+# ---- 0.3.8f: lote 2 (inventário, comércio, perícias, viagem, jornal, reputação) ----
+You have no inventory!	Você não tem inventário!
+Enter text to filter inventory by item name.	Digite um texto para filtrar o inventário pelo nome do item.
+[ {{W|Equipment}} ]	[ {{W|Equipamento}} ]
+[ {{W|Inventory}} ]	[ {{W|Inventário}} ]
+[ {{W|Journal}} ]	[ {{W|Diário}} ]
+[ {{W|Reputation}} ]	[ {{W|Reputação}} ]
+{{K|You have no knowledge of the sultans.}}	{{K|Você não tem conhecimento sobre os sultões.}}
+{{K|You have learned no recipes.}}	{{K|Você não aprendeu nenhuma receita.}}
+{{C|The reputations of your former life are a mere memory and no longer relevant.}}	{{C|As reputações da sua vida passada são mera lembrança e já não importam.}}
+ will put you over your weight limit. Are you sure you want to do it?	 vai deixar você acima do limite de peso. Tem certeza de que quer fazer isso?
+You don't have enough water containers to carry that many drams! You can store 	Você não tem recipientes de água suficientes para carregar tantos dracmas! Você pode guardar 
+ of fresh water to even up the trade! Do you want to complete the trade anyway?	 de água fresca para equilibrar a troca! Quer concluir a troca mesmo assim?
+ cannot carry things.	 não pode carregar coisas.
+ nothing to trade.	 nada para trocar.
+ not have the skill to repair items.	 não tem a perícia para consertar itens.
+ not have the skill to recharge items.	 não tem a perícia para recarregar itens.
+ have the skill to identify artifacts.	 tem a perícia para identificar artefatos.
+You learn the skill 	Você aprende a perícia 
+You learn {{W|	Você aprende {{W|
+ mutation points!	 pontos de mutação!
+It will cost {{C|1}} mutation point to increase 	Custará {{C|1}} ponto de mutação para aumentar 
+{{C|You do not have enough mutation points to increase that 	{{C|Você não tem pontos de mutação suficientes para aumentar essa 
+Your genome enters an excited state! Would you like to spend {{rules|4}} mutation points to buy 	Seu genoma entra em um estado excitado! Quer gastar {{rules|4}} pontos de mutação para comprar 
+You cannot equip 	Você não pode equipar 
+You cannot do that while enclosed by 	Você não pode fazer isso enquanto está dentro de 
+You are not enclosed.	Você não está encerrado.
+You must have a long blade equipped in your primary hand to lunge.	Você precisa ter uma lâmina longa equipada na mão primária para dar a estocada.
+You must have a long blade equipped in your primary hand to swipe.	Você precisa ter uma lâmina longa equipada na mão primária para golpear.
+You must have an axe equipped in your primary hand to go berserk.	Você precisa ter um machado equipado na mão primária para entrar em fúria.
+You have no explosives to deploy!	Você não tem explosivos para instalar!
+Select an explosive to lay as a mine:\n\n	Selecione um explosivo para instalar como mina:\n\n
+Select an explosive to set as a bomb:\n\n	Selecione um explosivo para armar como bomba:\n\n
+No skill by that name could be found.	Nenhuma perícia com esse nome foi encontrada.
+You may open security doors and use some secure devices by touching them.	Você pode abrir portas de segurança e usar alguns dispositivos protegidos ao tocá-los.
+You can travel underground by burrowing.	Você pode viajar no subsolo escavando.
+You travel on the world map at {{rules|	Você viaja no mapa-múndi a {{rules|
+Go to which point of interest?	Ir a qual ponto de interesse?
+Would you like to walk to the nearest stairway up?	Quer caminhar até a escada para cima mais próxima?
+Would you like to walk to the nearest stairway down?	Quer caminhar até a escada para baixo mais próxima?
+Are you sure you want to drop down a level? Move 	Tem certeza de que quer descer um nível? Mova-se 
+ that way. Are you sure you want to move there and drop down a level?	 por ali. Tem certeza de que quer ir até lá e descer um nível?
+Can't fast travel.	Não é possível viajar rápido.
+ too difficult to traverse via the world map. You'll have to find your way on the surface.	 difícil demais de atravessar pelo mapa-múndi. Você terá que achar seu caminho pela superfície.
+ section of your journal.	 do seu diário.
+ [reputation too low]}}	 [reputação baixa demais]}}
+ can't grant you any more reputation.	 não pode lhe dar mais reputação.
+Your tombstone file was saved:\n\n	O arquivo da sua lápide foi salvo:\n\n
+ [&Ws or F1&y - save tombstone file]	 [&Ws ou F1&y - salvar arquivo da lápide]
+These options require a game restart to take effect:\n	Estas opções exigem reiniciar o jogo para valer:\n
+Save file is the incorrect version.	O arquivo de save é de outra versão.
+{{W|[Accept Quest - level-based reward]}}	{{W|[Aceitar missão - recompensa por nível]}}
+{{W|[Complete Quest - level-based reward]}}	{{W|[Concluir missão - recompensa por nível]}}
+You're not hungry enough to bring 	Você não está com fome o bastante para trazer 
+ to eat that.	 para comer isso.
+You are not in cardiac arrest. Do you want to use 	Você não está em parada cardíaca. Quer usar 
+Stops cardiac arrest.	Interrompe a parada cardíaca.
+Can carry more.	Pode carregar mais.
+Recovers 0.9 hit points per level (minimum 5) each turn.	Recupera 0,9 ponto de vida por nível (mínimo 5) a cada turno.
+Recovers 0.6 hit points per level (minimum 3) each turn.	Recupera 0,6 ponto de vida por nível (mínimo 3) a cada turno.
+Immune to confusing attacks.\nActivated mental mutations cool down twice as quickly.	Imune a ataques confusos.\nMutações mentais ativadas recarregam duas vezes mais rápido.
+Tongue is rotting away.\nStarts bleeding when eating or drinking.	A língua está apodrecendo.\nComeça a sangrar ao comer ou beber.
+ save each turn to recover.	 salvaguarda a cada turno para se recuperar.
+You experienced a lack of existential support.	Você sofreu falta de sustentação existencial.
+The gates are secured shut until the threat to Omonporch is eliminated.	Os portões estão trancados até que a ameaça a Omonporch seja eliminada.
+Choose a model faction for your facial reconstruction.	Escolha uma facção modelo para a sua reconstrução facial.
+Choose a model faction for your holographic glamour.	Escolha uma facção modelo para o seu glamour holográfico.
+The Bell of Rest tolls! The dead will be recalled in 	O Sino do Repouso toca! Os mortos serão chamados de volta em 
+The experience is fleeting.	A experiência é passageira.
+While dimensionally lost, you discovered a passageway to the pocket dimension Tzimtzlum and traveled there.	Perdido dimensionalmente, você descobriu uma passagem para a dimensão de bolso Tzimtzlum e viajou até lá.
+No faction found by that name.	Nenhuma facção com esse nome foi encontrada.
+# ---- 0.3.8g: diário ----
+You note this piece of information in the {{W|	Você anota esta informação em {{W|
+You note this piece of information in the 	Você anota esta informação em 
+Village Histories	Histórias de Vilas
+Sultan Histories	Histórias de Sultões

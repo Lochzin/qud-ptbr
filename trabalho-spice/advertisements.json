@@ -1,0 +1,9 @@
+{
+  "advertisements=": {
+    "merchants": [
+      "Venha a =mapnote.text|initLower|colorSafe= pelas mercadorias da mais alta qualidade.\n\nSituado =mapnote.location=.",
+      "Os melhores artigos em =mapnote.text|initLower|colorSafe=.\n\nViaje =mapnote.location=.",
+      "Venha!\n\n=mapnote.location=."
+    ]
+  }
+}

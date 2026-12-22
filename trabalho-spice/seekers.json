@@ -1,0 +1,21 @@
+{
+  "seekers=": {
+    "title": [
+      "=rank= =spice:colors.!random=",
+      "=rank= em =spice:colors.!random=",
+      "=rank= de =spice:metals.!random=",
+      "=rank= =spice:ordinal.!random=",
+      "=rank= =spice:anatomicalLocation.!random=",
+      "=rank= da Figura Psíquica =spice:2Dshapes.!random=",
+      "=rank= do Sólido Psíquico =spice:3Dshapes.!random=",
+      "=rank= de =spice:geometricPatterns.!random=",
+      "=rank=-=spice:commonPhrases.scion.!random=",
+      "=rank=, =spice:commonPhrases.stamped.!random= em =spice:metals.!random=",
+      "=rank=-=spice:commonPhrases.ghost.!random=",
+      "=rank= e =spice:commonPhrases.spouse.!random=",
+      "=rank= de =spice:commonPhrases.bodyOfWater.!random=",
+      "=rank= e portador de =spice:instancesOf.illness.!random=",
+      "=rank= de =spice:instancesOf.forestPlaces.!random="
+    ]
+  }
+}

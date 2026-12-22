@@ -1,0 +1,990 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="Conversation Keh.Start3.AccusedChoice.Text" ID="Eskhind claims to be wrongfully accused.">
+Eskhind alega ser acusada injustamente.
+  </string>
+  <string Context="Conversation Keh.Accused.Text" ID="The pariah claims to be wrongfully accused, and you believe her?&#10;&#10;She is obviously lying. Are all kendren so gullible?">
+A pária alega ser acusada injustamente, e você acredita nela?
+
+Ela obviamente está mentindo. Todos os kendren são tão crédulos?
+  </string>
+  <string Context="Conversation Keh.Accused.ProofChoice.Text" ID="There is no proof that she is lying.">
+Não há prova de que ela esteja mentindo.
+  </string>
+  <string Context="Conversation Keh.Proof.Text" ID="Fine! Go to the Warden, then, and have her solve this mystery.&#10;&#10;But know this: until a thief is found and Kindrish is recovered, I cannot reward you. You get nothing. Live and drink, =player.formalAddressTerm=.">
+Ótimo! Vá à Guardiã, então, e que ela resolva este mistério.
+
+Mas saiba isto: até que um ladrão seja encontrado e Kindrish recuperada, não posso recompensá-lo. Você não ganha nada. Viva e beba, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation Keh.Proof.EndChoice.Text" ID="...live and drink.">
+...viva e beba.
+  </string>
+  <string Context="Conversation Keh.Start4.Text" ID="Why are you speaking to me? You have work to do.">
+Por que está falando comigo? Você tem trabalho a fazer.
+  </string>
+  <string Context="Conversation Keh.Start4.ShowSonnetChoice.Text" ID="Does this poem belong to you?">
+Este poema é seu?
+  </string>
+  <string Context="Conversation Keh.Start4.KehstionsChoice.Text" ID="I have questions for you.">
+Tenho perguntas para você.
+  </string>
+  <string Context="Conversation Keh.Kehstions.Text" ID="Fine. What are they?">
+Tudo bem. Quais?
+  </string>
+  <string Context="Conversation Keh.Kehstions.ShowSonnetChoice.Text" ID="Does this poem belong to you?">
+Este poema é seu?
+  </string>
+  <string Context="Conversation Keh.Kehstions.EskxileChoice.Text" ID="Why was Eskhind exiled?">
+Por que Eskhind foi exilada?
+  </string>
+  <string Context="Conversation Keh.Kehstions.Kesehind youChoice.Text" ID="Who is your bodyguard?">
+Quem é seu guarda-costas?
+  </string>
+  <string Context="Conversation Keh.Kehstions.Neel before meChoice.Text" ID="Is Neelahind a good warden?">
+Neelahind é uma boa guardiã?
+  </string>
+  <string Context="Conversation Keh.Kehstions.No brotherChoice.Text" ID="Why did you tell me Eskhind had a brother?">
+Por que me disse que Eskhind tinha um irmão?
+  </string>
+  <string Context="Conversation Keh.Kehstions.EndChoice.Text" ID="That's all. Live and drink.">
+É só isso. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.Eskxile.Text" ID="She exiled herself by leaving Bey Lah. Our codes demand that no hindren who leaves us ever return.&#10;&#10;She knew this, and still she chose to leave.">
+Ela se exilou ao deixar Bey Lah. Nossos códigos exigem que nenhum hindren que nos deixe jamais retorne.
+
+Ela sabia disso e ainda assim escolheu partir.
+  </string>
+  <string Context="Conversation Keh.Eskxile.KehstionsChoice.Text" ID="I have further questions.">
+Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Keh.Eskxile.EndChoice.Text" ID="I see. Live and drink.">
+Entendo. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.Kesehind you.Text" ID="Kesehind is a good boy. He lost his parents long ago, but has been like a son to me.&#10;&#10;Now his axe-arm is strong where mine is not, and so he lends it.">
+Kesehind é um bom rapaz. Perdeu os pais há muito tempo, mas tem sido como um filho para mim.
+
+Agora seu braço de machado é forte onde o meu não é, e por isso o empresta.
+  </string>
+  <string Context="Conversation Keh.Kesehind you.KehstionsChoice.Text" ID="I have further questions.">
+Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Keh.Kesehind you.EndChoice.Text" ID="I see. Live and drink.">
+Entendo. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.Neel before me.Text" ID="Warden Neelahind attends to her duties admirably. She is not terribly assertive, but she need not be.&#10;&#10;I'm surprised she's going along with this outsider-led investigation, but she always had a soft spot for the exile.">
+A Guardiã Neelahind cumpre seus deveres de modo admirável. Não é terrivelmente assertiva, mas não precisa ser.
+
+Surpreende-me que esteja aceitando esta investigação conduzida por forasteiro, mas ela sempre teve um fraco pela exilada.
+  </string>
+  <string Context="Conversation Keh.Neel before me.KehstionsChoice.Text" ID="I have further questions.">
+Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Keh.Neel before me.EndChoice.Text" ID="I see. Live and drink.">
+Entendo. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.No brother.Text" ID="If you ask the exile, I'm sure she'll spin some kind of accusation that I believe gender to be an immutable prison, that I impose it on others.&#10;&#10;She's lying. Our people have a long history of two-gender hindren called {{w|hartind}}, respected and consecrated. There is a proper path to gender variance in our society, of which the male exile could have availed himself years ago.&#10;&#10;He never did, so I do not recognize him.">
+Se perguntar à exilada, tenho certeza de que ela inventará alguma acusação de que acredito que o gênero seja uma prisão imutável, que o imponho aos outros.
+
+Ela mente. Nosso povo tem uma longa história de hindren de dois gêneros chamados {{w|hartind}}, respeitados e consagrados. Há um caminho próprio para a variação de gênero em nossa sociedade, que o exilado poderia ter trilhado anos atrás.
+
+Nunca o fez, então não o reconheço.
+  </string>
+  <string Context="Conversation Keh.No brother.KehstionsChoice.Text" ID="I have further questions.">
+Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Keh.No brother.EndChoice.Text" ID="I... see. Live and drink.">
+Eu... entendo. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.ShowSonnet.Text" ID="Poem? I detest poetry. Why would one go about learning to write only to use purposefully unclear language, choosing rhyme scheme over clarity?&#10;&#10;Of course it's not mine. Take it back.">
+Poema? Detesto poesia. Por que alguém aprenderia a escrever só para usar linguagem propositalmente obscura, escolhendo esquema de rimas em vez de clareza?
+
+Claro que não é meu. Leve de volta.
+  </string>
+  <string Context="Conversation Keh.ShowSonnet.EndChoice.Text" ID="I see. Live and drink.">
+Entendo. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.Start5.Text" ID="Gone...&#10;&#10;All gone...">
+Sumiram...
+
+Todos sumiram...
+  </string>
+  <string Context="Conversation Keh.Start5.EndChoice.Text" ID="My condolences.">
+Meus pêsames.
+  </string>
+  <string Context="Conversation Keh.Start6.Text" ID="I have a terrible feeling that I've brought ill fortune to my village.&#10;&#10;Perhaps it was a mistake to have hired you.">
+Tenho um sentimento terrível de que trouxe má sorte à minha vila.
+
+Talvez tenha sido um erro contratá-lo.
+  </string>
+  <string Context="Conversation Keh.Start6.EndChoice.Text" ID="If you say so. Live and drink.">
+Se você diz. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.Start7.Text" ID="They conspired against me. It is the only explanation.&#10;&#10;You! Leave me alone.">
+Conspiraram contra mim. É a única explicação.
+
+Você! Deixe-me em paz.
+  </string>
+  <string Context="Conversation Keh.Start7.EndChoice.Text" ID="You will find a way. Live and drink.">
+Você encontrará um jeito. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.Start8.Text" ID="I should have kept them apart.&#10;&#10;I should have kept all of you apart.">
+Eu devia tê-los mantido separados.
+
+Eu devia ter mantido todos vocês separados.
+  </string>
+  <string Context="Conversation Keh.Start8.EndChoice.Text" ID="You will find a way. Live and drink.">
+Você encontrará um jeito. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.Start9.Text" ID="Ah, you again. I'd been doing so well at forgetting your countenance.&#10;&#10;Leave me be.">
+Ah, você de novo. Eu vinha me saindo tão bem em esquecer seu semblante.
+
+Deixe-me em paz.
+  </string>
+  <string Context="Conversation Keh.Start9.EndChoice.Text" ID="Fine. Live and drink.">
+Tudo bem. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.Start10.Text" ID="You have a great deal of nerve to speak to me after what you've done.">
+Você tem muita audácia de falar comigo depois do que fez.
+  </string>
+  <string Context="Conversation Keh.MocksFate.Text" ID="You again?&#10;&#10;It is only a matter of time until we are overtaken by hostile kendren. Your presence mocks our fate.">
+Você de novo?
+
+É só questão de tempo até sermos tomados por kendren hostis. Sua presença zomba do nosso destino.
+  </string>
+  <string Context="Conversation Keh.MocksFate.KindrishReturnAfterChoice.Text" ID="Hindriarch, I have found Kindrish.">
+Hindriarca, encontrei Kindrish.
+  </string>
+  <string Context="Conversation Keh.MocksFate.EndChoice.Text" ID="You will find a way. Live and drink.">
+Você encontrará um jeito. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.Start11.Text" ID="Some help you are! Now our village lacks a warden.&#10;&#10;How are we to protect ourselves?">
+Bela ajuda a sua! Agora nossa vila carece de guardiã.
+
+Como vamos nos proteger?
+  </string>
+  <string Context="Conversation Keh.Start11.EndChoice.Text" ID="You will find a way. Live and drink.">
+Você encontrará um jeito. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.Start12.Text" ID="Ah, welcome back to the village, =name=. You won't be staying long, will you?">
+Ah, bem-vindo de volta à vila, =name=. Não vai ficar muito, vai?
+  </string>
+  <string Context="Conversation Keh.Start12.EndChoice.Text" ID="No. Live and drink.">
+Não. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.Start13.Text" ID="While I appreciate your help, kendren, I would prefer that you not stay longer than you must.&#10;&#10;The faundren might get ideas.">
+Embora agradeça sua ajuda, kendren, prefiro que não fique mais do que o necessário.
+
+Os faundren podem ter ideias.
+  </string>
+  <string Context="Conversation Keh.Start13.EndChoice.Text" ID="Fine. Live and drink.">
+Tudo bem. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.Distant.Text" ID="{{emote|*The warden's gaze is distant.*}} Esk...">
+{{emote|*O olhar da guardiã está distante.*}} Esk...
+  </string>
+  <string Context="Conversation Neelahind.Distant.EndChoice.Text" ID="*leave her be*">
+*deixá-la em paz*
+  </string>
+  <string Context="Conversation Neelahind.Direct.Text" ID="Follow the road =EskhindRoadDirection= to find the hollow tree where Esk and I used to play.">
+Siga a estrada =EskhindRoadDirection= até a árvore oca onde Esk e eu brincávamos.
+  </string>
+  <string Context="Conversation Neelahind.Direct.EndChoice.Text" ID="Thank you.">
+Obrigado.
+  </string>
+  <string Context="Conversation Neelahind.Ruminating.Text" ID="{{emote|*The warden is lost in rumination.*}} It can't be. It simply can't be.">
+{{emote|*A guardiã está perdida em ruminação.*}} Não pode ser. Simplesmente não pode ser.
+  </string>
+  <string Context="Conversation Neelahind.Ruminating.Warden Neelahind?Choice.Text" ID="Warden Neelahind?">
+Guardiã Neelahind?
+  </string>
+  <string Context="Conversation Neelahind.Dead.Text" ID="Kendren, do you... have any news of Eskhind, and Kindrish?">
+Kendren, você... tem alguma notícia de Eskhind e de Kindrish?
+  </string>
+  <string Context="Conversation Neelahind.Dead.Eskhind is dead.Choice.Text" ID="Eskhind is dead.">
+Eskhind está morta.
+  </string>
+  <string Context="Conversation Neelahind.Dead.EndChoice.Text" ID="No.">
+Não.
+  </string>
+  <string Context="Conversation Neelahind.Warden Neelahind?.Text" ID="Ah! Yes. My apologies, kendren. Live and drink. I am Neelahind, Warden of Bey Lah. How... may I help you?">
+Ah! Sim. Desculpe, kendren. Viva e beba. Sou Neelahind, Guardiã de Bey Lah. Como... posso ajudá-lo?
+  </string>
+  <string Context="Conversation Neelahind.Warden Neelahind?.Friends with EskhindChoice.Text" ID="Hindriarch Keh told me that you were once friends with Eskhind.">
+A Hindriarca Keh me disse que você era amiga de Eskhind.
+  </string>
+  <string Context="Conversation Neelahind.Warden Neelahind?.EndChoice.Text" ID="I will return later.">
+Voltarei mais tarde.
+  </string>
+  <string Context="Conversation Neelahind.Friends with Eskhind.Text" ID="We were... yes. We were close.&#10;&#10;I can scarcely believe that she would be capable of doing such a thing. Stealing our greatest treasure? Eskhind wouldn't possibly... but if Grand-Doe says it, it must be so.">
+Éramos... sim. Éramos próximas.
+
+Mal posso acreditar que ela seria capaz de fazer tal coisa. Roubar nosso maior tesouro? Eskhind não poderia... mas se a Vó-Corça diz, deve ser verdade.
+  </string>
+  <string Context="Conversation Neelahind.Friends with Eskhind.Where?Choice.Text" ID="Do you know where Eskhind and her siblings might have gone?">
+Sabe aonde Eskhind e os irmãos podem ter ido?
+  </string>
+  <string Context="Conversation Neelahind.Friends with Eskhind.Hindriarch is lying?Choice.Text" ID="Is it possible that the Hindriarch is lying?">
+É possível que a Hindriarca esteja mentindo?
+  </string>
+  <string Context="Conversation Neelahind.Hindriarch is lying?.Text" ID="Wh—no! No! What? No, that's not possible! Ayvah, what an absurd idea!">
+Q—não! Não! O quê? Não, isso não é possível! Ayvah, que ideia absurda!
+  </string>
+  <string Context="Conversation Neelahind.Hindriarch is lying?.Why not?Choice.Text" ID="Why not?">
+Por que não?
+  </string>
+  <string Context="Conversation Neelahind.Hindriarch is lying?.Where?Choice.Text" ID="Do you know where Eskhind and her siblings might have gone?">
+Sabe aonde Eskhind e os irmãos podem ter ido?
+  </string>
+  <string Context="Conversation Neelahind.Why not?.Text" ID="Grand-Doe speaks only truth! Grand-Doe only ever speaks truth!&#10;&#10;It's not possible. She didn't lie.">
+A Vó-Corça só fala a verdade! A Vó-Corça sempre só fala a verdade!
+
+Não é possível. Ela não mentiu.
+  </string>
+  <string Context="Conversation Neelahind.Why not?.Anyone can lie.Choice.Text" ID="Anyone can lie.">
+Qualquer um pode mentir.
+  </string>
+  <string Context="Conversation Neelahind.Why not?.EndChoice.Text" ID="You ruminant people are impossible. I will find Eskhind myself.">
+Vocês, ruminantes, são impossíveis. Encontrarei Eskhind eu mesmo.
+  </string>
+  <string Context="Conversation Neelahind.Anyone can lie..Text" ID="No. It's not true, and I won't hear any more of your poisonous ideas, kendren. Consider the topic closed.&#10;&#10;Do you actually have a question?">
+Não. Não é verdade, e não ouvirei mais suas ideias venenosas, kendren. Considere o assunto encerrado.
+
+Você tem mesmo uma pergunta?
+  </string>
+  <string Context="Conversation Neelahind.Anyone can lie..Where?Choice.Text" ID="Do you know where Eskhind and her siblings might have gone?">
+Sabe aonde Eskhind e os irmãos podem ter ido?
+  </string>
+  <string Context="Conversation Neelahind.Anyone can lie..EndChoice.Text" ID="Forget it. I don't need your help.">
+Esqueça. Não preciso da sua ajuda.
+  </string>
+  <string Context="Conversation Neelahind.Where?.Text" ID="Oh. Esk and I, we had a place... there's a path to the =EskhindRoadDirection= that leads to the remains of a lightning-struck tree, made hollow by the fire from above. It was the furthest from the village either of us had ever been, until I attended my first warden's moot.&#10;&#10;She and I would spend time there, back then. Perhaps she is there now, but I don't dare check.">
+Ah. Esk e eu, tínhamos um lugar... há uma trilha a =EskhindRoadDirection= que leva aos restos de uma árvore atingida por raio, oca pelo fogo do alto. Era o mais longe da vila que qualquer uma de nós já tinha ido, até eu comparecer ao meu primeiro conselho de guardiões.
+
+Ela e eu passávamos tempo lá, naquela época. Talvez ela esteja lá agora, mas não ouso conferir.
+  </string>
+  <string Context="Conversation Neelahind.Where?.EndChoice.Text" ID="I'll look there, thank you.">
+Procurarei lá, obrigado.
+  </string>
+  <string Context="Conversation Neelahind.Eskhind is dead..Text" ID="Oh.&#10;&#10;Oh.&#10;&#10;Did... you recover Kindrish?">
+Ah.
+
+Ah.
+
+Você... recuperou Kindrish?
+  </string>
+  <string Context="Conversation Neelahind.Eskhind is dead..No. I'm sorry.Choice.Text" ID="No. She must have sold the artifact.">
+Não. Ela deve ter vendido o artefato.
+  </string>
+  <string Context="Conversation Neelahind.Eskhind is dead..No. The Hindriarch lied to you.Choice.Text" ID="No. The Hindriarch lied to you.">
+Não. A Hindriarca mentiu para você.
+  </string>
+  <string Context="Conversation Neelahind.Eskhind is dead..No, this was for fun.Choice.Text" ID="No, this was for fun.">
+Não, foi por diversão.
+  </string>
+  <string Context="Conversation Neelahind.Eskhind is dead..No. I'm sorry.Choice2.Text" ID="No. I'm sorry.">
+Não. Sinto muito.
+  </string>
+  <string Context="Conversation Neelahind.No. I'm sorry..Text" ID="No... no, I can't... and the artifact is lost?&#10;&#10;It was all for nothing... for nothing...">
+Não... não, eu não posso... e o artefato está perdido?
+
+Foi tudo por nada... por nada...
+  </string>
+  <string Context="Conversation Neelahind.No. I'm sorry..EndChoice.Text" ID="I will leave you to your grief. Live and drink.">
+Deixo você com seu luto. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.No. The Hindriarch lied to you..Text" ID="No, it can't be... how. This place. This accursed village!&#10;&#10;This whole village be damned!">
+Não, não pode ser... como. Este lugar. Esta vila maldita!
+
+Que esta vila inteira seja danada!
+  </string>
+  <string Context="Conversation Neelahind.No. The Hindriarch lied to you..EndChoice.Text" ID="*back away slowly*">
+*recuar devagar*
+  </string>
+  <string Context="Conversation Neelahind.No, this was for fun..Text" ID="You monster! You monster! How dare you!">
+Seu monstro! Seu monstro! Como ousa!
+  </string>
+  <string Context="Conversation Neelahind.No, this was for fun..EndChoice.Text" ID="You're next.">
+Você é o próximo.
+  </string>
+  <string Context="Conversation Neelahind.KindrishReturn.Text" ID="Oh! Kendren, thank you, thank you! You've done so much for us. Here is a reward for your hard work.&#10;&#10;Um, that said, there's still the matter of finding out who stole our treasure. It'd mean a great deal if you could still help with the resolution of the case.">
+Ah! Kendren, obrigada, obrigada! Você fez tanto por nós. Aqui está uma recompensa pelo seu trabalho duro.
+
+Hum, dito isso, ainda resta descobrir quem roubou nosso tesouro. Significaria muito se ainda pudesse ajudar na resolução do caso.
+  </string>
+  <string Context="Conversation Neelahind.KindrishReturn.EndChoice.Text" ID="Understood. Live and drink.">
+Entendido. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.Start.Text" ID="Wh-what's going on? Esk is here, a-and Grand-Doe seems very upset.&#10;&#10;Would you please speak to her, kendren?">
+O-o que está acontecendo? Esk está aqui, e a Vó-Corça parece muito aborrecida.
+
+Poderia falar com ela, kendren?
+  </string>
+  <string Context="Conversation Neelahind.Start.EndChoice.Text" ID="I will.">
+Lutarei.
+  </string>
+  <string Context="Conversation Neelahind.Start2.Text" ID="Wait, why... why is Esk here? What's going on? Do you have Kindrish?">
+Espere, por que... por que Esk está aqui? O que está acontecendo? Você tem Kindrish?
+  </string>
+  <string Context="Conversation Neelahind.Start2.KindrishReturnChoice.Text" ID="Yes, I do, but Eskhind didn't have it.">
+Tenho, mas Eskhind não estava com ela.
+  </string>
+  <string Context="Conversation Neelahind.Start2.No. Eskhind claims to be wrongfully accused.Choice.Text" ID="No. Eskhind claims to be wrongfully accused.">
+Não. Eskhind alega ser acusada injustamente.
+  </string>
+  <string Context="Conversation Neelahind.Start2.EndChoice.Text" ID="Ah, one moment...">
+Ah, um momento...
+  </string>
+  <string Context="Conversation Neelahind.No. Eskhind claims to be wrongfully accused..Text" ID="Oh.&#10;&#10;But... what now?">
+Ah.
+
+Mas... e agora?
+  </string>
+  <string Context="Conversation Neelahind.No. Eskhind claims to be wrongfully accused..You're the Warden. You tell me.Choice.Text" ID="You're the Warden. You tell me.">
+Você é a Guardiã. Diga-me você.
+  </string>
+  <string Context="Conversation Neelahind.No. Eskhind claims to be wrongfully accused..We will investigate and find the truth.Choice.Text" ID="We will investigate and find the truth.">
+Investigaremos e descobriremos a verdade.
+  </string>
+  <string Context="Conversation Neelahind.No. Eskhind claims to be wrongfully accused..EndChoice.Text" ID="You are useless. I'll get to the bottom of this.">
+Você é inútil. Chegarei ao fundo disto.
+  </string>
+  <string Context="Conversation Neelahind.You're the Warden. You tell me..Text" ID="I... I don't know. Grand-doe usually resolves Bey Lah's disputes. I am present to defuse violence, or keep the peace through the threat of it.&#10;&#10;What do you think?">
+Eu... não sei. A Vó-Corça costuma resolver as disputas de Bey Lah. Estou presente para desarmar a violência, ou manter a paz pela ameaça dela.
+
+O que você acha?
+  </string>
+  <string Context="Conversation Neelahind.You're the Warden. You tell me..We will investigate and find the truth.Choice.Text" ID="We will investigate and find the truth.">
+Investigaremos e descobriremos a verdade.
+  </string>
+  <string Context="Conversation Neelahind.You're the Warden. You tell me..EndChoice.Text" ID="You are useless. I'll get to the bottom of this.">
+Você é inútil. Chegarei ao fundo disto.
+  </string>
+  <string Context="Conversation Neelahind.We will investigate and find the truth..Text" ID="Oh. Well, yes, that's... that's a good idea. You'll help, right? My axe-arm and conviction are strong, but deduction has never been my greatest strength.&#10;&#10;I can answer questions about the people in town, if that would be helpful.">
+Ah. Bem, sim, é... é uma boa ideia. Você ajudará, certo? Meu braço de machado e minha convicção são fortes, mas dedução nunca foi meu forte.
+
+Posso responder perguntas sobre o povo da vila, se for útil.
+  </string>
+  <string Context="Conversation Neelahind.We will investigate and find the truth..Questioning NeelahindChoice.Text" ID="It would. Could you answer some questions now?">
+Seria. Poderia responder algumas perguntas agora?
+  </string>
+  <string Context="Conversation Neelahind.We will investigate and find the truth..EndChoice.Text" ID="I will return when I have questions... or an accusation.">
+Voltarei quando tiver perguntas... ou uma acusação.
+  </string>
+  <string Context="Conversation Neelahind.Fate.Text" ID="Ah, =name=, live and drink!&#10;&#10;Has your investigation reached a conclusion? Our fate is in your hands.">
+Ah, =name=, viva e beba!
+
+Sua investigação chegou a uma conclusão? Nosso destino está em suas mãos.
+  </string>
+  <string Context="Conversation Neelahind.Fate.Neelahind is giddyChoice.Text" ID="Not yet. How are you and Eskhind?">
+Ainda não. Como estão você e Eskhind?
+  </string>
+  <string Context="Conversation Neelahind.Fate.KindrishReturnChoice.Text" ID="Warden, I have found Kindrish.">
+Guardiã, encontrei Kindrish.
+  </string>
+  <string Context="Conversation Neelahind.Fate.KithAndKinCircumstanceChoice.Text" ID="Yes, I am ready to accuse the thief.">
+Sim, estou pronto para acusar o ladrão.
+  </string>
+  <string Context="Conversation Neelahind.Fate.Questioning NeelahindChoice.Text" ID="Not yet. May I ask you some questions?">
+Ainda não. Posso lhe fazer algumas perguntas?
+  </string>
+  <string Context="Conversation Neelahind.Fate.EndChoice.Text" ID="No, I do not have enough evidence yet.">
+Não, ainda não tenho provas suficientes.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind is giddy.Text" ID="Oh, =name=! I'm so happy!&#10;&#10;I can scarcely believe she loves me, much less that... that we could be together. But it's true. Wherever we go from now on, we go together.">
+Ah, =name=! Estou tão feliz!
+
+Mal posso acreditar que ela me ame, muito menos que... que possamos ficar juntas. Mas é verdade. Aonde formos daqui em diante, iremos juntas.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind is giddy.EndChoice.Text" ID="May your journeys favor you. Live and drink.">
+Que suas jornadas lhe sejam favoráveis. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.Start3.Text" ID="Oh dear, a mystery.&#10;&#10;Perhaps I should have accepted Angohind's lessons after all.">
+Ai, ai, um mistério.
+
+Talvez eu devesse ter aceitado as lições de Angohind, afinal.
+  </string>
+  <string Context="Conversation Neelahind.Start3.SonnetOfferChoice.Text" ID="I believe this poem was meant for you.">
+Creio que este poema era para você.
+  </string>
+  <string Context="Conversation Neelahind.Start3.Questioning NeelahindChoice.Text" ID="May I ask some questions about the suspects?">
+Posso fazer algumas perguntas sobre os suspeitos?
+  </string>
+  <string Context="Conversation Neelahind.Start3.EndChoice.Text" ID="Patience, Warden. I'll get to the bottom of this.">
+Paciência, Guardiã. Chegarei ao fundo disto.
+  </string>
+  <string Context="Conversation Neelahind.Start4.Text" ID="Live and drink, kendren. Have you... come to a conclusion?">
+Viva e beba, kendren. Você... chegou a uma conclusão?
+  </string>
+  <string Context="Conversation Neelahind.Start4.SonnetOfferChoice.Text" ID="I believe this poem was meant for you.">
+Creio que este poema era para você.
+  </string>
+  <string Context="Conversation Neelahind.Start4.KithAndKinCircumstanceChoice.Text" ID="Yes, I am ready to accuse the thief.">
+Sim, estou pronto para acusar o ladrão.
+  </string>
+  <string Context="Conversation Neelahind.Start4.Questioning NeelahindChoice.Text" ID="Not yet. May I ask you some questions?">
+Ainda não. Posso lhe fazer algumas perguntas?
+  </string>
+  <string Context="Conversation Neelahind.Start4.EndChoice.Text" ID="No, I do not have enough evidence yet.">
+Não, ainda não tenho provas suficientes.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinCircumstance.Text" ID="I see. What is it?">
+Entendo. Qual é?
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinCircumstance.KithAndKinCircumstance.KithAndKinMotiveChoice.Text" ID="I discovered a patch of watervine stained red with blood, a sign of recent violence.">
+Descobri um trecho de vinha-d'água manchado de vermelho com sangue, sinal de violência recente.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinCircumstance.EndChoice.Text" ID="I'm still not completely certain. Let me ponder it more.">
+Ainda não tenho certeza completa. Deixe-me refletir mais.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinMotive.Text" ID="Signs of =circumstance.influence=, seemingly hidden from the village. But that can't be your only evidence, can it? There's no culprit!">
+Sinais de =circumstance.influence=, aparentemente escondidos da vila. Mas essa não pode ser sua única evidência, pode? Não há culpado!
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinMotive.KithAndKinMotive.KithAndKinAccusationChoice.Text" ID="I discovered a patch of watervine stained red with blood, a sign of recent violence.">
+Descobri um trecho de vinha-d'água manchado de vermelho com sangue, sinal de violência recente.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinMotive.EndChoice.Text" ID="I'm still not completely certain. Let me ponder it more.">
+Ainda não tenho certeza completa. Deixe-me refletir mais.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion" ID="I'm afraid that well is poisoned due to your false accusation: =thiefName= isn't the culprit.">
+Temo que esse poço esteja envenenado pela sua falsa acusação: =thiefName= não é o culpado.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_BloodyPatchOfFur" ID="Hmm. But the only fur there was from a hindren's pelt, and kendren warriors fight to the death. With no corpse and no other fur, it seems unlikely that a hindren fought an outsider.">
+Hmm. Mas o único pelo ali era do pelo de um hindren, e guerreiros kendren lutam até a morte. Sem cadáver e sem outro pelo, parece improvável que um hindren tenha lutado com um forasteiro.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_SawATrader" ID="I'm afraid that makes no sense. Why would an outsider invite a trader to our village, when they could simply meet one outside of Bey Lah?">
+Temo que isso não faça sentido. Por que um forasteiro convidaria um comerciante à nossa vila, quando poderia simplesmente encontrar um fora de Bey Lah?
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_SoreThroats" ID="But weren't the rumors of sore throats in the village? That wouldn't have anything to do with kendren.">
+Mas não eram boatos de gargantas doloridas na vila? Isso nada teria a ver com kendren.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_LeatherGoneMissing" ID="Why wouldn't an outsider bring their own leather? It would better disguise Kindrish. It seems a lot of work to find and raid our leather stores.">
+Por que um forasteiro não traria o próprio couro? Disfarçaria melhor Kindrish. Parece muito trabalho achar e saquear nossos estoques de couro.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_WornBracer" ID="Bracers are a Bey Lah craft! It would make no sense for a kendren to have one, then throw it away in the village.">
+Braçadeiras são artesanato de Bey Lah! Não faria sentido um kendren ter uma e depois jogá-la fora na vila.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_SplinteredWeaponHaft" ID="Kesehind wields Ari, a battleaxe handed down through generations. It cannot break, and if it broke a weapon there would be scorch marks on it. This evidence does not hold up.">
+Kesehind empunha Ari, um machado de batalha passado por gerações. Não quebra, e se quebrasse uma arma haveria marcas de queimadura nele. Esta evidência não se sustenta.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_TalkingLateAtNight" ID="There are few voices as low as Kesehind's in our village. Witnesses report a higher-pitched voice, don't they? They would know if Kesehind were speaking.">
+Há poucas vozes tão graves quanto a de Kesehind em nossa vila. As testemunhas relatam uma voz mais aguda, não? Elas saberiam se fosse Kesehind falando.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_YuckwheatChaff" ID="Oh, no, that wouldn't be Kesehind. He'd sooner die of fever than choke down a single stem of yuckwheat.">
+Ah, não, esse não seria Kesehind. Ele preferiria morrer de febre a engolir um único talo de trigo-eca.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_YuckwheatStench" ID="Oh, no, that wouldn't be Kesehind. He'd sooner die of fever than choke down a single stem of yuckwheat.">
+Ah, não, esse não seria Kesehind. Ele preferiria morrer de febre a engolir um único talo de trigo-eca.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_SoundOfToolsAtNight" ID="That would be nigh unto impossible for Kesehind. He cannot perform fine tasks by torchlight; his night vision is too poor.">
+Isso seria quase impossível para Kesehind. Ele não consegue fazer tarefas finas à luz de tocha; sua visão noturna é fraca demais.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_BloodyWatervine" ID="No, that can't be it. Eskhind hates everything about watervine and keeps a wide berth from it. If her blood was spilled, it would have happened nearer to the path.">
+Não, não pode ser. Eskhind odeia tudo sobre vinha-d'água e mantém ampla distância. Se o sangue dela foi derramado, teria sido mais perto da trilha.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_BulgingWaterskin" ID="No, no. Eskhind makes the most of what few possessions she keeps, and if she traded a treasure for so much water, she'd never have lost track of any.">
+Não, não. Eskhind aproveita ao máximo as poucas posses que guarda, e se tivesse trocado um tesouro por tanta água, jamais teria perdido o controle de nenhuma.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_GreatSaltbackPrint" ID="Oh, no, Eskhind is deathly afraid of saltbacks. She would never get close enough to trade with a dromad merchant.">
+Ah, não, Eskhind tem pavor mortal de lombos-de-sal. Jamais chegaria perto o bastante para negociar com um mercador camelita.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_PoolOfPutrescence" ID="I doubt it. If Eskhind were sick, the last place she would stumble to evacuate her guts would be a watervine field.">
+Duvido. Se Eskhind estivesse doente, o último lugar aonde cambalearia para esvaziar as entranhas seria um campo de vinha-d'água.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_ForeignLeatherworkingTools" ID="I'm afraid that Eskhind has no idea how to use proper leatherworking tools, much less pay for a set so fine. This surely isn't hers.">
+Temo que Eskhind não saiba usar ferramentas de couro adequadas, muito menos pagar por um conjunto tão fino. Certamente não são dela.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_HeardFighting" ID="I know the rumor you mean, but villagers heard the clash of weapons. Keh is too old for a prolonged fight like that, so I do not believe it was her.">
+Conheço o boato a que se refere, mas os aldeões ouviram o choque de armas. Keh é velha demais para uma luta prolongada assim, então não creio que tenha sido ela.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_HeardLoudSplashing" ID="Grand-Doe cannot swim, and panics even near the shallow pools of our paddies. I cannot imagine she would make splashing noises without adding screaming noises to them.">
+A Vó-Corça não sabe nadar e entra em pânico até perto das poças rasas de nossos arrozais. Não imagino que faria barulho de chapinhar sem acrescentar barulho de gritos.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_CopperNugget" ID="Copper causes Grand-Doe to break out in great welts. She would not have traded for it, and if she saw a trader drop it, surely she would have told them to pick it up. She hates mess.">
+O cobre faz a Vó-Corça ter grandes vergões. Ela não teria negociado por ele, e se visse um comerciante deixá-lo cair, certamente mandaria recolher. Ela odeia bagunça.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_SeveredTongue" ID="I cannot bring myself to believe that Grand-Doe would allow anyone to stumble upon her own severed tongue. She would surely burn it as soon as she saw it.">
+Não consigo acreditar que a Vó-Corça deixaria alguém tropeçar na própria língua decepada. Certamente a queimaria assim que a visse.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_LeatherScraps" ID="No, Grand-Doe is absolutely meticulous about work clutter. She wouldn't leave scraps lying about.">
+Não, a Vó-Corça é absolutamente meticulosa com a bagunça do trabalho. Não deixaria sobras espalhadas.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinExclusion.EndChoice.Text" ID="Ah.">
+Ah.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinAccusation.Text" ID="Oh. Yes, this does indicate that some kind of =motiveInfluence= transpired, and =thiefName= was trying to hide it.&#10;&#10;So what you're saying is....">
+Ah. Sim, isto indica que algum tipo de =motiveInfluence= ocorreu, e =thiefName= tentava escondê-lo.
+
+Então o que você diz é....
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinAccusation.KithAndKinFinaleChoice.Text" ID="That's right. By concealing =allInfluence=, it was =thiefName= who stole Kindrish!">
+Isso mesmo. Ao ocultar =allInfluence=, foi =thiefName= quem roubou Kindrish!
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinAccusation.EndChoice.Text" ID="I'm still not completely certain. Let me ponder it more.">
+Ainda não tenho certeza completa. Deixe-me refletir mais.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.EskProsperousLove" ID="The evidence is clear. In violation of sacred law and the will of her people, Eskhind stole the artifact called Kindrish from Bey Lah. She will be stripped of honor, stripped of water, and stripped from our oral histories. Never will her name be spoken here again, and she will never return... on pain of death.&#10;&#10;And I... I will go with her. May my property be payment for the harm she has done to our people, and I will gladly pay it for the privilege of walking by her side.&#10;&#10;I have no doubt that Bey Lah will thrive in my absence as it did before I became warden. Live and drink, my kin. Long may Hindriarch Keh lead you.">
+A evidência é clara. Violando a lei sagrada e a vontade de seu povo, Eskhind roubou de Bey Lah o artefato chamado Kindrish. Será despojada de honra, despojada de água e apagada de nossas histórias orais. Seu nome jamais será pronunciado aqui de novo, e ela jamais retornará... sob pena de morte.
+
+E eu... eu irei com ela. Que meus bens sejam pagamento pelo mal que ela fez ao nosso povo, e os pagarei de bom grado pelo privilégio de caminhar ao seu lado.
+
+Não tenho dúvida de que Bey Lah prosperará em minha ausência como antes de eu ser guardiã. Viva e beba, meus parentes. Que a Hindriarca Keh os lidere por muito tempo.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.EskProsperousNoLove" ID="The evidence is clear. In violation of sacred law and the will of her people, Eskhind stole the artifact called Kindrish from Bey Lah. She will be stripped of honor, stripped of water, and stripped from our oral histories. Never will her name be spoken here again, and she will never return... on pain of death.&#10;&#10;She could never hope to repay the harm caused by her actions, but we will grant her this last mercy: Bey Lah will forget her debt alongside her name.&#10;&#10;Just is the leadership of Hindriarch Keh. Long may she live!">
+A evidência é clara. Violando a lei sagrada e a vontade de seu povo, Eskhind roubou de Bey Lah o artefato chamado Kindrish. Será despojada de honra, despojada de água e apagada de nossas histórias orais. Seu nome jamais será pronunciado aqui de novo, e ela jamais retornará... sob pena de morte.
+
+Ela jamais poderia esperar reparar o mal causado por seus atos, mas lhe concederemos esta última misericórdia: Bey Lah esquecerá sua dívida junto com seu nome.
+
+Justa é a liderança da Hindriarca Keh. Que ela viva muito!
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.EskMixedLove" ID="The evidence is clear. In violation of sacred law and the will of her people, Eskhind stole the artifact called Kindrish from Bey Lah. She will be stripped of honor, stripped of water, and stripped from our oral histories. Never will her name be spoken here again, and she will never return... on pain of death.&#10;&#10;And I... I will go with her. May my property be payment for the harm she has done to our people, and I will gladly pay it for the privilege of walking by her side.&#10;&#10;I have no doubt that Bey Lah will thrive in my absence as it did before I became warden. Live and drink, my kin. Long may Hindriarch Keh lead you.">
+A evidência é clara. Violando a lei sagrada e a vontade de seu povo, Eskhind roubou de Bey Lah o artefato chamado Kindrish. Será despojada de honra, despojada de água e apagada de nossas histórias orais. Seu nome jamais será pronunciado aqui de novo, e ela jamais retornará... sob pena de morte.
+
+E eu... eu irei com ela. Que meus bens sejam pagamento pelo mal que ela fez ao nosso povo, e os pagarei de bom grado pelo privilégio de caminhar ao seu lado.
+
+Não tenho dúvida de que Bey Lah prosperará em minha ausência como antes de eu ser guardiã. Viva e beba, meus parentes. Que a Hindriarca Keh os lidere por muito tempo.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.EskMixedNoLove" ID="The evidence is clear. In violation of sacred law and the will of her people, Eskhind stole the artifact called Kindrish from Bey Lah. She will be stripped of honor, stripped of water, and stripped from our oral histories. Never will her name be spoken here again, and she will never return... on pain of death.&#10;&#10;She could never hope to repay the harm caused by her actions, but we will grant her this last mercy: Bey Lah will forget her debt alongside her name.&#10;&#10;Just is the leadership of Hindriarch Keh. Long may she live!">
+A evidência é clara. Violando a lei sagrada e a vontade de seu povo, Eskhind roubou de Bey Lah o artefato chamado Kindrish. Será despojada de honra, despojada de água e apagada de nossas histórias orais. Seu nome jamais será pronunciado aqui de novo, e ela jamais retornará... sob pena de morte.
+
+Ela jamais poderia esperar reparar o mal causado por seus atos, mas lhe concederemos esta última misericórdia: Bey Lah esquecerá sua dívida junto com seu nome.
+
+Justa é a liderança da Hindriarca Keh. Que ela viva muito!
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.EskTumultuousLove" ID="The evidence is clear. In violation of sacred law and the will of her people, Eskhind stole the artifact called Kindrish from Bey Lah. She will be stripped of honor, stripped of water, and stripped from our oral histories. Never will her name be spoken here again, and she will never return... on pain of death.&#10;&#10;And I... I will go with her. May my property be payment for the harm she has done to our people, and I will gladly pay it for the privilege of walking by her side.&#10;&#10;May the fates have mercy upon us all.">
+A evidência é clara. Violando a lei sagrada e a vontade de seu povo, Eskhind roubou de Bey Lah o artefato chamado Kindrish. Será despojada de honra, despojada de água e apagada de nossas histórias orais. Seu nome jamais será pronunciado aqui de novo, e ela jamais retornará... sob pena de morte.
+
+E eu... eu irei com ela. Que meus bens sejam pagamento pelo mal que ela fez ao nosso povo, e os pagarei de bom grado pelo privilégio de caminhar ao seu lado.
+
+Que os destinos tenham misericórdia de todos nós.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.EskTumultuousNoLove" ID="The evidence is clear. In violation of sacred law and the will of her people, Eskhind stole the artifact called Kindrish from Bey Lah. She will be stripped of honor, stripped of water, and stripped from our oral histories. Never will her name be spoken here again, and she will never return... on pain of death.&#10;&#10;She could never hope to repay the harm caused by her actions, but we will grant her this last mercy: Bey Lah will forget her debt alongside her name.&#10;&#10;May the fates have mercy upon us all.">
+A evidência é clara. Violando a lei sagrada e a vontade de seu povo, Eskhind roubou de Bey Lah o artefato chamado Kindrish. Será despojada de honra, despojada de água e apagada de nossas histórias orais. Seu nome jamais será pronunciado aqui de novo, e ela jamais retornará... sob pena de morte.
+
+Ela jamais poderia esperar reparar o mal causado por seus atos, mas lhe concederemos esta última misericórdia: Bey Lah esquecerá sua dívida junto com seu nome.
+
+Que os destinos tenham misericórdia de todos nós.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KendrenProsperousLove" ID="The evidence is clear: Eskhind did not steal Kindrish. In fact, I believe that no hindren was responsible for its theft, but one of the kendren who permeated our borders well before our investigator arrived. Any of them could have committed the theft.&#10;&#10;Eskhind is free to go, and I'm... I'm going with her. I cannot serve under Hindriarch Keh while my beloved returns to exile.&#10;&#10;I have no doubt that Bey Lah will thrive in my absence as it did before I became warden. Live and drink, my kin. Long may Hindriarch Keh lead you.">
+A evidência é clara: Eskhind não roubou Kindrish. Na verdade, creio que nenhum hindren foi responsável pelo roubo, mas um dos kendren que permearam nossas fronteiras bem antes da chegada de nosso investigador. Qualquer um deles poderia ter cometido o roubo.
+
+Eskhind está livre para partir, e eu... eu vou com ela. Não posso servir sob a Hindriarca Keh enquanto minha amada volta ao exílio.
+
+Não tenho dúvida de que Bey Lah prosperará em minha ausência como antes de eu ser guardiã. Viva e beba, meus parentes. Que a Hindriarca Keh os lidere por muito tempo.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KendrenProsperousNoLove" ID="The evidence is clear: Eskhind did not steal Kindrish. In fact, I believe that no hindren was responsible for its theft, but rather one of the kendren who permeated our borders well before our investigator arrived. Any of them could have committed the theft.&#10;&#10;Eskhind helped us cleave to the path of justice. She is free to go, and her name will not be forgotten, but she must remain in exile.&#10;&#10;Just is the leadership of Hindriarch Keh. Long may she live!">
+A evidência é clara: Eskhind não roubou Kindrish. Na verdade, creio que nenhum hindren foi responsável pelo roubo, mas sim um dos kendren que permearam nossas fronteiras bem antes da chegada de nosso investigador. Qualquer um deles poderia ter cometido o roubo.
+
+Eskhind nos ajudou a seguir o caminho da justiça. Está livre para partir, e seu nome não será esquecido, mas ela deve permanecer no exílio.
+
+Justa é a liderança da Hindriarca Keh. Que ela viva muito!
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KendrenMixedLove" ID="The evidence is clear: Eskhind did not steal Kindrish. In fact, I believe that no hindren was responsible for its theft, but one of the kendren who permeated our borders well before our investigator arrived. Any of them could have committed the theft.&#10;&#10;Eskhind is free to go, and I'm... I'm going with her. I cannot serve under Hindriarch Keh while my beloved returns to exile.&#10;&#10;I have no doubt that Bey Lah will thrive in my absence as it did before I became warden. Live and drink, my kin. Long may Hindriarch Keh lead you.">
+A evidência é clara: Eskhind não roubou Kindrish. Na verdade, creio que nenhum hindren foi responsável pelo roubo, mas um dos kendren que permearam nossas fronteiras bem antes da chegada de nosso investigador. Qualquer um deles poderia ter cometido o roubo.
+
+Eskhind está livre para partir, e eu... eu vou com ela. Não posso servir sob a Hindriarca Keh enquanto minha amada volta ao exílio.
+
+Não tenho dúvida de que Bey Lah prosperará em minha ausência como antes de eu ser guardiã. Viva e beba, meus parentes. Que a Hindriarca Keh os lidere por muito tempo.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KendrenMixedNoLove" ID="The evidence is clear: Eskhind did not steal Kindrish. In fact, I believe that no hindren was responsible for its theft, but rather one of the kendren who permeated our borders well before our investigator arrived. Any of them could have committed the theft.&#10;&#10;Eskhind helped us cleave to the path of justice. She is free to go, and her name will not be forgotten, but she must remain in exile.&#10;&#10;Just is the leadership of Hindriarch Keh. Long may she live!">
+A evidência é clara: Eskhind não roubou Kindrish. Na verdade, creio que nenhum hindren foi responsável pelo roubo, mas sim um dos kendren que permearam nossas fronteiras bem antes da chegada de nosso investigador. Qualquer um deles poderia ter cometido o roubo.
+
+Eskhind nos ajudou a seguir o caminho da justiça. Está livre para partir, e seu nome não será esquecido, mas ela deve permanecer no exílio.
+
+Justa é a liderança da Hindriarca Keh. Que ela viva muito!
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KendrenTumultuousLove" ID="The evidence is clear: Eskhind did not steal Kindrish. In fact, I believe that no hindren was responsible for its theft, but one of the kendren who permeated our borders well before our investigator arrived. Any of them could have committed the theft.&#10;&#10;Eskhind is free to go, and I'm... I'm going with her. I cannot serve under Hindriarch Keh while my beloved returns to exile.&#10;&#10;Goodbye. May the fates have mercy upon you.">
+A evidência é clara: Eskhind não roubou Kindrish. Na verdade, creio que nenhum hindren foi responsável pelo roubo, mas um dos kendren que permearam nossas fronteiras bem antes da chegada de nosso investigador. Qualquer um deles poderia ter cometido o roubo.
+
+Eskhind está livre para partir, e eu... eu vou com ela. Não posso servir sob a Hindriarca Keh enquanto minha amada volta ao exílio.
+
+Adeus. Que os destinos tenham misericórdia de vocês.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KendrenTumultuousNoLove" ID="The evidence is clear: Eskhind did not steal Kindrish. In fact, I believe that no hindren was responsible for its theft, but rather one of the kendren who permeated our borders well before our investigator arrived. Any of them could have committed the theft.&#10;&#10;Eskhind helped us cleave to the path of justice. She is free to go, and her name will not be forgotten, but she must remain in exile.&#10;&#10;May the fates have mercy upon us all.">
+A evidência é clara: Eskhind não roubou Kindrish. Na verdade, creio que nenhum hindren foi responsável pelo roubo, mas sim um dos kendren que permearam nossas fronteiras bem antes da chegada de nosso investigador. Qualquer um deles poderia ter cometido o roubo.
+
+Eskhind nos ajudou a seguir o caminho da justiça. Está livre para partir, e seu nome não será esquecido, mas ela deve permanecer no exílio.
+
+Que os destinos tenham misericórdia de todos nós.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KeseProsperousLove" ID="The evidence is clear: Eskhind did not steal Kindrish. The crime was committed by none other than Grand-Doe's protector, Kesehind. He will be stripped of the ancestral axe he carries, stripped of his property, and stripped from our oral histories. Never will his name be spoken here again, and he will never return... on pain of death.&#10;&#10;Moreover... Keh's attempt to pin blame on Eskhind without due process opened my eyes to her abuses of power. She need not leave Bey Lah, but she is Keh-hind once more-- stripped of her title and standing.&#10;&#10;As for the hindriarchy, Eskhind will act as an interim leader until we figure out what to do next, as a people. May Hindriarch Esk lead us to a brighter future!">
+A evidência é clara: Eskhind não roubou Kindrish. O crime foi cometido por ninguém menos que o protetor da Vó-Corça, Kesehind. Será despojado do machado ancestral que porta, despojado de seus bens e apagado de nossas histórias orais. Seu nome jamais será pronunciado aqui de novo, e ele jamais retornará... sob pena de morte.
+
+Além disso... a tentativa de Keh de culpar Eskhind sem o devido processo abriu meus olhos para seus abusos de poder. Ela não precisa deixar Bey Lah, mas voltou a ser Keh-hind -- despojada de título e posição.
+
+Quanto à hindriarquia, Eskhind atuará como líder interina até decidirmos o que fazer a seguir, como povo. Que a Hindriarca Esk nos guie a um futuro mais brilhante!
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KeseProsperousNoLove" ID="The evidence is clear: Eskhind did not steal Kindrish. The crime was committed by none other than Grand-Doe's protector, Kesehind. He will be stripped of the ancestral axe he carries, stripped of his property, and stripped from our oral histories. Never will his name be spoken here again, and he will never return... on pain of death.&#10;&#10;Moreover... Keh's attempt to pin blame on Eskhind without due process opened my eyes to her abuses of power. She need not leave Bey Lah, but she is Keh-hind once more-- stripped of her title and standing.&#10;&#10;As for the hindriarchy, Eskhind will act as an interim leader until we figure out what to do next, as a people. May Hindriarch Esk lead us to a brighter future!">
+A evidência é clara: Eskhind não roubou Kindrish. O crime foi cometido por ninguém menos que o protetor da Vó-Corça, Kesehind. Será despojado do machado ancestral que porta, despojado de seus bens e apagado de nossas histórias orais. Seu nome jamais será pronunciado aqui de novo, e ele jamais retornará... sob pena de morte.
+
+Além disso... a tentativa de Keh de culpar Eskhind sem o devido processo abriu meus olhos para seus abusos de poder. Ela não precisa deixar Bey Lah, mas voltou a ser Keh-hind -- despojada de título e posição.
+
+Quanto à hindriarquia, Eskhind atuará como líder interina até decidirmos o que fazer a seguir, como povo. Que a Hindriarca Esk nos guie a um futuro mais brilhante!
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KeseMixedLove" ID="The evidence is clear: Eskhind did not steal Kindrish. The crime was committed by none other than Grand-Doe's protector, Kesehind. He will be stripped of the ancestral axe he carries, stripped of his property, and stripped from our oral histories. Never will his name be spoken here again, and he will never return... on pain of death.&#10;&#10;Moreover... Keh's attempt to pin blame on Eskhind without due process opened my eyes to her abuses of power. She need not leave Bey Lah, but she is Keh-hind once more-- stripped of her title and standing.&#10;&#10;As for the hindriarchy, Eskhind will act as an interim leader until we figure out what to do next, as a people. It will be a challenge to accept change, but we will be stronger for it.">
+A evidência é clara: Eskhind não roubou Kindrish. O crime foi cometido por ninguém menos que o protetor da Vó-Corça, Kesehind. Será despojado do machado ancestral que porta, despojado de seus bens e apagado de nossas histórias orais. Seu nome jamais será pronunciado aqui de novo, e ele jamais retornará... sob pena de morte.
+
+Além disso... a tentativa de Keh de culpar Eskhind sem o devido processo abriu meus olhos para seus abusos de poder. Ela não precisa deixar Bey Lah, mas voltou a ser Keh-hind -- despojada de título e posição.
+
+Quanto à hindriarquia, Eskhind atuará como líder interina até decidirmos o que fazer a seguir, como povo. Será desafiador aceitar a mudança, mas ficaremos mais fortes por isso.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KeseMixedNoLove" ID="The evidence is clear: Eskhind did not steal Kindrish. The crime was committed by none other than Grand-Doe's protector, Kesehind. He will be stripped of the ancestral axe he carries, stripped of his property, and stripped from our oral histories. Never will his name be spoken here again, and he will never return... on pain of death.&#10;&#10;Moreover... Keh's attempt to pin blame on Eskhind without due process opened my eyes to her abuses of power. She need not leave Bey Lah, but she is Keh-hind once more-- stripped of her title and standing.&#10;&#10;As for the hindriarchy, Eskhind will act as an interim leader until we figure out what to do next, as a people. It will be a challenge to accept change, but we will be stronger for it.">
+A evidência é clara: Eskhind não roubou Kindrish. O crime foi cometido por ninguém menos que o protetor da Vó-Corça, Kesehind. Será despojado do machado ancestral que porta, despojado de seus bens e apagado de nossas histórias orais. Seu nome jamais será pronunciado aqui de novo, e ele jamais retornará... sob pena de morte.
+
+Além disso... a tentativa de Keh de culpar Eskhind sem o devido processo abriu meus olhos para seus abusos de poder. Ela não precisa deixar Bey Lah, mas voltou a ser Keh-hind -- despojada de título e posição.
+
+Quanto à hindriarquia, Eskhind atuará como líder interina até decidirmos o que fazer a seguir, como povo. Será desafiador aceitar a mudança, mas ficaremos mais fortes por isso.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KeseTumultuousLove" ID="The evidence is clear: Eskhind did not steal Kindrish. The crime was committed by none other than Grand-Doe's protector, Kesehind. He will be stripped of the ancestral axe he carries, stripped of property, and stripped from our oral histories. Never will his name be spoken here again, and he will never return... on pain of death.&#10;&#10;Eskhind is free to go, and I'm... I'm going with her. This place is not safe.&#10;&#10;May the fates have mercy on you.">
+A evidência é clara: Eskhind não roubou Kindrish. O crime foi cometido por ninguém menos que o protetor da Vó-Corça, Kesehind. Será despojado do machado ancestral que porta, despojado de bens e apagado de nossas histórias orais. Seu nome jamais será pronunciado aqui de novo, e ele jamais retornará... sob pena de morte.
+
+Eskhind está livre para partir, e eu... eu vou com ela. Este lugar não é seguro.
+
+Que os destinos tenham misericórdia de vocês.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KeseTumultuousNoLove" ID="The evidence is clear: Eskhind did not steal Kindrish. The crime was committed by none other than Grand-Doe's protector, Kesehind. He will be stripped of the ancestral axe he carries, stripped of his property, and stripped from our oral histories. Never will his name be spoken here again, and he will never return... on pain of death.&#10;&#10;Moreover... Keh's attempt to pin blame on Eskhind without due process opened my eyes to her abuses of power. She need not leave Bey Lah, but she is Keh-hind once more-- stripped of her title and standing. As for the hindriarchy, Eskhind will act as an interim leader until we figure out what to do next, as a people.&#10;&#10;I fear dark times ahead. We must remain strong in the coming days.">
+A evidência é clara: Eskhind não roubou Kindrish. O crime foi cometido por ninguém menos que o protetor da Vó-Corça, Kesehind. Será despojado do machado ancestral que porta, despojado de seus bens e apagado de nossas histórias orais. Seu nome jamais será pronunciado aqui de novo, e ele jamais retornará... sob pena de morte.
+
+Além disso... a tentativa de Keh de culpar Eskhind sem o devido processo abriu meus olhos para seus abusos de poder. Ela não precisa deixar Bey Lah, mas voltou a ser Keh-hind -- despojada de título e posição. Quanto à hindriarquia, Eskhind atuará como líder interina até decidirmos o que fazer a seguir, como povo.
+
+Temo tempos sombrios à frente. Devemos permanecer fortes nos dias que virão.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KehProsperousLove" ID="The evidence is clear: Bey Lah's own Hindriarch has betrayed her people. She took our ancestral treasure as her own, pinning the crime on an exile she knew could not defend herself. For this treason, she is hereby stripped of title, stripped of property, stripped of home.&#10;&#10;With the exile of Keh-Hind, the hindriarchy lies vacant, with no elders fit to take it. Eskhind will act as an interim leader until we figure out what to do next, as a people. May Hindriarch Esk lead us to a brighter future!">
+A evidência é clara: a própria Hindriarca de Bey Lah traiu seu povo. Tomou nosso tesouro ancestral para si, atribuindo o crime a uma exilada que sabia não poder se defender. Por esta traição, fica aqui despojada de título, despojada de bens, despojada de lar.
+
+Com o exílio de Keh-Hind, a hindriarquia fica vaga, sem anciãos aptos a assumi-la. Eskhind atuará como líder interina até decidirmos o que fazer a seguir, como povo. Que a Hindriarca Esk nos guie a um futuro mais brilhante!
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KehProsperousNoLove" ID="The evidence is clear: Bey Lah's own Hindriarch has betrayed her people. She took our ancestral treasure as her own, pinning the crime on an exile she knew could not defend herself. For this treason, she is hereby stripped of title, stripped of property, stripped of home.&#10;&#10;With the exile of Keh-Hind, the hindriarchy lies vacant, with no elders fit to take it. Eskhind will act as an interim leader until we figure out what to do next, as a people. May Hindriarch Esk lead us to a brighter future!">
+A evidência é clara: a própria Hindriarca de Bey Lah traiu seu povo. Tomou nosso tesouro ancestral para si, atribuindo o crime a uma exilada que sabia não poder se defender. Por esta traição, fica aqui despojada de título, despojada de bens, despojada de lar.
+
+Com o exílio de Keh-Hind, a hindriarquia fica vaga, sem anciãos aptos a assumi-la. Eskhind atuará como líder interina até decidirmos o que fazer a seguir, como povo. Que a Hindriarca Esk nos guie a um futuro mais brilhante!
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KehMixedLove" ID="The evidence is clear: Bey Lah's own Hindriarch has betrayed her people. She took our ancestral treasure as her own, pinning the crime on an exile she knew could not defend herself. For this treason, she is hereby stripped of title, stripped of property, stripped of home.&#10;&#10;With the exile of Keh-Hind, the hindriarchy lies vacant, with no elders fit to take it. Eskhind will act as an interim leader until we figure out what to do next, as a people. May Hindriarch Esk lead us to a brighter future!">
+A evidência é clara: a própria Hindriarca de Bey Lah traiu seu povo. Tomou nosso tesouro ancestral para si, atribuindo o crime a uma exilada que sabia não poder se defender. Por esta traição, fica aqui despojada de título, despojada de bens, despojada de lar.
+
+Com o exílio de Keh-Hind, a hindriarquia fica vaga, sem anciãos aptos a assumi-la. Eskhind atuará como líder interina até decidirmos o que fazer a seguir, como povo. Que a Hindriarca Esk nos guie a um futuro mais brilhante!
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KehMixedNoLove" ID="The evidence is clear: Bey Lah's own Hindriarch has betrayed her people. She took our ancestral treasure as her own, pinning the crime on an exile she knew could not defend herself. For this treason, she is hereby stripped of title, stripped of property, stripped of home.&#10;&#10;With the exile of Keh-Hind, the hindriarchy lies vacant, with no elders fit to take it. Eskhind will act as an interim leader until we figure out what to do next, as a people. It will be a challenge to accept change, but we will be stronger for it.">
+A evidência é clara: a própria Hindriarca de Bey Lah traiu seu povo. Tomou nosso tesouro ancestral para si, atribuindo o crime a uma exilada que sabia não poder se defender. Por esta traição, fica aqui despojada de título, despojada de bens, despojada de lar.
+
+Com o exílio de Keh-Hind, a hindriarquia fica vaga, sem anciãos aptos a assumi-la. Eskhind atuará como líder interina até decidirmos o que fazer a seguir, como povo. Será desafiador aceitar a mudança, mas ficaremos mais fortes por isso.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KehTumultuousLove" ID="The evidence is clear: Bey Lah's own Hindriarch has betrayed her people. She took our ancestral treasure as her own, pinning the crime on an exile she knew could not defend herself. For this treason, she is hereby stripped of title, stripped of property, stripped of home.&#10;&#10;With the exile of Keh-Hind, the hindriarchy lies vacant, with no elders fit to take it. Eskhind will act as an interim leader until we figure out what to do next, as a people. It will be a challenge to accept change, but we will be stronger for it.">
+A evidência é clara: a própria Hindriarca de Bey Lah traiu seu povo. Tomou nosso tesouro ancestral para si, atribuindo o crime a uma exilada que sabia não poder se defender. Por esta traição, fica aqui despojada de título, despojada de bens, despojada de lar.
+
+Com o exílio de Keh-Hind, a hindriarquia fica vaga, sem anciãos aptos a assumi-la. Eskhind atuará como líder interina até decidirmos o que fazer a seguir, como povo. Será desafiador aceitar a mudança, mas ficaremos mais fortes por isso.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.KehTumultuousNoLove" ID="The evidence is clear: Bey Lah's own Hindriarch has betrayed her people. She took our ancestral treasure as her own, pinning the crime on an exile she knew could not defend herself. For this treason, she is hereby stripped of title, stripped of property, stripped of home.&#10;&#10;With the exile of Keh-Hind, the hindriarchy lies vacant, with no elders fit to take it. Eskhind will act as an interim leader until we figure out what to do next, as a people.&#10;&#10;I fear dark times ahead. We must remain strong in the coming days.">
+A evidência é clara: a própria Hindriarca de Bey Lah traiu seu povo. Tomou nosso tesouro ancestral para si, atribuindo o crime a uma exilada que sabia não poder se defender. Por esta traição, fica aqui despojada de título, despojada de bens, despojada de lar.
+
+Com o exílio de Keh-Hind, a hindriarquia fica vaga, sem anciãos aptos a assumi-la. Eskhind atuará como líder interina até decidirmos o que fazer a seguir, como povo.
+
+Temo tempos sombrios à frente. Devemos permanecer fortes nos dias que virão.
+  </string>
+  <string Context="Conversation Neelahind.KithAndKinFinale.EndChoice.Text" ID="My job here is done. Live and drink.">
+Meu trabalho aqui está feito. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.SonnetOffer.Text" ID="For me? Are you sure?&#10;&#10;But... this is a poem. In Esk's handwriting. Are you s-sure this is for me?">
+Para mim? Tem certeza?
+
+Mas... isto é um poema. Na letra da Esk. Tem c-certeza de que é para mim?
+  </string>
+  <string Context="Conversation Neelahind.SonnetOffer.SonnetDeliveredChoice.Text" ID="Yes. Please read it.">
+Sim. Por favor, leia.
+  </string>
+  <string Context="Conversation Neelahind.SonnetOffer.EndChoice.Text" ID="Perhaps I'm mistaken. Live and drink.">
+Talvez eu esteja enganado. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.SonnetDelivered.Text" ID="Oh.&#10;&#10;Ayvah, she-- Eskhind wrote this about... me? How my head swims at these lavish words. If she wrote this and meant it for me, she must... love me.&#10;&#10;But it can't be. Can it?">
+Ah.
+
+Ayvah, ela-- Eskhind escreveu isto sobre... mim? Como minha cabeça gira com estas palavras ricas. Se ela escreveu isto e quis dizer para mim, ela deve... me amar.
+
+Mas não pode ser. Pode?
+  </string>
+  <string Context="Conversation Neelahind.SonnetDelivered.NeelaLovesEskChoice.Text" ID="Can't it?">
+Não pode?
+  </string>
+  <string Context="Conversation Neelahind.SonnetDelivered.EndChoice.Text" ID="It is. Live and drink.">
+É. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.NeelaLovesEsk.Text" ID="Kendren, you must understand. I spent so many years trying in vain to fall out of love with Eskhind. I thought it the only way to endure our adolescence, watching her poor attempts at courtship with other hindren.&#10;&#10;I thought it the only way to endure her departure, as well. But she is returned, and she loves me. Ayvah. I am terrified to speak to her of this, but I must.&#10;&#10;Thank you.">
+Kendren, você deve entender. Passei tantos anos tentando em vão deixar de amar Eskhind. Achei que era o único modo de suportar nossa adolescência, vendo suas tentativas pobres de cortejar outros hindren.
+
+Achei que era o único modo de suportar também a partida dela. Mas ela voltou, e me ama. Ayvah. Tenho pavor de falar com ela sobre isso, mas preciso.
+
+Obrigada.
+  </string>
+  <string Context="Conversation Neelahind.NeelaLovesEsk.InvestigationChoice.Text" ID="Will this affect the investigation?">
+Isso afetará a investigação?
+  </string>
+  <string Context="Conversation Neelahind.NeelaLovesEsk.EndChoice.Text" ID="Live and drink, Neelahind.">
+Viva e beba, Neelahind.
+  </string>
+  <string Context="Conversation Neelahind.Investigation.Text" ID="No. You are the one investigating, so my bias need not enter play. If you determine that Eskhind is guilty, I will heed your word and carry out a just sentence.&#10;&#10;After that, I'm not sure.">
+Não. Você é quem investiga, então meu viés não precisa entrar em jogo. Se determinar que Eskhind é culpada, acatarei sua palavra e cumprirei uma sentença justa.
+
+Depois disso, não sei.
+  </string>
+  <string Context="Conversation Neelahind.Investigation.Questioning NeelahindChoice.Text" ID="In that case, I have further questions.">
+Nesse caso, tenho mais perguntas.
+  </string>
+  <string Context="Conversation Neelahind.Questioning Neelahind.Text" ID="Of course, kendren. Ask away.">
+Claro, kendren. Pergunte.
+  </string>
+  <string Context="Conversation Neelahind.Questioning Neelahind.Neelahind on KehChoice.Text" ID="What can you tell me about Hindriarch Keh?">
+O que pode me dizer sobre a Hindriarca Keh?
+  </string>
+  <string Context="Conversation Neelahind.Questioning Neelahind.Neelahind on EskhindChoice.Text" ID="What can you tell me about Eskhind?">
+O que pode me dizer sobre Eskhind?
+  </string>
+  <string Context="Conversation Neelahind.Questioning Neelahind.Neelahind on KesehindChoice.Text" ID="What can you tell me about Kesehind?">
+O que pode me dizer sobre Kesehind?
+  </string>
+  <string Context="Conversation Neelahind.Questioning Neelahind.Neelahind on kendrenChoice.Text" ID="What do you know about the outsiders? The kendren?">
+O que sabe sobre os forasteiros? Os kendren?
+  </string>
+  <string Context="Conversation Neelahind.Questioning Neelahind.EndChoice.Text" ID="I should return to my investigation. Live and drink.">
+Devo voltar à minha investigação. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind on Keh.Text" ID="Keh is very wise and very careful, which makes up for her lack of strength or... tact. She always knows what's right, and she runs a very tight shift.&#10;&#10;She hates clutter from work like nothing else and cleans up any mess she makes--unless it's a spill, then she makes Kesehind do it. It's because Grand-Doe has a terrible fear of standing pools of water, refusing to touch them. Copper and bronze afflict her with allergy-sores and she can't touch them. She's too old to spar with me, but her bow-arm still aims true.&#10;&#10;That's all I can think of.">
+Keh é muito sábia e muito cuidadosa, o que compensa sua falta de força ou... tato. Ela sempre sabe o que é certo e conduz um turno muito rígido.
+
+Odeia a bagunça do trabalho como nada mais e limpa toda sujeira que faz -- a menos que seja um derramamento, então manda Kesehind fazer. É porque a Vó-Corça tem um medo terrível de poças d'água paradas, recusando-se a tocá-las. Cobre e bronze lhe causam feridas alérgicas e ela não pode tocá-los. É velha demais para treinar comigo, mas seu braço de arco ainda mira certo.
+
+É tudo em que consigo pensar.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind on Keh.Questioning NeelahindChoice.Text" ID="I have another question, if you please.">
+Tenho outra pergunta, se me permite.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind on Keh.EndChoice.Text" ID="Thank you, that will do. Live and drink.">
+Obrigado, basta. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind on Eskhind.Text" ID="Oh. She's, well, she's a good person with strong convictions, or has always seemed so. I suppose that isn't helpful.&#10;&#10;Esk has a good eye for detail. She hates watervine so much that she avoids the paddies and won't eat matz without lah broth to make it taste better. Umm, she's afraid of saltbacks. She's good at foraging and terrible at crafting.&#10;&#10;I've missed her so much.">
+Ah. Ela é, bem, uma boa pessoa de fortes convicções, ou sempre pareceu ser. Suponho que isso não ajude.
+
+Esk tem bom olho para detalhes. Odeia tanto a vinha-d'água que evita os arrozais e não come matz sem caldo de lah para dar gosto. Hum, tem medo de lombos-de-sal. É boa na coleta e péssima no artesanato.
+
+Senti tanta falta dela.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind on Eskhind.Questioning NeelahindChoice.Text" ID="I have another question, if you please.">
+Tenho outra pergunta, se me permite.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind on Eskhind.EndChoice.Text" ID="Thank you, that will do. Live and drink.">
+Obrigado, basta. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind on Kesehind.Text" ID="Kesehind is completely loyal to Grand-Doe. We used to be friends, but his disposition has become so sour since he was appointed her protector, and he's quite cold to me now. He can't see well in darkness. He's the holder of Ari, an unbreakable heirloom fire axe, and he's very skilled with it.&#10;&#10;He's terribly finicky about food. He'll only eat bland food and meat, and... oh! Once, when he had a bad cough as a faundren, a caretaker tried to feed him yuckwheat, and he kicked her so hard it dislocated her jaw. Poor Elder Eselhind.">
+Kesehind é completamente leal à Vó-Corça. Éramos amigos, mas seu temperamento azedou desde que foi nomeado protetor dela, e agora é bem frio comigo. Não enxerga bem no escuro. É o portador de Ari, um machado de fogo herdado e inquebrável, e é muito habilidoso com ele.
+
+É terrivelmente enjoado com comida. Só come comida insossa e carne, e... ah! Uma vez, quando tinha uma tosse feia ainda faundren, uma cuidadora tentou lhe dar trigo-eca, e ele a chutou com tanta força que lhe deslocou a mandíbula. Pobre Anciã Eselhind.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind on Kesehind.Questioning NeelahindChoice.Text" ID="I have another question, if you please.">
+Tenho outra pergunta, se me permite.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind on Kesehind.EndChoice.Text" ID="Thank you, that will do. Live and drink.">
+Obrigado, basta. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind on kendren.Text" ID="Oh, not very much. The only kendren who were allowed in the village before you are traders, and it's always a very big fuss when one comes by. It's been a while since that happened, though, so any kendren who have visited must have come in secret.">
+Ah, não muito. Os únicos kendren permitidos na vila antes de você são comerciantes, e é sempre um grande alvoroço quando um passa. Faz tempo que isso não acontece, então qualquer kendren que tenha visitado deve ter vindo em segredo.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind on kendren.Questioning NeelahindChoice.Text" ID="I have another question, if you please.">
+Tenho outra pergunta, se me permite.
+  </string>
+  <string Context="Conversation Neelahind.Neelahind on kendren.EndChoice.Text" ID="Thank you, that will do. Live and drink.">
+Obrigado, basta. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.Start5.Text" ID="Live and drink, kendren.&#10;&#10;Please forgive me; I am grateful that you opened my eyes, but the sight of you is yet a bitter leaf. Let me grieve my people in peace.">
+Viva e beba, kendren.
+
+Por favor, perdoe-me; sou grata por ter aberto meus olhos, mas a visão de você ainda é uma folha amarga. Deixe-me lamentar meu povo em paz.
+  </string>
+  <string Context="Conversation Neelahind.Start5.LateSonnetChoice.Text" ID="Does this poem belong to you?">
+Este poema é seu?
+  </string>
+  <string Context="Conversation Neelahind.Start5.EndChoice.Text" ID="My condolences.">
+Meus pêsames.
+  </string>
+  <string Context="Conversation Neelahind.KindrishReturnAfter.Text" ID="You've found our treasure? Thank you, kendren!&#10;&#10;Please take this reward, we set it aside for just this purpose. I apologize if it's too little. Thank you so much, again.">
+Encontrou nosso tesouro? Obrigada, kendren!
+
+Por favor, aceite esta recompensa, a guardamos justamente para isto. Peço desculpas se for pouca. Muito obrigada, mais uma vez.
+  </string>
+  <string Context="Conversation Neelahind.KindrishReturnAfter.EndChoice.Text" ID="Live and drink, warden.">
+Viva e beba, guardião.
+  </string>
+  <string Context="Conversation Neelahind.Doomed.Text" ID="There's a fear deep in my breast, kendren. What's to become of Bey Lah?">
+Há um medo fundo em meu peito, kendren. O que será de Bey Lah?
+  </string>
+  <string Context="Conversation Neelahind.Doomed.KindrishReturnAfterChoice.Text" ID="Warden, I have found Kindrish.">
+Guardiã, encontrei Kindrish.
+  </string>
+  <string Context="Conversation Neelahind.Doomed.EndChoice.Text" ID="Fine. Live and drink.">
+Tudo bem. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.Start6.Text" ID="Kendren! I mean, =name=! My heart sings to see you.&#10;&#10;Thank you for clearing Esk's name. Thank you for bringing us together. You are always welcome here.">
+Kendren! Quer dizer, =name=! Meu coração canta ao ver você.
+
+Obrigada por limpar o nome de Esk. Obrigada por nos unir. Você é sempre bem-vindo aqui.
+  </string>
+  <string Context="Conversation Neelahind.Start6.EndChoice.Text" ID="You're welcome. Live and drink.">
+De nada. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.Start7.Text" ID="Ah! Kendren! =name=! I'm so happy! Live and drink.">
+Ah! Kendren! =name=! Estou tão feliz! Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.Start7.EndChoice.Text" ID="Live and drink, warden.">
+Viva e beba, guardião.
+  </string>
+  <string Context="Conversation Neelahind.Start8.Text" ID="=name=, it is good to see you. Rest and sup before you move on.">
+=name=, é bom vê-lo. Descanse e coma antes de seguir adiante.
+  </string>
+  <string Context="Conversation Neelahind.Start8.BetterLateChoice.Text" ID="I believe this poem was meant for you.">
+Creio que este poema era para você.
+  </string>
+  <string Context="Conversation Neelahind.Start8.EndChoice.Text" ID="Live and drink, warden.">
+Viva e beba, guardião.
+  </string>
+  <string Context="Conversation Neelahind.Start9.Text" ID="Kendren, thank you for clearing Esk's name!&#10;&#10;You're so decisive. I wish I had that strength.">
+Kendren, obrigada por limpar o nome de Esk!
+
+Você é tão decidido. Queria ter essa força.
+  </string>
+  <string Context="Conversation Neelahind.Start9.BetterLateChoice.Text" ID="I believe this poem was meant for you.">
+Creio que este poema era para você.
+  </string>
+  <string Context="Conversation Neelahind.BetterLate.Text" ID="Oh! Is this what... Esk!&#10;&#10;I could have gone years unknowing that my love for her was returned. But this is her script, and these words describe me.&#10;&#10;Ayvah, I have to speak to her! Thank you so much, kendren.">
+Ah! É isto o que... Esk!
+
+Eu poderia ter passado anos sem saber que meu amor por ela era correspondido. Mas esta é a escrita dela, e estas palavras me descrevem.
+
+Ayvah, preciso falar com ela! Muito obrigada, kendren.
+  </string>
+  <string Context="Conversation Neelahind.BetterLate.EndChoice.Text" ID="You're welcome. Live and drink.">
+De nada. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.Start10.Text" ID="Thank you again for opening my eyes, kendren.&#10;&#10;I have trouble smiling for my grief, my loss. Nonetheless, Eskhind and I have a brighter future because of you, and we are together. The road is hazardous, but we will walk it in time.">
+Obrigada de novo por abrir meus olhos, kendren.
+
+Tenho dificuldade em sorrir por causa do luto, da perda. Mesmo assim, Eskhind e eu temos um futuro mais brilhante graças a você, e estamos juntas. A estrada é perigosa, mas a percorreremos a seu tempo.
+  </string>
+  <string Context="Conversation Neelahind.Start10.EndChoice.Text" ID="My condolences. Live and drink.">
+Meus pêsames. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.Start11.Text" ID="Kendren...&#10;&#10;I have so much anger at what has been done, but you opened my eyes. Thank you.">
+Kendren...
+
+Tenho tanta raiva do que foi feito, mas você abriu meus olhos. Obrigada.
+  </string>
+  <string Context="Conversation Neelahind.Start12.Text" ID="Ah, =name=. The sight of you is yet a bitter leaf, but you are welcome here.">
+Ah, =name=. A visão de você ainda é uma folha amarga, mas é bem-vindo aqui.
+  </string>
+  <string Context="Conversation Neelahind.Start12.LateSonnetChoice.Text" ID="Does this poem belong to you?">
+Este poema é seu?
+  </string>
+  <string Context="Conversation Neelahind.Start13.Text" ID="Kendren.&#10;&#10;Forgive me for seeming ungrateful. I am more affected by Esk's return and departure than I knew. Please give me space.">
+Kendren.
+
+Perdoe-me por parecer ingrata. Sinto mais o retorno e a partida de Esk do que sabia. Por favor, dê-me espaço.
+  </string>
+  <string Context="Conversation Neelahind.Start13.LateSonnetChoice.Text" ID="Does this poem belong to you?">
+Este poema é seu?
+  </string>
+  <string Context="Conversation Neelahind.LateSonnet.Text" ID="What is this?&#10;&#10;Poetry. In the exile's handwriting. Extolling love for... me, or someone very like me.&#10;&#10;Is... is this a cruel joke? This cannot be real.">
+O que é isto?
+
+Poesia. Na letra da exilada. Exaltando amor por... mim, ou alguém muito parecido comigo.
+
+É... é uma piada cruel? Isto não pode ser real.
+  </string>
+  <string Context="Conversation Neelahind.LateSonnet.WhyNowChoice.Text" ID="It is real. Take the poem.">
+É real. Fique com o poema.
+  </string>
+  <string Context="Conversation Neelahind.LateSonnet.EndChoice.Text" ID="I must be mistaken. Live and drink.">
+Devo estar enganado. Viva e beba.
+  </string>
+  <string Context="Conversation Neelahind.WhyNow.Text" ID="She loved me.&#10;&#10;She loved me and I ... I exiled her. Oh, my heart.&#10;&#10;Kendren I, I am grateful that you have opened my eyes to the truth, but how dearly I wish you had intervened earlier. This poem serves only as a harsh reminder that I must give up everything for my duty.&#10;&#10;Please. Please leave me be. My heart... Esk, my heart...">
+Ela me amava.
+
+Ela me amava e eu... eu a exilei. Ah, meu coração.
+
+Kendren, sou grata por ter aberto meus olhos para a verdade, mas como desejo que tivesse intervindo antes. Este poema serve apenas de lembrete cruel de que devo abrir mão de tudo pelo meu dever.
+
+Por favor. Por favor, deixe-me em paz. Meu coração... Esk, meu coração...
+  </string>
+  <string Context="Conversation Neelahind.Start14.Text" ID="Live and drink, kendren.">
+Viva e beba, kendren.
+  </string>
+  <string Context="Conversation Eskhind.EskhindAcceptSlynthStart.Text" ID="I must admit, =name=, that I can think of few notions more challenging to my people than to welcome a flower-people into our town. Some will see them as no better than walking lah.&#10;&#10;But if the notion came from you, they might consider putting it to a vote, at least. If you'll stand by, I will call a referendum.">
+Devo admitir, =name=, que penso em poucas ideias mais desafiadoras ao meu povo do que acolher um povo-flor em nossa cidade. Alguns os verão como nada melhores que lah ambulante.
+
+Mas se a ideia vier de você, talvez considerem pô-la em votação, ao menos. Se permanecer por perto, convocarei um referendo.
+  </string>
+  <string Context="Conversation Eskhind.EskhindAcceptSlynthStart.EskhindAcceptSlynthStart2Choice.Text" ID="Please do.">
+Por favor, faça.
+  </string>
+  <string Context="Conversation Eskhind.EskhindAcceptSlynthStart2.Text" ID="I'll have Warden Neelahind gather everyone as soon as they can spare the eyes and ears for it.&#10;&#10;{{emote|*Hindriarch Esk canters away, voice already raised.*}} Hey, Warden!">
+Pedirei à Guardiã Neelahind que reúna todos assim que puderem poupar olhos e ouvidos.
+
+{{emote|*A Hindriarca Esk se afasta a trote, voz já erguida.*}} Ei, Guardiã!
+  </string>
+  <string Context="Conversation Eskhind.EskhindAcceptSlynthStart3.Text" ID="{{emote|The moments pass in hundreds, filled with dust and noise. Voices rise, hooves stamp the packed earth, and a fledgling democratic process takes its first faltering steps.}}">
+{{emote|Os momentos passam às centenas, cheios de poeira e ruído. Vozes se erguem, cascos batem a terra batida, e um processo democrático incipiente dá seus primeiros passos vacilantes.}}
+  </string>
+  <string Context="Conversation Eskhind.Start.Text" ID="Hold there! Who are you? What do you want?">
+Alto lá! Quem é você? O que quer?
+  </string>
+  <string Context="Conversation Eskhind.Start.EndChoice.Text" ID="I am leaving.">
+Estou de saída.
+  </string>
+  <string Context="Conversation Eskhind.Start2.Text" ID="Hold there! Who are you? What do you want?">
+Alto lá! Quem é você? O que quer?
+  </string>
+  <string Context="Conversation Eskhind.Start2.Hindriarch Keh sent me.Choice.Text" ID="I am =name=. Hindriarch Keh sent me.">
+Sou =name=. A Hindriarca Keh me enviou.
+  </string>
+  <string Context="Conversation Eskhind.Start2.Give back what you stole.Choice.Text" ID="I am justice. Give back what you stole.">
+Sou a justiça. Devolva o que roubou.
+  </string>
+  <string Context="Conversation Eskhind.Start2.EndChoice.Text" ID="I am your worst nightmare. Prepare to die.">
+Sou seu pior pesadelo. Prepare-se para morrer.
+  </string>
+  <string Context="Conversation Eskhind.Start2.EndChoice2.Text" ID="Nothing. Live and drink.">
+Nada. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Hindriarch Keh sent me..Text" ID="Keh? I'm shocked that she even deigned to speak my name. I am a pariah now, beneath discussion. Does she demand remuneration for the scant supplies I stole?">
+Keh? Estou chocada que ela tenha se dignado a dizer meu nome. Sou uma pária agora, indigna de discussão. Ela exige ressarcimento pelas escassas provisões que roubei?
+  </string>
+  <string Context="Conversation Eskhind.Hindriarch Keh sent me..You stole Kindrish.Choice.Text" ID="She says that you stole Kindrish, the village's treasure.">
+Ela diz que você roubou Kindrish, o tesouro da vila.
+  </string>
+  <string Context="Conversation Eskhind.Give back what you stole..Text" ID="What I stole? I stole supplies to sustain myself and my sisters, nothing more, and little enough that no one would suffer for its absence. You would cut those from my hide?">
+O que roubei? Roubei provisões para sustentar a mim e minhas irmãs, nada mais, e tão pouco que ninguém sofreria por sua falta. Querem arrancar isso do meu couro?
+  </string>
+  <string Context="Conversation Eskhind.Give back what you stole..You stole Kindrish.Choice.Text" ID="No. You stole the treasure called Kindrish.">
+Não. Você roubou o tesouro chamado Kindrish.
+  </string>
+  <string Context="Conversation Eskhind.You stole Kindrish..Text" ID="{{emote|*Eskhind bursts into forced, nervous laughter*}}&#10;&#10;Is that her angle? To claim that I stole Kindrish? Her influence must be waning more than even I knew.">
+{{emote|*Eskhind cai numa risada forçada e nervosa*}}
+
+É esse o ângulo dela? Alegar que roubei Kindrish? Sua influência deve estar minguando mais do que eu sabia.
+  </string>
+  <string Context="Conversation Eskhind.You stole Kindrish..What are you saying?Choice.Text" ID="What are you saying?">
+O que você está dizendo?
+  </string>
+  <string Context="Conversation Eskhind.You stole Kindrish..You claim innocence?Choice.Text" ID="You claim innocence?">
+Você alega inocência?
+  </string>
+  <string Context="Conversation Eskhind.You stole Kindrish..I suspected this.Choice.Text" ID="A frame-up. I suspected this.">
+Uma armação. Eu suspeitava disto.
+  </string>
+  <string Context="Conversation Eskhind.What are you saying?.Text" ID="What do you imagine I am saying? The aging, ineffectual leader of a village in isolation. A system that strives to forget anyone who sees the outside, no matter how much its inhabitants strive for a better tomorrow.&#10;&#10;Bey Lah's isolationism provides ideal patsies for any crime the Hindriarch chooses to commit.">
+O que imagina que estou dizendo? A líder envelhecida e ineficaz de uma vila isolada. Um sistema que se esforça por esquecer quem vê o lado de fora, por mais que seus habitantes lutem por um amanhã melhor.
+
+O isolacionismo de Bey Lah fornece bodes expiatórios ideais para qualquer crime que a Hindriarca escolha cometer.
+  </string>
+  <string Context="Conversation Eskhind.What are you saying?.You think Keh stole the treasure?Choice.Text" ID="You think Keh stole the treasure?">
+Você acha que Keh roubou o tesouro?
+  </string>
+  <string Context="Conversation Eskhind.What are you saying?.Why should I believe you?Choice.Text" ID="Why should I believe you?">
+Por que eu deveria acreditar em você?
+  </string>
+  </strings>

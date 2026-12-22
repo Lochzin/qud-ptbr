@@ -1,0 +1,219 @@
+{
+  "cooking": {
+    "recipeNames": {
+      "foods=": [
+        "pão",
+        "broa",
+        "salada de repolho",
+        "ensopado",
+        "sopa",
+        "peito bovino",
+        "borscht",
+        "patê",
+        "baklava",
+        "compota",
+        "refogado",
+        "mingau",
+        "matzá",
+        "biscoitos",
+        "iogurte",
+        "goulash",
+        "arroz",
+        "homus",
+        "knish",
+        "caldo",
+        "kugel",
+        "latkes",
+        "schnitzel",
+        "panqueca",
+        "assado",
+        "shawarma",
+        "pão sírio",
+        "almôndegas",
+        "folhado",
+        "caçarola",
+        "bolo",
+        "bolinho",
+        "rosquinha",
+        "tajine",
+        "cuscuz",
+        "dolma",
+        "kebab",
+        "filé"
+      ],
+      "foodAdj=": [
+        "na frigideira",
+        "à milanesa",
+        "na brasa",
+        "com recheio",
+        "com ervas",
+        "em purê",
+        "de ervas",
+        "Issachari",
+        "Naphtaali",
+        "ao forno",
+        "em tiras",
+        "em fatias",
+        "em pedaços",
+        "em picadinho",
+        "em farelo",
+        "em cubos",
+        "ao sol",
+        "na marinada",
+        "de longa cura",
+        "em água fervente",
+        "em lascas",
+        "com glacê",
+        "na grelha",
+        "suave",
+        "de sabor intenso",
+        "na manteiga",
+        "de sabor marcante",
+        "na chapa",
+        "ao molho",
+        "em molho espesso",
+        "à moda da casa",
+        "de textura aveludada"
+      ],
+      "categorizedFoods=": {
+        "generic": [
+          "=spice:cooking.recipeNames.foods.!random="
+        ],
+        "grazed": [
+          "salada",
+          "folhas",
+          "arbusto",
+          "arbustos",
+          "capim",
+          "raiz",
+          "sementes",
+          "espinhos",
+          "feno"
+        ],
+        "picked": [
+          "bagas",
+          "folhas",
+          "figos",
+          "talos",
+          "brotos",
+          "raiz",
+          "insetos",
+          "larvas",
+          "sementes",
+          "casca"
+        ],
+        "insects": [
+          "insetos",
+          "larvas"
+        ],
+        "smallmeat": [
+          "ensopado",
+          "refogado",
+          "goulash",
+          "almôndegas"
+        ],
+        "metal": [
+          "sucata",
+          "liga",
+          "fio",
+          "diodos",
+          "circuitaria"
+        ],
+        "sweet": [
+          "compota",
+          "folhado",
+          "rosquinha"
+        ],
+        "fish": [
+          "filé"
+        ],
+        "meat": [
+          "bolo de carne",
+          "peito bovino",
+          "refogado",
+          "goulash",
+          "schnitzel",
+          "assado",
+          "shawarma",
+          "almôndegas",
+          "ensopado",
+          "tajine",
+          "kebab"
+        ],
+        "bones": [
+          "tutano",
+          "ossos"
+        ],
+        "smallsea": [
+          "amêijoas",
+          "mexilhões",
+          "caracóis",
+          "algas",
+          "vermes"
+        ],
+        "rocks": [
+          "pedras",
+          "cascalho",
+          "seixos",
+          "matacão"
+        ],
+        "rotted": [
+          "húmus",
+          "podridão",
+          "cadáver"
+        ]
+      },
+      "ingredient1NounPhrase=": [
+        "=^:ingredients.$ingredient1.nounPlural.!random=",
+        "=^:ingredients.$ingredient1.nounPlural.!random= =^:foodAdj.!random=",
+        "=dishName= =^:ingredients.$ingredient1.adj.!random="
+      ],
+      "ingredient2NounPhrase=": [
+        "=^:ingredients.$ingredient2.nounPlural.!random=",
+        "=^:ingredients.$ingredient2.nounPlural.!random= =^:foodAdj.!random=",
+        "=dishName= =^:ingredients.$ingredient2.adj.!random="
+      ],
+      "ingredient3NounPhrase=": [
+        "=^:ingredients.$ingredient3.nounPlural.!random=",
+        "=^:ingredients.$ingredient3.nounPlural.!random= =^:foodAdj.!random=",
+        "=dishName= =^:ingredients.$ingredient3.adj.!random="
+      ],
+      "preposition=": [
+        "com",
+        "dentro de",
+        "sobre",
+        "com",
+        "com",
+        "em",
+        "por cima de"
+      ],
+      "suffix=": [
+        "com recheio de",
+        "com cura de",
+        "com tempero de"
+      ],
+      "oneIngredientMeal=": [
+        "=^:ingredients.$ingredient1.nounPlural.!random= =^:foodAdj.!random=",
+        "=dishName= =^:ingredients.$ingredient1.adj.!random=",
+        "=dishName= =^:preposition.!random= =^:ingredient1NounPhrase.!random="
+      ],
+      "twoIngredientMeal=": [
+        "=dishName= =^:ingredients.$ingredient1.adj2.!random= e =^:ingredients.$ingredient2.adj1.!random=",
+        "=dishName= =^:ingredients.$ingredient2.adj1.!random= e =^:ingredients.$ingredient1.adj2.!random=",
+        "=^:ingredient1NounPhrase.!random= =^:preposition.!random= =^:ingredient2NounPhrase.!random=",
+        "=^:ingredient1NounPhrase.!random= e =^:ingredient2NounPhrase.!random=",
+        "=dishName= de =^:ingredients.$ingredient1.noun.!random= e =^:ingredients.$ingredient2.noun.!random=",
+        "=dishName= =^:preposition.!random= =^:ingredient1NounPhrase.!random= e =^:ingredient2NounPhrase.!random=",
+        "=^:ingredient1NounPhrase.!random= e =^:ingredient2NounPhrase.!random= =^:preposition.!random= =dishName="
+      ],
+      "threeIngredientMeal=": [
+        "=dishName= =^:ingredients.$ingredient1.adj2.!random=, =^:ingredients.$ingredient2.adj2.!random= e =^:ingredients.$ingredient3.adj1.!random=",
+        "=^:ingredient3NounPhrase.!random= =^:preposition.!random= =^:ingredient1NounPhrase.!random= e =^:ingredient2NounPhrase.!random=",
+        "=^:ingredient1NounPhrase.!random= e =^:ingredient2NounPhrase.!random= =^:preposition.!random= =^:ingredient3NounPhrase.!random=",
+        "=dishName= =^:preposition.!random= =^:ingredient1NounPhrase.!random=, =^:ingredient2NounPhrase.!random= e =^:ingredient3NounPhrase.!random=",
+        "=^:ingredient3NounPhrase.!random= de =^:ingredients.$ingredient1.noun.!random= e =^:ingredients.$ingredient2.noun.!random=",
+        "=^:ingredient3NounPhrase.!random= =^:preposition.!random= =^:ingredient1NounPhrase.!random=, =^:ingredient2NounPhrase.!random= e =dishName="
+      ]
+    }
+  }
+}

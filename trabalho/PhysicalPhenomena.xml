@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="PhysicalObject" Load="Merge">
+    <part Name="Description" Short="Um espécime hediondo." />
+  </object>
+  <object Name="Water" Load="Merge">
+    <part Name="Render" DisplayName="poça" />
+    <part Name="LiquidVolume" NamePreposition="de" />
+    <part Name="Description" Short="Uma poça de líquido." />
+  </object>
+  <object Name="Gas" Load="Merge">
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="PoisonGas" Load="Merge">
+    <part Name="Render" DisplayName="gás venenoso" />
+    <part Name="Description" Short="Plumas de gás nocivo se agarram ao ar. Entopem os pulmões de criaturas de sangue úmido que não conseguem extrair o oxigênio deslocado." />
+    <tag Name="GasGenerationName" Value="Geração de Gás Venenoso" />
+    <tag Name="LevelEffectDescription" Value="dificuldade do teste de veneno e dano" />
+  </object>
+  <object Name="MiasmaticAsh" Load="Merge">
+    <part Name="Render" DisplayName="cinza óssea" />
+    <part Name="Description" Short="Fragmentos de osso se aerossolizam numa espessa névoa de carvão. A luz se perde lá dentro." />
+    <tag Name="GasGenerationName" Value="Geração de Cinza Óssea" />
+    <tag Name="LevelEffectDescription" Value="dificuldade do teste de asfixia e dano" />
+  </object>
+  <object Name="Plasma" Load="Merge">
+    <part Name="Render" DisplayName="plasma" />
+    <part Name="Description" Short="Fitas de renda esmeralda e neon riscam o ar crepitante e desabrocham em florões violentos." />
+    <tag Name="GasGenerationName" Value="Emissão de Plasma" />
+    <tag Name="LevelEffectDescription" Value="dano e duração da adesão de plasma" />
+  </object>
+  <object Name="Steam" Load="Merge">
+    <part Name="Render" DisplayName="vapor" />
+    <tag Name="GasGenerationName" Value="Geração de Vapor" />
+  </object>
+  <object Name="SteamGas" Load="Merge">
+    <part Name="Render" DisplayName="vapor escaldante" />
+    <part Name="Description" Short="O aerossol quente se dilata ao começar a se dissipar no ar." />
+    <tag Name="GasGenerationName" Value="Geração de Gás de Vapor" />
+  </object>
+  <object Name="CryoGas" Load="Merge">
+    <part Name="Render" DisplayName="névoa criogênica" />
+    <part Name="Description" Short="Água resfriada por máquina foi despressurizada numa névoa gélida para manter os processos da vida em suspensão." />
+    <tag Name="GasGenerationName" Value="Geração de Névoa Criogênica" />
+  </object>
+  <object Name="StableCryoGas" Load="Merge">
+    <part Name="Render" DisplayName="névoa criogênica" />
+    <tag Name="GasGenerationName" Value="Geração de Névoa Criogênica Estável" />
+  </object>
+  <object Name="AcidGas" Load="Merge">
+    <part Name="Render" DisplayName="gás corrosivo" />
+    <part Name="Description" Short="Mesmo agora o nimbo de ácido vaporizado se condensa, começa a assentar em suas superfícies colonizadas, começa a afundar por suas bordas macias." />
+    <tag Name="GasGenerationName" Value="Geração de Gás Corrosivo" />
+    <tag Name="LevelEffectDescription" Value="dano" />
+  </object>
+  <object Name="StunGas" Load="Merge">
+    <part Name="Render" DisplayName="gás atordoante" />
+    <part Name="Description" Short="O orvalho de níquel gruda no ar e detém as moléculas transitórias da matéria migrante." />
+    <tag Name="GasGenerationName" Value="Geração de Gás Atordoante" />
+  </object>
+  <object Name="SleepGas" Load="Merge">
+    <part Name="Render" DisplayName="gás sonífero" />
+    <part Name="Description" Short="O miasma assenta os pulmões de seus vizinhos e os guia ao vale dos sonhos. Seus corpos repousam." />
+    <tag Name="GasGenerationName" Value="Geração de Gás Sonífero" />
+    <tag Name="LevelEffectDescription" Value="dificuldade do teste de sono" />
+  </object>
+  <object Name="ConfusionGas" Load="Merge">
+    <part Name="Render" DisplayName="gás confusor" />
+    <part Name="Description" Short="Um gás cobalto penetra no nariz e desarranja a mente." />
+    <tag Name="GasGenerationName" Value="Geração de Gás Confusor" />
+    <tag Name="LevelEffectDescription" Value="dificuldade do teste de confusão" />
+  </object>
+  <object Name="Miasma" Load="Merge">
+    <part Name="Render" DisplayName="miasma" />
+    <part Name="Description" Short="Língua, unha e baço foram empastados e então dilacerados pelo calor em pontos aéreos de esterco." />
+    <tag Name="GasGenerationName" Value="Geração de Miasma" />
+    <tag Name="LevelEffectDescription" Value="dificuldade do teste de doença" />
+  </object>
+  <object Name="NormalityGas" Load="Merge">
+    <part Name="Render" DisplayName="gás de normalidade" />
+    <part Name="Description" Short="Moléculas de gás se dispõem ao longo das linhas de ley deste plano para formar uma malha aeriforme. Objetos em trajetórias ortogonais são capturados e desviados de volta a seus lares planares." />
+    <tag Name="GasGenerationName" Value="Geração de Gás de Normalidade" />
+    <tag Name="LevelEffectDescription" Value="amarração astral e dano contra seres extradimensionais" />
+  </object>
+  <object Name="DefoliantGas" Load="Merge">
+    <part Name="Render" DisplayName="desfolhante" />
+    <part Name="Description" Short="A névoa sintética chamada Alvorada Dourada se ergue de seu cilindro para atomizar a folhagem e deixar em seu rastro uma vista limpa do horizonte." />
+    <tag Name="GasGenerationName" Value="Geração de Desfolhante" />
+    <tag Name="LevelEffectDescription" Value="dano" />
+  </object>
+  <object Name="FungicideGas" Load="Merge">
+    <part Name="Render" DisplayName="fungicida" />
+    <part Name="Description" Short="O magenta banha os heterótrofos numa película úmida que inibe sua absorção de coisas mortas, animais e vegetais." />
+    <tag Name="GasGenerationName" Value="Geração de Fungicida" />
+    <tag Name="LevelEffectDescription" Value="dano" />
+  </object>
+  <object Name="GlitterGas" Load="Merge">
+    <part Name="Render" DisplayName="pó de purpurina" />
+    <part Name="Description" Short="Minúsculos hexágonos de vidro moído, partes de insetos e filme de poliéster cintilam no ar como o hélio ionizado do pó de estrelas." />
+    <tag Name="GasGenerationName" Value="Geração de Pó de Purpurina" />
+  </object>
+  <object Name="FungalSporeGasLuminous" Load="Merge">
+    <part Name="Render" DisplayName="esporos fúngicos" />
+    <part Name="Description" Short="Brumas de pontos de mofo giratórios deixam o ar com aspecto felpudo." />
+  </object>
+  <object Name="FungalSporeGasPuff" Load="Merge">
+    <part Name="Render" DisplayName="esporos fúngicos" />
+    <part Name="Description" Short="Brumas de pontos de mofo giratórios deixam o ar com aspecto felpudo." />
+  </object>
+  <object Name="FungalSporeGasWax" Load="Merge">
+    <part Name="Render" DisplayName="esporos fúngicos" />
+    <part Name="Description" Short="Brumas de pontos de mofo giratórios deixam o ar com aspecto felpudo." />
+  </object>
+  <object Name="FungalSporeGasMumbles" Load="Merge">
+    <part Name="Render" DisplayName="esporos fúngicos" />
+    <part Name="Description" Short="Brumas de pontos de mofo giratórios deixam o ar com aspecto felpudo." />
+  </object>
+  <object Name="Shimmering Heat" Load="Merge">
+    <part Name="Render" DisplayName="calor tremeluzente" />
+    <part Name="Description" Short="O ar quente se eleva sobre um redemoinho e flameja na luz escaldante." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Frigid Mist" Load="Merge">
+    <part Name="Render" DisplayName="névoa congelante" />
+    <part Name="Description" Short="O ar racha sob um redemoinho e sopra umidade super-resfriada em pó cintilante." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Space-Time Anomaly" Load="Merge">
+    <part Name="Render" DisplayName="vórtice do espaço-tempo" />
+    <part Name="Description" Short="Imagens reluzentes de lugares e tempos distantes se projetam das faces de uma coisa-prisma platônica, e as ondas sonoras são puxadas até a assíntota. As linhas de ley estão atadas aqui, e a ilusão de localidade se desfaz." />
+  </object>
+  <object Name="Wormhole" Load="Merge">
+    <part Name="Render" DisplayName="esfera tremeluzente" />
+    <part Name="Description" Short="Imagens reluzentes de lugares e tempos distantes se projetam das faces de uma coisa-prisma platônica, e as ondas sonoras são puxadas até a assíntota. As linhas de ley estão atadas aqui, e a ilusão de localidade se desfaz." />
+  </object>
+  <object Name="InteriorVoid" Load="Merge">
+    <part Name="Render" DisplayName="espaço vazio" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Kindleflame" Load="Merge">
+    <part Name="Render" DisplayName="chama acesa" />
+    <part Name="Description" Short="Uma chama ardente de âmbar flutua sob um pavio psíquico." />
+  </object>
+  <object Name="RealityStabilizationField" Load="Merge">
+    <part Name="Render" DisplayName="{{normal|campo de normalidade}}" />
+    <part Name="Description" Short="Segmentos sombrios se dispõem ao longo das linhas de ley deste plano para formar uma malha geométrica. Objetos em trajetórias ortogonais são capturados e desviados de volta a seus lares planares." />
+  </object>
+</objects>

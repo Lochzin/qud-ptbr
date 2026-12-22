@@ -1,0 +1,706 @@
+{
+  "cooking": {
+    "recipeNames": {
+      "ingredients": {
+        "Limb=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de sangue",
+            "de carne",
+            "de membro"
+          ],
+          "adj2": [
+            "ao sangue",
+            "no cutelo",
+            "em pedaços"
+          ],
+          "nounPlural": [
+            "$LimbDisplayName",
+            "carne",
+            "extremidade",
+            "membro",
+            "apêndice"
+          ],
+          "noun": [
+            "membro",
+            "apêndice",
+            "carne"
+          ]
+        },
+        "Face=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de sangue",
+            "de carne",
+            "de rosto"
+          ],
+          "adj2": [
+            "ao sangue",
+            "no cutelo",
+            "em pedaços",
+            "facial"
+          ],
+          "nounPlural": [
+            "$LimbDisplayName",
+            "carne",
+            "rosto",
+            "semblante"
+          ],
+          "noun": [
+            "semblante",
+            "rosto",
+            "carne"
+          ]
+        },
+        "Head=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de sangue",
+            "de carne",
+            "de cabeça",
+            "de miolo"
+          ],
+          "adj2": [
+            "ao sangue",
+            "no cutelo",
+            "em pedaços",
+            "cerebral"
+          ],
+          "nounPlural": [
+            "$LimbDisplayName",
+            "carne",
+            "cabeça",
+            "miolos"
+          ],
+          "noun": [
+            "cabeça",
+            "miolo",
+            "carne"
+          ]
+        },
+        "Jerky=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de carne"
+          ],
+          "adj2": [
+            "de cura seca",
+            "em tiras",
+            "substancial",
+            "de muita carne"
+          ],
+          "nounPlural": [
+            "$JerkyDisplayName",
+            "carne"
+          ],
+          "noun": [
+            "charque",
+            "carne",
+            "carne"
+          ]
+        },
+        "Vinewafer Sheaf=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de bolacha",
+            "de bolacha-de-vinha",
+            "de vinha-d'água",
+            "de água"
+          ],
+          "adj2": [
+            "com muita água",
+            "de textura úmida",
+            "de textura encharcada"
+          ],
+          "nounPlural": [
+            "bolachas",
+            "bolachas-de-vinha",
+            "água doce",
+            "matzá"
+          ],
+          "noun": [
+            "bolacha",
+            "bolacha-de-vinha",
+            "água",
+            "matzá"
+          ]
+        },
+        "Phase Silk=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de fase",
+            "de seda"
+          ],
+          "adj2": [
+            "de seda",
+            "cintilante",
+            "de natureza etérea",
+            "de textura sedosa",
+            "espectral",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "adj_Special": [
+            "cintilante",
+            "etérea",
+            "espectral"
+          ],
+          "nounPlural": [
+            "seda =^:adj_Special.!random=",
+            "fibra =^:adj_Special.!random="
+          ],
+          "noun": [
+            "seda",
+            "fibra"
+          ]
+        },
+        "Congealed Shade Oil=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de fase",
+            "de sombra",
+            "de óleo",
+            "de sombra"
+          ],
+          "adj2": [
+            "cintilante",
+            "de natureza etérea",
+            "com óleo",
+            "à sombra",
+            "tremeluzente",
+            "espectral",
+            "de aspecto sombrio",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "óleo de sombra",
+            "sombra",
+            "tônico de óleo de sombra",
+            "tônico",
+            "sombra"
+          ],
+          "noun": [
+            "óleo",
+            "sombra",
+            "tônico",
+            "sombra"
+          ]
+        },
+        "Congealed Blaze=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de brasa",
+            "flamejante",
+            "na chapa",
+            "na brasa",
+            "quente",
+            "em chamas"
+          ],
+          "adj2": [
+            "de brasa",
+            "flamejante",
+            "na chapa",
+            "na brasa",
+            "em chamas",
+            "de crosta torrada",
+            "picante",
+            "quente"
+          ],
+          "nounPlural": [
+            "labareda",
+            "chama aberta",
+            "carvão",
+            "fumaça"
+          ],
+          "noun": [
+            "carvão",
+            "fumaça",
+            "labareda"
+          ]
+        },
+        "Congealed Salve=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de ervas",
+            "de unguento",
+            "de bálsamo",
+            "de alívio"
+          ],
+          "adj2": [
+            "medicinal",
+            "de poder curativo",
+            "herbal",
+            "calmante"
+          ],
+          "nounPlural": [
+            "bálsamo",
+            "unguento",
+            "cataplasma",
+            "calmante"
+          ],
+          "noun": [
+            "bálsamo",
+            "unguento",
+            "cataplasma",
+            "calmante"
+          ]
+        },
+        "Soul Curd=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de vida",
+            "de alma"
+          ],
+          "adj2": [
+            "de vida",
+            "de alma"
+          ],
+          "nounPlural": [
+            "coalhada de alma"
+          ],
+          "noun": [
+            "coalhada de alma"
+          ]
+        },
+        "Drop of Nectar=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de deus"
+          ],
+          "adj2": [
+            "de deus",
+            "celestial",
+            "de natureza divina"
+          ],
+          "nounPlural": [
+            "néctar"
+          ],
+          "noun": [
+            "néctar"
+          ]
+        },
+        "Congealed Love=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de amor",
+            "de luxúria"
+          ],
+          "adj2": [
+            "sensual",
+            "luxuriante"
+          ],
+          "nounPlural": [
+            "amor",
+            "luxúria"
+          ],
+          "noun": [
+            "amor",
+            "luxúria"
+          ]
+        },
+        "Congealed Hulk Honey=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de músculo",
+            "de gigante",
+            "de crescimento"
+          ],
+          "adj2": [
+            "descomunal",
+            "de músculos",
+            "enorme",
+            "de crescimento"
+          ],
+          "nounPlural": [
+            "mel de hulk",
+            "mel"
+          ],
+          "noun": [
+            "mel de hulk",
+            "mel"
+          ]
+        },
+        "Congealed Skulk=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de furtividade",
+            "de rastejo"
+          ],
+          "adj2": [
+            "de passos furtivos",
+            "de furtividade",
+            "de rastejo"
+          ],
+          "nounPlural": [
+            "espreita"
+          ],
+          "noun": [
+            "espreita"
+          ]
+        },
+        "Congealed Rubbergum=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de borracha",
+            "de quique",
+            "de pulo",
+            "de pulinho",
+            "de mola"
+          ],
+          "adj2": [
+            "de borracha",
+            "saltitante",
+            "flexível"
+          ],
+          "nounPlural": [
+            "gomaborracha",
+            "goma"
+          ],
+          "noun": [
+            "gomaborracha",
+            "goma"
+          ]
+        },
+        "Crusty Loaf=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de pão",
+            "de torrada"
+          ],
+          "adj2": [
+            "crocante",
+            "à milanesa",
+            "de crosta torrada"
+          ],
+          "nounPlural": [
+            "pão",
+            "torrada",
+            "broa"
+          ],
+          "noun": [
+            "pão",
+            "torrada",
+            "broa",
+            "biscoito"
+          ]
+        },
+        "Salthopper Chip=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de sal",
+            "de lasca"
+          ],
+          "adj2": [
+            "crocante",
+            "de crosta torrada",
+            "com sal",
+            "com sal a mais"
+          ],
+          "nounPlural": [
+            "lascas",
+            "sal"
+          ],
+          "noun": [
+            "lasca",
+            "sal"
+          ]
+        },
+        "Ekuemekiyyen Greens=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de folha"
+          ],
+          "adj2": [
+            "verde",
+            "verdejante"
+          ],
+          "nounPlural": [
+            "folhas",
+            "verduras"
+          ],
+          "noun": [
+            "folha"
+          ]
+        },
+        "Food Cube=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de cubo"
+          ],
+          "adj2": [
+            "em cubo",
+            "de origem misteriosa"
+          ],
+          "nounPlural": [
+            "cubo",
+            "cubo",
+            "cubo",
+            "mistério"
+          ],
+          "noun": [
+            "cubo",
+            "cubo",
+            "cubo",
+            "mistério"
+          ]
+        },
+        "Starapple Preserves=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de maçã",
+            "de suco de maçã",
+            "de maçã-estrela",
+            "ao balsâmico",
+            "de fruta",
+            "agridoce"
+          ],
+          "adj2": [
+            "crocante",
+            "ao balsâmico",
+            "natural",
+            "de fruta",
+            "agridoce",
+            "doce"
+          ],
+          "nounPlural": [
+            "maçãs",
+            "maçãs-estrela",
+            "geleia",
+            "geleia de maçã",
+            "geleia de maçã-estrela"
+          ],
+          "noun": [
+            "maçã",
+            "maçã-estrela"
+          ]
+        },
+        "Spine Fruit Jam=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de fruta-espinho",
+            "de espinho",
+            "de fruta"
+          ],
+          "adj2": [
+            "de espinhos",
+            "com espinhos",
+            "de fruta",
+            "doce",
+            "pungente",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "fruta-espinho",
+            "urtigas",
+            "espinhos",
+            "geleia",
+            "geleia de fruta-espinho",
+            "farpas"
+          ],
+          "noun": [
+            "fruta-espinho",
+            "urtiga",
+            "espinho",
+            "farpa"
+          ]
+        },
+        "Cured Dawnglider Tail=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de brasa",
+            "flamejante",
+            "na chapa",
+            "na brasa",
+            "de escamas",
+            "quente"
+          ],
+          "adj2": [
+            "de brasa",
+            "flamejante",
+            "na chapa",
+            "na brasa",
+            "de escamas",
+            "de crosta torrada",
+            "picante",
+            "quente"
+          ],
+          "nounPlural": [
+            "cauda de planador-d'alva",
+            "escamas",
+            "chama aberta",
+            "carvão",
+            "fumaça"
+          ],
+          "noun": [
+            "cauda de planador-d'alva",
+            "escama",
+            "carvão",
+            "fumaça"
+          ]
+        },
+        "Fire Ant Gaster Paste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de brasa",
+            "flamejante",
+            "na chapa",
+            "na brasa",
+            "em pasta",
+            "quente"
+          ],
+          "adj2": [
+            "de brasa",
+            "flamejante",
+            "na chapa",
+            "na brasa",
+            "em pasta",
+            "de crosta torrada",
+            "picante",
+            "quente"
+          ],
+          "nounPlural": [
+            "pasta de gáster de formiga-de-fogo",
+            "pasta de gáster",
+            "chama aberta",
+            "carvão",
+            "fumaça",
+            "formiga-de-fogo"
+          ],
+          "noun": [
+            "gáster",
+            "formiga",
+            "carvão",
+            "fumaça"
+          ]
+        },
+        "Freeze-Dried Hoarshrooms=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de cogumelo",
+            "de cogumelo gelado",
+            "de fungo",
+            "de geadomelo"
+          ],
+          "adj2": [
+            "luminescente",
+            "brilhante",
+            "radiante",
+            "fosforescente",
+            "por liofilização",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "geadomelos",
+            "cogumelos",
+            "fagulhas de luz",
+            "fungo"
+          ],
+          "noun": [
+            "geadomelo",
+            "cogumelo",
+            "fungo"
+          ]
+        },
+        "Pickled Mushrooms=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de cogumelo",
+            "de cogumelo em salmoura",
+            "de fungo"
+          ],
+          "adj2": [
+            "em conserva",
+            "em salmoura",
+            "com sal a mais",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "cogumelos em conserva",
+            "cogumelos",
+            "água de conserva de cogumelo",
+            "fungo"
+          ],
+          "noun": [
+            "cogumelo-de-salmoura",
+            "cogumelo",
+            "fungo"
+          ]
+        }
+      }
+    }
+  }
+}

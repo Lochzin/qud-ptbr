@@ -1,0 +1,1226 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="Conversation ChavvahPrime.Gyredream.Text" ID="A future shock. My chimeling _ is vision-gifted, a lichen who clings to shorerock on the straits of Tomorrow. Just a short time ago a sea wave crested and broke beneath her, and she saw in its recession all the bright and violent channel paths.&#10;&#10;We all felt it. A recoming, and the gyre in final tension. I felt...">
+Um choque de futuro. Minha cria-sino _ é dotada de visão, um líquen que se agarra à rocha da costa nos estreitos do Amanhã. Há pouco uma onda do mar subiu e quebrou sob ela, e ela viu em seu recuo todos os caminhos brilhantes e violentos do canal.
+
+Todos sentimos. Um revir, e o gyre em tensão final. Eu senti...
+  </string>
+  <string Context="Conversation ChavvahPrime.Gyredream.GyredreamMoreChoice.Text" ID="*continue listening*">
+*continuar ouvindo*
+  </string>
+  <string Context="Conversation ChavvahPrime.GyredreamMore.Text" ID="It was too much for my chimeling Tau. She gasped for air and her chime stilled. She leaves us now, to become -else. It is her choice.">
+Foi demais para minha cria-sino Tau. Ela arfou por ar e seu sino silenciou. Ela nos deixa agora, para tornar-se -senão. É escolha dela.
+  </string>
+  <string Context="Conversation ChavvahPrime.GyredreamMore.WillYouHelpChoice.Text" ID="I am sorry. But will you help Barathrum do as he asks?">
+Sinto muito. Mas ajudará Barathrum a fazer o que ele pede?
+  </string>
+  <string Context="Conversation ChavvahPrime.GyredreamMore.WillYouHelp_ChavvahFinishedChoice.Text" ID="I am sorry. But will you help Barathrum do as he asks?">
+Sinto muito. Mas ajudará Barathrum a fazer o que ele pede?
+  </string>
+  <string Context="Conversation ChavvahPrime.WillYouHelp.Text" ID="{{emote|*Dyvvrach chimes*}}">
+{{emote|*Dyvvrach soa*}}
+  </string>
+  <string Context="Conversation ChavvahPrime.WillYouHelp2.Text" ID="I will power his starclimb. If you take Tau's chime to taproot, for her to walk away. If you finish the ritual of -elseing.">
+Alimentarei sua escalada estelar. Se levar o sino de Tau à raiz-mestra, para que ela parta. Se concluir o ritual do -senão.
+  </string>
+  <string Context="Conversation ChavvahPrime.WillYouHelp2.WorkChoice.Text" ID="The ritual of -elseing?">
+O ritual do -senão?
+  </string>
+  <string Context="Conversation ChavvahPrime.WillYouHelp2.WelcomeChoice.Text" ID="I see.">
+Entendo.
+  </string>
+  <string Context="Conversation ChavvahPrime.WillYouHelp_ChavvahFinished.Text" ID="{{emote|*Dyvvrach chimes*}}">
+{{emote|*Dyvvrach soa*}}
+  </string>
+  <string Context="Conversation ChavvahPrime.SlynthRequest.Text" ID="Again I must be calmed, but the startling gives way to a curiosity. You speak of the glowfolk, belimbed and free. You asking that they join us, like our Sant?">
+Outra vez preciso me acalmar, mas o sobressalto cede a uma curiosidade. Você fala do povo-brilho, de membros e livre. Pede que se juntem a nós, como nosso Sant?
+  </string>
+  <string Context="Conversation ChavvahPrime.SlynthRequestAccept.Text" ID="We find no precedent for this, yet is there space upon our crystal arms and an openness within us. It is agreed: if these slynth will be of us, we will have them here.">
+Não achamos precedente para isto, mas há espaço em nossos braços de cristal e uma abertura dentro de nós. Está acordado: se esses slynth quiserem ser de nós, nós os teremos aqui.
+  </string>
+  <string Context="Conversation ChavvahPrime.SlynthRequestAccept.EndChoice.Text" ID="You all have my thanks.">
+Todos vocês têm minha gratidão.
+  </string>
+  <string Context="Conversation ChavvahPrime.SlynthRequestReject.Text" ID="I startle, and the roiling is felt before the calm. I cannot find a consensus for the housing of these beings, =name=. I am sorry.">
+Sobressalto-me, e a agitação é sentida antes da calma. Não encontro consenso para abrigar esses seres, =name=. Sinto muito.
+  </string>
+  <string Context="Conversation ChavvahPrime.SlynthAbout.Text" ID="We await the decision of the glowfolk. Our imaginations run with the possibilities.">
+Aguardamos a decisão do povo-brilho. Nossa imaginação corre com as possibilidades.
+  </string>
+  <string Context="Conversation ChavvahPrime.SlynthArrived.Text" ID="How this keter rustles! The slynth are among us and we adapt, our impressions a melange of excitement, apprehension, and wonder.&#10;&#10;Though I have no single sentiment to express, we nonetheless approach -then with our new companions.">
+Como este keter farfalha! Os slynth estão entre nós e nos adaptamos, nossas impressões uma mistura de empolgação, apreensão e assombro.
+
+Embora eu não tenha um único sentimento a expressar, ainda assim nos aproximamos do -então com nossos novos companheiros.
+  </string>
+  <string Context="Conversation ChavvahPrime.SlynthArrived.StartChoice.Text" ID="My thanks, dyvvrach.">
+Meus agradecimentos, dyvvrach.
+  </string>
+  <string Context="Conversation ChavvahPrime.SlynthSettled.Text" ID="You are well-found, =name=. Though several have chosen their -else, the first of the slynth have joined to us like our Sant, mobile and apart but shared and together. This is a strange -then, but what branches may spill forth from it? I anticipate the witnessing.">
+Você é bem-achado, =name=. Embora vários tenham escolhido seu -senão, os primeiros slynth se juntaram a nós como nosso Sant, móveis e à parte, mas partilhados e juntos. Este é um -então estranho, mas que ramos podem brotar dele? Antecipo a testemunha.
+  </string>
+  <string Context="Conversation ChavvahPrime.SlynthSettled.StartChoice.Text" ID="Live and drink together, Chavvah.">
+Vivam e bebam juntos, Chavvah.
+  </string>
+  <string Context="Conversation Miryam.KilledTau.Text" ID="Strange creatures can be so cruel and arbitrary, I say in greeting.">
+Criaturas estranhas podem ser tão cruéis e arbitrárias, digo em saudação.
+  </string>
+  <string Context="Conversation Miryam.KilledTau.Killed2Choice.Text" ID="Tau has departed.">
+Tau partiu.
+  </string>
+  <string Context="Conversation Miryam.Killed2.Text" ID="{{emote|*Miryam chimes low.*}}&#10;&#10;I cannot properly remember her with you here.&#10;&#10;Leave, I beg you.">
+{{emote|*Miryam soa grave.*}}
+
+Não consigo lembrá-la direito com você aqui.
+
+Vá embora, eu imploro.
+  </string>
+  <string Context="Conversation Miryam.LostInSoft.Text" ID="I see you.">
+Eu vejo você.
+  </string>
+  <string Context="Conversation Miryam.LostInSoft.Lost2Choice.Text" ID="Tau has departed.">
+Tau partiu.
+  </string>
+  <string Context="Conversation Miryam.Lost2.Text" ID="I do not know how to remember beloved Tau, struggling like a minnow in Soft. In a place between death and living.&#10;&#10;Leave me, please.">
+Não sei como lembrar da querida Tau, debatendo-se como um peixinho no Macio. Num lugar entre a morte e o viver.
+
+Deixe-me, por favor.
+  </string>
+  <string Context="Conversation Miryam.KilledCompanion.Text" ID="No parting is simple. I see you, -elser.">
+Nenhuma despedida é simples. Eu vejo você, -senãoante.
+  </string>
+  <string Context="Conversation Miryam.KilledCompanion.Companion2Choice.Text" ID="Tau has completed the -elseing ritual.">
+Tau concluiu o ritual do -senão.
+  </string>
+  <string Context="Conversation Miryam.Companion2.Text" ID="And the sole tether she reached for severed. I mourn for the future she built for herself, now, and worry for Tau herself.&#10;&#10;Thank you, all the same, for taking part in this. May you find your comfort.">
+E o único fio a que ela se agarrou foi cortado. Choro pelo futuro que ela construiu para si, agora, e me preocupo com a própria Tau.
+
+Obrigada, ainda assim, por tomar parte nisto. Que encontre seu conforto.
+  </string>
+  <string Context="Conversation Miryam.Companion2.PostQuestionsChoice.Text" ID="You are welcome. I yet have questions.">
+De nada. Ainda tenho perguntas.
+  </string>
+  <string Context="Conversation Miryam.ElseWelcome.Text" ID="No parting is simple. I see you, fair -elser.">
+Nenhuma despedida é simples. Eu vejo você, belo -senãoante.
+  </string>
+  <string Context="Conversation Miryam.ElseWelcome.Else2Choice.Text" ID="Tau has completed the -elseing ritual.">
+Tau concluiu o ritual do -senão.
+  </string>
+  <string Context="Conversation Miryam.Else2.Text" ID="{{emote|*Miryam tolls.*}}&#10;&#10;And the gyre tide carries her a darkling way, perhaps never for us to see again. I will carry with me memory of her -then.&#10;&#10;Thank you for taking part in this. May you find your comfort.">
+{{emote|*Miryam dobra.*}}
+
+E a maré do gyre a leva por um caminho sombrio, talvez para nunca mais a vermos. Levarei comigo a memória do seu -então.
+
+Obrigada por tomar parte nisto. Que encontre seu conforto.
+  </string>
+  <string Context="Conversation Miryam.Else2.PostQuestionsChoice.Text" ID="You are welcome. I yet have questions.">
+De nada. Ainda tenho perguntas.
+  </string>
+  <string Context="Conversation Miryam.Welcome.Text" ID="Oh? A traveler? I see you, then. Live... and drink.">
+Oh? Um viajante? Então eu vejo você. Viva... e beba.
+  </string>
+  <string Context="Conversation Miryam.Welcome.NameChoice.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Miryam.Welcome.BlackChoice.Text" ID="Your chime is cracked and ribboned on inside with starless clouds. Why?">
+Seu sino está rachado e fitado por dentro com nuvens sem estrelas. Por quê?
+  </string>
+  <string Context="Conversation Miryam.Welcome.GyredreamChoice.Text" ID="Were you affected by gyredream?">
+O sonho-do-Gyre afetou você?
+  </string>
+  <string Context="Conversation Miryam.Welcome.TauChimeChoice.Text" ID="I am to carry Tau's chime to Taproot, so she can leave Chavvah.">
+Vou levar o sino de Tau à Raiz-Mestra, para que ela deixe Chavvah.
+  </string>
+  <string Context="Conversation Miryam.PostQuestions.Text" ID="Oh? Please, then, friend, ask.">
+Oh? Por favor, então, amigo, pergunte.
+  </string>
+  <string Context="Conversation Miryam.Name.Text" ID="{{emote|*Miryam chimes in deep tones.*}}&#10;&#10;I am Miryam, friend.">
+{{emote|*Miryam soa em tons profundos.*}}
+
+Sou Miryam, amigo.
+  </string>
+  <string Context="Conversation Miryam.Black.Text" ID="{{emote|*Miryam chimes in long tones.*}}&#10;&#10;It's the kriah, traveler. I am in mourning, and I chime in low tones.">
+{{emote|*Miryam soa em tons longos.*}}
+
+É o kriah, viajante. Estou de luto, e soo em tons graves.
+  </string>
+  <string Context="Conversation Miryam.Black.LossChoice.Text" ID="I am sorry, Miryam. Did you lose someone close to you?">
+Sinto muito, Miryam. Perdeu alguém próximo?
+  </string>
+  <string Context="Conversation Miryam.Loss.Text" ID="{{emote|*Miryam chimes in deep tones.*}}&#10;&#10;I swim in cool and dark waters, traveler. For me, it is Shiva, the lament of seven thousand years.&#10;&#10;I mourn the passing of all life, and all the necessity of death life must bring. For you, traveler, to come here, how many had to die? I mourn them.&#10;&#10;Or are you the rarest one, who walks below the bright arches and claims no such cost? Even then, what losses did {{M|you}} suffer to come, traveler? What selves of yours had you to shed? Those are -else to us, and I mourn them as well.">
+{{emote|*Miryam soa em tons profundos.*}}
+
+Nado em águas frias e escuras, viajante. Para mim, é Shiva, o lamento de sete mil anos.
+
+Lamento a passagem de toda vida, e toda a necessidade da morte que a vida deve trazer. Para você, viajante, chegar aqui, quantos tiveram de morrer? Lamento por eles.
+
+Ou é você o mais raro, que caminha sob os arcos brilhantes e não reclama tal custo? Mesmo então, que perdas {{M|você}} sofreu para vir, viajante? Que eus seus precisou descartar? Esses são -senão para nós, e também os lamento.
+  </string>
+  <string Context="Conversation Miryam.Loss.Loss2Choice.Text" ID="*continue listening*">
+*continuar ouvindo*
+  </string>
+  <string Context="Conversation Miryam.Loss2.Text" ID="{{emote|*Miryam chimes in aching tones.*}}&#10;&#10;...but, too, someone close. Tau. Bright tau. She is gone.">
+{{emote|*Miryam soa em tons dolorosos.*}}
+
+...mas também alguém próximo. Tau. Brilhante Tau. Ela se foi.
+  </string>
+  <string Context="Conversation Miryam.Gyredream.Text" ID="{{emote|*Miryam chimes in woeful tones.*}}&#10;&#10;Oh? You know of our pain. Our felt dream?&#10;&#10;The aching, traveler. =name=, I feel the slump of a Great Dying, the spinning out of all life on Earth, and I, drowning in grief. Or... do I? Is it but a new spring flowering, the slump having landed us in a meadow, and they, the gods, who are dead?">
+{{emote|*Miryam soa em tons lamentosos.*}}
+
+Oh? Você conhece nossa dor. Nosso sonho sentido?
+
+A angústia, viajante. =name=, sinto o desabamento de uma Grande Morte, o desenrolar de toda a vida na Terra, e eu, afogada em luto. Ou... será? Não é apenas uma nova florada de primavera, o desabamento tendo nos jogado num prado, e eles, os deuses, que estão mortos?
+  </string>
+  <string Context="Conversation Miryam.Gyredream.AchingChoice.Text" ID="*continue listening*">
+*continuar ouvindo*
+  </string>
+  <string Context="Conversation Miryam.Aching.Text" ID="{{emote|*Miryam chimes in aching tones.*}}">
+{{emote|*Miryam soa em tons dolorosos.*}}
+  </string>
+  <string Context="Conversation Miryam.TauChime.Text" ID="{{emote|*Miryam chimes in melodic tones.*}}&#10;&#10;Oh? You would finish the -elseing act?&#10;&#10;I am your debtor, =name=. The ritual is how we organize the anguished practice of being. Now my grieving can begin.&#10;&#10;Bright Tau shines always, here or there.">
+{{emote|*Miryam soa em tons melodiosos.*}}
+
+Oh? Você concluiria o ato do -senão?
+
+Sou sua devedora, =name=. O ritual é como organizamos a prática angustiada de ser. Agora meu luto pode começar.
+
+A brilhante Tau brilha sempre, aqui ou lá.
+  </string>
+  <string Context="Conversation ChavvahFrontChime.Welcome.Text" ID="{{emote|*The chiming rock burns in soft light.*}}">
+{{emote|*A rocha de sinos arde em luz suave.*}}
+  </string>
+  <string Context="Conversation ChavvahFrontChime.Welcome.WhatChoice.Text" ID="...what are you?">
+...o que é você?
+  </string>
+  <string Context="Conversation ChavvahFrontChime.Welcome.WelcomeChoice.Text" ID="[Touch the chiming rock and attune to Chavvah.]">
+[Tocar a rocha de sinos e sintonizar-se com Chavvah.]
+  </string>
+  <string Context="Conversation ChavvahFrontChime.What.Text" ID="{{emote|*The chiming rock rings a sonorous tone.*}}&#10;&#10;Touch the chiming rock and seek me at the keter. Will you?">
+{{emote|*A rocha de sinos ressoa um tom sonoro.*}}
+
+Toque a rocha de sinos e procure-me no keter. Quer?
+  </string>
+  <string Context="Conversation ChavvahFrontChime.What.MeanChoice.Text" ID="What does that mean?">
+O que isso significa?
+  </string>
+  <string Context="Conversation ChavvahFrontChime.Mean.Text" ID="{{emote|*The chiming rock is silent and still.*}}">
+{{emote|*A rocha de sinos está silenciosa e imóvel.*}}
+  </string>
+  <string Context="Conversation ChavvahFrontChime.AlreadyAttuned.Text" ID="{{emote|*You are already attuned.*}}">
+{{emote|*Você já está sintonizado.*}}
+  </string>
+  <string Context="Conversation Tzedech.KilledTau.Text" ID="{{emote|*The chime rings a bone-shaking alarm.*}}&#10;&#10;Is this a taunt? A challenge? What cruelty drives you to attempt communication after what you have done?">
+{{emote|*O sino soa um alarme que sacode os ossos.*}}
+
+É uma provocação? Um desafio? Que crueldade o leva a tentar comunicação depois do que fez?
+  </string>
+  <string Context="Conversation Tzedech.KilledTau.Killed2Choice.Text" ID="How do you feel about Tau's departure?">
+Como se sente com a partida de Tau?
+  </string>
+  <string Context="Conversation Tzedech.Killed2.Text" ID="Your mockery disgusts me. You disgust me. I will not be calmed, Tikva!">
+Sua zombaria me enoja. Você me enoja. Não me acalmarei, Tikva!
+  </string>
+  <string Context="Conversation Tzedech.LostInSoft.Text" ID="{{emote|*The chime rings a knell.*}}&#10;&#10;O gesticulating hand.">
+{{emote|*O sino toca finados.*}}
+
+Ó mão gesticulante.
+  </string>
+  <string Context="Conversation Tzedech.LostInSoft.Lost2Choice.Text" ID="How do you feel about Tau's departure?">
+Como se sente com a partida de Tau?
+  </string>
+  <string Context="Conversation Tzedech.Lost2.Text" ID="We are adrift now. I will seek signs of her, or whatever she becomes. What do you care?&#10;&#10;Do not answer.">
+Estamos à deriva agora. Procurarei sinais dela, ou do que ela se tornar. Que lhe importa?
+
+Não responda.
+  </string>
+  <string Context="Conversation Tzedech.KilledCompanion.Text" ID="{{emote|The chime rings loud and sharp.}}&#10;&#10;Heavy the hand. Heavy the head.">
+{{emote|O sino soa alto e agudo.}}
+
+Pesada a mão. Pesada a cabeça.
+  </string>
+  <string Context="Conversation Tzedech.KilledCompanion.Companion2Choice.Text" ID="Tau has completed her -elseing.">
+Tau concluiu o seu -senão.
+  </string>
+  <string Context="Conversation Tzedech.Companion2.Text" ID="I wonder how it must feel to be =name=, so loath to see the pen of fate in another's grasp that you see fit to wrench it away. Does it bring exultation of control, or relief from a gnawing insecurity?&#10;&#10;Do not answer. I will not be calmed. Ask if asking.">
+Pergunto-me como deve ser ser =name=, tão avesso a ver a pena do destino na mão de outro que julga adequado arrancá-la. Traz a exultação do controle, ou alívio de uma insegurança que corrói?
+
+Não responda. Não me acalmarei. Pergunte, se for perguntar.
+  </string>
+  <string Context="Conversation Tzedech.Companion2.PostQuestionsChoice.Text" ID="I do have questions, still.">
+Ainda tenho perguntas.
+  </string>
+  <string Context="Conversation Tzedech.ElseWelcome.Text" ID="You. I roil to see you. I welcome you. I churn.&#10;&#10;Do you know this weight, I wonder? Can you?">
+Você. Eu me agito ao ver você. Eu o acolho. Eu revolvo.
+
+Conhece este peso, pergunto-me? Pode?
+  </string>
+  <string Context="Conversation Tzedech.ElseWelcome.Else2Choice.Text" ID="Tau has completed the -elseing ritual.">
+Tau concluiu o ritual do -senão.
+  </string>
+  <string Context="Conversation Tzedech.Else2.Text" ID="I am torn asunder! This outcome, this outcome, the shear splits me. Why Ptoh? How? Has this always been us? Which of us yet carry this -else to reify under pressure to our extancy?&#10;&#10;Do not answer. There is no word-answer, and perhaps none at all. You have done us a service and I thank you for this -elseing.">
+Estou dilacerado! Este desfecho, este desfecho, o cisalhamento me parte. Por que Ptoh? Como? Sempre fomos assim? Qual de nós ainda carrega este -senão para se materializar sob pressão em nossa existência?
+
+Não responda. Não há resposta em palavras, e talvez nenhuma. Você nos prestou um serviço e agradeço por este -senão.
+  </string>
+  <string Context="Conversation Tzedech.Else2.PostQuestionsChoice.Text" ID="You are welcome. I yet have questions.">
+De nada. Ainda tenho perguntas.
+  </string>
+  <string Context="Conversation Tzedech.Declaration.Text" ID="{{emote|*the chime rings a sharp, urgent gonging tone*}}&#10;&#10;Entity! You are given persistent will and agency, twice-hewn architecture of body and strong fiber that pulls. You bolt upright and damp-haired into fullness, your grasp abrading the threads of existence. Your responsibility remains whether acknowledged or not. Have strength, the time is now.">
+{{emote|*o sino soa um gongo agudo e urgente*}}
+
+Entidade! Foi-lhe dada vontade persistente e agência, arquitetura de corpo duas vezes talhada e fibra forte que puxa. Você se ergue de um salto, de cabelo molhado, rumo à plenitude, sua mão a roer os fios da existência. Sua responsabilidade permanece, reconhecida ou não. Tenha força, a hora é agora.
+  </string>
+  <string Context="Conversation Tzedech.Declaration.WhatChoice.Text" ID="Sorry?">
+Como?
+  </string>
+  <string Context="Conversation Tzedech.Declaration.NameChoice.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Tzedech.Welcome.NameChoice.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Tzedech.Welcome.UpsetChoice.Text" ID="Is something the matter?">
+Há algo errado?
+  </string>
+  <string Context="Conversation Tzedech.Welcome.GyredreamChoice.Text" ID="Is all this about gyredream?">
+Tudo isto é por causa do sonho-do-Gyre?
+  </string>
+  <string Context="Conversation Tzedech.Welcome.TauChoice.Text" ID="I am to carry Tau's chime to Taproot, so she can leave Chavvah.">
+Vou levar o sino de Tau à Raiz-Mestra, para que ela deixe Chavvah.
+  </string>
+  <string Context="Conversation Tzedech.PostQuestions.Text" ID="I accept. Ask if asking.">
+Aceito. Pergunte, se for perguntar.
+  </string>
+  <string Context="Conversation Tzedech.What.Text" ID="{{emote|*the chime rings again, echoing louder in the walls of your mind*}}&#10;&#10;Hear me! It is more important than ever to know that you are a driver, reforged and honed. You tool yourself to apply selective atrocity. It cannot be helped. You shape this, your path bloody and blooming. You start in sleep and shake the ground.&#10;&#10;All must, but you most of all. The weight may have been negligent once, but it is terribly heavy now.&#10;&#10;Do you accept responsibilty?">
+{{emote|*o sino soa de novo, ecoando mais alto nas paredes da sua mente*}}
+
+Ouça-me! Mais que nunca é importante saber que você é um condutor, reforjado e afiado. Você se apetrecha para aplicar atrocidade seletiva. Não há como evitar. Você molda isto, seu caminho sangrento e florescente. Você começa no sono e abala o chão.
+
+Todos devem, mas você acima de todos. O peso pode ter sido negligente outrora, mas agora é terrivelmente pesado.
+
+Aceita a responsabilidade?
+  </string>
+  <string Context="Conversation Tzedech.What.AcceptChoice.Text" ID="I do.">
+Aceito.
+  </string>
+  <string Context="Conversation Tzedech.What.DenyChoice.Text" ID="I do not.">
+Não aceito.
+  </string>
+  <string Context="Conversation Tzedech.What.What2Choice.Text" ID="What?">
+O quê?
+  </string>
+  <string Context="Conversation Tzedech.Deny.Text" ID="Yet, what you break is broken. -else is not -then regardless of will. This way split me again from Tikva, sundered early the love I knew, the denial. Our cowardice.&#10;&#10;Ignore this digression. Ask, if asking.">
+Contudo, o que você quebra está quebrado. O -senão não é o -então, a despeito da vontade. Este caminho me separou de novo de Tikva, rompeu cedo o amor que conheci, a negação. Nossa covardia.
+
+Ignore esta digressão. Pergunte, se for perguntar.
+  </string>
+  <string Context="Conversation Tzedech.Deny.LoverChoice.Text" ID="You loved another chime?">
+Você amou outro sino?
+  </string>
+  <string Context="Conversation Tzedech.What2.Text" ID="You are encysted as Tikva, just as they! Milky white keratinous thoughts melt to a sick mass, wrapped in a protective membrane. I tremble. So it is.&#10;&#10;Ask, if asking.">
+Você está encistado como Tikva, igualzinho a eles! Pensamentos queratinosos branco-leitosos derretem numa massa doente, envolta em membrana protetora. Eu tremo. Assim é.
+
+Pergunte, se for perguntar.
+  </string>
+  <string Context="Conversation Tzedech.What2.CystChoice.Text" ID="That's disgusting.">
+Isso é nojento.
+  </string>
+  <string Context="Conversation Tzedech.What2.LoverChoice.Text" ID="What's that about Tikva?">
+O que é isso sobre Tikva?
+  </string>
+  <string Context="Conversation Tzedech.Cyst.Text" ID="Just as Tikva, you turn away from your self-disgust. Yet, it is you and within you. You contain that you cannot tolerate.">
+Assim como Tikva, você desvia do seu nojo de si. Contudo, ele é você e está dentro de você. Você contém o que não suporta.
+  </string>
+  <string Context="Conversation Tzedech.Accept.Text" ID="{{emote|*Tzedech emits a powerful, body-thrumming chime*}}&#10;&#10;Yes. You understand destroying. You know the weight. We are past time of querulous inquisition, of confessions on lined parchment. Was the whole of this in your weight? It no longer matters. Scale the firmament, smite or soothe what rouses there.">
+{{emote|*Tzedech emite um som poderoso que faz o corpo vibrar*}}
+
+Sim. Você entende de destruir. Conhece o peso. Passamos do tempo de inquisição queixosa, de confissões em pergaminho pautado. Estava tudo isso em seu peso? Já não importa. Escale o firmamento, golpeie ou acalme o que ali desperta.
+  </string>
+  <string Context="Conversation Tzedech.Name.Text" ID="{{emote|*the chime rings clear and loud*}}&#10;&#10;This called Tzedech. Compass, judgment, motivation. Once lover of Tikva, apart now after gyredream.">
+{{emote|*o sino soa claro e alto*}}
+
+Este chamado Tzedech. Bússola, julgamento, motivação. Outrora amante de Tikva, agora à parte após o sonho-do-Gyre.
+  </string>
+  <string Context="Conversation Tzedech.Name.LoverChoice.Text" ID="You were another chime's lover?">
+Você foi amante de outro sino?
+  </string>
+  <string Context="Conversation Tzedech.Upset.Text" ID="{{emote|*Tzedech chimes, buzzing with agitation*}}&#10;&#10;Twofirm roils in me with the enormity. Can it contain so much gone and unremunerated? Tau, Tikva, and more to come. Consumed, we, and paralyzed.">
+{{emote|*Tzedech soa, zumbindo de agitação*}}
+
+O Duofirme revolve em mim com a enormidade. Pode conter tanto perdido e sem recompensa? Tau, Tikva, e mais por vir. Consumidos, nós, e paralisados.
+  </string>
+  <string Context="Conversation Tzedech.Gyredream.Text" ID="It consumes me. I witnessed so little from the weave of outcomes. If I could remember them all, could I influence the course? Would I know what safe means? Too many questions with no conceivable answer. Was your rekindling the spark that caught fire? I do not know.&#10;&#10;We are adrift.">
+Isso me consome. Presenciei tão pouco da trama de desfechos. Se pudesse lembrar de todos, poderia influenciar o curso? Saberia o que significa seguro? Perguntas demais sem resposta concebível. Foi seu reacender a faísca que pegou fogo? Não sei.
+
+Estamos à deriva.
+  </string>
+  <string Context="Conversation Tzedech.Tau.Text" ID="Tau. We ache in her empty space. Who awaits at taproot? What fate is this?&#10;&#10;This is the path. Be wary.">
+Tau. Doemos em seu espaço vazio. Quem espera na raiz-mestra? Que destino é este?
+
+Este é o caminho. Seja cauteloso.
+  </string>
+  <string Context="Conversation Tzedech.Lover.Text" ID="Tikva. Once lover, now foil, perhaps lover again.&#10;&#10;Its light invites and overwhelms, a hope blind and blinding. Cruel frustration at storm-time. When its eyes are needed they turn away. I will not be calmed. I will not be calmed!">
+Tikva. Outrora amante, agora contraste, talvez amante de novo.
+
+Sua luz convida e sobrepuja, uma esperança cega e cegante. Frustração cruel na hora da tempestade. Quando seus olhos são necessários, eles desviam. Não me acalmarei. Não me acalmarei!
+  </string>
+  <string Context="Conversation Tzedech.Lover.LoversChoice.Text" ID="How can chimes in a tree be lovers?">
+Como sinos numa árvore podem ser amantes?
+  </string>
+  <string Context="Conversation Tzedech.Lover.CycleChoice.Text" ID="You'll be together again?">
+Vocês ficarão juntos de novo?
+  </string>
+  <string Context="Conversation Tzedech.Lover.EndChoice.Text" ID="I should go. Live and drink.">
+Devo ir. Viva e beba.
+  </string>
+  <string Context="Conversation Tzedech.Lovers.Text" ID="You are terribly small. Your love, small. Confined.&#10;&#10;I cannot will not uplift your little concept. Do it yourself.">
+Você é terrivelmente pequeno. Seu amor, pequeno. Confinado.
+
+Não posso nem quero elevar seu conceitozinho. Faça-o você mesmo.
+  </string>
+  <string Context="Conversation Tzedech.Cycle.Text" ID="As seasons cycle, so Chavvah cycles. We are not as you, our love is not as you. But it is come early, this winter. Gyredream shakes us.&#10;&#10;This is insufficient and I cannot bridge understanding. Consider questions of greater utility.">
+Como as estações se ciclam, assim Chavvah se cicla. Não somos como você, nosso amor não é como o seu. Mas chegou cedo, este inverno. O sonho-do-Gyre nos sacode.
+
+Isto é insuficiente e não consigo construir ponte de entendimento. Considere perguntas de maior utilidade.
+  </string>
+  <string Context="Conversation Tikva.KilledTau.Text" ID="{{emote|*the sound of the chime rings querulous and faint, its light flickering.*}}&#10;&#10;Please... no...">
+{{emote|*o som do sino soa queixoso e débil, sua luz oscilando.*}}
+
+Por favor... não...
+  </string>
+  <string Context="Conversation Tikva.KilledTau.Killed2Choice.Text" ID="Tau has departed.">
+Tau partiu.
+  </string>
+  <string Context="Conversation Tikva.Killed2.Text" ID="It ignores the monster. It ignores it. It ignores it.">
+Ele ignora o monstro. Ignora. Ignora.
+  </string>
+  <string Context="Conversation Tikva.LostInSoft.Text" ID="{{emote|*the sound of the chime rings querulous.*}}&#10;&#10;The light shines upon you but illuminates nothing. It quails.">
+{{emote|*o som do sino soa queixoso.*}}
+
+A luz brilha sobre você mas nada ilumina. Ele se acovarda.
+  </string>
+  <string Context="Conversation Tikva.LostInSoft.Lost2Choice.Text" ID="Tau has departed.">
+Tau partiu.
+  </string>
+  <string Context="Conversation Tikva.Lost2.Text" ID="It stares into the light and wishes away the monster.">
+Ele encara a luz e deseja que o monstro suma.
+  </string>
+  <string Context="Conversation Tikva.KilledCompanion.Text" ID="Relief, relief. Relief from the void, safety from its creases.">
+Alívio, alívio. Alívio do vazio, segurança de suas dobras.
+  </string>
+  <string Context="Conversation Tikva.KilledCompanion.Companion2Choice.Text" ID="How do you feel about Tau's departure?">
+Como se sente com a partida de Tau?
+  </string>
+  <string Context="Conversation Tikva.Companion2.Text" ID="The light shines so bright, the voidshadow folds not upon it. It exults. It relaxes. It wills this troubled feeling away.&#10;&#10;Thank you for clearing Tau's path, =name=. This is better.">
+A luz brilha tão forte que a sombra-do-vazio não se dobra sobre ela. Ele exulta. Relaxa. Quer que este sentimento perturbado se vá.
+
+Obrigado por limpar o caminho de Tau, =name=. Isto é melhor.
+  </string>
+  <string Context="Conversation Tikva.Companion2.PostQuestionsChoice.Text" ID="You are welcome. I yet have questions.">
+De nada. Ainda tenho perguntas.
+  </string>
+  <string Context="Conversation Tikva.ElseWelcome.Text" ID="It is happy, it lies. It swells to witness Tau's choice, in pantomime of shared joy.">
+Ele está feliz, ele mente. Incha ao testemunhar a escolha de Tau, em pantomima de alegria partilhada.
+  </string>
+  <string Context="Conversation Tikva.ElseWelcome.Else2Choice.Text" ID="How do you feel about Tau's departure?">
+Como se sente com a partida de Tau?
+  </string>
+  <string Context="Conversation Tikva.Else2.Text" ID="It wills this troubled feeling away. It looks to the light with something in its eyes. It tries to blink the something away, but it cannot. The light is dim through the something in its eyes.&#10;&#10;But the light yet shines. It will blink and it will see the light in searing glory. I thank you, I thank you, I thank you.">
+Ele quer que este sentimento perturbado se vá. Olha para a luz com algo nos olhos. Tenta piscar o algo para fora, mas não consegue. A luz está turva através do algo em seus olhos.
+
+Mas a luz ainda brilha. Ele piscará e verá a luz em glória ardente. Agradeço, agradeço, agradeço.
+  </string>
+  <string Context="Conversation Tikva.Else2.PostQuestionsChoice.Text" ID="You are welcome. I yet have questions.">
+De nada. Ainda tenho perguntas.
+  </string>
+  <string Context="Conversation Tikva.Welcome.Text" ID="{{emote|*the chime rings a long, clarion tone.*}}&#10;&#10;You are as beautiful as imagined. You ring with a shining purpose. This chime is awed to bask in your presence.">
+{{emote|*o sino soa um tom longo, de clarim.*}}
+
+Você é tão belo quanto imaginado. Você ressoa com um propósito resplandecente. Este sino se maravilha em se banhar na sua presença.
+  </string>
+  <string Context="Conversation Tikva.Welcome.NameChoice.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Tikva.Welcome.LightChoice.Text" ID="Your chime shines with such painful light.">
+Seu sino brilha com uma luz tão dolorosa.
+  </string>
+  <string Context="Conversation Tikva.Welcome.GyredreamChoice.Text" ID="Were you affected by gyredream?">
+O sonho-do-Gyre afetou você?
+  </string>
+  <string Context="Conversation Tikva.Welcome.TauChimeChoice.Text" ID="I am to carry Tau's chime to Taproot, so she can leave Chavvah.">
+Vou levar o sino de Tau à Raiz-Mestra, para que ela deixe Chavvah.
+  </string>
+  <string Context="Conversation Tikva.PostQuestions.Text" ID="Yes. It looks into the light with you.">
+Sim. Ele olha para a luz com você.
+  </string>
+  <string Context="Conversation Tikva.Name.Text" ID="{{emote|*the chime rings again*}}&#10;&#10;It is called Tikva, low and humble. The chime rests in a web of strong love, a little piece of something greater and so much more beautiful. As are you, but a gestalt unto yourself. A world to be orbited.">
+{{emote|*o sino soa de novo*}}
+
+Chama-se Tikva, baixo e humilde. O sino repousa numa teia de amor forte, uma pecinha de algo maior e muito mais belo. Como é você, mas uma gestalt em si mesmo. Um mundo a ser orbitado.
+  </string>
+  <string Context="Conversation Tikva.Light.Text" ID="It channels the breathtaking things seen and heard and known. Bathe your senses in it until they grow accustomed. You will see nothing else.">
+Ele canaliza as coisas de tirar o fôlego vistas, ouvidas e sabidas. Banhe seus sentidos nela até se acostumarem. Você não verá mais nada.
+  </string>
+  <string Context="Conversation Tikva.Gyredream.Text" ID="{{emote|*the chime rings, a querulous and tinny sound*}}&#10;&#10;It... can scarce find the dream in this light. It thinks of Tzedech and weeps. It was not here, last time the static was in high pitch, but it remembers the pain and fear. It is not ready to feel these, it cannot. Gaze into its light and speak not of nightmares.">
+{{emote|*o sino soa, um som queixoso e metálico*}}
+
+Ele... mal acha o sonho nesta luz. Pensa em Tzedech e chora. Não estava aqui na última vez que a estática subiu de tom, mas lembra da dor e do medo. Não está pronto para senti-los, não pode. Contemple sua luz e não fale de pesadelos.
+  </string>
+  <string Context="Conversation Tikva.Gyredream.LoverChoice.Text" ID="Tzedech?">
+Tzedech?
+  </string>
+  <string Context="Conversation Tikva.TauChime.Text" ID="{{emote|*the chime goes silent, and its voice in your mind is small and subdued*}}&#10;&#10;It begs. Speak not of Tau. She shone so bright, with none of the heat from my -- from Tzedech.&#10;&#10;To remember her departure harms it. This and gyredream are too much for it to bear.">
+{{emote|*o sino silencia, e sua voz em sua mente é pequena e contida*}}
+
+Ele implora. Não fale de Tau. Ela brilhava tanto, sem nada do calor do meu -- de Tzedech.
+
+Lembrar a partida dela o fere. Isto e o sonho-do-Gyre são demais para suportar.
+  </string>
+  <string Context="Conversation Tikva.TauChime.LoverChoice.Text" ID="'Your' Tzedech?">
+O "seu" Tzedech?
+  </string>
+  <string Context="Conversation Tikva.Lover.Text" ID="{{emote|*the deathbell tolls.*}}&#10;&#10;No, it cannot, it cannot, it cannot. It misses it, it misses it, it misses it, it cannot it cannot it cannot.&#10;&#10;Look into the light. It burns away the sorrow, it burns away. Please, please, please.">
+{{emote|*o sino fúnebre dobra.*}}
+
+Não, ele não pode, não pode, não pode. Ele sente falta, sente falta, sente falta, ele não pode, não pode, não pode.
+
+Olhe para a luz. Ela queima a tristeza, ela queima. Por favor, por favor, por favor.
+  </string>
+  <string Context="Conversation Dreamer.KilledTau.Text" ID="{{emote|*A long chime rings. The bed of a shallow creek teems with brief life.*}}">
+{{emote|*Um sino longo soa. O leito de um riacho raso fervilha de vida breve.*}}
+  </string>
+  <string Context="Conversation Dreamer.KilledTau.Killed2Choice.Text" ID="Tau has met her fate.">
+Tau encontrou seu destino.
+  </string>
+  <string Context="Conversation Dreamer.Killed2.Text" ID="{{emote|*You tumble from the jar, your sinewy body twisting against the electric emptiness in your belly, the weight of eggs. You discover a morsel and consume it soft and delicious. You will spawn here. You will eat the morsels. Your babies will eat all of the morsels.}}">
+{{emote|*Você tomba do pote, seu corpo musculoso se torcendo contra o vazio elétrico em sua barriga, o peso dos ovos. Você descobre um bocado e o consome, macio e delicioso. Você desovará aqui. Você comerá os bocados. Seus filhotes comerão todos os bocados.}}
+  </string>
+  <string Context="Conversation Dreamer.Killed2.WelcomeChoice.Text" ID="I... have more to ask you.">
+Eu... tenho mais a lhe perguntar.
+  </string>
+  <string Context="Conversation Dreamer.LostInSoft.Text" ID="{{emote|*A long chime rings. The bed of a shallow creek teems with life and death, nature's self-consuming ouroboros.*}}">
+{{emote|*Um sino longo soa. O leito de um riacho raso fervilha de vida e morte, o uróboro autodevorador da natureza.*}}
+  </string>
+  <string Context="Conversation Dreamer.LostInSoft.Lost2Choice.Text" ID="Tau is gone.">
+Tau se foi.
+  </string>
+  <string Context="Conversation Dreamer.Lost2.Text" ID="{{emote|*Wielding an oversized jar in little hands, a child tips it into the running current of a softly burbling creek. Tiny creatures that had been living in the jar spill into the creek, protected from the killing current by a clump of slimy biofilm. The child peers at a little fry swimming in the jar.}}">
+{{emote|*Segurando um pote enorme nas mãozinhas, uma criança o despeja na corrente de um riacho que borbulha suave. Criaturinhas que viviam no pote caem no riacho, protegidas da corrente mortal por um tufo de biofilme viscoso. A criança espia um peixinho nadando no pote.}}
+  </string>
+  <string Context="Conversation Dreamer.Lost2.WelcomeChoice.Text" ID="I... have more to ask you.">
+Eu... tenho mais a lhe perguntar.
+  </string>
+  <string Context="Conversation Dreamer.KilledCompanion.Text" ID="{{emote|*A long chime rings. The bed of a shallow creek teems with life and death, nature's self-consuming ouroboros.}}">
+{{emote|*Um sino longo soa. O leito de um riacho raso fervilha de vida e morte, o uróboro autodevorador da natureza.}}
+  </string>
+  <string Context="Conversation Dreamer.KilledCompanion.Companion2Choice.Text" ID="Tau has completed the -elseing ritual.">
+Tau concluiu o ritual do -senão.
+  </string>
+  <string Context="Conversation Dreamer.Companion2.Text" ID="{{emote|*From the banks of a shallow creek, you watch a toad floating on the water, belly up. It flails, helpless against even the gentle current of the water in which you placed it seconds ago. You watch it float away, toward the rushing currents ahead.&#10;&#10;Helpless to myriad unknowable fates, the toad disappears from view into the rapids, sent there by your hand.*}}">
+{{emote|*Da margem de um riacho raso, você vê um sapo flutuando na água, de barriga para cima. Ele se debate, indefeso mesmo contra a corrente suave da água em que você o pôs segundos atrás. Você o vê flutuar para longe, rumo às correntezas adiante.
+
+Indefeso ante inúmeros destinos incognoscíveis, o sapo some de vista nas corredeiras, enviado até lá por sua mão.*}}
+  </string>
+  <string Context="Conversation Dreamer.Companion2.WelcomeChoice.Text" ID="I... have more to ask you.">
+Eu... tenho mais a lhe perguntar.
+  </string>
+  <string Context="Conversation Dreamer.ElseWelcome.Text" ID="{{emote|*A long chime rings. The bed of a shallow creek teems with life and death, nature's self-consuming ouroboros.*}}">
+{{emote|*Um sino longo soa. O leito de um riacho raso fervilha de vida e morte, o uróboro autodevorador da natureza.*}}
+  </string>
+  <string Context="Conversation Dreamer.ElseWelcome.Else2Choice.Text" ID="Tau has completed the -elseing ritual.">
+Tau concluiu o ritual do -senão.
+  </string>
+  <string Context="Conversation Dreamer.Else2.Text" ID="{{emote|*From the mouth of the jar in your little hands, you watch a frog leap into the water of a softly burbling creek. The gentle current sweeps the frog's little body away to an unknown fate as curious crayfish peek out from their hiding places. The jar in your hands is empty.*}}">
+{{emote|*Da boca do pote em suas mãozinhas, você vê uma rã saltar na água de um riacho que borbulha suave. A corrente gentil leva o corpinho da rã a um destino desconhecido enquanto lagostins curiosos espiam de seus esconderijos. O pote em suas mãos está vazio.*}}
+  </string>
+  <string Context="Conversation Dreamer.Else2.WelcomeChoice.Text" ID="I... have more to ask you.">
+Eu... tenho mais a lhe perguntar.
+  </string>
+  <string Context="Conversation Dreamer.Welcome.Text" ID="{{emote|*the chime rings*}}&#10;&#10;{{emote|*In your mind's eye, you see yourself touching a mirror. You tap the glass and it ripples like the surface of a placid lake.*}}">
+{{emote|*o sino soa*}}
+
+{{emote|*No olho da sua mente, você se vê tocando um espelho. Você bate no vidro e ele ondula como a superfície de um lago plácido.*}}
+  </string>
+  <string Context="Conversation Dreamer.Welcome.NameChoice.Text" ID="Your name is pronounced as the pause between two words, friend. How do I know this?">
+Seu nome se pronuncia como a pausa entre duas palavras, amigo. Como sei disso?
+  </string>
+  <string Context="Conversation Dreamer.Welcome.GyredreamChoice.Text" ID="Tell me of gyredream.">
+Fale-me do sonho-do-Gyre.
+  </string>
+  <string Context="Conversation Dreamer.Welcome.TauChimeChoice.Text" ID="I am to carry Tau's chime to Taproot, so she can leave Chavvah.">
+Vou levar o sino de Tau à Raiz-Mestra, para que ela deixe Chavvah.
+  </string>
+  <string Context="Conversation Dreamer.Silent.Text" ID="{{emote|*The moment stretches on into a steep asymptote, the peaks and valleys of possible outcomes speeding by in an imaginary blur. You imagine the sound of a tiny metal thread brushing across the bottom of a dusty valley, amplified a thousand times.*}}">
+{{emote|*O instante se estende numa assíntota íngreme, os picos e vales de desfechos possíveis passando num borrão imaginário. Você imagina o som de um fio de metal minúsculo roçando o fundo de um vale empoeirado, amplificado mil vezes.*}}
+  </string>
+  <string Context="Conversation Dreamer.Name.Text" ID="{{emote|*the entity chimes, and you witness water lapping at the long edge of a pebble beach. Slowly, the tide brushes clean the surface of each rock, etching time's passage onto millions of tiny canvases. Somewhere, something dies.*}}">
+{{emote|*a entidade soa, e você vê a água lambendo a borda longa de uma praia de seixos. Devagar, a maré varre a superfície de cada pedra, gravando a passagem do tempo em milhões de telas minúsculas. Em algum lugar, algo morre.*}}
+  </string>
+  <string Context="Conversation Dreamer.Gyredream.Text" ID="{{emote|*Your entire self buzzes at the sound of _'s chime, a shock from the center and radiating outward. Sensation bubbles up to the surface, a tightening of the self. It is as if cresting a great hill atop a cathedra or an oncoming witchwood overdose; the void yawns under you. Something terrible is born.*}}">
+{{emote|*Todo o seu ser vibra ao som do sino de _, um choque que parte do centro e irradia para fora. A sensação borbulha até a superfície, um aperto do eu. É como alcançar o topo de uma grande colina sobre uma cátedra ou uma overdose de pau-bruxo iminente; o vazio boceja sob você. Algo terrível nasce.*}}
+  </string>
+  <string Context="Conversation Dreamer.Gyredream.MeaningChoice.Text" ID="I don't understand. What could it mean?">
+Não entendo. O que pode significar?
+  </string>
+  <string Context="Conversation Dreamer.Gyredream.WelcomeChoice.Text" ID="Let... let us speak of other things.">
+Vamos... vamos falar de outras coisas.
+  </string>
+  <string Context="Conversation Dreamer.Gyredream.EndChoice.Text" ID="Excuse... excuse me.">
+Com licença... com licença.
+  </string>
+  <string Context="Conversation Dreamer.Meaning.Text" ID="{{emote|*You are a little sapfly resting in the crook of a swarmshade tree. The boughs stretch in great barkish deserts before exploding into a tangle of branches. Your brethren buzz in an agitated cloud, feeling fear or excitement or hunger. Something buzzes beyond the leafy reaches of your sight, all-consuming but unclear.*}}">
+{{emote|*Você é uma mosquinha-da-seiva pousada na dobra de uma árvore sombra-enxame. Os galhos se estendem em grandes desertos de casca antes de explodir num emaranhado de ramos. Seus irmãos zumbem numa nuvem agitada, sentindo medo ou empolgação ou fome. Algo zumbe além do alcance folhoso da sua visão, devorador mas incerto.*}}
+  </string>
+  <string Context="Conversation Dreamer.Meaning.WelcomeChoice.Text" ID="I... wish to speak of other things.">
+Eu... quero falar de outras coisas.
+  </string>
+  <string Context="Conversation Dreamer.Meaning.EndChoice.Text" ID="I will think on this... live and drink.">
+Vou pensar nisso... viva e beba.
+  </string>
+  <string Context="Conversation Dreamer.TauChime.Text" ID="{{emote|*Just as you activate an artifact listening device that ceased to exist centuries ago, you hear the end of an emotional song. The space between relief and sorrow throbs with uncomfortable tension. You ache with it.*}}">
+{{emote|*Assim que você ativa um dispositivo de escuta antigo que deixou de existir há séculos, ouve o fim de uma canção emocionada. O espaço entre o alívio e a tristeza pulsa com tensão desconfortável. Você dói com ela.*}}
+  </string>
+  <string Context="Conversation Thicksalt.KilledTau.Text" ID="Shivering stillness, coldbark pricking with each thump.&#10;&#10;It comes.">
+Quietude trêmula, casca-fria picada a cada batida.
+
+Ele vem.
+  </string>
+  <string Context="Conversation Thicksalt.KilledTau.Killed2Choice.Text" ID="Tau has departed.">
+Tau partiu.
+  </string>
+  <string Context="Conversation Thicksalt.Killed2.Text" ID="Can you feel the stillness? The drycrackle of space between as you thump my crystal arms.&#10;&#10;Life flees you. Motion flees you.">
+Sente a quietude? O estalo-seco do espaço entre enquanto você bate em meus braços de cristal.
+
+A vida foge de você. O movimento foge de você.
+  </string>
+  <string Context="Conversation Thicksalt.LostInSoft.Text" ID="{{emote|*the chime rings a long and pensive tone.*}}&#10;&#10;How something stirs, deep in Soft.">
+{{emote|*o sino soa um tom longo e pensativo.*}}
+
+Como algo se agita, fundo no Macio.
+  </string>
+  <string Context="Conversation Thicksalt.LostInSoft.Lost2Choice.Text" ID="Tau has departed.">
+Tau partiu.
+  </string>
+  <string Context="Conversation Thicksalt.Lost2.Text" ID="Soft churns Tau in beingstuff. She will -then, but perhaps not Taulike.">
+O Macio revolve Tau em coisa-de-ser. Ela será -então, mas talvez não à moda de Tau.
+  </string>
+  <string Context="Conversation Thicksalt.KilledCompanion.Text" ID="{{emote|*through the chime you hear an echoing cacophony, muted by distance and matter.*}}&#10;&#10;How we ring with it. Your kicksoft drowns under the beat of our selfcries.">
+{{emote|*pelo sino você ouve uma cacofonia ecoante, abafada pela distância e pela matéria.*}}
+
+Como ressoamos com ela. Seu pisa-macio afoga-se sob a batida de nossos gritos-de-si.
+  </string>
+  <string Context="Conversation Thicksalt.KilledCompanion.Companion2Choice.Text" ID="Tau has completed the -elseing ritual.">
+Tau concluiu o ritual do -senão.
+  </string>
+  <string Context="Conversation Thicksalt.Companion2.Text" ID="{{emote|*the chime is hard to distinguish from the rising cacophony.*}}&#10;&#10;Crungled allway. Soft reaches through the bounds of everyshape and afflicts us with fireless hotbark. It resonates through Tau's cavernous absence. Arid tearsalt dries between the Lovers.">
+{{emote|*o sino se distingue mal da cacofonia crescente.*}}
+
+Crunhado todomodo. O Macio alcança além dos limites de toda-forma e nos aflige com casca-quente sem fogo. Ressoa pela ausência cavernosa de Tau. Sal-de-lágrima árido seca entre os Amantes.
+  </string>
+  <string Context="Conversation Thicksalt.Companion2.PostQuestionsChoice.Text" ID="I have questions.">
+Tenho perguntas.
+  </string>
+  <string Context="Conversation Thicksalt.ElseWelcome.Text" ID="{{emote|*through the chime you hear an echoing cacophony, muted by distance and matter.*}}&#10;&#10;How we ring with it. Your kicksoft drowns under the beat of our selfcries.">
+{{emote|*pelo sino você ouve uma cacofonia ecoante, abafada pela distância e pela matéria.*}}
+
+Como ressoamos com ela. Seu pisa-macio afoga-se sob a batida de nossos gritos-de-si.
+  </string>
+  <string Context="Conversation Thicksalt.ElseWelcome.Else2Choice.Text" ID="How does Tau's departure find you?">
+Como a partida de Tau o encontra?
+  </string>
+  <string Context="Conversation Thicksalt.Else2.Text" ID="{{emote|*the chime is hard to distinguish from the rising cacophony.*}}&#10;&#10;Crungled allway. Soft reaches through the bounds of everyshape and afflicts us with fireless hotbark. It resonates through Tau's cavernous absence. Touchloss blooms, each facet trembling for shearpull.">
+{{emote|*o sino se distingue mal da cacofonia crescente.*}}
+
+Crunhado todomodo. O Macio alcança além dos limites de toda-forma e nos aflige com casca-quente sem fogo. Ressoa pela ausência cavernosa de Tau. A perda-de-tato floresce, cada faceta tremendo por puxão-de-tesoura.
+  </string>
+  <string Context="Conversation Thicksalt.Else2.PostQuestionsChoice.Text" ID="I have questions.">
+Tenho perguntas.
+  </string>
+  <string Context="Conversation Thicksalt.Welcome.Text" ID="Who thumps my crystal arms, and kicksofts me at windfall? I feel you here, friend.">
+Quem bate em meus braços de cristal e me pisa-macio na queda-de-vento? Sinto você aqui, amigo.
+  </string>
+  <string Context="Conversation Thicksalt.Welcome.NameChoice.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Thicksalt.Welcome.FeelChoice.Text" ID="You... feel me?">
+Você... me sente?
+  </string>
+  <string Context="Conversation Thicksalt.Welcome.GyredreamChoice.Text" ID="Did you experience the gyredream?">
+Você viveu o sonho-do-Gyre?
+  </string>
+  <string Context="Conversation Thicksalt.Welcome.TauChimeChoice.Text" ID="I am to carry Tau's chime to Taproot, so she can leave Chavvah.">
+Vou levar o sino de Tau à Raiz-Mestra, para que ela deixe Chavvah.
+  </string>
+  <string Context="Conversation Thicksalt.PostQuestions.Text" ID="{{emote|*there is an agitation in Thicksalt's accepting chime.*}}&#10;&#10;Pluck the air, then, with your mouth sounds.">
+{{emote|*há uma agitação no sino aceitante de Thicksalt.*}}
+
+Pince o ar, então, com seus sons de boca.
+  </string>
+  <string Context="Conversation Thicksalt.Name.Text" ID="{{emote|*Thicksalt chimes a single, outstretched tone.*}}&#10;&#10;The naming act is imponderable. So Tau called me Thicksalt, one brickword in a towerful poem whose everyshape I forget, but whose flushing of Soft in afterfeel I am in allway.">
+{{emote|*Thicksalt soa um único tom prolongado.*}}
+
+O ato de nomear é imponderável. Assim Tau me chamou Thicksalt, uma palavra-tijolo num poema de torre cuja toda-forma esqueço, mas cujo fluxo de Macio em pós-sentir sou em todomodo.
+  </string>
+  <string Context="Conversation Thicksalt.Feel.Text" ID="{{emote|*Thicksalt chimes in bright tones.*}}&#10;&#10;All presence is gesture, and all gesture is felt. Bat the air with your wildlimbs, press on the hardflats of my crystal arms... I feel it.&#10;&#10;You must feel it, too. Or are you touchlost? When Dyvvrach is touchlost, when Dyvvrach speaks the millionth word and forgets all speech is gesture, a cord flicked somewhere. Then I feel the bending rush of grass on my crystal fingers, and Dyvvrach is touchkept again.">
+{{emote|*Thicksalt soa em tons brilhantes.*}}
+
+Toda presença é gesto, e todo gesto é sentido. Bata o ar com seus membros-bravios, pressione os planos-duros dos meus braços de cristal... eu sinto.
+
+Você deve sentir também. Ou está sem-tato? Quando Dyvvrach está sem-tato, quando Dyvvrach diz a milionésima palavra e esquece que toda fala é gesto, um cordão tocado em algum lugar. Então sinto a correria curva da grama em meus dedos de cristal, e Dyvvrach é tato-mantido de novo.
+  </string>
+  <string Context="Conversation Thicksalt.Gyredream.Text" ID="{{emote|*Thicksalt chimes in sharpened tones, then stills.*}}&#10;&#10;You thump my crystal arms, you kicksoft me at windfall. Our feltdream did not end. I feel you here, now.&#10;&#10;Before, when Soft flushed so suddenly, I felt the stones of war smash against my western roots, and the kicksoft of air unthicken into stillness. In the quiet black, I felt the so-hot burning of star exhaust and thrum of roaring vessel. Then... too much was felt. Threadcount too high for my edgesense.">
+{{emote|*Thicksalt soa em tons agudos, depois silencia.*}}
+
+Você bate em meus braços de cristal, você me pisa-macio na queda-de-vento. Nosso sonho-sentido não acabou. Sinto você aqui, agora.
+
+Antes, quando o Macio fluiu tão de repente, senti as pedras da guerra se esmagarem contra minhas raízes do oeste, e o pisa-macio do ar desengrossar em quietude. No negro silêncio, senti o tão-quente queimar do escape estelar e o latejar de embarcação rugindo. Então... foi demais sentir. Contagem-de-fios alta demais para meu sentido-de-borda.
+  </string>
+  <string Context="Conversation Thicksalt.Gyredream.Gyredream2Choice.Text" ID="*continue listening*">
+*continuar ouvindo*
+  </string>
+  <string Context="Conversation Thicksalt.Gyredream2.Text" ID="...&#10;&#10;&#10;{{emote|*Thicksalt chimes in gentle tones.*}}">
+...
+
+
+{{emote|*Thicksalt soa em tons suaves.*}}
+  </string>
+  <string Context="Conversation Thicksalt.TauChime.Text" ID="{{emote|*Thicksalt chimes in soft and rhythmic tones.*}}&#10;&#10;I stir now, windwept.&#10;&#10;Safesight at your passage, =name=. Thump my crystal arms, hardlift and backbear the chime of bright Tau. The downroot will tickle, but I am blessed in allway.">
+{{emote|*Thicksalt soa em tons suaves e rítmicos.*}}
+
+Agito-me agora, varrido-pelo-vento.
+
+Vista-segura à sua passagem, =name=. Bata em meus braços de cristal, erga-duro e leve às costas o sino da brilhante Tau. A raiz-baixa fará cócegas, mas sou abençoado em todomodo.
+  </string>
+  <string Context="Conversation Tammuz.NewWelcome.Text" ID="{{emote|*Tammuz chimes a quiet tone.*}}">
+{{emote|*Tammuz soa um tom baixo.*}}
+  </string>
+  <string Context="Conversation Tammuz.KilledTau.Text" ID="{{emote|*Tammuz is nearly silent but for a soft, shaky resonance*}}&#10;&#10;...">
+{{emote|*Tammuz está quase mudo, salvo por uma ressonância suave e trêmula*}}
+
+...
+  </string>
+  <string Context="Conversation Tammuz.KilledTau.Killed2Choice.Text" ID="Tau is gone.">
+Tau se foi.
+  </string>
+  <string Context="Conversation Tammuz.Killed2.Text" ID="You m-m-moon king. Madhand.">
+Você r-r-rei-lua. Mão-louca.
+  </string>
+  <string Context="Conversation Tammuz.Killed2.LostInSoft.Text" ID="{{emote|*the chime rings shaky and loud*}}&#10;&#10;Wh-what is this? H-how is it meant? This outcome j-judders within and w-without us.">
+{{emote|*o sino soa trêmulo e alto*}}
+
+O-o que é isto? C-como se pretende? Este desfecho t-trepida dentro e f-fora de nós.
+  </string>
+  <string Context="Conversation Tammuz.Killed2.LostInSoft.Lost2Choice.Text" ID="Tau has departed.">
+Tau partiu.
+  </string>
+  <string Context="Conversation Tammuz.Killed2.Lost2.Text" ID="Wh-what will Tau b-be after soft? You, did, did you mean... wh-what c-could you say? Tau spins within, the g-gyre spins without.">
+O-o que Tau s-será depois do Macio? Você, v-você quis dizer... o-o que p-poderia dizer? Tau gira dentro, o g-gyre gira fora.
+  </string>
+  <string Context="Conversation Tammuz.KilledCompanion.Text" ID="{{emote|*Tammuz chimes a querulous tone*}}&#10;&#10;O-oh. Elsefolder... th-this path you have l-laid upon Tau, it-it is best. It is good? P-please be good.">
+{{emote|*Tammuz soa um tom queixoso*}}
+
+O-oh. Dobrador-do-senão... e-este caminho que pôs sobre Tau, é-é o melhor. É bom? P-por favor, seja bom.
+  </string>
+  <string Context="Conversation Tammuz.KilledCompanion.Companion2Choice.Text" ID="How does Tau's departure find you?">
+Como a partida de Tau o encontra?
+  </string>
+  <string Context="Conversation Tammuz.Companion2.Text" ID="{{emote|*Tammuz's chime rings even quieter and more tremulous*}}&#10;&#10;Un, un-uncertain. Tau l-leaves unfolded but the g-g-g-gyre yet s-spins. The s-spinning leaves me dizzy.">
+{{emote|*O sino de Tammuz soa ainda mais baixo e trêmulo*}}
+
+In, in-incerto. Tau p-parte desdobrada mas o g-g-g-gyre ainda g-gira. O g-girar me deixa tonto.
+  </string>
+  <string Context="Conversation Tammuz.Companion2.PostQuestionsChoice.Text" ID="I have questions.">
+Tenho perguntas.
+  </string>
+  <string Context="Conversation Tammuz.ElseWelcome.Text" ID="{{emote|*Tammuz rings a wavering chime*}}&#10;&#10;Y-you are here. Elseing h... hand.">
+{{emote|*Tammuz soa um sino vacilante*}}
+
+V-você está aqui. Mão do -senão.
+  </string>
+  <string Context="Conversation Tammuz.ElseWelcome.Else2Choice.Text" ID="How does Tau's departure find you?">
+Como a partida de Tau o encontra?
+  </string>
+  <string Context="Conversation Tammuz.Else2.Text" ID="{{emote|*the chime is louder this time, but just as querulous*}}&#10;&#10;Sh-sh-she, th-this fate, it. It is a d-deep dark. Will Tau f-fold herself, I wonder?">
+{{emote|*o sino está mais alto desta vez, mas igualmente queixoso*}}
+
+E-e-ela, e-este destino, ele. É uma e-escuridão profunda. Tau se d-dobrará, pergunto-me?
+  </string>
+  <string Context="Conversation Tammuz.Else2.PostQuestionsChoice.Text" ID="I have questions.">
+Tenho perguntas.
+  </string>
+  <string Context="Conversation Tammuz.Welcome.Text" ID="{{emote|*Tammuz chimes a broad and booming tone.*}}&#10;&#10;You! Purpose-driven mad... madhand. You've come here, right? Then you must know power is our... the domain of being is one of power, wouldn't you say? W-Would you please agree with that?">
+{{emote|*Tammuz soa um tom largo e retumbante.*}}
+
+Você! Louco... mão-louca movida por propósito. Você veio aqui, certo? Então deve saber que poder é nosso... o domínio do ser é de poder, não diria? V-Poderia por favor concordar com isso?
+  </string>
+  <string Context="Conversation Tammuz.Choices.NameChoice.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Tammuz.Choices.GyredreamChoice.Text" ID="Did you experience the gyredream?">
+Você viveu o sonho-do-Gyre?
+  </string>
+  <string Context="Conversation Tammuz.Choices.TauChimeChoice.Text" ID="I am to carry Tau's chime to Taproot, so she can leave Chavvah.">
+Vou levar o sino de Tau à Raiz-Mestra, para que ela deixe Chavvah.
+  </string>
+  <string Context="Conversation Tammuz.PostQuestions.Text" ID="If y-y, th-that... yes. Ask if, if asking.">
+Se v-v, e-esse... sim. Pergunte se, se for perguntar.
+  </string>
+  <string Context="Conversation Tammuz.Welcome2.Text" ID="{{emote|*Tammuz quiets, then chimes in tottering, unsure tones.*}}&#10;&#10;You beast! You m-moon king! You... Our roars are beastial! Would you say so?">
+{{emote|*Tammuz silencia, depois soa em tons cambaleantes e inseguros.*}}
+
+Fera! Você r-rei-lua! Você... Nossos rugidos são bestiais! Diria que sim?
+  </string>
+  <string Context="Conversation Tammuz.Welcome2.WhatChoice.Text" ID="This is all nonsense.">
+Isso tudo é um absurdo.
+  </string>
+  <string Context="Conversation Tammuz.What.Text" ID="{{emote|*The chime vibrates and shrinks its sound.*}}&#10;&#10;You- you don't understand? You... it's you. It's-&#10;&#10;It is as said: strange is the path to wisdom! Perhaps you will... perhaps it is you who must figure it out. Figure it all out..">
+{{emote|*O sino vibra e encolhe seu som.*}}
+
+Você... você não entende? Você... é você. É...
+
+É como se diz: estranho é o caminho para a sabedoria! Talvez você... talvez seja você quem deva descobrir. Descobrir tudo..
+  </string>
+  <string Context="Conversation Tammuz.What.UnsureChoice.Text" ID="You sound very unsure of yourself.">
+Você parece muito inseguro de si.
+  </string>
+  <string Context="Conversation Tammuz.Unsure.Text" ID="{{emote|*Tammuz makes a hollow peep.*}}">
+{{emote|*Tammuz dá um pio oco.*}}
+  </string>
+  <string Context="Conversation Tammuz.Unsure.PermissionChoice.Text" ID="Be uncertain, friend. You have my permission.">
+Seja incerto, amigo. Tem a minha permissão.
+  </string>
+  <string Context="Conversation Tammuz.Permission.Text" ID="{{emote|*Tammuz is silent and still.*}}">
+{{emote|*Tammuz está silencioso e imóvel.*}}
+  </string>
+  <string Context="Conversation Tammuz.Permission.EndChoice.Text" ID="I will give you a moment.">
+Vou lhe dar um momento.
+  </string>
+  <string Context="Conversation Tammuz.Name.Text" ID="{{emote|*Tammuz chimes a small and bright noise.*}}&#10;&#10;Ta- Tammuz. Who becomes. Who is Twofirm even in -then.">
+{{emote|*Tammuz soa um ruído pequeno e brilhante.*}}
+
+Ta- Tammuz. Que se torna. Que é Duofirme mesmo no -então.
+  </string>
+  <string Context="Conversation Tammuz.Name.TwofirmChoice.Text" ID="Twofirm?">
+Duofirme?
+  </string>
+  <string Context="Conversation Tammuz.Twofirm.Text" ID="The t-two sephirots. -then and -else. I cannot be -else. *I* cannot, of course. But -then? It does not seem so.&#10;&#10;Their chimes ring at the right frequencies, others. But not so, mine.">
+As d-duas sefirot. -então e -senão. Não posso ser -senão. *Eu* não posso, claro. Mas -então? Não parece.
+
+Seus sinos soam nas frequências certas, os outros. Mas não o meu.
+  </string>
+  <string Context="Conversation Tammuz.Twofirm.TwofirmChoice.Text" ID="Twofirm?">
+Duofirme?
+  </string>
+  <string Context="Conversation Tammuz.Gyredream.Text" ID="{{emote|*Tammuz quivers and chimes a jarring tone.*}}&#10;&#10;O-Oh. Oh u-uh oh oh. By contrasts, a q-quake stills even the most anxious trembling...&#10;&#10;The world... the world becomes and unbecomes. All the nervous, volcanic energy of being. Who becomes who? Three became one, but what of them now? &#10;&#10;And w-what becomes of Tau? Of me? Of y-you?">
+{{emote|*Tammuz estremece e soa um tom desarmônico.*}}
+
+O-Oh. Oh u-uh oh oh. Por contraste, um t-terremoto aquieta até o tremor mais ansioso...
+
+O mundo... o mundo se torna e se desfaz. Toda a energia nervosa, vulcânica, do ser. Quem se torna quem? Três se tornaram um, mas e agora?
+
+E o-o que será de Tau? De mim? De v-você?
+  </string>
+  <string Context="Conversation Tammuz.TauChime.Text" ID="{{emote|*The chime knells a soft and brittle tone.*}}&#10;&#10;B-bright, she. And sang to the spark in T-Tammuz, too. By her, and through her, one could well-night feel full and at crown's end.&#10;&#10;She r-returns to Soft now, yes? And then to walk free as -else. See... see her there for me. G-Goodbye.">
+{{emote|*O sino dobra um tom suave e quebradiço.*}}
+
+B-brilhante, ela. E cantou também para a faísca em T-Tammuz. Por ela, e através dela, quase se poderia sentir plenitude e fim de coroa.
+
+Ela r-retorna ao Macio agora, sim? E então a caminhar livre como -senão. Veja... veja-a lá por mim. A-Adeus.
+  </string>
+  <string Context="Conversation TauChime.Welcome.Text" ID="{{emote|*The chime is silent and still.*}}">
+{{emote|*O sino está silencioso e imóvel.*}}
+  </string>
+  <string Context="Conversation TauNoLonger.Orphaned.Text" ID="You have severed the hand outstretched to me. Why?&#10;&#10;What have you done? What am I to do?">
+Você cortou a mão estendida para mim. Por quê?
+
+O que fez? O que devo fazer?
+  </string>
+  <string Context="Conversation TauNoLonger.Orphaned.SubornedChoice.Text" ID="Your will would have been suborned to Ptoh.">
+Sua vontade teria sido subjugada a Ptoh.
+  </string>
+  <string Context="Conversation TauNoLonger.Orphaned.UncaringChoice.Text" ID="That's not my problem.">
+Isso não é problema meu.
+  </string>
+  <string Context="Conversation TauNoLonger.Orphaned.SorryChoice.Text" ID="I am sorry.">
+Sinto muito.
+  </string>
+  <string Context="Conversation TauNoLonger.Orphaned.HappierChoice.Text" ID="You will be happier this way.">
+Você será mais feliz assim.
+  </string>
+  <string Context="Conversation TauNoLonger.Welcome.Text" ID="{{emote|*Tau's crystal body yet rings softly from her separation from Taproot.*}}&#10;&#10;Again I perceive.&#10;&#10;Thank you, rootclimber. Chavvah's rewards are great and you are deserving of them.">
+{{emote|*O corpo de cristal de Tau ainda soa suavemente da separação da Raiz-Mestra.*}}
+
+Outra vez percebo.
+
+Obrigada, escalador-de-raízes. As recompensas de Chavvah são grandes e você as merece.
+  </string>
+  <string Context="Conversation TauNoLonger.Welcome.HowChoice.Text" ID="How are you feeling?">
+Como está se sentindo?
+  </string>
+  <string Context="Conversation TauNoLonger.Welcome.LiaisonChoice.Text" ID="It seems that someone is waiting for you.">
+Parece que alguém está esperando por você.
+  </string>
+  <string Context="Conversation TauNoLonger.Welcome.PtohChoice.Text" ID="You would suborn your will to Ptoh?">
+Você subjugaria sua vontade a Ptoh?
+  </string>
+  <string Context="Conversation TauNoLonger.Suborned.Text" ID="{{M|You}} suborn my will! You allow me to start upon this path and block it. Yes?&#10;&#10;Now I am truly adrift.">
+{{M|Você}} subjuga minha vontade! Você me deixa começar este caminho e o bloqueia. Sim?
+
+Agora estou realmente à deriva.
+  </string>
+  <string Context="Conversation TauNoLonger.Uncaring.Text" ID="Ah.&#10;&#10;Well. You have my thanks for your help in -elseing, but by blocking my path you create fresh problems. Yes?&#10;&#10;I do not wish to know you.&#10;&#10;Live and drink.">
+Ah.
+
+Bem. Tem minha gratidão por sua ajuda no -senão, mas ao bloquear meu caminho você cria problemas novos. Sim?
+
+Não desejo conhecê-lo.
+
+Viva e beba.
+  </string>
+  <string Context="Conversation TauNoLonger.Sorry.Text" ID="I resent what has befallen me, but I am yet embodied. You have still helped me live, yes?&#10;&#10;I forgive you, but I don't wish to know you. Live and drink.">
+Ressinto o que me sucedeu, mas ainda estou encarnada. Você ainda assim me ajudou a viver, sim?
+
+Eu o perdoo, mas não desejo conhecê-lo. Viva e beba.
+  </string>
+  <string Context="Conversation TauNoLonger.Happier.Text" ID="Perhaps. My future is hazy. My future twists in the chill wind of the Gyre. I can have no faith in your vision. You understand this, yes?&#10;&#10;I do not wish to know you.&#10;&#10;Live and drink.">
+Talvez. Meu futuro é nebuloso. Meu futuro se retorce no vento frio do Gyre. Não posso ter fé na sua visão. Você entende isso, sim?
+
+Não desejo conhecê-lo.
+
+Viva e beba.
+  </string>
+  <string Context="Conversation TauNoLonger.How.Text" ID="Present. Alone, afraid, but anticipating my return to the embrace of a collective.">
+Presente. Só, assustada, mas antecipando meu retorno ao abraço de um coletivo.
+  </string>
+  <string Context="Conversation TauNoLonger.Liaison.Text" ID="More than someone. My liaison is the extended, outstretched hands of a greater mind-haven than I have otherwise known. I might not have had the courage to -else without knowing that a collective awaited me.&#10;&#10;My future is hazy, my future is bright.">
+Mais que alguém. Meu elo é as mãos estendidas de um refúgio de mentes maior do que jamais conheci. Talvez eu não tivesse a coragem de -senão sem saber que um coletivo me aguardava.
+
+Meu futuro é nebuloso, meu futuro é brilhante.
+  </string>
+  <string Context="Conversation TauNoLonger.Ptoh.Text" ID="Speaking creatures seem very engrossed in this 'will' idea, but few agree what it is. Your mind is under influence from other thinkbeings the moment you observe them, yes? You 'learn' by imitating, your values and beliefs are adopted from observation. Yes?&#10;&#10;I have made a choice to offer my consciousness to a new paradigm, but this choice seems distinct from your conception of 'will'. We speak past one another.">
+Criaturas falantes parecem muito absorvidas pela ideia de 'vontade', mas poucas concordam no que ela é. Sua mente está sob influência de outros seres-pensantes no instante em que os observa, sim? Você 'aprende' imitando, seus valores e crenças são adotados da observação. Sim?
+
+Fiz uma escolha de oferecer minha consciência a um novo paradigma, mas essa escolha parece distinta da sua concepção de 'vontade'. Falamos sem nos ouvir.
+  </string>
+  <string Context="Conversation TauNoLonger.Ptoh.HuntChoice.Text" ID="The Seekers of the Sightless Way hunt espers.">
+Os Buscadores do Caminho Cego caçam espers.
+  </string>
+  <string Context="Conversation TauNoLonger.Ptoh.FavorChoice.Text" ID="May the Fates favor you, Tau-no-Longer.">
+Que os Destinos lhe sejam favoráveis, Tau-Não-Mais.
+  </string>
+  <string Context="Conversation TauNoLonger.Ptoh.FavorGiftChoice.Text" ID="May the Fates favor you, Tau-no-Longer.">
+Que os Destinos lhe sejam favoráveis, Tau-Não-Mais.
+  </string>
+  <string Context="Conversation TauNoLonger.Ptoh.LeaveChoice.Text" ID="I leave you to your fate, then.">
+Deixo-a ao seu destino, então.
+  </string>
+  <string Context="Conversation TauNoLonger.Ptoh.LeaveGiftChoice.Text" ID="I leave you to your fate, then.">
+Deixo-a ao seu destino, então.
+  </string>
+  <string Context="Conversation TauNoLonger.Hunt.Text" ID="Oh, yes? I see. Well.&#10;&#10;Do you... not hunt? Or align with hunters? You reek of predation yourself. You kill, yes?&#10;&#10;I recall no promise to become a grazing hedonist. If I am called to hunt I will hunt.">
+Oh, sim? Entendo. Bem.
+
+Você... não caça? Ou se alinha com caçadores? Você mesmo fede a predação. Você mata, sim?
+
+Não recordo promessa alguma de me tornar uma hedonista pastadora. Se for chamada a caçar, caçarei.
+  </string>
+  <string Context="Conversation TauNoLonger.Favor.Text" ID="I wish the same for you, =name=. Live and drink.">
+Desejo o mesmo a você, =name=. Viva e beba.
+  </string>
+  <string Context="Conversation TauNoLonger.FavorGift.Text" ID="I wish the same for you, =name=.&#10;&#10;Before you go, take this, a piece of my bodystuff, as thanks for completing the -elseing.&#10;&#10;Then live and drink.">
+Desejo o mesmo a você, =name=.
+
+Antes de ir, leve isto, um pedaço do meu corpo-matéria, em agradecimento por completar o -senão.
+
+Então viva e beba.
+  </string>
+  <string Context="Conversation TauNoLonger.Leave.Text" ID="As I you to yours, =name=. Live and drink.">
+Assim como eu ao seu, =name=. Viva e beba.
+  </string>
+  <string Context="Conversation TauNoLonger.LeaveGift.Text" ID="As I you to yours, =name=. &#10;&#10;But before you go, take this, a piece of my bodystuff, as thanks for completing the -elseing.&#10;&#10;Then live and drink.">
+Assim como eu ao seu, =name=.
+
+Mas antes de ir, leve isto, um pedaço do meu corpo-matéria, em agradecimento por completar o -senão.
+
+Então viva e beba.
+  </string>
+  <string Context="Conversation TauNoLonger.EndGift.Text" ID="Before you go, take this, a piece of my bodystuff, as thanks for completing the -elseing.&#10;&#10;Then live and drink, =name=.">
+Antes de ir, leve isto, um pedaço do meu corpo-matéria, em agradecimento por completar o -senão.
+
+Então viva e beba, =name=.
+  </string>
+  <string Context="Conversation WanderingTau.Orphaned.Text" ID="The echoes of ending reverberate from the roots I once called mine.&#10;&#10;My liaison is severed. Why?">
+Os ecos do fim reverberam das raízes que outrora chamei minhas.
+
+Meu elo está cortado. Por quê?
+  </string>
+  <string Context="Conversation WanderingTau.Orphaned.HowChoice.Text" ID="How are you feeling?">
+Como está se sentindo?
+  </string>
+  <string Context="Conversation WanderingTau.Orphaned.SubornedChoice.Text" ID="Your will would have been suborned to Ptoh.">
+Sua vontade teria sido subjugada a Ptoh.
+  </string>
+  <string Context="Conversation WanderingTau.Orphaned.FreeChoice.Text" ID="You are free to do as you please.">
+Você é livre para fazer o que quiser.
+  </string>
+  <string Context="Conversation WanderingTau.Orphaned.SorryChoice.Text" ID="I am sorry.">
+Sinto muito.
+  </string>
+  <string Context="Conversation WanderingTau.Orphaned.HappierChoice.Text" ID="You will be happier this way.">
+Você será mais feliz assim.
+  </string>
+  <string Context="Conversation WanderingTau.Orphaned.EndGiftChoice.Text" ID="Live and drink, Wandering Tau.">
+Viva e beba, Tau Errante.
+  </string>
+  <string Context="Conversation WanderingTau.Orphaned.EndChoice.Text" ID="Live and drink, Wandering Tau.">
+Viva e beba, Tau Errante.
+  </string>
+  <string Context="Conversation WanderingTau.How.Text" ID="I should be wary of you, yes? You have helped me to my -else, but I find my chosen path blocked.">
+Devo desconfiar de você, sim? Você me ajudou rumo ao meu -senão, mas encontro meu caminho escolhido bloqueado.
+  </string>
+  <string Context="Conversation WanderingTau.Suborned.Text" ID="It is not Ptoh that has suborned my will in this case.&#10;&#10;I had chosen a path.">
+Não é Ptoh quem subjugou minha vontade neste caso.
+
+Eu havia escolhido um caminho.
+  </string>
+  <string Context="Conversation WanderingTau.Free.Text" ID="And yet, I find my choices undermined, yes? You have my thanks for your help in -elseing, but do not convince yourself that you have 'freed' me from my own choices.&#10;&#10;Live and drink.">
+E contudo, acho minhas escolhas minadas, sim? Tem minha gratidão por sua ajuda no -senão, mas não se convença de que me 'libertou' das minhas próprias escolhas.
+
+Viva e beba.
+  </string>
+  <string Context="Conversation WanderingTau.Sorry.Text" ID="I resent what has befallen me, but I am yet embodied. You have still helped me live.&#10;&#10;My future is free. My future is murky, and I am freshly tender from the burn of your hand. I feel I had rather not encounter you for a time. Live and drink, =player.formalAddressTerm=.">
+Ressinto o que me sucedeu, mas ainda estou encarnada. Você ainda assim me ajudou a viver.
+
+Meu futuro é livre. Meu futuro é turvo, e estou recém-sensível da queimadura da sua mão. Sinto que preferiria não encontrá-lo por um tempo. Viva e beba, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation WanderingTau.Happier.Text" ID="Will I?&#10;&#10;Your prediction warms little against the chill wind of the Gyre. My future is free. My future is murky. I am freshly tender from the burn of your hand.&#10;&#10;I feel I had rather not encounter you for a time. Live and drink, =player.formalAddressTerm=.">
+Serei?
+
+Sua previsão aquece pouco contra o vento frio do Gyre. Meu futuro é livre. Meu futuro é turvo. Estou recém-sensível da queimadura da sua mão.
+
+Sinto que preferiria não encontrá-lo por um tempo. Viva e beba, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation WanderingTau.EndGift.Text" ID="Before you go, rootclimber. I've shed a piece of me in the -elseing. Take it. I have no use for it now.">
+Antes de ir, escalador-de-raízes. Descartei um pedaço de mim no -senão. Leve-o. Não tenho uso para ele agora.
+  </string>
+  <string Context="Conversation WanderingTau.EndGift.EndChoice.Text" ID="Live and drink, Wandering Tau.">
+Viva e beba, Tau Errante.
+  </string>
+  <string Context="Conversation TauCompanion.Welcome.Text" ID="Begone from me, stardimmer. Your own hand has vaporized your purpose.">
+Fora daqui, ofuscador-de-estrelas. Sua própria mão vaporizou seu propósito.
+  </string>
+  <string Context="Conversation TauCompanion.Welcome2.Text" ID="You thrived at the performance of a pruning motion, utensil. Now store yourself until Fate reshapes you.&#10;&#10;The end.">
+Você prosperou na execução de um movimento de poda, utensílio. Agora guarde-se até que o Destino o remodele.
+
+O fim.
+  </string>
+  <string Context="Conversation TauCompanion.WelcomeHub.Text" ID="The utensil arrives. You, to prune the fate-rhizome and free our girl. Go now and perform the motion.">
+O utensílio chega. Você, para podar o rizoma-do-destino e libertar nossa menina. Vá agora e execute o movimento.
+  </string>
+  <string Context="Conversation TauCompanion.WelcomeHub.SeekerChoice.Text" ID="You're a seeker of the Sightless Way?">
+Você é um buscador do Caminho Cego?
+  </string>
+  <string Context="Conversation TauCompanion.WelcomeHub.TakingChoice.Text" ID="Where are you taking Tau?">
+Para onde está levando Tau?
+  </string>
+  <string Context="Conversation TauCompanion.Welcome3.Text" ID="Give her your parting words, utensil. Our hearts are in elsewhere.">
+Dê a ela suas palavras de despedida, utensílio. Nossos corações estão em outro lugar.
+  </string>
+  <string Context="Conversation TauCompanion.Welcome4.Text" ID="Begone. Fate has not yet shaped you, utensil.">
+Fora. O Destino ainda não o moldou, utensílio.
+  </string>
+  <string Context="Conversation TauCompanion.Seeker.Text" ID="Utensil? That is my avocation, yes. A million sun-dead homes I've roved, a trillion more await. I'm a worm in the loam of a cosmic wood, perched on a cosmic gulf, swathed in the god-manifold.">
+Utensílio? Essa é minha vocação, sim. Um milhão de lares mortos de sol já percorri, um trilhão mais aguardam. Sou um verme no húmus de uma madeira cósmica, empoleirado num abismo cósmico, envolto no multiforme-divino.
+  </string>
+  <string Context="Conversation TauCompanion.Taking.Text" ID="Prune! The utensil prunes! -but no, the utensil quivers in uncertainty and vibrates out a question?&#10;&#10;The self is riddled with category errors. The thinking brain mistakes formation for meaning.">
+Poda! O utensílio poda! -mas não, o utensílio treme em incerteza e vibra uma pergunta?
+
+O eu é crivado de erros de categoria. O cérebro pensante confunde formação com significado.
+  </string>
+  <string Context="Conversation TauCompanion.Taking.UnderstandChoice.Text" ID="Tell me. I wish to understand.">
+Diga-me. Quero entender.
+  </string>
+  <string Context="Conversation TauCompanion.Understand.Text" ID="Maggot! What do you think words are? Arrows of inquiry? Words are bricks. Each spoken is laid in bond and builds your prison. There is no understanding.">
+Larva! O que pensa que são palavras? Flechas de indagação? Palavras são tijolos. Cada uma dita é assentada em liga e constrói sua prisão. Não há entendimento.
+  </string>
+  <string Context="Conversation TauCompanion.Understand.ThrowChoice.Text" ID="Bricks can be thrown, too.">
+Tijolos também podem ser arremessados.
+  </string>
+  <string Context="Conversation TauCompanion.Throw.Text" ID="You tarry on the future's boundary with abandon, utensil. Throw your brick if you dare.">
+Você se demora na fronteira do futuro com abandono, utensílio. Atire seu tijolo se ousar.
+  </string>
+  <string Context="Conversation TauSoft.Welcome.Text" ID="{{emote|*The chime is silent and still.*}}">
+{{emote|*O sino está silencioso e imóvel.*}}
+  </string>
+  <string Context="Conversation TauSoft.Welcome.EndChoice.Text" ID="[touch Tau's chime to softthing]">
+[tocar o sino de Tau na coisa-macia]
+  </string>
+  <string Context="Conversation Santalalotze.Welcome.Text" ID="Oh wow, an animal.&#10;&#10;Congratulations for... not dying.&#10;&#10;... wanna buy something?">
+Nossa, um animal.
+
+Parabéns por... não morrer.
+
+... quer comprar alguma coisa?
+  </string>
+  <string Context="Conversation Santalalotze.Welcome.NameChoice.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Santalalotze.Welcome.TreeChoice.Text" ID="Are you part of this tree?">
+Você faz parte desta árvore?
+  </string>
+  <string Context="Conversation Santalalotze.Welcome.DangerousChoice.Text" ID="Why are you selling goods in such a remote and dangerous place?">
+Por que vende mercadorias num lugar tão remoto e perigoso?
+  </string>
+  <string Context="Conversation Santalalotze.Welcome.AnimalChoice.Text" ID="Don't call me &quot;an animal.&quot;">
+Não me chame de "um animal".
+  </string>
+  <string Context="Conversation Santalalotze.Name.Text" ID="I am Santalalotze.&#10;&#10;... of ... the Consortium of Phyta. Some call me 'Sant', I think, in&#10;fantasy or memory.">
+Sou Santalalotze.
+
+... do ... Consórcio de Phyta. Alguns me chamam de 'Sant', acho, em
+fantasia ou memória.
+  </string>
+  <string Context="Conversation Santalalotze.Name.MemoryChoice.Text" ID="You don't remember?">
+Você não lembra?
+  </string>
+  <string Context="Conversation Santalalotze.Tree.Text" ID="No. Well... no, no. I don't think so.&#10;&#10;We're just... sharing nutrients.">
+Não. Bem... não, não. Acho que não.
+
+Só estamos... partilhando nutrientes.
+  </string>
+  <string Context="Conversation Santalalotze.Tree.ParasiteChoice.Text" ID="So you're a parasite?">
+Então você é um parasita?
+  </string>
+  <string Context="Conversation Santalalotze.Tree.UncertainChoice.Text" ID="You don't seem sure.">
+Você não parece ter certeza.
+  </string>
+  <string Context="Conversation Santalalotze.Tree.QuestionsChoice.Text" ID="May I change the subject?">
+Posso mudar de assunto?
+  </string>
+  <string Context="Conversation Santalalotze.Tree.EndChoice.Text" ID="I see. Live and drink.">
+Entendo. Viva e beba.
+  </string>
+  <string Context="Conversation Santalalotze.Questions.Text" ID="Would you? Yes.&#10;&#10;What may... can I help with?">
+Pode? Sim.
+
+Em que posso... ajudar?
+  </string>
+  <string Context="Conversation Santalalotze.Parasite.Text" ID="'Parasite' so negative. It's like... ah... economic symbiosis?&#10;&#10;Chavvah sustains me, and we are, I am not... them. We are in a... beneficial arrangement, you know. Yes?">
+'Parasita' é tão negativo. É como... ah... simbiose econômica?
+
+Chavvah me sustenta, e nós somos, eu não sou... eles. Estamos num... arranjo benéfico, sabe. Sim?
+  </string>
+  <string Context="Conversation Santalalotze.Parasite.UncertainChoice.Text" ID="You don't seem sure about any of this.">
+Você não parece ter certeza de nada disso.
+  </string>
+  <string Context="Conversation Santalalotze.Parasite.QuestionsChoice.Text" ID="I'd like to ask you about something else.">
+Gostaria de lhe perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Santalalotze.Parasite.EndChoice.Text" ID="Fair enough. Live and drink.">
+Justo. Viva e beba.
+  </string>
+  <string Context="Conversation Santalalotze.Dangerous.Text" ID="It is safe here.&#10;&#10;Business is slow, but I've... gotten attached, ahaha.">
+Aqui é seguro.
+
+Os negócios estão lentos, mas me... apeguei, ahaha.
+  </string>
+  <string Context="Conversation Santalalotze.Animal.Text" ID="Buy something, and I will call you 'customer'.&#10;&#10;If I remember to.">
+Compre algo e eu o chamarei de 'cliente'.
+
+Se eu lembrar.
+  </string>
+  <string Context="Conversation Santalalotze.Animal.MemoryChoice.Text" ID="Are you having some memory trouble?">
+Está com problemas de memória?
+  </string>
+  <string Context="Conversation Santalalotze.Memory.Text" ID="It's fine. I... forget nothing important.&#10;&#10;Or, I don't remember. So no sense worrying. Right?">
+Está tudo bem. Eu... não esqueço nada importante.
+
+Ou, não lembro. Então não adianta se preocupar. Certo?
+  </string>
+  <string Context="Conversation Santalalotze.Memory.ParasiteChoice.Text" ID="Perhaps being Chavvah's parasite is affecting your mind.">
+Talvez ser parasita de Chavvah esteja afetando sua mente.
+  </string>
+  <string Context="Conversation Santalalotze.Memory.QuestionsChoice.Text" ID="I'd like to ask you about something else.">
+Gostaria de lhe perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Santalalotze.Memory.EndChoice.Text" ID="Right.">
+Certo.
+  </string>
+  <string Context="Conversation Santalalotze.Uncertain.Text" ID="Well. Nothing... is like Chavvah. Nothing at all.&#10;&#10;I once thought ... my haustorium carried only lifestuff. Now I am unsure. Am I of Twofirm, now?&#10;&#10;It's fine.&#10;&#10;Let's... change subjects.">
+Bem. Nada... é como Chavvah. Nada mesmo.
+
+Eu pensava ... que meu haustório carregava apenas coisa-de-vida. Agora não tenho certeza. Sou do Duofirme, agora?
+
+Está tudo bem.
+
+Vamos... mudar de assunto.
+  </string>
+  <string Context="Conversation Nephilim.WaterRitual.NephilimPacifyChoice.Text" ID="Will you resign your charge and swear to unvex the beings of this world?">
+Você renunciará ao seu encargo e jurará deixar de afligir os seres deste mundo?
+  </string>
+  <string Context="Conversation GyreWightAgolgot.Start.Text.Text" ID="O! O! A new life obtains? You musn't shudder at old Death!">
+Ó! Ó! Uma vida nova se faz? Não deve tremer diante da velha Morte!
+  </string>
+  <string Context="Conversation GyreWightAgolgot.Start.Text.Text2" ID="When an eremite consults the teraphim and sees the eyes of Death, only the fools frets! There is Change but no Ending.">
+Quando um eremita consulta os terafim e vê os olhos da Morte, só os tolos se afligem! Há Mudança, mas não há Fim.
+  </string>
+  <string Context="Conversation GyreWightAgolgot.Start.Text.Text3" ID="A plague is what burns the core out and lets the berries grow.">
+Uma praga é o que queima o miolo e deixa as bagas crescerem.
+  </string>
+  <string Context="Conversation GyreWightAgolgot.Start.Text.Text4" ID="O Nephilim! Come for our star bath??">
+Ó Nefilins! Vêm para o nosso banho de estrelas??
+  </string>
+  <string Context="Conversation GyreWightAgolgot.Start.Text.Text5" ID="I want salt in my mouth, dead eyes in radiating darkness, and a frog for a friend.">
+Quero sal na boca, olhos mortos na escuridão radiante, e um sapo por amigo.
+  </string>
+  <string Context="Conversation GyreWightAgolgot.Start.Text.Text6" ID="O Life, O Change! Embrace us, entangle us...">
+Ó Vida, ó Mudança! Abraça-nos, enreda-nos...
+  </string>
+  <string Context="Conversation GyreWightAgolgot.Start.Text.Text7" ID="I can lick the flanges free of their pipe milk and hear my tongue fizzle in foam!">
+Posso lamber as flanges livres do leite dos canos e ouvir minha língua chiar na espuma!
+  </string>
+  <string Context="Conversation GyreWightAgolgot.Start.Text.Text8" ID="Girsh Agolgot! Red dusts in my nails and burning hot bubbles swell in my glands! Now I point to the future.">
+Girsh Agolgot! Poeiras vermelhas nas minhas unhas e bolhas ardentes incham em minhas glândulas! Agora aponto para o futuro.
+  </string>
+  <string Context="Conversation GyreWightAgolgot.Start.Text.Text9" ID="The world stews and titrates">
+O mundo cozinha e titula
+  </string>
+  <string Context="Conversation GyreWightAgolgot.Start.Text.Text10" ID="O, the thrill of coursing Change within. Each pump of the heart drives it deeper. Each breath a breath of new life.">
+Ó, o frêmito da Mudança correndo dentro. Cada batida do coração a leva mais fundo. Cada respiração um sopro de vida nova.
+  </string>
+  <string Context="Conversation GyreWightAgolgot.Start.Text.Text11" ID="Roil with me, and bubble over. Let us exceed ourselves!">
+Fervilhe comigo e transborde. Superemo-nos!
+  </string>
+  <string Context="Conversation GyreWightBethsaida.Start.Text.Text" ID="O! O! A new life obtains? You musn't shudder at old Death!">
+Ó! Ó! Uma vida nova se faz? Não deve tremer diante da velha Morte!
+  </string>
+  <string Context="Conversation GyreWightBethsaida.Start.Text.Text2" ID="When an eremite consults the teraphim and sees the eyes of Death, only the fools frets! There is Change but no Ending.">
+Quando um eremita consulta os terafim e vê os olhos da Morte, só os tolos se afligem! Há Mudança, mas não há Fim.
+  </string>
+  <string Context="Conversation GyreWightBethsaida.Start.Text.Text3" ID="A plague is what burns the core out and lets the berries grow.">
+Uma praga é o que queima o miolo e deixa as bagas crescerem.
+  </string>
+  <string Context="Conversation GyreWightBethsaida.Start.Text.Text4" ID="O Nephilim! Come for our star bath??">
+Ó Nefilins! Vêm para o nosso banho de estrelas??
+  </string>
+  <string Context="Conversation GyreWightBethsaida.Start.Text.Text5" ID="I want salt in my mouth, dead eyes in radiating darkness, and a frog for a friend.">
+Quero sal na boca, olhos mortos na escuridão radiante, e um sapo por amigo.
+  </string>
+  <string Context="Conversation GyreWightBethsaida.Start.Text.Text6" ID="O Life, O Change! Embrace us, entangle us...">
+Ó Vida, ó Mudança! Abraça-nos, enreda-nos...
+  </string>
+  <string Context="Conversation GyreWightBethsaida.Start.Text.Text7" ID="Do you wish for a gleaming bath, and fractal veins that pump the continuity of life?">
+Deseja um banho reluzente, e veias fractais que bombeiam a continuidade da vida?
+  </string>
+  <string Context="Conversation GyreWightBethsaida.Start.Text.Text8" ID="You've a twin across the boundary of the future, where new life blooms in rot. Are you with them?">
+Você tem um gêmeo do outro lado da fronteira do futuro, onde a vida nova floresce na podridão. Está com ele?
+  </string>
+  <string Context="Conversation GyreWightBethsaida.Start.Text.Text9" ID="Would you kill your double? Would you let it kill you?">
+Mataria seu duplo? Deixaria que ele o matasse?
+  </string>
+  <string Context="Conversation GyreWightBethsaida.Start.Text.Text10" ID="It is to witness the scalpel parting tissue. The beauty of division and resection.">
+É testemunhar o bisturi separando o tecido. A beleza da divisão e da ressecção.
+  </string>
+  <string Context="Conversation GyreWightShug'ruith.Start.Text.Text" ID="O! O! A new life obtains? You musn't shudder at old Death!">
+Ó! Ó! Uma vida nova se faz? Não deve tremer diante da velha Morte!
+  </string>
+  </strings>

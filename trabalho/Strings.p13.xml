@@ -1,0 +1,243 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="KithAndKinGameState RumorClue 1" ID="One of Bey Lah's scouts heard a fight in the watervine paddies, indicating recent violence.">Um dos batedores de Bey Lah ouviu uma briga nos arrozais de vinha-d'água, indicando violência recente.</string>
+  <string Context="KithAndKinGameState RumorClueConvo 1" ID="I thought I heard splashing from a fight in the marsh grids, but I couldn't find anyone.">Achei ter ouvido chapinhar de uma briga nas grelhas do pântano, mas não encontrei ninguém.</string>
+  <string Context="KithAndKinGameState RumorClue 2" ID="Faundren saw a merchant from outside the village sneaking around, indicating recent trade.">Faundren viram um mercador de fora da vila rondando furtivamente, indicando comércio recente.</string>
+  <string Context="KithAndKinGameState RumorClueConvo 2" ID="I saw a kendren merchant the other day! They were being very sneaky, so I think they were meeting someone in secret! Isn't that interesting?">Vi um mercador kendren outro dia! Estava muito furtivo, então acho que se encontrava com alguém em segredo! Não é interessante?</string>
+  <string Context="KithAndKinGameState RumorClue 3" ID="The faundren heard the voice of a hindren and a kendren discussing goods late at night, indicating recent trade.">Os faundren ouviram a voz de um hindren e de um kendren discutindo mercadorias tarde da noite, indicando comércio recente.</string>
+  <string Context="KithAndKinGameState RumorClueConvo 3" ID="I heard a hindren talking about buying and selling to a kendren late at night! I thought that all kendren had to report to Grand-Doe?">Ouvi um hindren falando de compra e venda com um kendren tarde da noite! Eu achava que todo kendren tinha de se apresentar à Grã-Corça?</string>
+  <string Context="KithAndKinGameState RumorClue 4" ID="The villagers are on edge due to rumors of sore throats in the village, indicating recent illness.">Os aldeões estão apreensivos com os boatos de dor de garganta na vila, indicando doença recente.</string>
+  <string Context="KithAndKinGameState RumorClueConvo 4" ID="I heard that someone in the village might have a sore throat, so I am staying at least ten handspan away from everyone today.">Ouvi dizer que alguém na vila pode estar com dor de garganta, então hoje estou me mantendo a pelo menos dez palmos de todo mundo.</string>
+  <string Context="KithAndKinGameState RumorClue 5" ID="The faundren are complaining about the smell of yuckwheat tea, indicating recent illness.">Os faundren estão reclamando do cheiro de chá de trigo-eca, indicando doença recente.</string>
+  <string Context="KithAndKinGameState RumorClueConvo 5" ID="I smelled yuckwheat tea the other day! That smell is so terrible! Is someone sick?">Senti cheiro de chá de trigo-eca outro dia! Que cheiro terrível! Alguém está doente?</string>
+  <string Context="KithAndKinGameState RumorClue 6" ID="The scouts report that someone has taken leather from the village stores, indicating recent craft.">Os batedores relatam que alguém levou couro dos estoques da vila, indicando trabalho artesanal recente.</string>
+  <string Context="KithAndKinGameStateRumorClue Convo 6" ID="I went to do some repairs to my boots, but someone's been in our stores of boar leather! We have far less than we should.">Fui consertar minhas botas, mas alguém mexeu em nosso estoque de couro de javali! Temos muito menos do que deveríamos.</string>
+  <string Context="KithAndKinGameState RumorClue 7" ID="The scouts heard someone doing work with tools late at night, indicating recent craft.">Os batedores ouviram alguém trabalhando com ferramentas tarde da noite, indicando trabalho artesanal recente.</string>
+  <string Context="KithAndKinGameState RumorClueConvo 7" ID="I heard someone doing some kind of toolwork during a night watch shift. I didn't interrupt, but it seemed peculiar.">Ouvi alguém fazendo algum tipo de trabalho com ferramentas durante o turno da vigília noturna. Não interrompi, mas pareceu peculiar.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Keh ItemClue 0" ID="I found an empty injector near the Hindriarch's bedroll. Why doesn't anyone know she was sick?">Encontrei um injetor vazio perto do saco de dormir da Hindriarch. Por que ninguém sabia que ela estava doente?</string>
+  <string Context="KithAndKinGameState MotiveEvidence Keh ItemClueReveal 0" ID="Hmm. This injector has been used. " Value="Hmm. Este injetor foi usado. " />
+  <string Context="KithAndKinGameState MotiveEvidence Keh ItemClue 1" ID="I found a bloody arrow on the paths of Bey Lah. Its fletching resembles the ones in Hindriarch Keh's quiver.">Encontrei uma flecha ensanguentada nas trilhas de Bey Lah. As penas dela lembram as da aljava da Hindriarch Keh.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Keh ItemClueReveal 1" ID="Why, this arrow is covered with blood!  " Value="Ora, esta flecha está coberta de sangue!  " />
+  <string Context="KithAndKinGameState MotiveEvidence Keh RumorClue 0" ID="Apparently, the Hindriarch isolated herself to work on a mystery project, possibly to hide Kindrish.">Pelo visto, a Hindriarch se isolou para trabalhar num projeto misterioso, talvez para esconder Kindrish.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Keh RumorClueConvo 0" ID="You know, Grand-Doe spent some late nights working on something she wouldn't talk about. I wonder what that was.">Sabe, a Grã-Corça passou algumas noites em claro trabalhando em algo sobre o qual não quis falar. Fico me perguntando o que era.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Keh RumorClue 1" ID="Rumor has it that the village is flush with water, perhaps because Keh made a big trade.">Dizem que a vila está abarrotada de água, talvez porque Keh fez um grande negócio.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Keh RumorClueConvo 1" ID="By the Eaters, how prosperous we've been. I've never seen the village so flush with fresh water.">Pelos Devoradores, como temos prosperado. Nunca vi a vila tão farta de água fresca.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Esk RumorClue 0" ID="The faundren claim that Eskhind left the village sporting a poorly-made leather bracer, possibly to conceal Kindrish.">Os faundren afirmam que Eskhind deixou a vila usando um bracelete de couro mal-acabado, talvez para ocultar Kindrish.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Esk RumorClueConvo 0" ID="Just before auntie Eskhind left the village, I saw her wearing a new bracer. It looked terrible!">Pouco antes de a tia Eskhind deixar a vila, vi que ela usava um bracelete novo. Estava horrível!</string>
+  <string Context="KithAndKinGameState MotiveEvidence Esk RumorClue 1" ID="The faundren tell me that Eskhind's sister had a period of complete silence; she may have been ill.">Os faundren me contam que a irmã de Eskhind passou um período em completo silêncio; ela pode ter estado doente.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Esk RumorClueConvo 1" ID="You know auntie Eskhind's little sister, Liihart? She's always been quiet, but she didn't talk at all for, uh, two whole weeks before they left!">Conhece a irmãzinha da tia Eskhind, Liihart? Ela sempre foi quieta, mas não falou nada por, hã, duas semanas inteiras antes de elas partirem!</string>
+  <string Context="KithAndKinGameState MotiveEvidence Esk ItemClue 0" ID="I found the village stores of Bey Lah untouched; Eskhind must have traded something for her basics.">Encontrei intocados os estoques da vila de Bey Lah; Eskhind deve ter trocado algo por seus mantimentos básicos.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Esk ItemClueReveal 0" ID="Whoever stole Kindrish didn't steal from the village stores. These chests are simply packed with dried lah, vinewafers, and waterskins.">Quem roubou Kindrish não roubou dos estoques da vila. Estes baús estão simplesmente cheios de lah seco, bolachas-de-vinha e odres de água.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Esk ItemClue 1" ID="Eskhind is showing signs of a leg injury. Perhaps she was in a fight. " Value="Eskhind mostra sinais de lesão na perna. Talvez tenha entrado numa briga. " />
+  <string Context="KithAndKinGameState MotiveEvidence Esk ItemClueReveal 1" ID="Eskhind appears to be favoring a leg, though she has concealed any injury. " Value="Eskhind parece poupar uma perna, embora tenha escondido qualquer ferimento. " />
+  <string Context="KithAndKinGameState MotiveEvidence Esk LookText 1" ID="Eskhind is favoring a leg.">Eskhind está poupando uma perna.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Kese RumorClue 0" ID="The faundren tell me that Kesehind went quiet for a few weeks, only to become louder than ever again.">Os faundren me contam que Kesehind ficou quieto por algumas semanas, só para voltar mais barulhento do que nunca.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Kese RumorClueConvo 0" ID="For weeks and weeks, Kesehind was so quiet, but now he's talking more than ever! He's so loud!">Por semanas e semanas, Kesehind ficou tão quieto, mas agora fala mais do que nunca! Como é barulhento!</string>
+  <string Context="KithAndKinGameState MotiveEvidence Kese RumorClue 1" ID="Rumor has it that Kesehind has always worn hand-me-down armor, but he was recently seen with a brand new set.">Dizem que Kesehind sempre usou armaduras herdadas, mas foi visto recentemente com um conjunto novinho em folha.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Kese RumorClueConvo 1" ID="Did you see Kesehind's armor? He always used to wear hand-me-downs from the scouts, but what he's wearing now looks brand new!">Viu a armadura de Kesehind? Ele sempre usava peças herdadas dos batedores, mas o que veste agora parece novinho em folha!</string>
+  <string Context="KithAndKinGameState MotiveEvidence Kese ItemClue 0" ID="I found a worn-out bracer abandoned near Kesehind's bedroll.">Encontrei um bracelete gasto abandonado perto do saco de dormir de Kesehind.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Kese ItemClueReveal 0" ID="That's strange. This bracer is heavily worn, but surprisingly clean.  " Value="Que estranho. Este bracelete está muito gasto, mas surpreendentemente limpo.  " />
+  <string Context="KithAndKinGameState MotiveEvidence Kese ItemClue 1" ID="Kesehind tried to clean blood off his armor, but missed a spot. " Value="Kesehind tentou limpar o sangue de sua armadura, mas deixou passar uma mancha. " />
+  <string Context="KithAndKinGameState MotiveEvidence Kese ItemClueReveal 1" ID="Carmine streaks on Kesehind's armor suggest that he tried and failed to wipe away spilled blood. " Value="Riscos carmim na armadura de Kesehind sugerem que ele tentou, sem sucesso, limpar sangue derramado. " />
+  <string Context="KithAndKinGameState MotiveEvidence Kese LookText 1" ID="Kesehind's armor has bloodstains that he failed to remove. " Value="A armadura de Kesehind tem manchas de sangue que ele não conseguiu remover. " />
+  <string Context="KithAndKinGameState MotiveEvidence Kendren RumorClue 0" ID="The Bey Lah scouts have had trouble with violent kendren. What if one slipped by?">Os batedores de Bey Lah têm tido problemas com kendren violentos. E se um deles passou despercebido?</string>
+  <string Context="KithAndKinGameState MotiveEvidence Kendren RumorClueConvo 0" ID="The kendren are becoming more brazen in their hostility. I've had to misdirect and fight them off several times this month alone.">Os kendren estão cada vez mais descarados em sua hostilidade. Só neste mês tive de despistá-los e combatê-los várias vezes.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Kendren RumorClue 1" ID="The scouts have seen kendren treasure hunters about. That type will take anything not nailed down.">Os batedores viram caçadores de tesouros kendren pelas redondezas. Essa gente leva tudo o que não estiver pregado.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Kendren RumorClueConvo 1" ID="I came across some kendren who claimed to be treasure hunters. They said that they would pay good water for unique artifacts or treasures.">Topei com uns kendren que diziam ser caçadores de tesouros. Disseram que pagariam boa água por artefatos ou tesouros únicos.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Kendren RumorClue 2" ID="Theft by kendren is very common during an outbreak of disease like the one the villagers describe.">O furto por kendren é muito comum durante um surto de doença como o que os aldeões descrevem.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Kendren RumorClueConvo 2" ID="I've heard that there is an outbreak of glotrot in the kendren villages outside of Bey Lah. Now I want to leave here even less!">Ouvi dizer que há um surto de glotopodridão nas vilas kendren fora de Bey Lah. Agora tenho menos vontade ainda de sair daqui!</string>
+  <string Context="KithAndKinGameState MotiveEvidence Kendren ItemClue 0" ID="I found a set of foreign leatherworking tools on the village paths. A kendren crafter has been here.">Encontrei um conjunto de ferramentas de couraria estrangeiras nas trilhas da vila. Um artesão kendren esteve aqui.</string>
+  <string Context="KithAndKinGameState MotiveEvidence Kendren ItemClueReveal 0" ID="This set of leatherworking tools is shockingly well-made.  " Value="Este conjunto de ferramentas de couraria é chocantemente bem-feito.  " />
+  <string Context="PopTableZoneBuilder - Apply Zone Faction - DisplayName Adjective for faction swap" ID="domesticated" OrderAdjust="0">domesticado</string>
+  <string Context="SultanDungeon - Member Of Social Role Display Name" ID="member of the =cultName=">membro do =cultName=</string>
+  <string Context="SultanDungeon - Member Of Social Role Display Name" ID="{{W|leader of the =cultName=}}">{{W|líder do =cultName=}}</string>
+  <string Context="TileBuilding Load Status Bar Message" ID="Loading BuildingTiles.txt">Carregando BuildingTiles.txt</string>
+  <string Context="Children of the Tomb Accomplishment - Text" ID="You restored functionality to one of the four strange entities in the Tomb.">Você restaurou o funcionamento de uma das quatro entidades estranhas da Tumba.</string>
+  <string Context="Children of the Tomb Accomplishment - mural text" ID="Remember the kindness of =name=, who absolved =player.possessive= treacherous brother of sin and steered him to salvation!">Lembrem-se da bondade de =name=, que absolveu do pecado =player.possessive= irmão traiçoeiro e o guiou à salvação!</string>
+  <string Context="Children of the Tomb Accomplishment - gospel text" ID="In a moss-caked tomb under the light of the Spindle, =name= cemented their relationship with enigmatic beings by marrying the entity =entityName=.">Numa tumba coberta de musgo sob a luz do Fuso, =name= selou sua relação com seres enigmáticos casando-se com a entidade =entityName=.</string>
+  <string Context="Crypt of Warriors - wall description warrior" ID="In tracery around the margins, warriors assemble in hex phalanxes.">Em rendilhados ao longo das margens, guerreiros se organizam em falanges hexagonais.</string>
+  <string Context="Crypt of Warriors - wall description tutor" ID="In tracery around the margins, tutors instruct pupils in domed amphitheatres.">Em rendilhados ao longo das margens, tutores instruem pupilos em anfiteatros abobadados.</string>
+  <string Context="Crypt of Warriors - wall description priest" ID="In tracery around the margins, priests burn incense inside of thuribles.">Em rendilhados ao longo das margens, sacerdotes queimam incenso em turíbulos.</string>
+  <string Context="Crypt of Warriors - wall description royal" ID="In tracery around the margins, royals are extolled at sky-kited festivals.">Em rendilhados ao longo das margens, membros da realeza são exaltados em festivais de pipas no céu.</string>
+  <string Context="Putrid Template, DisplayName Adjective" ID="putrid" OrderAdjust="0">pútrido</string>
+  <string Context="Village Warden friend reason" ID="defending their village">defendendo a sua vila</string>
+  <string Context="Village Warden Conversation dialog" ID="=spice:villages.warden.introDialog.!random=">=spice:villages.warden.introDialog.!random=</string>
+  <string Context="Village Warden Conversation response" ID="Live and drink.">Viva e beba.</string>
+  <string Context="Village mayor teaches dish conversation prompt" ID="What a savory smell! Teach me to cook the favorite dish of =villageName=.&#10;" Value="Que cheiro saboroso! Ensine-me a cozinhar o prato favorito de =villageName=.&#10;" />
+  <string Context="Village mayor conversation welcome message" ID="=spice:villages.mayor.introDialog.!random=">=spice:villages.mayor.introDialog.!random=</string>
+  <string Context="Village Mayor conversation prompt" ID="Live and drink, =pronouns.formalAddressTerm=.">Viva e beba, =pronouns.formalAddressTerm=.</string>
+  <string Context="Village merchant conversation intro" ID="Welcome, =player.species=. What do you desire?">Bem-vindo, =player.species=. O que deseja?</string>
+  <string Context="Village merchant conversation intro" ID="Come. Browse my wares, =player.formalAddressTerm=.">Venha. Veja minhas mercadorias, =player.formalAddressTerm=.</string>
+  <string Context="Village merchant conversation prompt" ID="Live and drink, =pronouns.formalAddressTerm=.">Viva e beba, =pronouns.formalAddressTerm=.</string>
+  <string Context="Village apothecary conversation intro low tier" ID="I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~&quot;Ease the pain, addle the brain.&quot; Be careful when you chew witchwood bark.">Tenho a cura para o que o aflige.~Você não parece bem. Precisa de mais trigo-eca e mel na dieta.~Cozinhe suas refeições com trigo-eca se estiver doente. Pegue a doença cedo o bastante e dá para matá-la.~"Alivia a dor, confunde a cabeça." Cuidado ao mascar casca de pau-bruxo.</string>
+  <string Context="Village apothecary conversation prompt" ID="Live and drink.">Viva e beba.</string>
+  <string Context="Village apothecary conversation intro" ID="I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~&quot;Ease the pain, addle the brain.&quot; Be careful when you chew witchwood bark.~In the market for a tonic, =player.formalAddressTerm=? Spend water now or blood later, your choice.~Prickly-boons and yuckwheat for trade.~If you came for the humble pie, you had best not have led any mind-hunters here.~Have you got enough tonics?">Tenho a cura para o que o aflige.~Você não parece bem. Precisa de mais trigo-eca e mel na dieta.~Cozinhe suas refeições com trigo-eca se estiver doente. Pegue a doença cedo o bastante e dá para matá-la.~"Alivia a dor, confunde a cabeça." Cuidado ao mascar casca de pau-bruxo.~Procura um tônico, =player.formalAddressTerm=? Gaste água agora ou sangue depois, a escolha é sua.~Dádivas espinhosas e trigo-eca para troca.~Se veio atrás da torta de humildade, é melhor não ter trazido nenhum caçador de mentes até aqui.~Já tem tônicos suficientes?</string>
+  <string Context="Village tinker conversation intro" ID="Need a gadget repaired or identified, =player.formalAddressTerm=? Or if you're a tinker =player.reflexive=, perhaps you'd like to peruse my schematics?">Precisa de algum engenho consertado ou identificado, =player.formalAddressTerm=? Ou, se =player.reflexive= é funileiro(a), talvez queira dar uma olhada nos meus esquemas?</string>
+  <string Context="Village tinker conversation prompt" ID="Live and drink, tinker.">Viva e beba, funileiro.</string>
+  <string Context="Village immigrant conversation intro" ID="Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.">Lua e Sol. Sabedoria e vontade.~Que a terra nos dê frutos nesta estação.~Paz, =player.formalAddressTerm=.</string>
+  <string Context="Village pet conversation intro" ID="*does not react*">*não reage*</string>
+  <string Context="Village pet conversation prompt" ID="Live and drink.">Viva e beba.</string>
+  <string Context="Village colonist conversation intro texts" ID="Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.">Lua e Sol. Sabedoria e vontade.~Que a terra nos dê frutos nesta estação.~Paz, =player.formalAddressTerm=.</string>
+  <string Context="Village pet question answer for single pet" ID="=spice:villages.pet.originStorySingle.!random=">=spice:villages.pet.originStorySingle.!random=</string>
+  <string Context="Village pet question answer for single pet" ID="=spice:villages.pet.originStoryMultiple.!random=">=spice:villages.pet.originStoryMultiple.!random=</string>
+  <string Context="Village villager conversation intro" ID="Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.">Lua e Sol. Sabedoria e vontade.~Que a terra nos dê frutos nesta estação.~Paz, =player.formalAddressTerm=.</string>
+  <string Context="Village reveal string" ID="You discover the abandoned village of =villageName=.">Você descobre a vila abandonada de =villageName=.</string>
+  <string Context="Village reveal string" ID="You discover the village of =villageName=.">Você descobre a vila de =villageName=.</string>
+  <string Context="VillageBase AddVillagerConversation default response" ID="Live and drink.">Viva e beba.</string>
+  <string Context="VillageBase generateVillager default SimpleConversation Prompts" ID="Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.">Lua e Sol. Sabedoria e vontade.~Que a terra nos dê frutos nesta estação.~Paz, =player.formalAddressTerm=.</string>
+  <string Context="VillageBase placeStories tattoo" ID="a scene from the history of the village {{M|=villageName=}}{{C|: =story=}}">uma cena da história da vila {{M|=villageName=}}{{C|: =story=}}</string>
+  <string Context="VillageBase placeStories crier conversation default" ID="I know a lot about the town!">Sei muito sobre a cidade!</string>
+  <string Context="VillageBase placeStories crier conversation prompt" ID="Tell me about {{=mainColor=|=snippet=}}...">Fale-me sobre {{=mainColor=|=snippet=}}...</string>
+  <string Context="VillageBase placeStories robot default conversation" ID="I know a lot about the town!">Sei muito sobre a cidade!</string>
+  <string Context="VillageBase placeStories robot conversation prompt" ID="Tell me about {{=mainColor=|=snippet=}}...">Fale-me sobre {{=mainColor=|=snippet=}}...</string>
+  <string Context="VillageBase generateHistoryBooks book title" ID="History of =villageName=, Vol. =num.roman=">História de =villageName=, Vol. =num.roman=</string>
+  <string Context="VillageBase generateHistoryBooks book content" ID="{{w|This book recounts a tale from the history of the village =villageName=.}}&#10;&#10;=story=" Value="{{w|Este livro narra um episódio da história da vila =villageName=.}}&#10;&#10;=story=" />
+  <string Context="VillageBase generatePreacherBooks title" ID="History of =villageName=">História de =villageName=</string>
+  <string Context="VillageBase generatePreacherBook book text" ID="{{w|This book recounts a tale from the history of the village =villageName=.}}&#10;&#10;=stories.join:&#10;=" Value="{{w|Este livro narra um episódio da história da vila =villageName=.}}&#10;&#10;=stories.join:&#10;=" />
+  <string Context="VillageBase getAVillageCanvas display name" ID="=primaryAnimal.species= =primaryAnimal.fragment:Skin:skin= tent">tenda de =primaryAnimal.fragment:Skin:skin= de =primaryAnimal.species=</string>
+  <string Context="VillageBase getAVillageCanvas canvas description" ID="A leather wrought from the peeled and tanned =primaryAnimal.fragment:Skin:skin= of =primaryAnimal.refname:VillageCanvas:withIndefiniteArticle|strip= was hung in a fashion inspired by =spice:nouns.!random=.">Um couro feito da =primaryAnimal.fragment:Skin:skin= esfolada e curtida de =primaryAnimal.refname:VillageCanvas:withIndefiniteArticle|strip= foi pendurado de um modo inspirado em =spice:nouns.!random=.</string>
+  <string Context="VillageBase getAVillageWall planks display name" ID="=primaryPlant.refname|strip|makeHedge=">=primaryPlant.refname|strip|makeHedge=</string>
+  <string Context="VillageBase getAVillageWall planks description" ID="=primaryPlant.semantic:Plank:plank|pluralize|capitalize= of =primaryPlant.refname|strip= have been cut in a =spice:elements.!random.adjectives.!random= style and bound together with =spice:instancesOf.tar.!random= and rope.">=primaryPlant.semantic:Plank:plank|pluralize|capitalize= de =primaryPlant.refname|strip= foram cortadas em estilo =spice:elements.!random.adjectives.!random= e unidas com =spice:instancesOf.tar.!random= e corda.</string>
+  <string Context="VillageBase getAVillageWall planks description" ID="=primaryPlant.semantic:Plank:plank|pluralize|capitalize= of =primaryPlant.refname|strip= have been cut in a =spice:elements.!random.adjectives.!random= style and bound together with =spice:instancesOf.tar.!random= and =secondaryPlant.semantic:Fiber:strip|pluralize= of =secondaryPlant.refname|strip= =secondaryPlant.semantic:FiberMaterial:bark=.">=primaryPlant.semantic:Plank:plank|pluralize|capitalize= de =primaryPlant.refname|strip= foram cortadas em estilo =spice:elements.!random.adjectives.!random= e unidas com =spice:instancesOf.tar.!random= e =secondaryPlant.semantic:Fiber:strip|pluralize= de =secondaryPlant.refname|strip= =secondaryPlant.semantic:FiberMaterial:bark=.</string>
+  <string Context="VillageBase getAVillageWall planks sinew display name" ID="=primaryPlant.refname|strip|makeHedge=">=primaryPlant.refname|strip|makeHedge=</string>
+  <string Context="VillageBase getAVillageWall planks sinew description" ID="=primaryPlant.semantic:Plank:plank|pluralize|capitalize= of =primaryPlant.refname|strip= have been cut in a =spice:elements.!random.adjectives.!random= style and bound together with =spice:instancesOf.tar.!random= and =secondaryAnimal.skin.of.name|strip=.">=primaryPlant.semantic:Plank:plank|pluralize|capitalize= de =primaryPlant.refname|strip= foram cortadas em estilo =spice:elements.!random.adjectives.!random= e unidas com =spice:instancesOf.tar.!random= e =secondaryAnimal.skin.of.name|strip=.</string>
+  <string Context="VillageBase getAVillageWall bone display name animal" ID="compacted =primaryAnimal.bone.of.name|strip=">=primaryAnimal.bone.of.name|strip= compactado</string>
+  <string Context="VillageBase getAVillageWall bone description animal proper name" ID="Crack-stuck =spice:instancesOf.tar.!random= binds together the stiff and =spice:elements.!random.adjectives.!random= =primaryAnimal.semantic:HardMaterial:bone|plural= of =primaryAnimal.refname|strip=.">=spice:instancesOf.tar.!random= grudado nas frestas une os =primaryAnimal.semantic:HardMaterial:bone|plural= rígidos e =spice:elements.!random.adjectives.!random= de =primaryAnimal.refname|strip=.</string>
+  <string Context="VillageBase getAVillageWall bone description animal not proper name" ID="Crack-stuck =spice:instancesOf.tar.!random= binds together the stiff and =spice:elements.!random.adjectives.!random= =primaryAnimal.semantic:HardMaterial:bone|plural= of several slaughtered =primaryAnimal.refname|strip|pluralize=.">=spice:instancesOf.tar.!random= rachado e grudado une os =primaryAnimal.semantic:HardMaterial:bone|plural= rígidos e =spice:elements.!random.adjectives.!random= de vários =primaryAnimal.refname|strip|pluralize= abatidos.</string>
+  <string Context="VillageBase getAVillageWall description finalizer" ID="=description|strip|capitalize=">=description|strip|capitalize=</string>
+  <string Context="VillageBase CreateVillageFaction faction display name" ID="villagers of =spice.entity:name=">aldeões de =spice.entity:name=</string>
+  <string Context="ThinWorld ZoneFactory DisplayName" ID="Garden at the Gate to Brightsheol">Jardim no Portão de Brightsheol</string>
+  <string Context="Tzimtzlum WorldZoneFactory DisplayName" ID="Tzimtzlum">Tzimtzlum</string>
+  <string Context="Tzimtzlum WorldZoneFactory SpecialUpMessage" ID="You're in a pocket dimension with no worldmap.">Você está numa dimensão de bolso, sem mapa-múndi.</string>
+  <string Context="AmbientStabilization ZonePart - Popup message" ID="You feel some ambient astral friction here.">Você sente aqui uma certa fricção astral no ambiente.</string>
+  <string Context="ScriptCallToArms Power Fail" ID="[{{R|!!! ERROR: POWER SYSTEMS HAVE FAILED !!!}}]">[{{R|!!! ERRO: OS SISTEMAS DE ENERGIA FALHARAM !!!}}]</string>
+  <string Context="ScriptCallToArms Power Insufficient" ID="[{{W|!!! WARNING: INSUFFICIENT POWER !!!}}]">[{{W|!!! AVISO: ENERGIA INSUFICIENTE !!!}}]</string>
+  <string Context="ScriptCallToArms Power Available" ID=" Available power: =available= amps " Value=" Energia disponível: =available= amperes " />
+  <string Context="ScriptCallToArms Spawn Parties PopUp" ID="The ceiling collapses and rocks come pouring in!">O teto desaba e pedras despencam lá dentro!</string>
+  <string Context="ScriptCallToArms Warnings1" ID="The whole compound rumbles around you.">O complexo inteiro ribomba ao seu redor.</string>
+  <string Context="ScriptCallToArms Warnings2" ID="The walls creak, loose objects skid about, and dust is stirred up in iridescent clouds.">As paredes rangem, objetos soltos deslizam e a poeira se ergue em nuvens iridescentes.</string>
+  <string Context="ScriptCallToArms Warnings3" ID="Otho yells, '{{W|=name=! Come back here!}}'">Otho grita: '{{W|=name=! Volte aqui!}}'</string>
+  <string Context="ScriptCallToArms Result Conversation Start" ID="=name=, I've assessed the losses we suffered in the attack.">=name=, avaliei as perdas que sofremos no ataque.</string>
+  <string Context="ScriptCallToArms Result Conversation Killed List" ID="First and foremost, let us lament the =killedList.pluralize:death= of our =killedList.pluralize:friend=: =killedList.andList:noSerial=. The loss to us is incalculable.&#10;&#10;Beyond that," Value="Antes de tudo, lamentemos a(s) =killedList.pluralize:morte= de nosso(s) =killedList.pluralize:amigo=: =killedList.andList:noSerial=. A perda para nós é incalculável.&#10;&#10;Além disso," />
+  <string Context="ScriptCallToArms Result Conversation Damage Report" ID="=chromelings.cardinal.no|initCap.if#noKilled= =chromelings.pluralize:robot= perished, =books.cardinal.no= =books.pluralize:book was:books were= burned, =bookshelves.cardinal.no= =bookshelves.pluralize:bookshelf was:bookshelves were= destroyed, =crops.cardinal.no= =crops.pluralize:crop was:crops were= ruined, =gadgets.cardinal.no= =gadgets.pluralize:gadget was:gadgets were= shattered, and =furniture.cardinal.no= =furniture.pluralize:piece= of furniture =furniture.pluralize:was:were= destroyed.">=chromelings.cardinal.no|initCap.if#noKilled= =chromelings.pluralize:robô= pereceram, =books.cardinal.no= =books.pluralize:livro foi queimado:livros foram queimados=, =bookshelves.cardinal.no= =bookshelves.pluralize:estante foi destruída:estantes foram destruídas=, =crops.cardinal.no= =crops.pluralize:plantação foi arruinada:plantações foram arruinadas=, =gadgets.cardinal.no= =gadgets.pluralize:engenhoca foi estilhaçada:engenhocas foram estilhaçadas= e =furniture.cardinal.no= =furniture.pluralize:peça= de mobília =furniture.pluralize:foi destruída:foram destruídas=.</string>
+  <string ID="Generating lairs...">Gerando covis...</string>
+  <string ID="You notice some ruins nearby. Would you like to investigate?">Você nota umas ruínas por perto. Deseja investigar?</string>
+  <string ID="=goatfolkvillagename=, goatfolk village">=goatfolkvillagename=, vila dos homens-bode</string>
+  <string ID="You smell roasted boar nearby. Would you like to investigate?">Você sente cheiro de javali assado por perto. Deseja investigar?</string>
+  <string ID="=villagename=, goatfolk haunt">=villagename=, reduto dos homens-bode</string>
+  <string ID="You experience a sense memory of roasted boar smell. Would you like to investigate?">Você tem a lembrança sensorial do cheiro de javali assado. Deseja investigar?</string>
+  <string Context="JoppaWorldBulder Encounter Build Sultans" ID="Organizing cults...">Organizando cultos...</string>
+  <string Context="JoppaWorldBulder Encounter Build Lairs" ID="Mythologizing creatures...">Mitologizando criaturas...</string>
+  <string Context="JoppaWorldBulder Encounter Build Villages" ID="Founding villages...">Fundando vilas...</string>
+  <string Context="JoppaWorldBulder Encounter Build Quests" ID="Seeding personalities...">Semeando personalidades...</string>
+  <string Context="JoppaWorldBulder Encounter Build Clams" ID="Shucking clams...">Abrindo mariscos...</string>
+  <string Context="JoppaWorldBulder Encounter Build Gossip" ID="Spreading gossip...">Espalhando fofocas...</string>
+  <string ID=" {{K|-learned from =factionname=}}" Value=" {{K|-aprendido com =factionname=}}" />
+  <string ID="You discover an abandoned village. Would you like to investigate?">Você descobre uma vila abandonada. Deseja investigar?</string>
+  <string ID="You discover a village. Would you like to investigate?">Você descobre uma vila. Deseja investigar?</string>
+  <string Context="JoppaWorldBuilder ZoneName - Village Outskirts" ID="outskirts">arredores</string>
+  <string Context="JoppaWorldBuilder ZoneName IndefiniteArticle - Village Outskirts" ID="some">os</string>
+  <string Context="JoppaWorldBuilder ZoneName - Village Outskirts Sky" ID="sky">céu</string>
+  <string Context="JoppaWorldBuilder ZoneName Article - Village Outskirts Sky" ID="the">o</string>
+  <string Context="JoppaWorldBuilder ZoneName - Village Sky" ID="sky">céu</string>
+  <string Context="JoppaWorldBuilder ZoneName Article - Village Sky" ID="the">o</string>
+  <string Context="JoppaWorldBuilder ZoneName - Village underground" ID="undervillage">subvila</string>
+  <string Context="JoppaWorldBuilder ZoneName Article - Village underground" ID="the">o</string>
+  <string ID="You discover =regionName=.">Você descobre =regionName=.</string>
+  <string ID=" {{K|-known by =faction.t:Joppa=}}" Value=" {{K|-conhecido por =faction.t:Joppa=}}" />
+  <string ID="You discover some historic ruins. Would you like to investigate?">Você descobre umas ruínas históricas. Deseja investigar?</string>
+  <string Context="sultan dungeon" ID="liminal floor">piso liminar</string>
+  <string ID="Building forts...">Construindo fortes...</string>
+  <string ID="the snapjaw who wields {{R-r-K-y-Y sequence|Stopsvalinn}}">o estalaqueixo que empunha {{R-r-K-y-Y sequence|Stopsvalinn}}</string>
+  <string ID="a snapjaw fort">um forte de estalaqueixos</string>
+  <string Context="JoppaWorldBuilder Orchards" ID="Planting orchards...">Plantando pomares...</string>
+  <string Context="JoppaWorldBuilder Farms" ID="Settling farms...">Assentando fazendas...</string>
+  <string ID="Fencing pigs...">Cercando porcos...</string>
+  <string ID="the lair of {{M|Oboroqoru, Ape God}}">o covil de {{M|Oboroqoru, Deus Macaco}}</string>
+  <string ID="You discover a lair. Would you like to investigate?">Você descobre um covil. Deseja investigar?</string>
+  <string ID="the lair of Oboroqoru, Ape God">o covil de Oboroqoru, Deus Macaco</string>
+  <string ID="the mouth of {{M|Shug'ruith the Burrower}}">a boca de {{M|Shug'ruith, a Escavadora}}</string>
+  <string ID="You come upon a yawning pit. Would you like to investigate?">Você chega a um fosso escancarado. Deseja investigar?</string>
+  <string ID="the cradle of {{M|Shug'ruith the Burrower}}">o berço de {{M|Shug'ruith, a Escavadora}}</string>
+  <string ID="the chuppah of {{M|Girsh Qas and Girsh Qon}}">a chupá de {{M|Girsh Qas e Girsh Qon}}</string>
+  <string ID="the cradle of {{M|Girsh Rermadon}}">o berço de {{M|Girsh Rermadon}}</string>
+  <string ID="the cradle of {{M|Girsh Agolgot}}">o berço de {{M|Girsh Agolgot}}</string>
+  <string ID="the cradle of {{M|Girsh Bethsaida}}">o berço de {{M|Girsh Bethsaida}}</string>
+  <string ID="the village lair of {{M|Mamon Souldrinker}}">o covil-vila de {{M|Mamon Souldrinker}}</string>
+  <string ID="Bey Lah">Bey Lah</string>
+  <string ID="outskirts">arredores</string>
+  <string Context="JoppaWorldBuilder ZoneName Indefinite Article - Bey Lah outskirts" ID="some">some</string>
+  <string ID="Hydropon">Hydropon</string>
+  <string ID="the Hydropon">o Hydropon</string>
+  <string ID="Hamilcrab's shop">loja de Hamilcrab</string>
+  <string ID="Generating village history...">Gerando a história das vilas...</string>
+  <string ID="some flattened remains">uns restos achatados</string>
+  <string ID="a secluded merchant from the Consortium of Phyta">um mercador recluso do Consórcio de Phyta</string>
+  <string ID="the Ruin of House Isner">a Ruína da Casa Isner</string>
+  <string ID="Gyl">Gyl</string>
+  <string ID="Recoming nook at Gyl">Recanto de recoming em Gyl</string>
+  <string ID="a {{w|dromad}} caravan">uma caravana de {{w|camelitas}}</string>
+  <string ID="Kindrish, the ancestral bracelet of the hindren">Kindrish, o bracelete ancestral dos hindren</string>
+  <string Context="JoppaWorldBuilder Weep Secret" ID="=subject.a.name:long=">=subject.a.name:long=</string>
+  <string Context="lair noun" ID="lair">covil</string>
+  <string ID="the =lairname= of =subject.refname:long:withTitles:LairName=">o =lairname= de =subject.refname:long:withTitles:LairName=</string>
+  <string ID="the lair of =subject.refname:long:withTitles:LairName|strip=">o covil de =subject.refname:long:withTitles:LairName|strip=</string>
+  <string ID="lair">covil</string>
+  <string ID="Generating deep history...">Gerando a história profunda...</string>
+  <string ID="Generating historical sites...">Gerando sítios históricos...</string>
+  <string ID="abandoned village">vila abandonada</string>
+  <string ID="salt marsh">pântano salgado</string>
+  <string Context="RingGateBuilder GateName PrefixRoot 0" ID="Aleph-">Aleph-</string>
+  <string Context="RingGateBuilder GateName PrefixRoot 1" ID="Bet-">Bet-</string>
+  <string Context="RingGateBuilder GateName PrefixRoot 2" ID="Gimel-">Gimel-</string>
+  <string Context="RingGateBuilder GateName PrefixRoot 3" ID="Daled-">Daled-</string>
+  <string Context="RingGateBuilder GateName PrefixRoot 4+" ID="He-">He-</string>
+  <string Context="RingGateBuilder GateName OrderWord 0" ID="moon">lua</string>
+  <string Context="RingGateBuilder GateName OrderWord 1" ID="sun">sol</string>
+  <string Context="RingGateBuilder GateName OrderWord 2" ID="fool">tolo</string>
+  <string Context="RingGateBuilder GateName OrderWord 3+" ID="milk">leite</string>
+  <string Context="RingGateBuilder TeleportGateName" ID="=prefixRoot==root= =orderWord= gate">portão =orderWord= =prefixRoot==root=</string>
+  <string Context="RingGateBuilder TeleportGateNameRoot" ID="=prefixRoot==root=">=prefixRoot==root=</string>
+  <string Context="WorldCreation Rivers" ID="Generating rivers...">Gerando rios...</string>
+  <string Context="WorldCreation Canyons" ID="Generating canyons...">Gerando cânions...</string>
+  <string Context="ZoneManager - Terrain DisplayName Z&gt;10" ID="the deep underground">o subsolo profundo</string>
+  <string Context="ZoneManager - Terrain Display Name" ID="=terrain.the.name|strip=">=terrain.the.name|strip=</string>
+  <string Context="Zone WindChange direction only, with Mind's Compass" ID="The wind changes direction from the =old.direction.expanded= to the =new.direction.expanded=.">O vento muda de direção: de =old.direction.expanded= para =new.direction.expanded=.</string>
+  <string Context="Zone WindChange direction only" ID="The wind changes direction.">O vento muda de direção.</string>
+  <string Context="Zone WindChange stops" ID="The wind becomes still.">O vento cessa.</string>
+  <string Context="Zone WindChange starts with Mind's Compass" ID="The wind begins blowing at =newWindDesc= from the =new.direction.expanded=.">O vento começa a soprar com =newWindDesc=, vindo de =new.direction.expanded=.</string>
+  <string Context="Zone WindChange increases with Mind's Compass" ID="The wind intensifies to =newWindDesc=, blowing from the from the =new.direction.expanded=.">O vento se intensifica para =newWindDesc=, soprando de =new.direction.expanded=.</string>
+  <string Context="Zone WindChange decreases with Mind's Compass" ID="The wind calms to =newWindDesc=, blowing from the =new.direction.expanded=.">O vento se acalma para =newWindDesc=, soprando de =new.direction.expanded=.</string>
+  <string Context="Zone WindChange starts" ID="The wind begins blowing at =newWindDesc=.">O vento começa a soprar com =newWindDesc=.</string>
+  <string Context="Zone WindChange increases" ID="The wind intensifies to =newWindDesc=.">O vento se intensifica para =newWindDesc=.</string>
+  <string Context="Zone WindChange decreases" ID="The wind calms to =newWindDesc=.">O vento se acalma para =newWindDesc=.</string>
+  <string Context="Zone WindSpeedDescription 10 or less" ID="a very gentle breeze">brisa muito suave</string>
+  <string Context="Zone WindSpeedDescription 20 or less" ID="a gentle breeze">brisa suave</string>
+  <string Context="Zone WindSpeedDescription 30 or less" ID="a moderate breeze">brisa moderada</string>
+  <string Context="Zone WindSpeedDescription 40 or less" ID="a fresh breeze">brisa fresca</string>
+  <string Context="Zone WindSpeedDescription 50 or less" ID="a strong breeze">brisa forte</string>
+  <string Context="Zone WindSpeedDescription 60 or less" ID="near gale intensity">intensidade quase de vendaval</string>
+  <string Context="Zone WindSpeedDescription 70 or less" ID="gale intensity">intensidade de vendaval</string>
+  <string Context="Zone WindSpeedDescription 90 or less" ID="strong gale intensity">intensidade de vendaval forte</string>
+  <string Context="Zone WindSpeedDescription 100 or less" ID="storm intensity">intensidade de tempestade</string>
+  <string Context="Zone WindSpeedDescription 120 or less" ID="violent storm intensity">intensidade de tempestade violenta</string>
+  <string Context="Zone WindSpeedDescription over 120" ID="hurricane intensity">intensidade de furacão</string>
+  <string Context="ZoneManager Thawing Zone UI status message" ID="Thawing zone...">Degelando a zona...</string>
+  <string Context="ZoneManager Thawing Zone UI status message" ID="Freezing zone...">Congelando a zona...</string>
+  <string Context="ZoneManager message log warning for debug mode" ID="{{R|WARNING: You have the Disable Zone Caching option enabled, this will cause massive memory use over time.}}">{{R|AVISO: A opção Desativar Cache de Zonas está ligada; isso causará uso massivo de memória com o tempo.}}</string>
+  <string Context="ZoneManager MessageLog Entering Zone (Joppa)" ID="=zone.Name=, =time=">=zone.Name=, =time=</string>
+  <string Context="ZoneManager MessageLog Entering Zone (not Joppa)" ID="=zone.Name=">=zone.Name=</string>
+  <string Context="ZoneManager MessageLog Entering Zone - Zone has notes" ID="Notes: =notes.commaList=">Notas: =notes.commaList=</string>
+  <string Context="ZoneManager StrataText" ID="=level.things:stratum= =underground.if:deep:high=">=level.things:estrato= =underground.if:profundo:alto=</string>
+  <string Context="ZoneManager Zone Name, append context without articles" ID="=name=, =context.stripArticle=">=name=, =context.stripArticle=</string>
+  <string Context="ZoneManager Zone Name, append context" ID="=name=, =context=">=name=, =context=</string>
+  <string Context="ZoneManager Zone Name, context only without articles" ID="=context.stripArticle=">=context.stripArticle=</string>
+  <string Context="ZoneManager Zone Name, context only" ID="=context=">=context=</string>
+  <string Context="ZoneManager Zone Name, append surface level" ID="=name=, surface=inside.if: level=">=name=, superfície=inside.if: level=</string>
+  <string Context="ZoneManager Zone Name, append strata level" ID="=name=, =level.things:stratum= =underground.if:deep:high=">=name=, =level.things:estrato= =underground.if:profundo:alto=</string>
+  <string Context="ZoneManager default zone indefinite article" ID="a">um</string>
+  <string Context="ZoneManager default zone definite article" ID="the">o</string>
+  <string Context="ZoneManager Build Zone UI Status String" ID="Building zone...">Construindo a zona...</string>
+  <string Context="ZoneManager zone build error retry message" ID="This zone isn't building properly. Do you want to force it to stop and build immediately?">Esta zona não está sendo construída direito. Deseja forçá-la a parar e a ser construída imediatamente?</string>
+  <string Context="ZoneManager zone build error popup" ID="There was an issue building this zone. Automatically report it to us?">Houve um problema ao construir esta zona. Relatar automaticamente para nós?</string>
+</strings>

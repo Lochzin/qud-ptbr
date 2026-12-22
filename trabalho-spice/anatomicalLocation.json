@@ -1,0 +1,30 @@
+{
+  "anatomicalLocation=": [
+    "sagital",
+    "mediano",
+    "frontal",
+    "coronal",
+    "transversal",
+    "anterior",
+    "posterior",
+    "dorsal",
+    "ventral",
+    "medial",
+    "lateral",
+    "proximal",
+    "distal",
+    "superior",
+    "inferior",
+    "contralateral",
+    "ipsilateral",
+    "bilateral",
+    "unilateral",
+    "rostral",
+    "cranial",
+    "anteversão",
+    "retroversão",
+    "axial",
+    "parietal",
+    "terminal"
+  ]
+}

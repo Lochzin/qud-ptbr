@@ -1,0 +1,287 @@
+{
+  "elements": {
+    "chance=": {
+      "@professions": [
+        "gambler"
+      ],
+      "materials": [
+        "o próprio acaso",
+        "cobre",
+        "sorte",
+        "destino",
+        "prata",
+        "ouro",
+        "platina"
+      ],
+      "adjectives": [
+        "sortudo",
+        "aleatório",
+        "arbitrário",
+        "fatídico",
+        "fortuito",
+        "encantado",
+        "viciado",
+        "amaldiçoado",
+        "abençoado"
+      ],
+      "nouns": [
+        "dado de =spice:numbers.!random= lados",
+        "moeda",
+        "bom presságio",
+        "mau presságio",
+        "ficha",
+        "amuleto",
+        "vaso das Moiras"
+      ],
+      "nounsPlural": [
+        "dados de =spice:numbers.!random= lados",
+        "moedas",
+        "bons presságios",
+        "maus presságios",
+        "fichas",
+        "amuletos",
+        "vasos das Moiras"
+      ],
+      "practices": [
+        "rolando dados de =spice:numbers.!random= lados",
+        "lançando moedas",
+        "decidindo resultados ao acaso",
+        "lançando ossos para prever o futuro",
+        "interpretando presságios no voo observado das aves"
+      ],
+      "murdermethods": [
+        "com =^:nouns.!random|article= feito de =^:materials.!random=",
+        "lançando uma moeda e concordando em matar =spice:pronouns.object.!random= ou =spice.entity:objectPronoun=, conforme o resultado",
+        "com um revólver carregado com uma única bala"
+      ],
+      "inspirationsVerbPhrase": [
+        "caiu em uma fenda e sobreviveu contra todas as probabilidades",
+        "viu uma moeda lançada cair em cara dez vezes seguidas",
+        "sonhou que =spice.entity:subjectPronoun= estava =^:practices.!random="
+      ],
+      "quality": [
+        "olhos =^:adjectives.!random=",
+        "reputação de assassinar alguém =^:murdermethods.!random=",
+        "rosto =^:adjectives.!random="
+      ],
+      "babeTrait": [
+        "com a boca cheia de =^:materials.!random=",
+        "com =^:nounsPlural.!random= sobre os olhos",
+        "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+      ],
+      "ravaging": [
+        "rolando dados para decidir quais destruir nas casas"
+      ],
+      "ruinReason": "repleto de maus presságios",
+      "ruinDescription": "má sorte podre",
+      "thingsTheyDid": [
+        "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+      ],
+      "mythicalEvent": [
+        "um(a) =var= foi encontrado(a) em todas as casas",
+        "um(a) famoso(a) =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= obra sobre um(a) lendário(a) =var="
+      ],
+      "weddingConditions": [
+        "após escolher um cônjuge ao acaso",
+        "dentro de um(a) =^:nouns.!random= colossal",
+        "em uma catedral ornamentada com =^:nounsPlural.!random=",
+        "Com a água na cintura em um lago de =^:materials.!random="
+      ],
+      "mythicalBattleVista": [
+        "após augurar um presságio =var="
+      ]
+    },
+    "circuitry=": {
+      "@professions": [
+        "tinker",
+        "electrician"
+      ],
+      "materials": [
+        "fio",
+        "cobre",
+        "silício",
+        "circuitos",
+        "corrente elétrica",
+        "lógica",
+        "diodos",
+        "transistores",
+        "capacitores",
+        "bobinas",
+        "válvulas a vácuo"
+      ],
+      "adjectives": [
+        "analógico",
+        "digital",
+        "lógico",
+        "voltaico",
+        "computadorizado",
+        "elétrico",
+        "cabeado",
+        "cobreado",
+        "enrolado"
+      ],
+      "nouns": [
+        "placa de circuito",
+        "circuito",
+        "porta lógica",
+        "lâmpada",
+        "bateria",
+        "válvula a vácuo",
+        "osciloscópio"
+      ],
+      "nounsPlural": [
+        "placas de circuito",
+        "circuitos",
+        "portas lógicas",
+        "lâmpadas",
+        "baterias",
+        "válvulas a vácuo",
+        "osciloscópios"
+      ],
+      "practices": [
+        "ligando por fios =spice:elements.!random.nounsPlural.!random= a =spice:elements.!random.nounsPlural.!random="
+      ],
+      "murdermethods": [
+        "com =^:nouns.!random|article= feito de =^:materials.!random=",
+        "com soldagem maliciosa",
+        "ligando =spice:pronouns.object.!random= por fios a centenas de =^:nounsPlural.!random=",
+        "dividindo por zero"
+      ],
+      "inspirationsVerbPhrase": [
+        "encontrou uma versão computadorizada de =spice.entity:objectPronoun=",
+        "sonhou que =spice.entity:subjectPronoun= estava =^:practices.!random="
+      ],
+      "quality": [
+        "olhos =^:adjectives.!random=",
+        "reputação de assassinar alguém =^:murdermethods.!random=",
+        "rosto =^:adjectives.!random="
+      ],
+      "babeTrait": [
+        "com a boca cheia de =^:materials.!random=",
+        "com =^:nounsPlural.!random= sobre os olhos",
+        "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+      ],
+      "ravaging": [
+        "soldando as crianças umas às outras"
+      ],
+      "ruinReason": "repleto de arcos elétricos",
+      "ruinDescription": "lúnulas voltaicas",
+      "thingsTheyDid": [
+        "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+      ],
+      "mythicalEvent": [
+        "um(a) =var= se acendeu em todas as casas",
+        "um(a) famoso(a) =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= obra sobre um(a) lendário(a) =var="
+      ],
+      "weddingConditions": [
+        "durante o teletrabalho",
+        "dentro de um(a) =^:nouns.!random= colossal",
+        "em uma catedral ornamentada com =^:nounsPlural.!random=",
+        "Com a água na cintura em um lago de =^:materials.!random="
+      ],
+      "mythicalBattleVista": [
+        "dentro de uma máquina =var="
+      ]
+    },
+    "travel=": {
+      "@professions": [
+        "explorer",
+        "nomad"
+      ],
+      "materials": [
+        "água",
+        "despedidas",
+        "tijolo",
+        "couro",
+        "madeira",
+        "seda",
+        "papel",
+        "corda",
+        "vento",
+        "lona",
+        "cinzas de fogueira"
+      ],
+      "adjectives": [
+        "estrangeiro",
+        "desconhecido",
+        "estranho",
+        "gasto pelo tempo",
+        "vivido",
+        "viajante",
+        "errante",
+        "de outro mundo"
+      ],
+      "nouns": [
+        "bússola",
+        "altímetro",
+        "astrolábio",
+        "mapa",
+        "sextante",
+        "saco de dormir",
+        "diário",
+        "barco",
+        "par de sandálias"
+      ],
+      "nounsPlural": [
+        "bússolas",
+        "altímetros",
+        "astrolábios",
+        "mapas",
+        "sextantes",
+        "sacos de dormir",
+        "diários",
+        "barcos",
+        "pares de sandálias"
+      ],
+      "practices": [
+        "vagando sem rumo",
+        "fazendo uma peregrinação",
+        "escalando uma montanha",
+        "singrando as estrelas",
+        "deixando o lar =spice.entity:possessivePronoun= para sempre",
+        "partindo em uma aventura para encontrar um(a) famoso(a) =spice:elements.!random.nouns.!random="
+      ],
+      "murdermethods": [
+        "com =^:nouns.!random|article= feito de =^:materials.!random=",
+        "perseguindo =spice:pronouns.object.!random= até a exaustão",
+        "cozinhando =spice:pronouns.object.!random= para o sustento"
+      ],
+      "inspirationsVerbPhrase": [
+        "partiu o pão com um peregrino",
+        "viajou a um santuário sagrado",
+        "sonhou que =spice.entity:subjectPronoun= estava =^:practices.!random="
+      ],
+      "quality": [
+        "olhos =^:adjectives.!random=",
+        "reputação de assassinar alguém =^:murdermethods.!random=",
+        "rosto =^:adjectives.!random="
+      ],
+      "babeTrait": [
+        "com a boca cheia de =^:materials.!random=",
+        "com =^:nounsPlural.!random= sobre os olhos",
+        "com =^:adjectives.!random|article= =^:nouns.!random= em cada mão"
+      ],
+      "ravaging": [
+        "reassentando famílias à força"
+      ],
+      "ruinReason": "vazio de sinais de vida",
+      "ruinDescription": "vazio",
+      "thingsTheyDid": [
+        "=spice:history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random="
+      ],
+      "mythicalEvent": [
+        "um novo planeta foi descoberto",
+        "um(a) famoso(a) =^.set:@professions.!random:$prof==spice:professions.$prof.singular= concluiu =spice:pronouns.possessive.!random= obra sobre um(a) lendário(a) =var="
+      ],
+      "weddingConditions": [
+        "ao fim de uma grande peregrinação",
+        "dentro de um(a) =^:nouns.!random= colossal",
+        "em uma catedral ornamentada com =^:nounsPlural.!random=",
+        "Com a água na cintura em um lago de =^:materials.!random="
+      ],
+      "mythicalBattleVista": [
+        "à vista de areias estranhas e =var="
+      ]
+    }
+  }
+}

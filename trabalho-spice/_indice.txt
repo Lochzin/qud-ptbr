@@ -1,0 +1,64 @@
+# pedaço: nº de strings
+elements.1: 390  [glass, jewels, stars, time, salt, ice, scholarship, might]
+elements.2: 187  [chance, circuitry, travel]
+professions: 212
+adjectives: 30
+adjectivesJudgement: 4
+nouns: 40
+objectNouns: 16
+personNouns: 10
+placeNouns: 7
+jewelry: 6
+actornouns: 7
+time: 6
+@siteModifiers1: 6
+@siteModifiers2: 6
+basicColors: 13
+colors: 34
+ordinal: 32
+anatomicalLocation: 26
+2Dshapes: 44
+3Dshapes: 18
+typeOfVillage: 29
+metals: 23
+geometricPatterns: 24
+anatomicalPrefixes: 8
+siteNameForms: 1
+gossip: 32
+pronouns: 6
+temperaments: 3
+itemTypes: 73
+commonPhrases.1: 400  [astral, intrepid, odious, lovers, eternally, entwined, blessed, betrothed, voice, prayer, historic, onlooker, noble, corrupt, despots, found, inspired, prized, demonstrate, conquered, tamed, wild, humble, settled, worship, morality, restore, rife, depravity, commandeered, chastisement, remember, fromThenOn, oneStarryNight, scion, ascended, killed, pretender, strange, slaughtered, liberated, rescued, wrapped, crowned, ravaged, allThroughout, scourge, treating, bane, boon, finesse, lostInTavern, ruins, bygone, hearth, shortHearth, yard, stretches, lost, stamped, cult, family, familySingular, familyPlural, epic, celebrated, eminent, whileTraveling, luckily, band, rogue, in, itWasDiscovered, sultanClone, ghost, calmly, someone, group]
+commonPhrases.2: 400  [farm, starapplefarm, pigfarm, shire, secluded, spouse, spouseByGender, marriage, gift, inHonorOf, occasion, picks, bodyOfWater, larvae, adventurer, hunter, entropist, puff, cooking, recipes, door, object, trekked, yearsAgo, practice, people, grave, reverence, sacred, wisdom, curse, plague, woe, supports, profane, misuse, profanity, harm, sanctity, greetingFriend, listen, learning, kin, clan, ways, composed, rituals, services, helping, task, learned, learnedOf, visited, saw, retrieve, traveling, interesting, shrine, blessing, despicable, horror, greatly, find, treasures, hold, suspiciously, plan, enacting, trek, gather, gathering, love, abhor, congregated, forever, hark, kind]
+commonPhrases.3: 196  [folks, protect, society, bequeathed, laws, protection, prohibited, honored, mug, festival, merrily, artful, bludgeoned, stabbed, honoring, sacked, importance, abandoned, embraced, settle, ship, wagon, coalition, fate, foes, thankful, reputable, savior, celebration, inauguration, vanquished, might, warning, challenge, observe, wonder, marvel, defied, emerged, celebrate, whileExploringRegion]
+instancesOf.1: 396  [approach, build, observeInWonder, explosives, justice, criedOut, dearOnes, rejoicedAt, unseated, ofCourse, careFor, reemerged, commonFolk, dwellOrWork, seceded, specialPlace, brokeFaithWith, yeGodless, venerated, disparaged, stamped_VAR, backToLife, fakedDeath, lifeSaveReasons, inYear, afterTumultuousYears, illness, abdicated, abdicate, ascensionReasons_VAR, sultanKnownFor, countered, forestPlaces, farmyPrefixes, starapplefarmyPrefixes, pigfarmyPrefixes, twoToTen, tinyBodyPart, openingTime, divineFeeling, profaneFeeling, aCurseUpon, comeClose, unfortunately, fate, reward, thank, recently, desire, wouldLikeTo, have, villageActivityAdj, haveYouHeardOf, ifYouWouldDoTheSame, willYou, holdDear, leansIn, bless, curse, speakTo, aboveAllElse, letItAlwaysBeSo, flockedTo, stepDown, murderedVerb, murdered, groupMurdered, groupMurdered_By, groupMurdered_NotBy, deadlyLiquids, murderedSimple, overTime, lostInterestIn, lostFaithIn, forAllTime, furnitureStuckPreposition, bodyPartMaimed, sandOrSalt]
+instancesOf.2: 123  [chantedOrSang, marriageBlessing, warrior, tutor, priest, kindred, warriorAdj, tutorAdj, priestAdj, royalAdj, warriorIdeal, priestIdeal, warriorFoe, trembleBefore, tar]
+proverbs: 23
+proverbsCoda: 15
+randomGerund: 8
+lovesick: 6
+textFilters: 37
+myth: 11
+items: 80
+numbers: 12
+digits: 16
+bigNumbers: 5
+egregorePrefix: 9
+extradimensional: 134
+seekers: 15
+advertisements: 3
+tombstones: 186
+villages: 92
+quests: 106
+construction: 6
+cooking.1: 42  [ate, cookTemplate, ingredient, pinchOf, cookbooks]
+cooking.recipeNames.1: 165  [foods, foodAdj, categorizedFoods, ingredient1NounPhrase, ingredient2NounPhrase, ingredient3NounPhrase, preposition, suffix, oneIngredientMeal, twoIngredientMeal, threeIngredientMeal]
+cooking.recipeNames.ingredients.1: 396  [Limb, Face, Head, Jerky, Vinewafer Sheaf, Phase Silk, Congealed Shade Oil, Congealed Blaze, Congealed Salve, Soul Curd, Drop of Nectar, Congealed Love, Congealed Hulk Honey, Congealed Skulk, Congealed Rubbergum, Crusty Loaf, Salthopper Chip, Ekuemekiyyen Greens, Food Cube, Starapple Preserves, Spine Fruit Jam, Cured Dawnglider Tail, Fire Ant Gaster Paste, Freeze-Dried Hoarshrooms, Pickled Mushrooms]
+cooking.recipeNames.ingredients.2: 399  [Pickles, Fermented Yondercane, Voider Gland Paste, Spark Tick Plasma, Canned Have-It-All, Wild Rice, Dream Smoke, Fermented Yuckwheat Stem, Mashed Lag, Dried Lah Petals, Dried Vanta Petals, Compacted Bone Meal, Crushed Grave Moss, Sun-Dried Banana, Psychal Gland Paste, Mirror Dust, Sliced Bop Cheek, Fermented Tongue, FireBreatherGlandPaste, ElderFireBreatherGlandPaste, IceBreatherGlandPaste, ElderIceBreatherGlandPaste, CorrosiveBreatherGlandPaste, ElderCorrosiveBreatherGlandPaste, NormalityBreatherGlandPaste, ElderNormalityBreatherGlandPaste, PoisonBreatherGlandPaste]
+cooking.recipeNames.ingredients.3: 258  [ElderPoisonBreatherGlandPaste, SleepBreatherGlandPaste, ElderSleepBreatherGlandPaste, StunBreatherGlandPaste, ElderStunBreatherGlandPaste, ConfusionBreatherGlandPaste, ElderConfusionBreatherGlandPaste, cider, convalessence, honey, salt, asphalt, lava, slime, goo, sludge, ooze, acid, algae, neutronflux, cloning, Starch, Lignin]
+cooking.terrain.1: 388  [General, Saltdunes, Saltmarsh, DesertCanyon, Hills, Flowerfields, Jungle, DeepJungle, Ruins, BaroqueRuins, TheSpindle, Water, Mountains, Fungal, BananaGrove]
+cooking.terrain.2: 137  [LakeHinnom, PalladiumReef, MoonStair, Brightsheol, Tzimtzlum, NorthSheva]
+history.1: 131  [gospels, relics]
+history.2: 300  [regions]
+satellitePower: 6
+friendOrFoe: 62

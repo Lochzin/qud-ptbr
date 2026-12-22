@@ -1,0 +1,256 @@
+{
+  "villages=": {
+    "description": [
+      "=terrainFragment=, =spice:commonPhrases.people.!random= =spice:commonPhrases.gather.!random= em =spice:commonPhrases.reverence.!random= de =spice.entity:sacredThing=",
+      "=spice:commonPhrases.people.!random= =spice:commonPhrases.gather.!random= =terrainFragment= em =spice:commonPhrases.reverence.!random= de =spice.entity:sacredThing=",
+      "=terrainFragment=, =spice:commonPhrases.people.!random= =spice:commonPhrases.gather.!random= para =spice:commonPhrases.profane.!random= =spice.entity:profaneThing=",
+      "=spice:commonPhrases.people.!random= =spice:commonPhrases.gather.!random= =terrainFragment= para =spice:commonPhrases.profane.!random= =spice.entity:profaneThing=",
+      "=terrainFragment=, vê-se =spice:commonPhrases.gathering.!random= de =faction.the.name= e de seus =spice:commonPhrases.kin.!random=",
+      "vê-se =spice:commonPhrases.gathering.!random= de =faction.the.name= e de seus =spice:commonPhrases.kin.!random= =terrainFragment="
+    ],
+    "reasonForFounding": {
+      "farming": {
+        "defaultFoundingText": [
+          "por causa de =arableLand= nas proximidades"
+        ],
+        "sacredThing": [
+          "encontrar =arableLand= para os que amam =sacredThing="
+        ],
+        "profaneThing": [
+          "os que se opõem a =arableLand= e =sacredThing="
+        ]
+      },
+      "escapePersecution": {
+        "defaultFoundingText": [
+          "para escapar da perseguição dos que desprezam =sacredThing="
+        ],
+        "sacredThing": [
+          "fugindo da perseguição por amar =sacredThing="
+        ],
+        "profaneThing": [
+          "os perseguidores dos que amam =sacredThing="
+        ]
+      },
+      "monastery": {
+        "defaultFoundingText": [
+          "para a contemplação de =sacredThing="
+        ],
+        "sacredThing": [
+          "a contemplação de =sacredThing="
+        ],
+        "profaneThing": [
+          "profanando =sacredThing="
+        ]
+      },
+      "outpost": {
+        "defaultFoundingText": [
+          "para defender =sacredThing= e a prática de =activity="
+        ],
+        "sacredThing": [
+          "defendendo =sacredThing="
+        ],
+        "profaneThing": [
+          "atacando =sacredThing="
+        ]
+      },
+      "prospecting": {
+        "defaultFoundingText": [
+          "para buscar =valuedOre="
+        ],
+        "sacredThing": [
+          "encontrando o lugar ideal para =activity="
+        ],
+        "profaneThing": [
+          "odiando =activity="
+        ]
+      },
+      "proselytization": {
+        "defaultFoundingText": [
+          "para espalhar o evangelho de =sacredThing="
+        ],
+        "sacredThing": [
+          "espalhando o evangelho de =sacredThing="
+        ],
+        "profaneThing": [
+          "os que profanam =sacredThing="
+        ]
+      }
+    },
+    "SignatureHistoricObject": [
+      "o(a) =var= mais antigo(a)",
+      "o(a) =var= mais puro(a)",
+      "o(a) =var= de =legendaryFigure="
+    ],
+    "grewTiredOf": [
+      "Cansei de =activity=",
+      "por anos passei meu tempo =activity="
+    ],
+    "immigrants": {
+      "immigrantPopReason": [
+        "Após anos de =activity=, chegamos a esta vila e nos integramos a seus aldeões."
+      ]
+    },
+    "government": {
+      "representativeDemocracy": {
+        "council": {
+          "name": "conselho",
+          "@mayorTemplate": [
+            "Conselheiro"
+          ],
+          "governor": [
+            "o conselho"
+          ]
+        },
+        "senate": {
+          "name": "senado",
+          "@mayorTemplate": [
+            "Senador"
+          ],
+          "governor": [
+            "o senado"
+          ]
+        },
+        "parliament": {
+          "name": "parlamento",
+          "@mayorTemplate": [
+            "Parlamentar"
+          ],
+          "governor": [
+            "o parlamento"
+          ]
+        }
+      }
+    },
+    "mayorTemplate": {
+      "Councilor": {
+        "name": "Conselheiro"
+      },
+      "Senator": {
+        "name": "Senador"
+      },
+      "Parliamentarian": {
+        "name": "Parlamentar"
+      }
+    },
+    "food": {
+      "specialDishNames": [
+        "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= =descriptor=",
+        "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= =descriptor|'s=",
+        "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= de =descriptor=",
+        "=spice:cooking.recipeNames.categorizedFoods.$dishName.!random= =descriptor="
+      ]
+    },
+    "festivalName": [
+      "=spice:commonPhrases.festival.!random= de =spice:nouns.!random= =spice:adjectives.!random=",
+      "=spice:commonPhrases.festival.!random= de =spice:nouns.!random= =spice:adjectives.!random="
+    ],
+    "mayor": {
+      "reasonIBecame": [
+        "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
+      ],
+      "settledHere": [
+        "Cheguei a esta vila e a seus habitantes. Eles me pediram para =^:villageTask.!random=."
+      ],
+      "villageTask": [
+        "empregar minhas habilidades magisteriais e liderar a vila"
+      ],
+      "introDialog": [
+        "=^:welcome.!random|capitalize=. =^:hereYoullFind.!random|capitalize=. =^:youMayDrink.!random|capitalize=."
+      ],
+      "welcome": [
+        "bem-vindo à vila de =spice.entity:name=, =spice:commonPhrases.adventurer.!random=",
+        "=spice:commonPhrases.adventurer.!random=, bem-vindo à vila de =spice.entity:name="
+      ],
+      "hereYoullFind": [
+        "aqui você encontrará sombra e comida, além de outros suprimentos para ajudá-lo a vasculhar melhor as cavernas de ferrugem atrás de tesouros",
+        "somos =spice:commonPhrases.clan.!random= que =spice:commonPhrases.love.!random= =spice.entity:sacredThing= e =spice:commonPhrases.abhor.!random= =spice.entity:profaneThing="
+      ],
+      "youMayDrink": [
+        "=spice:instancesOf.aboveAllElse.!random=, você pode beber de nossa água doce e saciar sua sede"
+      ]
+    },
+    "warden": {
+      "reasonIBecame": [
+        "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
+      ],
+      "settledHere": [
+        "Cheguei a esta vila e a seus habitantes. Eles me pediram para =^:villageTask.!random=."
+      ],
+      "villageTask": [
+        "empregar minhas habilidades marciais e proteger a vila"
+      ],
+      "introDialog": [
+        "Cuide-se, =spice:commonPhrases.adventurer.!random=.",
+        "Viva e beba, =spice:commonPhrases.adventurer.!random=.",
+        "Fique longe de encrenca, =spice:commonPhrases.adventurer.!random=.",
+        "Estou de olho em você, =spice:commonPhrases.adventurer.!random=."
+      ]
+    },
+    "merchant": {
+      "reasonIBecame": [
+        "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
+      ],
+      "settledHere": [
+        "Cheguei a esta vila e a seus habitantes, e decidi =^:villageTask.!random=."
+      ],
+      "villageTask": [
+        "abrir uma loja para meu ofício"
+      ]
+    },
+    "tinker": {
+      "reasonIBecame": [
+        "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
+      ],
+      "settledHere": [
+        "Cheguei a esta vila e a seus habitantes, e decidi =^:villageTask.!random=."
+      ],
+      "villageTask": [
+        "abrir uma oficina e consertar as engenhocas da vila"
+      ]
+    },
+    "apothecary": {
+      "reasonIBecame": [
+        "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
+      ],
+      "settledHere": [
+        "Cheguei a esta vila e a seus habitantes, e decidi =^:villageTask.!random=."
+      ],
+      "villageTask": [
+        "abrir uma loja e misturar elixires"
+      ]
+    },
+    "villager": {
+      "reasonIBecame": [
+        "=spice:villages.grewTiredOf.!random|capitalize=. =^:settledHere.!random|capitalize="
+      ],
+      "settledHere": [
+        "Cheguei a esta vila e a seus habitantes, e decidi =^:villageTask.!random=."
+      ],
+      "villageTask": [
+        "me estabelecer"
+      ]
+    },
+    "pet": {
+      "originStorySingle": [
+        "=petName|capitalize= simplesmente apareceu um dia e começou =villageActivity=.",
+        "=sample.They= simplesmente apareceu um dia e começou =villageActivity=.",
+        "=sample.They've= been here for as long as I remember, =villageActivity=.",
+        "=petName|capitalize= =sample.verb:ter= estado aqui desde que me lembro, =villageActivity=.",
+        "=petName|capitalize=? Quem sabe.",
+        "Pergunte você mesmo a =sample.them=.",
+        "Talvez =sample.they= tenha achado que =sample.they= poderia encontrar =valuedOre= aqui.",
+        "Ah, =petName|capitalize=? Suponho que por causa do amor =sample.their= por =spice.entity:sacredThing=."
+      ],
+      "originStoryMultiple": [
+        "=petNames.andList|capitalize= simplesmente apareceram um dia e começaram =villageActivity=.",
+        "Simplesmente apareceram um dia e começaram =villageActivity=.",
+        "Estão aqui desde que me lembro, =villageActivity=.",
+        "=petNames.andList|capitalize= estão aqui desde que me lembro, =villageActivity=.",
+        "=petNames.andList|capitalize=? Quem sabe.",
+        "Pergunte a eles mesmo.",
+        "Talvez achassem que poderiam encontrar =valuedOre= aqui.",
+        "Ah, =petNames.andList=? Suponho que pelo amor deles por =spice.entity:sacredThing=."
+      ]
+    }
+  }
+}

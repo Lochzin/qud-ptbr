@@ -1,0 +1,583 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="ModFilters Display Adjective" ID="{{Y|filters}}" OrderAdjust="0">{{Y|com filtros}}</string>
+  <string Context="ModFilters Short Description" ID="Fitted with filters: This item protects against breathing in dangerous gases.">Com filtros: este item protege contra a inalação de gases perigosos.</string>
+  <string Context="ModFlaming Techscanning NameForStatus" ID="HeatingElement">HeatingElement</string>
+  <string Context="ModFlaming Display Adjective" ID="{{fiery|flaming}}" OrderAdjust="0">{{fiery|flamejante}}</string>
+  <string Context="ModFlaming Description Tier&gt;0" ID="Flaming: When powered, this weapon deals an additional =damageRange= heat damage on hit.">Flamejante: quando energizada, esta arma causa =damageRange= de dano de calor adicional ao acertar.</string>
+  <string Context="ModFlaming Description Tier Zero" ID="Flaming: When powered, this weapon deals additional heat damage on hit.">Flamejante: quando energizada, esta arma causa dano de calor adicional ao acertar.</string>
+  <string Context="ModFlaming Instance Description" ID="Flaming: When powered, this weapon deals an additional =damageRange= heat damage on hit.">Flamejante: quando energizada, esta arma causa =damageRange= de dano de calor adicional ao acertar.</string>
+  <string Context="ModFlexiweaved Display Adjective" ID="flexiweaved(=modLevel=)" OrderAdjust="0">flexitramado(=modLevel=)</string>
+  <string Context="ModFlexiweaved Description Tier&gt;0" ID="Flexiweaved: This item's DV penalty is reduced by =modLevel=.">Flexitramado: a penalidade de DV deste item é reduzida em =modLevel=.</string>
+  <string Context="ModFlexiweaved Description Tier Zero" ID="Flexiweaved: This item's DV penalty is reduced.">Flexitramado: a penalidade de DV deste item é reduzida.</string>
+  <string Context="ModFreezing Techscanning NameForStatus" ID="HeatPump">HeatPump</string>
+  <string Context="ModFreezing Display Adjective" ID="{{freezing|freezing}}" OrderAdjust="0">{{freezing|congelante}}</string>
+  <string Context="ModFreezing Description Tier&gt;0" ID="Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.">Congelante: quando energizada, esta arma causa =damageRange= de dano de frio adicional ao acertar.</string>
+  <string Context="ModFreezing Description Tier Zero" ID="Freezing: When powered, this weapon deals additional cold damage on hit.">Congelante: quando energizada, esta arma causa dano de frio adicional ao acertar.</string>
+  <string Context="ModFreezing Instance Description" ID="Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.">Congelante: quando energizada, esta arma causa =damageRange= de dano de frio adicional ao acertar.</string>
+  <string Context="ModGearbox Description" ID="Gearbox: Has mechanical power transmission components installed.">Caixa de engrenagens: possui componentes mecânicos de transmissão de força instalados.</string>
+  <string Context="ModGesticulating Display Adjective" ID="{{m|gesticulating}}" OrderAdjust="0">{{m|gesticulante}}</string>
+  <string Context="ModGesticulating Description" ID="Gesticulating: This item grants +=bonus= =strength.Name= but disallows the use of the Floating Nearby equipment slot.">Gesticulante: este item concede +=bonus= de =strength.Name=, mas impede o uso do espaço de equipamento Flutuando por Perto.</string>
+  <string Context="ModGigantic Techscanning NameForStatus" ID="MassEnhancement">MassEnhancement</string>
+  <string Context="ModGigantic DisplayName Adjective" ID="gigantic" OrderAdjust="-20">gigante</string>
+  <string Context="ModGigantic Description" ID="Gigantic: This item is much heavier than usual and can only be equipped by gigantic creatures.">Gigante: este item é muito mais pesado que o normal e só pode ser equipado por criaturas gigantes.</string>
+  <string Context="ModGigantic GetDescription" ID="Gigantic: =subject.modGiganticDescription=">Gigante: =subject.modGiganticDescription=</string>
+  <string Context="ModGlassArmor Armor Type" ID="glass">vidro</string>
+  <string Context="ModGlassArmor Damage MessageTemplate" ID="=target.Does:take= =amount= damage from the glass armor.">=target.Does:sofrer= =amount= de dano da armadura de vidro.</string>
+  <string Context="ModGlassArmor Damage MessageTemplate" ID="=target.Does:take= =amount= damage from =origin.its= glass armor.">=target.Does:sofrer= =amount= de dano da armadura de vidro =origin.possessiveAfter=.</string>
+  <string Context="ModGlassArmor Reflect" ID="=subject.Does:reflect= =amount= damage back at =object.the.name=.">=subject.Does:refletir= =amount= de dano de volta =object.a.the.name=.</string>
+  <string Context="ModGlassArmor Short Description" ID="Reflects =tier=% damage back at your attackers, rounded up.">Reflete =tier=% do dano de volta contra seus atacantes, arredondado para cima.</string>
+  <string Context="ModGlazed Short Description" ID="=chance=% chance to dismember on hit.">=chance=% de chance de desmembrar ao acertar.</string>
+  <string Context="ModHardened Techscanning NameForStatus" ID="ElectromagneticShielding">ElectromagneticShielding</string>
+  <string Context="ModHardened Display Adjective" ID="{{mercurial|electromagnetic}} shielding" OrderAdjust="0">blindagem {{mercurial|eletromagnética}}</string>
+  <string Context="ModHardened Description" ID="Electromagnetic shielding: This item is immune to electromagnetic pulses and magnetic pull.">Blindagem eletromagnética: este item é imune a pulsos eletromagnéticos e à atração magnética.</string>
+  <string Context="ModHeatSeeking Techscanning NameForStatus" ID="Homing">Homing</string>
+  <string Context="ModHeatSeeking Display Adjective" ID="homing" OrderAdjust="0">autoguiado</string>
+  <string Context="ModHeatSeeking Description" ID="Homing: This weapon ignores DV.">Autoguiado: esta arma ignora o DV.</string>
+  <string Context="ModHighCapacity Techscanning NameForStatus" ID="HighCapacityStorage">HighCapacityStorage</string>
+  <string Context="ModHighCapacity Display Adjective" ID="{{c|high-capacity}}" OrderAdjust="0">{{c|de alta capacidade}}</string>
+  <string Context="ModHighCapacity Description" ID="High-capacity: This item has increased charge capacity.">De alta capacidade: este item tem capacidade de carga aumentada.</string>
+  <string Context="ModIlluminated Display Adjective" ID="[{{illuminated|illuminated}}]" OrderAdjust="0">[{{illuminated|iluminado}}]</string>
+  <string Context="ModIlluminated Description" ID="Illuminated: This book is adorned with decorative marginalia and illustrations. It's worth 30% more.">Iluminado: este livro é adornado com marginália decorativa e iluminuras. Vale 30% a mais.</string>
+  <string Context="ModInduction Display Adjective" ID="{{Y|induction}}" OrderAdjust="0">{{Y|de indução}}</string>
+  <string Context="ModInduction Description" ID="Induction: This item may be charged at induction charging stations.">De indução: este item pode ser carregado em estações de carga por indução.</string>
+  <string Context="ModJacked Display Adjective" ID="{{c|jacked}}" OrderAdjust="0">{{c|plugado}}</string>
+  <string Context="ModJacked Description" ID="Jacked: When equipped by a robot, cyborg, or mutant with the ability to generate electricity or access to grid power, this item can draw power.">Plugado: quando equipado por um robô, ciborgue ou mutante capaz de gerar eletricidade ou com acesso à rede elétrica, este item pode consumir energia.</string>
+  <string Context="ModJewelEncrusted Display Adjective" ID="jewel-encrusted" OrderAdjust="-20">incrustado de joias</string>
+  <string Context="ModJewelEncrusted Description" ID="Jewel-Encrusted: This item is much more valuable than usual and grants the wearer =amount.signed= reputation with water barons.">Incrustado de joias: este item vale muito mais que o normal e concede a quem o usa =amount.signed= de reputação com os barões da água.</string>
+  <string Context="ModLacquered Display Adjective" ID="{{lacquered|lacquered}}" OrderAdjust="-5">{{lacquered|laqueado}}</string>
+  <string Context="ModLacquered Description" ID="Lacquered: This item repels liquids and cannot rust.">Laqueado: este item repele líquidos e não enferruja.</string>
+  <string Context="ModLanterned Display Adjective" ID="{{lanterned|lanterned}}" OrderAdjust="0">{{lanterned|com lanterna}}</string>
+  <string Context="ModLanterned Description" ID="Lanterned: This item provides light.">Com lanterna: este item fornece luz.</string>
+  <string Context="ModLiquidCooled Techscanning NameForStatus" ID="CoolantSystem">CoolantSystem</string>
+  <string Context="ModLiquidCooled Empty Colorful Volume" ID=" [{{=color=|empty}}]" Value=" [{{=color=|vazio}}]" />
+  <string Context="ModLiquidCooled Empty Colorless Volume" ID=" [empty]" Value=" [vazio]" />
+  <string Context="ModLiquidCooled Colorful Volume" ID=" [{{=color=|=amount=}}]" Value=" [{{=color=|=amount=}}]" />
+  <string Context="ModLiquidCooled Colorless Volume" ID=" [=amount=]" Value=" [=amount=]" />
+  <string Context="ModLiquidCooled NonPure Colorful Volume" ID=" [{{=color=|?}}]" Value=" [{{=color=|?}}]" />
+  <string Context="ModLiquidCooled NonPure Colorless Volume" ID=" [?]" Value=" [?]" />
+  <string Context="ModLiquidCooled Already Full" ID="=subject.Does:are= already full of =volume.liquid.name=.">=subject.Does:ter= o reservatório já cheio de =volume.liquid.name=.</string>
+  <string Context="ModLiquidCooled No Necessary Liquid" ID="You have no =liquid.name|strip= for =object.the.name=.">Você não tem =liquid.name|strip= para =object.the.name=.</string>
+  <string Context="ModLiquidCooled Liquid Dump Message" ID="You dump the =volume.liquid.name= out of =object.the.name=.">Você despeja =volume.liquid.name= para fora =object.de.the.name=.</string>
+  <string Context="ModLiquidCooled Liquid Fill =snapshotName= Before Loading" ID="=subject.the.name=">=subject.the.name=</string>
+  <string Context="ModLiquidCooled Liquid Fill Message" ID="You=partial.if: partially:= fill =snapshotName= with =volume.liquid.name=.">Você=partial.if: partially:= enche =snapshotName= com =volume.liquid.name=.</string>
+  <string Context="ModLiquidCooled Display Adjective" ID="{{=liquid.color=|liquid-cooled}}" OrderAdjust="0">{{=liquid.color=|refrigerado a líquido}}</string>
+  <string Context="ModLiquidCooled Ask Amount Popup" ID="Supply =host.the.name= with how many drams of your =liquid.name|strip=? (max=equals==amount=)">Quantos dracmas do seu =liquid.name|strip= abastecer em =host.the.name=? (max=equals==amount=)</string>
+  <string Context="ModLiquidCooled No Liquid For Host" ID="You have no =liquid.name|strip= to supply =host.the.name= with.">Você não tem =liquid.name|strip= para abastecer =host.the.name=.</string>
+  <string Context="ModLiquidCooled Host Full" ID="=host.Does:have= no room for more =liquid.name|strip=.">=host.Does:estar= sem espaço para mais =liquid.name|strip=.</string>
+  <string Context="ModLiquidCooled Transfer Message" ID="=owner.Does:transfer= =amount.things:dram= of =liquid.name|strip= to =host.aForNPCSubject.name#owner=.">=owner.Does:transferir= =amount.things:dracma= de =liquid.name|strip= para =host.aForNPCSubject.name#owner=.</string>
+  <string Context="ModLiquidCooled Description" ID="Liquid-cooled: This weapon's rate of fire is increased, but it requires pure water to function. When fired, there's a one in =chance= chance that 1 dram is consumed.">Refrigerado a líquido: a cadência de tiro desta arma é aumentada, mas ela exige água pura para funcionar. Ao disparar, há 1 chance em =chance= de que 1 dracma seja consumido.</string>
+  <string Context="ModLiquidCooled Instance Description" ID="Liquid-cooled: This weapon's rate of fire is increased by =fireBonus=, but =subject.it.does:require= =mustBePure.if:pure :==liquid.name|strip= to function. When fired, there's a one in =chance= chance that 1 dram is consumed.">Refrigerada a líquido: a cadência de tiro desta arma aumenta em =fireBonus=, mas =subject.it.does:exigir= =liquid.name|strip==mustBePure.if: de alta pureza:= para funcionar. Ao disparar, há uma chance em =chance= de que 1 dracma seja consumido.</string>
+  <string Context="ModLiquidCooled Status Message Input Missing" ID="=subject.Does:emit= a grinding noise.">=subject.Does:emitir= um ruído de rangido.</string>
+  <string Context="ModLiquidCooled Status Message" ID="=subject.Does:are= =statusPhrase=.">=subject.Does:estar= =statusPhrase=.</string>
+  <string Context="ModMagnetized Techscanning NameForStatus" ID="MagLev">MagLev</string>
+  <string Context="ModMagnetized Display Adjective" ID="magnetized" OrderAdjust="-5">magnetizado</string>
+  <string Context="ModMagnetized Cant Float" ID="=subject.Does:are= not able to float right now.">=subject.Does:estar= incapaz de flutuar agora.</string>
+  <string Context="ModMagnetized Description" ID="Magnetized: This item floats around you.">Magnetizado: este item flutua ao seu redor.</string>
+  <string Context="ModMagnetic Falls Down Picked Up" ID="=subject.Does:fall= to the ground; you pick =subject.them= up.">=subject.Does:cair= no chão; você pega =subject.them= de volta.</string>
+  <string Context="ModMagnetic Falls Down" ID="=subject.Does:fall= to the ground.">=subject.Does:cair= no chão.</string>
+  <string Context="ModMasterwork Display Adjective" ID="{{Y|masterwork}}" OrderAdjust="-20">{{Y|obra-prima}}</string>
+  <string Context="ModMasterwork Description" ID="Masterwork: This weapon scores critical hits =bonus=% of the time instead of 5%.">Obra-prima: esta arma faz acertos críticos em =bonus=% das vezes, em vez de 5%.</string>
+  <string Context="ModMercurial Techscanning NameForStatus" ID="ReactiveTeleporter">ReactiveTeleporter</string>
+  <string Context="ModMercurial Display Adjective" ID="{{Y|mercurial}}" OrderAdjust="0">{{Y|mercurial}}</string>
+  <string Context="ModMercurial Instance Description Assured" ID="Mercurial: Teleports the user to safety upon taking damage.">Mercurial: teletransporta o usuário para um lugar seguro ao sofrer dano.</string>
+  <string Context="ModMercurial Instance Description Chance" ID="Mercurial: Teleports the user to safety upon taking damage (=chance=% chance).">Mercurial: teletransporta o usuário para um lugar seguro ao sofrer dano (=chance=% de chance).</string>
+  <string Context="ModMetered Techscanning NameForStatus" ID="ChargeMeter">ChargeMeter</string>
+  <string Context="ModMetered Display Adjective" ID="{{c|metered}}" OrderAdjust="0">{{c|com medidor}}</string>
+  <string Context="ModMetered Description" ID="Metered: This item has a readout displaying its charge percentage.">Com medidor: este item tem um visor que mostra a porcentagem de carga.</string>
+  <string Context="ModMorphogenetic Techscanning NameForStatus" ID="MorphogeneticResonator">MorphogeneticResonator</string>
+  <string Context="ModMorphogenetic Display Adjective" ID="{{m|morphogenetic}}" OrderAdjust="0">{{m|morfogenético}}</string>
+  <string Context="ModMorphogenetic Description" ID="Morphogenetic: When powered and used to perform a successful, damaging hit, this weapon attempts to daze all other creatures of the same species as your target on the local map. Compute power on the local lattice increases the strength of this effect.">Morfogenético: quando energizada e usada para dar um golpe bem-sucedido que cause dano, esta arma tenta atordoar todas as outras criaturas da mesma espécie do seu alvo no mapa local. O poder de computação da rede local aumenta a força deste efeito.</string>
+  <string Context="ModMorphogenetic Shock Message" ID="A weird=analgesic.if::, painful= shock reverberates through you.">Um choque estranho=analgesic.if::, doloroso= reverbera por você.</string>
+  <string Context="ModNanon Techscanning NameForStatus" ID="Nanon">Nanon</string>
+  <string Context="ModNanon Display Adjective" ID="{{K|nanon}}" OrderAdjust="0">{{K|nanon}}</string>
+  <string Context="ModNanon Description" ID="Nanon: This weapon has a chance to dismember on penetration.">Nanon: esta arma tem chance de desmembrar ao penetrar.</string>
+  <string Context="ModNanon Description Non Zero Tier Single" ID="Nanon: =high=% chance to dismember on penetration">Nanon: =high=% de chance de desmembrar ao penetrar</string>
+  <string Context="ModNanon Description Non Zero Tier Single" ID="Nanon: =low=-=high=% chance to dismember on penetration">Nanon: =low=-=high=% de chance de desmembrar ao penetrar</string>
+  <string Context="ModNanon Instance Description" ID="Nanon: =chance=% chance to dismember upon penetration">Nanon: =chance=% de chance de desmembrar ao penetrar</string>
+  <string Context="ModNav Display Adjective" ID="{{r|nav}}" OrderAdjust="0">{{r|de navegação}}</string>
+  <string Context="ModNav Description" ID="Nav: When powered and booted up, this item enhances navigation.">De navegação: quando energizado e inicializado, este item melhora a navegação.</string>
+  <string Context="ModNulling Display Adjective" ID="{{K|nulling}}" OrderAdjust="0">{{K|anulador}}</string>
+  <string Context="ModNulling Generic Description" ID="Nulling: When powered on a weapon, this item astrally burdens its target on hit. When powered on a piece of armor or shield, this item astrally burdens its wearer. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: quando energizado numa arma, este item sobrecarrega astralmente o alvo ao acertar. Quando energizado numa armadura ou escudo, este item sobrecarrega astralmente quem o usa. O poder de computação da rede local aumenta a eficácia deste efeito.</string>
+  <string Context="ModNulling Armor Description" ID="Nulling: When powered, this armor astrally burdens its wearer. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: quando energizada, esta armadura sobrecarrega astralmente quem a usa. O poder de computação da rede local aumenta a eficácia deste efeito.</string>
+  <string Context="ModNulling Shield Description" ID="Nulling: When powered, this shield astrally burdens its wielder. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: quando energizado, este escudo sobrecarrega astralmente quem o empunha. O poder de computação da rede local aumenta a eficácia deste efeito.</string>
+  <string Context="ModNulling Weapon Description" ID="Nulling: When powered, this weapon astrally burdens its target on hit. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: quando energizada, esta arma sobrecarrega astralmente o alvo ao acertar. O poder de computação da rede local aumenta a eficácia deste efeito.</string>
+  <string Context="ModOverloaded Techscanning NameForStatus" ID="PowerRegulator">PowerRegulator</string>
+  <string Context="ModOverloaded Display Adjective" ID="{{overloaded|overloaded}}" OrderAdjust="-20">{{overloaded|sobrecarregado}}</string>
+  <string Context="ModOverloaded Description" ID="Overloaded: This item has increased performance but consumes extra charge, generates heat when used, and has a chance to break relative to its charge draw.">Sobrecarregado: este item tem desempenho aumentado, mas consome carga extra, gera calor ao ser usado e tem chance de quebrar proporcional ao seu consumo de carga.</string>
+  <string Context="ModPadded Techscanning NameForStatus" ID="Padding">Padding</string>
+  <string Context="ModPadded Description Adjective" ID="padded" OrderAdjust="0">acolchoado</string>
+  <string Context="ModPadded Stun Resist Particle Text" ID="Resisted stun!">Resistiu ao atordoamento!</string>
+  <string Context="ModPadded Daze Resist Particle Text" ID="Resisted daze!">Resistiu à desorientação!</string>
+  <string Context="ModPadded Soften Message" ID="=subject.The.name's:withTitles= padding softened the blow.">O acolchoado =subject.the.name's:withTitles= amorteceu o golpe.</string>
+  <string Context="ModPadded Description" ID="Padded: This item grants =protectionChance.a.number=% chance to prevent daze or stun effects, and it doubles the chance for the wearer to shake off daze and stun effects with the Shake It Off skill power.">Acolchoado: este item concede =protectionChance.a.number=% de chance de evitar efeitos de tontura ou atordoamento, e dobra a chance de quem o veste se livrar desses efeitos com o poder da perícia Sacudir a Poeira.</string>
+  <string Context="ModPainted Description Adjective" ID="{{painted|painted}}" OrderAdjust="0">{{painted|pintado}}</string>
+  <string Context="Painted Postfix" ID="Painted: This item is painted with a scene from the life of the ancient =sultanTerm= {{magenta|=sultan=}}:&#10;&#10;=painting=" Value="Pintado: este item traz pintada uma cena da vida do antigo =sultanTerm= {{magenta|=sultan=}}:&#10;&#10;=painting=" />
+  <string Context="ModPainted Story Marred" ID="&lt;marred and unreadable&gt;">&lt;danificado e ilegível&gt;</string>
+  <string Context="ModPhaseConjugate" ID="{{K|phase-conjugate}}" OrderAdjust="0">{{K|de fase conjugada}}</string>
+  <string Context="ModPhaseConjugate Description" ID="Phase-conjugate: This explosive shifts phase immediately before detonating.">De fase conjugada: este explosivo muda de fase imediatamente antes de detonar.</string>
+  <string Context="ModPhaseHarmonic Techscanning NameForStatus" ID="PhaseRegulator">PhaseRegulator</string>
+  <string Context="ModPhaseHarmonic Display Adjective" ID="{{phase-harmonic|phase-harmonic}}" OrderAdjust="0">{{phase-harmonic|harmônico de fase}}</string>
+  <string Context="ModPhaseHarmonic Description" ID="Phase-Harmonic: This weapon can affect both in-phase and out-of-phase objects.">Harmônico de fase: esta arma pode afetar objetos tanto em fase quanto fora de fase.</string>
+  <string Context="ModPiping Display Adjective" ID="piping" OrderAdjust="0">encanado</string>
+  <string Context="ModPiping Description" ID="Piping: Has hydraulic pipes installed.">Encanado: possui tubulações hidráulicas instaladas.</string>
+  <string Context="ModPolarized Display Adjective" ID="{{polarized|polarized}}" OrderAdjust="0">{{polarized|polarizado}}</string>
+  <string Context="ModPolarized Description" ID="Polarized: The item offers protection against visual flash effects.">Polarizado: o item oferece proteção contra efeitos de clarão visual.</string>
+  <string Context="ModPsionic Display Adjective" ID="{{psionic|psionic}}" OrderAdjust="0">{{psionic|psiônico}}</string>
+  <string Context="ModPsionic Display Remaining" ID="(=remainingDesc=)" OrderAdjust="-40">(=remainingDesc=)</string>
+  <string Context="ModPsionic Disappear Message" ID="=subject.Does:disappear=.">=subject.Does:desaparecer=.</string>
+  <string Context="ModPsionic Description" ID="Psionic: This weapon uses the wielder's Ego modifier for penetration bonus instead of Strength mod and attacks MA instead of AV. It will dissipate from the corporeal realm after some use.">Psiônico: esta arma usa o modificador de Ego de quem a empunha como bônus de penetração, em vez do modificador de Força, e ataca a MA em vez do AV. Ela se dissipará do plano corpóreo depois de algum uso.</string>
+  <string Context="ModPsionic Remaining Adjective Full" ID="substantial">substancial</string>
+  <string Context="ModPsionic Remaining Adjective Near Full" ID="lambent">trêmulo</string>
+  <string Context="ModPsionic Remaining Adjective Near Empty" ID="tenuous">tênue</string>
+  <string Context="ModPsionic Remaining Adjective Empty" ID="insubstantial">insubstancial</string>
+  <string Context="ModQuantumReverb Techscanning NameForStatus" ID="QuantumReverb">QuantumReverb</string>
+  <string Context="ModQuantumReverb Hologram Display Name" ID="hologram of =subject.a.name=">holograma de =subject.a.name=</string>
+  <string Context="ModQuantumReverb Hologram Description" ID="Light stammers in parallax to form the image of an object. =subject.description.short=">A luz gagueja em paralaxe para formar a imagem de um objeto. =subject.description.short=</string>
+  <string Context="ModQuantumReverb Hologram Appear Message" ID="=subject.A.name= =subject.verb:appear=.">=subject.A.name= =subject.verb:aparecer=.</string>
+  <string Context="ModQuantumReverb Display Adjective" ID="{{quantumreverb|quantum reverb}}" OrderAdjust="0">{{quantumreverb|reverberação quântica}}</string>
+  <string Context="ModQuantumReverb Description" ID="Quantum reverb: When fired, this weapon creates a hologram of its wielder who continues to fire along the same path.">Reverberação quântica: ao disparar, esta arma cria um holograma de quem a empunha, que continua a disparar pela mesma trajetória.</string>
+  <string Context="ModRadioPowered Display Adjective" ID="{{C|radio-powered}}" OrderAdjust="0">{{C|alimentado por rádio}}</string>
+  <string Context="ModRadioPowered Description" ID="Radio-powered: This item can be recharged via broadcast power.">Alimentado por rádio: este item pode ser recarregado por energia transmitida.</string>
+  <string Context="ModRecycling Display Adjective" ID="{{B|recycling}}" OrderAdjust="0">{{B|reciclador}}</string>
+  <string Context="ModRecycling Description With Liquid Volume" ID="Recycling: This item collects, purifies, and stores up to =max.cardinal.things:dram= of the wearer's wastewater.">Reciclagem: este item coleta, purifica e armazena até =max.cardinal.things:dracma= das águas servidas de quem o veste.</string>
+  <string Context="ModRecycling Description Without Liquid Volume" ID="Recycling: This item collects and purifies the wearer's wastewater.">Reciclador: este item coleta e purifica a água residual de quem o usa.</string>
+  <string Context="ModRefractive Display Adjective" ID="{{refractive|refractive}}" OrderAdjust="0">{{refractive|refrativo}}</string>
+  <string Context="ModRefractive Description" ID="Refractive: This item has a chance to refract light-based attacks.">Refrativo: este item tem chance de refratar ataques baseados em luz.</string>
+  <string Context="ModRefractive Instance Description" ID="Refractive: This item has =refractChance.a.number=% chance to refract light-based attacks.">Refrativo: este item tem =refractChance.a.number=% de chance de refratar ataques baseados em luz.</string>
+  <string Context="ModReinforced Display Adjective" ID="reinforced" OrderAdjust="0">reforçado</string>
+  <string Context="ModReinforced Description" ID="Reinforced: +1 AV">Reforçado: +1 AV</string>
+  <string Context="ModRelicFreezing Techscanning NameForStatus" ID="HeatPump">HeatPump</string>
+  <string Context="ModRelicFreezing Description Tier Positive" ID="Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.">Congelante: quando energizada, esta arma causa =damageRange= de dano de frio adicional ao acertar.</string>
+  <string Context="ModRelicFreezing Description Tier Zero" ID="Freezing: When powered, this weapon deals additional cold damage on hit.">Congelante: quando energizada, esta arma causa dano de frio adicional ao acertar.</string>
+  <string Context="ModRelicFreezing Instance Description" ID="Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.">Congelante: quando energizada, esta arma causa =damageRange= de dano de frio adicional ao acertar.</string>
+  <string Context="ModScaled Display Adjective" ID="{{scaled|scaled}}" OrderAdjust="0">{{scaled|escamado}}</string>
+  <string Context="ModScaled Description" ID="Scaled: This item grants the wearer reputation with unshelled reptiles.">Escamado: este item concede a quem o usa reputação com os répteis sem casco.</string>
+  <string Context="ModScaled Instance Description" ID="Scaled: This item grants the wearer =bonus.signed= reputation with unshelled reptiles.">Escamado: este item concede a quem o usa =bonus.signed= de reputação com os répteis sem casco.</string>
+  <string Context="ModScoped Display Adjective" ID="scoped" OrderAdjust="0">com luneta</string>
+  <string Context="ModScoped Description" ID="Scoped: This weapon has increased accuracy.">Com luneta: esta arma tem precisão maior.</string>
+  <string Context="ModSereneVisage Techscanning NameForStatus" ID="SereneVisage">SereneVisage</string>
+  <string Context="ModSereneVisage Display Adjective" ID="{{Y|serene}} visage" OrderAdjust="0">semblante {{Y|sereno}}</string>
+  <string Context="ModSereneVisage Description" ID="Serene visage: This item grants bonus Willpower, and reduces the cooldown of Meditate by 40 rounds. It requires both the head and face to wear.">Semblante sereno: este item concede Vontade de bônus e reduz em 40 rodadas a recarga de Meditar. Exige tanto a cabeça quanto o rosto para ser usado.</string>
+  <string Context="ModSerrated Display Adjective" ID="{{Y|serra{{R|t}}ed}}" OrderAdjust="0">{{Y|serri{{R|l}}hado}}</string>
+  <string Context="ModSerrated Description" ID="Serrated: This weapon has a chance to dismember opponents.">Serrilhado: esta arma tem chance de desmembrar oponentes.</string>
+  <string Context="ModSerrated Instance Description" ID="Serrated: This weapon has =chance.a.number=% chance to dismember opponents.">Serrilhado: esta arma tem =chance.a.number=% de chance de desmembrar oponentes.</string>
+  <string Context="ModSharp Techscanning NameForStatus" ID="EdgeEnhancement">EdgeEnhancement</string>
+  <string Context="ModSharp Display Adjective" ID="sharp" OrderAdjust="-20">afiado</string>
+  <string Context="ModSharp Description" ID="Sharp: +1 to penetration rolls">Afiado: +1 nas rolagens de penetração</string>
+  <string Context="ModSixFingered Display Adjective" ID="{{G|six-fingered}}">{{G|de seis dedos}}</string>
+  <string Context="ModSixFingered Description" ID="Six-Fingered: +1 Agility">De seis dedos: +1 de Agilidade</string>
+  <string Context="ModSixFingered Instance Description" ID="Six-Fingered: =amount.signed= Agility">De seis dedos: =amount.signed= de Agilidade</string>
+  <string Context="ModSlender Display Adjective" ID="slender" OrderAdjust="-20">esguio</string>
+  <string Context="ModSlender Description" ID="Slender: This item weighs less than normal.">Esguio: este item pesa menos que o normal.</string>
+  <string Context="ModSnailEncrusted Display Adjective" ID="{{snail-encrusted|snail-encrusted}}" OrderAdjust="0">{{snail-encrusted|incrustado de caramujos}}</string>
+  <string Context="ModSnailEncrusted Description" ID="Snail-Encrusted: This item is crawling with tiny snails and grants the wearer reputation with mollusks.">Incrustado de caramujos: este item fervilha de caramujinhos e concede a quem o usa reputação com os moluscos.</string>
+  <string Context="ModSnailEncrustedDescription" ID="Snail-Encrusted: This item is crawling with tiny snails and grants the wearer =amount.signed= reputation with mollusks.">Incrustado de caramujos: este item fervilha de caramujinhos e concede a quem o usa =amount.signed= de reputação com os moluscos.</string>
+  <string Context="ModSpiked Techscanning NameForStatus" ID="PenetrationModule">PenetrationModule</string>
+  <string Context="ModSpiked ShieldSlamDamage ExtraDesc (default)" ID="+bleeding">+sangramento</string>
+  <string Context="ModSpiked Display Adjective" ID="{{spiked|spiked}}" OrderAdjust="5">{{spiked|cravejado de pontas}}</string>
+  <string Context="ModSpiked Description" ID="Spiked: This item causes additional bleeding damage.">Cravejado de pontas: este item causa dano adicional de sangramento.</string>
+  <string Context="ModSpiked Description Shield" ID="Spiked: This item adds bonus damage to Shield Slam equal to your Strength modifier and causes your target to bleed.">Cravejado de pontas: este item adiciona ao Pancada de Escudo dano de bônus igual ao seu modificador de Força e faz o alvo sangrar.</string>
+  <string Context="ModSpiked Description Unarmed" ID="Spiked: Unarmed attacks performed while this item is equipped cause bleeding.">Cravejado de pontas: ataques desarmados feitos com este item equipado causam sangramento.</string>
+  <string Context="ModSpringLoaded Techscanning NameForStatus" ID="MobilityAssist">MobilityAssist</string>
+  <string Context="ModSpringLoaded Display Adjective" ID="spring-loaded" OrderAdjust="0">com molas</string>
+  <string Context="ModSpringLoaded Description" ID="Spring-loaded: This item grants bonus move speed.">Com molas: este item concede velocidade de movimento de bônus.</string>
+  <string Context="ModSturdy Techscanning NameForStatus" ID="StructuralSupport">StructuralSupport</string>
+  <string Context="ModSturdy Display Adjective" ID="sturdy" OrderAdjust="0">robusto</string>
+  <string Context="ModSturdy Description" ID="Sturdy: This item cannot break or crack, though it can still be destroyed.">Robusto: este item não quebra nem racha, embora ainda possa ser destruído.</string>
+  <string Context="ModSturdy Instance Description Can't Be Damaged" ID="Sturdy: This item cannot break or crack.">Robusto: este item não quebra nem racha.</string>
+  <string Context="ModSturdy Instance Description" ID="Sturdy: This item cannot break or crack, though it can still be destroyed.">Robusto: este item não quebra nem racha, embora ainda possa ser destruído.</string>
+  <string Context="ModSuspensor Display Adjective" ID="{{watery|suspensors}}" OrderAdjust="0">{{watery|com suspensores}}</string>
+  <string Context="ModSuspensor Description" ID="Fitted with suspensors: When powered, this item is weightless.">Com suspensores: quando energizado, este item não tem peso.</string>
+  <string Context="ModTerrifyingVisage Techscanning NameForStatus" ID="TerrifyingVisage">TerrifyingVisage</string>
+  <string Context="ModTerrifyingVisage Display Adjective" ID="{{K|terrifying}} visage" OrderAdjust="0">semblante {{K|aterrador}}</string>
+  <string Context="ModTerrifying Visage Description" ID="Terrifying visage: This item reduces the cooldowns of =berateName=, =intimidateName=, and =menacingStareName= by 10 rounds. It requires both the head and face to wear.">Semblante aterrador: este item reduz em 10 rodadas as recargas de =berateName=, =intimidateName= e =menacingStareName=. Exige tanto a cabeça quanto o rosto para ser usado.</string>
+  <string Context="ModTransmuteOnHit Message" ID="=subject.Does:were= transmuted into =object.a.name=.">=subject.Does:virar= =object.a.name=.</string>
+  <string Context="ModTransmute =descriptionTerm=" ID="a gemstone">uma gema</string>
+  <string Context="ModTransmuteOnHit Description Small Chance" ID="Small chance to transmute an enemy into =descriptionTerm= on hit.">Pequena chance de transmutar um inimigo em =descriptionTerm= ao acertar.</string>
+  <string Context="ModTransmuteOnHit Description" ID="=chance=% chance to transmute an enemy into =descriptionTerm= on hit.">=chance=% de chance de transmutar um inimigo em =descriptionTerm= ao acertar.</string>
+  <string Context="ModTwoFaced Display Adjective" ID="two-faced" OrderAdjust="0">de duas caras</string>
+  <string Context="ModTwoFaced Description" ID="Two-faced: This item grants an additional face slot.">De duas caras: este item concede um espaço de rosto adicional.</string>
+  <string Context="ModVisor Techscanning NameForStatus" ID="Visor">Visor</string>
+  <string Context="ModVisored Display Adjective" ID="visored" OrderAdjust="0">com viseira</string>
+  <string Context="ModVisored Description" ID="Visored: +1 DV">Com viseira: +1 DV</string>
+  <string Context="ModWillowy Adjective" ID="willowy" OrderAdjust="0">delgado</string>
+  <string Context="ModWillowy ShortDescription" ID="Willowy: This item weighs much less than normal.">Delgado: este item pesa muito menos que o normal.</string>
+  <string Context="ModWired Techscanning NameForStatus" ID="Wiring">Wiring</string>
+  <string Context="ModWired Adjective" ID="{{c|wired}}" OrderAdjust="0">{{c|com fiação}}</string>
+  <string Context="ModWired Description" ID="Wired: Has electrical wiring.">Com fiação: possui fiação elétrica.</string>
+  <string Context="ModWooly Adjective" ID="{{Y|wooly}}" OrderAdjust="0">{{Y|lanoso}}</string>
+  <string Context="ModWooly Description" ID="Wooly: This item grants resistance to heat and cold.">Lanoso: este item concede resistência ao calor e ao frio.</string>
+  <string Context="ModImprovedMutationBase Mutation Display Name Snapshot" ID="=mutation.name=">=mutation.name=</string>
+  <string Context="ModImprovedMutationBase Description" ID="Grants you =mutationName= at level =tier=. If you already have =mutationName=, its level is increased by =tier=.">Concede a você =mutationName= no nível =tier=. Se você já tiver =mutationName=, o nível dela aumenta em =tier=.</string>
+  <string Context="ModImprovedBlock Techscanning NameForStatus" ID="ImprovedBlock">ImprovedBlock</string>
+  <string Context="ModImprovedBlock Description" ID="Your chance to block with shields is increased by 25%.">Sua chance de bloquear com escudos aumenta em 25%.</string>
+  <string Context="BaseMutation DefectMarker" ID="({{r|D}})">({{r|D}})</string>
+  <string Context="Amnesia Forgot Secret Message" ID="You feel like you forgot something important.">Você sente que esqueceu algo importante.</string>
+  <string Context="Amnesia Forgot Layout Message" ID="This place feels vaguely familiar.">Este lugar parece vagamente familiar.</string>
+  <string Context="BlinkingTic Blink Message" ID="You lurch suddenly!">Você dá um solavanco repentino!</string>
+  <string Context="Brittle Bones trigger message log" ID="You feel your bones fracture.">Você sente seus ossos se fraturarem.</string>
+  <string Context="Dystechnia Thing Explodes" ID="=subject.Does:explode=!">=subject.Does:explodir=!</string>
+  <string Context="ElectromagneticImpulse triggered message log" ID="You surge with energy!">Você é tomado por uma onda de energia!</string>
+  <string Context="EvilTwin Name Modifier" ID="Evil">Maligno</string>
+  <string Context="EvilTwin Presence Message" ID="{{c|You sense a sinister presence nearby.}}">{{c|Você sente uma presença sinistra por perto.}}</string>
+  <string Context="EvilTwin Short Description" ID="It's evil you.">É você, maligno.</string>
+  <string Context="EvilTwin Evil DisplayName" ID="=modifier|spaceAfter==subject.displayNameOnlyDirect=">=modifier|spaceAfter==subject.displayNameOnlyDirect=</string>
+  <string Context="HooksForFeet BlueprintName description variable" ID="=blueprint.name=">=blueprint.name=</string>
+  <string Context="IrritableGenome acts up" ID="=subject.The.name's= irritable genome acts up. =spentPointsReport.join: =">O genoma irritável =subject.the.name's= se agita. =spentPointsReport.join: =</string>
+  <string Context="Narcolepsy Doze Message" ID="=subject.Does:fall= asleep!">=subject.Does:adormecer=!</string>
+  <string Context="PsionicMigraines Cannot Equip Head" ID="Your head is too sensitive to wear that.">Sua cabeça é sensível demais para usar isso.</string>
+  <string Context="QuantumJitters Slip Message" ID="Your focus slips, causing you to dent spacetime in the local region.">Seu foco escorrega, fazendo você amassar o espaço-tempo na região.</string>
+  <string Context="SpontaneousCombustion triggered message log" ID="=subject.Does:erupt= into flames!">=subject.Does:irromper= em chamas!</string>
+  <string Context="Beguiling Pick Direction Title" ID="[Select a direction to beguile a creature]">[Selecione uma direção para seduzir uma criatura]</string>
+  <string ID="There are no valid targets in that square.">Não há alvos válidos nesse quadrado.</string>
+  <string Context="Beguiling Pick Creature" ID="Who would you like to beguile?">Quem você gostaria de seduzir?</string>
+  <string Context="Beguiling Fail Self-Target" ID="You can't beguile =player.itself=!">Você não pode seduzir =player.itself=!</string>
+  <string Context="Beguiling failure immune" ID="=object.Does:seem= utterly impervious to your charms.">=object.Does:parecer= totalmente imune aos seus encantos.</string>
+  <string Context="Beguiling failure already beguiled" ID="You have already beguiled =object.the.name=.">Você já enfeitiçou =object.the.name=.</string>
+  <string Context="Beguiling prompt already a follower" ID="=object.Does:are|strip= already your follower. Do you want to beguile =object.them= anyway?">=object.Does:ser|strip= já seu seguidor. Quer enfeitiçar =object.them= mesmo assim?</string>
+  <string Context="Beguiling failure lost contest" ID="You fail to outshine the current object of =object.the.name's:withTitles= affection.">Você não consegue ofuscar o atual objeto da afeição =object.the.name's:withTitles=.</string>
+  <string Context="Beguiling failure" ID="Your coquetry infuriates =object.the.name=.">Sua faceirice enfurece =object.the.name=.</string>
+  <string Context="Beguiling Active Ability Name" ID="Beguile Creature">Seduzir Criatura</string>
+  <string Context="Burgeoning Target Picker Title" ID="Burgeoning">Germinação</string>
+  <string Context="Burgeoning summon message log" ID="=subject.Does:impel= plants to burgeon from the ground!">=subject.Does:impelir= plantas a brotar do chão!</string>
+  <string Context="Burgeoning activated ability name" ID="Burgeoning">Germinação</string>
+  <string Context="Clairvoyance target picker title" ID="Clairvoyance">Clarividência</string>
+  <string Context="Clairvoyance activated message log" ID="=subject.Does:peer= into another space.">=subject.Does:espiar= outro espaço.</string>
+  <string Context="Clairvoyance VisionRadius stat, whole map" ID="whole map">mapa inteiro</string>
+  <string Context="Clairvoyance activated ability name" ID="Clairvoyance">Clarividência</string>
+  <string Context="Confusion TargetPicker Label" ID="Confusion">Confusão</string>
+  <string Context="Confusion Unaffected MessageLog" ID="Your attack does not affect =object.the.name:withTitles=.">Seu ataque não afeta =object.the.name:withTitles=.</string>
+  <string Context="Confusion Resist MessageLog" ID="=subject.Does:resist:withTitles= being confused.">=subject.Does:resistir:withTitles= à confusão.</string>
+  <string Context="Confusion ActivatedAbility Name" ID="Confusion">Confusão</string>
+  <string Context="Cryokinesis TargetPicker Label" ID="Chill">Resfriar</string>
+  <string Context="Cryokinesis ActivatedAbility Name" ID="Chill">Resfriar</string>
+  <string Context="Disintegration Activate MessageLog" ID="The air vibrates destructively around =subject.a.name=!">O ar vibra de forma destrutiva ao redor de =subject.a.name=!</string>
+  <string Context="Disintegration Area Stat" ID="7x7 around self">7x7 ao seu redor</string>
+  <string Context="Disintegration ActivatedAbility Name" ID="Disintegration">Desintegração</string>
+  <string Context="Dominate Ability Name" ID="Dominate Creature">Dominar Criatura</string>
+  <string Context="Domination broken" ID="{{r|Your domination is broken!}}">{{r|Sua dominação foi rompida!}}</string>
+  <string Context="Domination stranded" ID="{{r|Your mind is stranded here.}}">{{r|Sua mente está encalhada aqui.}}</string>
+  <string Context="Domination stranded journal entry" ID="Your mind was stranded inside =subject.refname:withIndefiniteArticle:withTitles|strip=.">Sua mente ficou presa dentro de =subject.refname:withIndefiniteArticle:withTitles|strip=.</string>
+  <string Context="Domination Target Picker Label" ID="Dominate">Dominar</string>
+  <string Context="Dominate Dominate" ID="=subject.Does:take= control of =object.the.name=!">=subject.Does:assumir= o controle =object.de.the.name=!</string>
+  <string Context="Dominate Fail Immune" ID="Something prevents you from dominating =object.the.name=.">Algo impede você de dominar =object.the.name=.</string>
+  <string Context="Dominate Fail" ID="=subject.Does:resist= =object.name's= domination!">=subject.Does:resistir= à dominação =object.name's=!</string>
+  <string Context="Dominate Failure" ID="There seems to be no mind in =object.the.name= to dominate.">Parece não haver mente a dominar =object.em.the.name=.</string>
+  <string Context="Dominate Failure" ID="You can't dominate =object.itself=!">Você não pode dominar =object.itself=!</string>
+  <string Context="Dominate Failure" ID="You can't dominate someone you are already dominating.">Você não pode dominar alguém que já está dominando.</string>
+  <string Context="Dominate Failure" ID="You can't do that.">Você não pode fazer isso.</string>
+  <string Context="Dominate Failure" ID="=object.Does:do= not have a consciousness you can make psychic contact with.">=object.Does:carecer= de uma consciência com a qual você possa fazer contato psíquico.</string>
+  <string Context="ForceBubble Off Player MessageLog" ID="The {{B|force bubble}} snaps off.">A {{B|bolha de força}} se desfaz.</string>
+  <string Context="ForceBubble Off MessageLog" ID="The {{B|force bubble}} around =subject.the.name= snaps off.">A {{B|bolha de força}} ao redor =subject.de.the.name= se desfaz.</string>
+  <string Context="ForceBubble On MessageLog" ID="A {{B|force bubble}} pops into being around =subject.the.name=.">Uma {{B|bolha de força}} surge ao redor =subject.de.the.name=.</string>
+  <string Context="ForceBubble ActivatedAbility Name" ID="Force Bubble">Bolha de Força</string>
+  <string Context="ForceWall On MessageLog" ID="=subject.Does:conjure= a {{B|wall of force}}!">=subject.Does:conjurar= uma {{B|parede de força}}!</string>
+  <string Context="ForceWall ActivatedAbility Name" ID="Force Wall">Muralha de Força</string>
+  <string Context="Kindle TargetPicker Label" ID="Kindle">Atear</string>
+  <string Context="Kindle On MessageLog" ID="=subject.A.name= appears =subject.to.the.direction=.">=subject.A.name= aparece =subject.to.the.direction=.</string>
+  <string Context="Kindle ActivatedAbility Name" ID="Kindle">Atear</string>
+  <string Context="LeyShifting Ability Name" ID="Ley Shift">Desvio de Ley</string>
+  <string Context="LeyShifting Fail Popup" ID="You cannot do that here.">Você não pode fazer isso aqui.</string>
+  <string Context="LeyShifting Success" ID="=subject.Does:shift= spacetime in the local region.">=subject.Does:deslocar= o espaço-tempo na região local.</string>
+  <string Context="LifeDrain TargetPicker Label" ID="Syphon Vim">Sugar Vigor</string>
+  <string Context="LifeDrain Fail No Target" ID="No one is there for you to syphon vim from.">Não há ninguém ali de quem você possa sugar vigor.</string>
+  <string Context="LifeDrain Fail Invalid Target or Self" ID="You cannot syphon vim from =object.the.name=.">Você não pode sugar vigor =object.de.the.name=.</string>
+  <string Context="LifeDrain ActivatedAbility Name" ID="Syphon Vim">Sugar Vigor</string>
+  <string Context="LightManip Lase Fail too weak" ID="Your capacity is too weak.">Sua capacidade é fraca demais.</string>
+  <string Context="LightManip Lase TargetPicker Label" ID="Lase">Laserar</string>
+  <string Context="LightManip Lase Fail blackout" ID="The darkness absorbs the laser beam.">A escuridão absorve o feixe de laser.</string>
+  <string Context="LightManip Lase Fail refracted" ID="=subject.Does#verb= the laser beam!">=subject.Does#verb= o raio laser!</string>
+  <string Context="LightManip Lase ActivatedAbility Button" ID="Lase (=radius.things:charge=)">Disparar laser (=radius.things:carga=)</string>
+  <string Context="LightManip ActivatedAbility Lase" ID="Lase">Laserar</string>
+  <string Context="LightManip ActivatedAbility AmbientLight" ID="Ambient Light">Luz Ambiente</string>
+  <string Context="MassMind Passive With FungalVisionary" ID="You feel a small ripple in space and time.">Você sente uma pequena ondulação no espaço e no tempo.</string>
+  <string Context="MassMind Passive Exhaust" ID="{{R|Someone reaches through the aggregate mind and exhausts your power!}}">{{R|Alguém se estica pela mente coletiva e esgota o seu poder!}}</string>
+  <string Context="MassMind Tap With FungalVisionary" ID="Too far! The aggregate mind is stretched to gossamers, and even the closest mind is too far away.">Longe demais! A mente coletiva se estira em fiapos, e até a mente mais próxima está longe demais.</string>
+  <string Context="MassMind Tap Success" ID="{{G|You innervate your mind at someone's expense.}}">{{G|Você revigora a sua mente às custas de alguém.}}</string>
+  <string Context="MassMind ActivatedAbility Tap" ID="Tap the Mass Mind">Sorver a Mente Coletiva</string>
+  <string Context="MentalMirror Reflect Message" ID="=subject.The.name's:withTitles= mental mirror reflects the attack!">O espelho mental =subject.the.name's:withTitles= reflete o ataque!</string>
+  <string Context="MentalMirror Shatter Message" ID="=subject.The.name's:withTitles= mental mirror shatters!">O espelho mental =subject.the.name's:withTitles= se estilhaça!</string>
+  <string Context="MentalMirror ActivatedAbility" ID="Mental Mirror">Espelho Mental</string>
+  <string Context="Precognition stats postfix for Tomorrowful" ID="Duration increased by =duration= due to the Tomorrowful skill.">Duração aumentada em =duration= pela perícia Amanhã Pleno.</string>
+  <string Context="Precognition Revert Player" ID="Your focus returns to the present.">Seu foco retorna ao presente.</string>
+  <string Context="Precognition Near End Confirm Revert" ID="Your precognition is about to run out. Would you like to return to the start of your vision?">Sua precognição está prestes a acabar. Deseja voltar ao início da sua visão?</string>
+  <string Context="Precognition Fail Already Using" ID="You are already within a precognitive vision.">Você já está dentro de uma visão precognitiva.</string>
+  <string Context="Precognition Start Player" ID="You peer into the future.">Você espreita o futuro.</string>
+  <string Context="Precognition Start Other (Sensed)" ID="You sense a subtle psychic disturbance.">Você sente uma sutil perturbação psíquica.</string>
+  <string Context="Precognition Revert Was Not Player" ID="You cannot access someone else's precognitive vision.">Você não pode acessar a visão precognitiva de outra pessoa.</string>
+  <string Context="Precognition Near Death Confirm Revert" ID="You sense your imminent demise. Would you like to return to the start of your vision?">Você sente a sua morte iminente. Deseja voltar ao início da sua visão?</string>
+  <string ID="=subject.Does:swim= before your eyes!">=subject.Does:nadar= diante dos seus olhos!</string>
+  <string Context="Precognition ActivatedAbility Start" ID="Precognition - Start vision">Precognição - Iniciar visão</string>
+  <string Context="Precognition ActivatedAbility End" ID="Precognition - End vision">Precognição - Encerrar visão</string>
+  <string Context="Psychometry Failure Examine" ID="Do you want to continue despite being unable to use Psychometry?">Deseja continuar mesmo sem poder usar Psicometria?</string>
+  <string Context="Psychometry Failure Repair" ID="Do you want to continue despite being unable to use Psychometry?">Deseja continuar mesmo sem poder usar Psicometria?</string>
+  <string Context="Psychometry Fail Identify" ID="=object.This= =object.isplural:artifacts:artifact= =object.is= too complex for you to decipher =object.its= function.">=object.This= =object.isplural:artefatos:artefato= =object.is= =object.isplural:complexos:complexo= demais para você decifrar a função =object.possessiveAfter=.</string>
+  <string Context="Psychometry Success Identify" ID="You flush with understanding of the =object.isplural:artifacts':artifact's= past and determine =object.them= to be =object.a.name:single=.">Você é tomado pela compreensão do passado =object.isplural:dos artefatos:do artefato= e conclui que =object.them= =object.verb:ser= =object.a.name:single=.</string>
+  <string Context="Psychometry can't identify" ID="=object.This:single= =object.isplural:artifacts:artifact= =object.is= too complex for you to decipher =object.its= method of construction.">=object.This:single= =object.isplural:artefatos:artefato= =object.is= =object.isplural:complexos:complexo= demais para você decifrar o método de construção =object.possessiveAfter=.</string>
+  <string Context="Psychometry reverse engineer" ID="You abide the memory of =object.a.or.the==object.shortsingle's= creation. You learn to build =sample.pluralize=.">Você revive a memória da criação =object.a.or.the==object.shortsingle's=. Você aprende a construir =sample.pluralize=.</string>
+  <string Context="Psychometry Ability Placeholder Text" ID="To use Psychometry, interact with an artifact and then choose 'read history with Psychometry.">Para usar Psicometria, interaja com um artefato e escolha 'ler história com Psicometria.</string>
+  <string Context="Psychometry Activated Ability Name" ID="Psychometry">Psicometria</string>
+  <string Context="Psychometry Activate Fail Confused" ID="You strain to part the veil of time in order to use psychometry on =object.the.name:single=, but you are too confused.">Você se esforça para romper o véu do tempo e usar psicometria =object.em.the.name:single=, mas está confuso demais.</string>
+  <string Context="Psychometry Activate Fail Cooldown" ID="You strain to part the veil of time in order to use psychometry on =object.the.name:single=, but your psyche is too exhausted.">Você se esforça para romper o véu do tempo e usar psicometria =object.em.the.name:single=, mas sua psique está exausta demais.</string>
+  <string Context="Psychometry InitiateRealityDistortionTransit Purpose" ID="use psychometry on =object.the.name:single=">usar psicometria =object.em.the.name:single=</string>
+  <string Context="Pyrokinesis TargetPicker Label" ID="Toast">Tostar</string>
+  <string Context="Pyrokinesis ActivatedAbility Name" ID="Toast">Tostar</string>
+  <string Context="SensePsychic hostile perception verb" ID="sense">sentir</string>
+  <string Context="SpaceTimeVortex TargetPicker Label" ID="Space-Time Vortex">Vórtice Espaço-Temporal</string>
+  <string Context="SpaceTimeVortex Fail Out Of Range" ID="That target is out of range! (5 squares)">Esse alvo está fora de alcance! (5 quadrados)</string>
+  <string Context="SpaceTimeVortex Player Message" ID="You sunder spacetime.">Você estilhaça o espaço-tempo.</string>
+  <string Context="SpaceTimeVortex Appears Message" ID="=subject.A.name= =subject.verb:appear= =subject.to.the.direction=!">=subject.A.name= =subject.verb:aparecer= =subject.to.the.direction=!</string>
+  <string Context="SpaceTimeVortex ActivatedAbility" ID="Spacetime Vortex">Vórtice Espaço-Temporal</string>
+  <string Context="StunningForce Use Message Player Nearby" ID="=subject.Does:invoke= a concussive blast around =subject.them=!">=subject.Does:invocar= uma explosão concussiva ao redor de =subject.them=!</string>
+  <string Context="StunningForce Use Message Player Away" ID="=subject.Does:invoke= a concussive blast =dir.to.the.direction=!">=subject.Does:desencadear= uma explosão concussiva =dir.to.the.direction=!</string>
+  <string Context="StunningForce Use Message Other Nearby" ID="=subject.Does:feel= a concussive blast around =subject.them=!">=subject.Does:sentir= uma explosão concussiva ao redor de =subject.them=!</string>
+  <string Context="StunningForce Use Message Other Away" ID="=subject.Does:feel= a concussive blast =dir.from.the.direction=!">=subject.Does:sentir= uma explosão concussiva =dir.from.the.direction=!</string>
+  <string Context="StunningForce TargetPicker Label" ID="Stunning Force">Força Atordoante</string>
+  <string Context="StunningForce ActivatedAbility Name" ID="Stunning Force">Força Atordoante</string>
+  <string Context="SunderMind MemberOfPsychicBattle Effect Description" ID="locked in psychic battle">travado em batalha psíquica</string>
+  <string Context="SunderMind Canceled" ID="Your concentration slips and the channel between you and =object.the.name= dissipates into aether.">Sua concentração falha e o canal entre você e =object.the.name= se dissipa no éter.</string>
+  <string Context="SunderMind Canceled" ID="Your concentration slips and the channel dissipates.">Sua concentração escorrega e o canal se dissipa.</string>
+  <string Context="SunderMind Start Channeling" ID="You burrow a channel through the psychic aether to =object.the.name= and begin to sunder =object.its= mind!">Você escava um canal pelo éter psíquico até =object.the.name= e começa a despedaçar a mente =object.possessiveAfter=!</string>
+  <string Context="SunderMind Start Channeling against player" ID="=subject.The.name= =subject.to.the.direction= =subject.verb:burrow= a channel through the psychic aether and =subject.verb:begin= to sunder your mind!">=subject.The.name= =subject.to.the.direction= =subject.verb:abrir= um canal pelo éter psíquico e =subject.verb:começar= a estilhaçar a sua mente!</string>
+  <string Context="SunderMind death by head explode pt.1" ID="Your sense of self is pulled apart by what feels like a billion years of geologic pressure.">Seu senso de si é despedaçado pelo que parece ser um bilhão de anos de pressão geológica.</string>
+  <string Context="SunderMind death by head explode pt.2" ID="Your head explodes!">Sua cabeça explode!</string>
+  <string Context="SunderMind head explode witnessed" ID="=subject.The.name's:withTitles= head explodes!">A cabeça =subject.the.name's:withTitles= explode!</string>
+  <string Context="SunderMind DeathReason" ID="Your head was exploded by =object.a.name:withTitles=.">Sua cabeça explodiu por obra de =object.a.name:withTitles=.</string>
+  <string Context="SunderMind ThirdPerson DeathReason" ID="=subject.Its= head was exploded by =object.a.name:withTitles=.">A cabeça =subject.possessiveAfter= explodiu por obra de =object.a.name:withTitles=.</string>
+  <string Context="SunderMind Nosebleed death source" ID="psychic attack">ataque psíquico</string>
+  <string Context="SunderMind Nosebleed start" ID="=subject.The.name's:withTitles= nose begins to bleed.">O nariz =subject.the.name's:withTitles= começa a sangrar.</string>
+  <string Context="SunderMind Nosebleed death source" ID="nosebleed">sangramento nasal</string>
+  <string Context="SunderMind Nosebleed start (robot)" ID="=subject.The.name's:withTitles= core begins to leak.">O núcleo =subject.the.name's:withTitles= começa a vazar.</string>
+  <string Context="SunderMind Nosebleed death source (for robot)" ID="processor leak">vazamento de processador</string>
+  <string Context="SunderMind Nosebleed start (brain)" ID="=subject.The.name's:withTitles= brain begins to hemorrhage.">O cérebro =subject.the.name's:withTitles= começa a sofrer uma hemorragia.</string>
+  <string Context="SunderMind Nosebleed death source" ID="hemorrhage">hemorragia</string>
+  <string Context="SunderMind Nosebleed death reason" ID="You died from =source|article=.">Você morreu por =source|article=.</string>
+  <string Context="SunderMind damage message" ID="from =source|article=.">por =source|article=.</string>
+  <string Context="SunderMind PenetrationFailure" ID="Your attack fails to penetrate =object.the.name's:withTitles= mental defenses.">Seu ataque não consegue penetrar as defesas mentais =object.the.name's:withTitles=.</string>
+  <string Context="SunderMind Blast Damage Message" ID="=subject.Does:sunder= =object.the.name's:withTitles= mind=pens.pens= for %d damage!">=subject.Does:estilhaçar= a mente=pens.pens= =object.the.name's:withTitles= e causa %d de dano!</string>
+  <string Context="SunderMind Blast attempt but 0" ID="=subject.Does:attempt= to burrow a channel through the psychic aether and sunder =object.the.name's= mind, but the attack has no effect.">=subject.Does:tentar= abrir um canal pelo éter psíquico para estilhaçar a mente =object.the.name's=, mas o ataque não surte efeito.</string>
+  <string Context="SunderMind Target Picker Title" ID="Sunder Mind">Estilhaçar Mente</string>
+  <string Context="SunderMind Confirm Self Target" ID="Are you sure you want to sunder your own mind?">Tem certeza de que quer estilhaçar a sua própria mente?</string>
+  <string Context="SunderMind target slipped" ID="You cannot sufficiently grasp the mind there to sunder it.">Você não consegue apreender bem a mente ali para estilhaçá-la.</string>
+  <string Context="SunderMind no target" ID="There's no target with a mind there.">Não há ali nenhum alvo dotado de mente.</string>
+  <string Context="SunderMind already being sundered" ID="That target is already locked in psychic battle!">Esse alvo já está travado em batalha psíquica!</string>
+  <string Context="SunderMind Ability Name" ID="Sunder Mind">Estilhaçar Mente</string>
+  <string Context="Telepathy Activated Ability Name" ID="Telepathy">Telepatia</string>
+  <string Context="Teleportation MovementCapabilities" ID="Teleport">Teletransportar</string>
+  <string Context="Teleportation TargetPicker Label" ID="Teleport">Teletransportar</string>
+  <string Context="Teleportation Shunt Message" ID="You are shunted to another location!">Você é arremessado para outro local!</string>
+  <string Context="Teleportation Fail Message" ID="The teleportation fails!">O teletransporte falha!</string>
+  <string Context="Teleportation Success Message" ID="You teleport!">Você se teletransporta!</string>
+  <string Context="Teleportation ActivatedAbility Name" ID="Teleport">Teletransportar</string>
+  <string Context="TeleportOther TargetPicker Label" ID="Teleport Other">Teletransportar Outro</string>
+  <string Context="TeleportOther Fail Self Popup" ID="You may not teleport =object.the.name= with Teleport Other!">Você não pode teleportar =object.the.name= com Teleportar Outro!</string>
+  <string Context="TeleportOther Success Message" ID="=subject.Does:teleport= =object.the.name= away.">=subject.Does:teleportar= =object.the.name= para longe.</string>
+  <string Context="TeleportOther ActivatedAbility Name" ID="Teleport Other">Teletransportar Outro</string>
+  <string Context="TemporalFugue Fail IsCopy" ID="=subject.Does:are= too tenuously anchored in this time to be temporally duplicated in it.">=subject.Does:estar= ancorado de forma tênue demais neste tempo para ser duplicado temporalmente nele.</string>
+  <string Context="TemporalFugue Fail Not Replicatable" ID="It is impossible to duplicate =object.the.name=.">É impossível duplicar =object.the.name=.</string>
+  <string Context="TemporalFugue blur message" ID="=subject.Does:blur= through spacetime.">=subject.Does:turvar= pelo espaço-tempo.</string>
+  <string Context="TemporalFugue multiply message" ID="=subject.Does:multiply=.">=subject.Does:multiplicar= a si mesmo.</string>
+  <string Context="TemporalFugue Copy Context Default ('your CONTEXT clone')" ID="Temporal Fugue">Fuga Temporal</string>
+  <string Context="TemporalFugue Player Copy Description" ID="one of =player.possessiveAdjective= =context= clones">um dos clones =context= =player.possessiveAfter=</string>
+  <string Context="TemporalFugue Copy Prefixed DisplayName" ID="=prefix|spaceAfter==subject.displayNameOnlyDirect=">=prefix|spaceAfter==subject.displayNameOnlyDirect=</string>
+  <string Context="TimeDilation Start Message" ID="Time begins to distort around =subject.the.name=.">O tempo começa a se distorcer ao redor =subject.de.the.name=.</string>
+  <string Context="TimeDilation ActivatedAbility Name" ID="Time Dilation">Dilatação Temporal</string>
+  <string Context="AcidSlimeGlands PickTarget Label" ID="Spit Acid">Cuspir Ácido</string>
+  <string Context="AcidSlimeGlands Spit" ID="=subject.Does:spit= a stream of corrosive acid.">=subject.Does:cuspir= um jato de ácido corrosivo.</string>
+  <string Context="AcidSlimeGlands Ability Name" ID="Spit Acid">Cuspir Ácido</string>
+  <string Context="UrchinBelcher Ability Name" ID="Belch Urchins">Arrotar Ouriços</string>
+  <string Context="Belcher Verb (default)" ID="belch">arrotar</string>
+  <string Context="Belcher Ability Name (default)" ID="Belch">Arrotar</string>
+  <string Context="Belcher Message (hostile)" ID="=subject.Does#verb= forth =belched.aggregatedAndList=!">=subject.Does#verb= =belched.aggregatedAndList=!</string>
+  <string Context="Belcher Message (non-hostile)" ID="=subject.Does#verb= forth =belched.aggregatedAndList=.">=subject.Does#verb= =belched.aggregatedAndList=.</string>
+  <string Context="BreatherBase PickTarget Label (default)" ID="Breathe">Soprar</string>
+  <string Context="BreatherBase Target Self Confirm" ID="Are you sure you want to target =subject.itself=?">Tem certeza de que quer mirar em =subject.itself=?</string>
+  <string Context="BreatherBase Breath Message (player)" ID="You breathe a cone of =breathName=!">Você sopra um cone de =breathName=!</string>
+  <string Context="BreatherBase Breath Message (other)" ID="=subject.The.name= =subject.directionIfAny= =subject.verb:breathe= a cone of =breathName=!">=subject.The.name= =subject.directionIfAny= =subject.verb:expelir= um cone de =breathName=!</string>
+  <string Context="ConfusionBreather PickTarget Label" ID="Breathe Confusion Gas">Soprar Gás Confusor</string>
+  <string Context="ConfusionBreather =breathName=" ID="confusion gas">gás confusor</string>
+  <string Context="CorrosiveBreather PickTarget Label" ID="Breathe Corrosive Gas">Soprar Gás Corrosivo</string>
+  <string Context="CorrosiveBreather =breathName=" ID="corrosive gas">gás corrosivo</string>
+  <string Context="FireBreather PickTarget Label" ID="Breathe Fire">Soprar Fogo</string>
+  <string Context="FireBreather =breathName=" ID="fire">fogo</string>
+  <string Context="IceBreather PickTarget Label" ID="Breathe Ice">Soprar Gelo</string>
+  <string Context="IceBreather =breathName=" ID="ice">gelo</string>
+  <string Context="NormalityBreather PickTarget Label" ID="Breathe Normality Gas">Soprar Gás de Normalidade</string>
+  <string Context="NormalityBreather =breathName=" ID="normality gas">gás de normalidade</string>
+  <string Context="PoisonBreather PickTarget Label" ID="Breathe Poison Gas">Soprar Gás Venenoso</string>
+  <string Context="PoisonBreather =breathName=" ID="poison gas">gás venenoso</string>
+  <string Context="SleepBreather PickTarget Label" ID="Breathe Sleep Gas">Soprar Gás Sonífero</string>
+  <string Context="SleepBreather =breathName=" ID="sleep gas">gás sonífero</string>
+  <string Context="StunBreather PickTarget Label" ID="Breathe Stun Gas">Soprar Gás Atordoante</string>
+  <string Context="StunBreather =breathName=" ID="stun gas">gás atordoante</string>
+  <string Context="Burrowing Fail Already Burrowed" ID="You are already burrowed.">Você já está enterrado.</string>
+  <string Context="Burrowing Ability Name" ID="Burrow">Escavar</string>
+  <string Context="CrungleGaze PickTarget Label" ID="Crungling Gaze">Olhar Crungliante</string>
+  <string Context="CrungleGaze Ability Name" ID="Crungling Gaze">Olhar Crungliante</string>
+  <string Context="CrungleGaze Crungles Player" ID="You feel drowsy.">Você sente sonolência.</string>
+  <string Context="Decarbonizer Shuts Down" ID="=subject.The.name's:withTitles= molecular cannon goes offline.">O canhão molecular =subject.the.name's:withTitles= fica offline.</string>
+  <string Context="Decarbonizer AutoAct Interrupt 'because' (cannon)" ID="you are in the path of a decarbonizer's molecular cannon">você está na trajetória do canhão molecular de um descarbonizador</string>
+  <string Context="Decarbonizer Spinup" ID="=subject.Does:spin= up =subject.its= molecular cannon!">=subject.Does:acelerar= o canhão molecular =subject.possessiveAfter=!</string>
+  <string Context="Decarbonizer PickTarget Label" ID="Decarbonize">Descarbonizar</string>
+  <string Context="Decarbonizer Fire" ID="=subject.Does:fire= =subject.its= molecular cannon!">=subject.Does:disparar= o canhão molecular =subject.possessiveAfter=!</string>
+  <string Context="Decarbonizer AutoAct Interrupt 'because' (beam)" ID="you see a decarbonizer targeting beam">você vê o feixe de mira de um descarbonizador</string>
+  <string Context="Decarbonizer Ability Name" ID="Decarbonize">Descarbonizar</string>
+  <string Context="DefensiveChromatophores Ability Name" ID="Scintillate">Cintilar</string>
+  <string Context="DefensiveChromatophores Fail Cooldown" ID="You can't scintillate again so soon.">Você não pode cintilar de novo tão cedo.</string>
+  <string Context="DefensiveChromatophores Fail Not Ready" ID="You're not under enough stress to scintillate.">Você não está sob estresse suficiente para cintilar.</string>
+  <string Context="FearAura Activate" ID="=subject.Does:assume= a menacing pose.">=subject.Does:assumir= uma pose ameaçadora.</string>
+  <string Context="FearAura Player Not Terrified" ID="You feel uneasy.">Você se sente inquieto.</string>
+  <string Context="FearAura Ability Name" ID="Fear Aura">Aura de Medo</string>
+  <string Context="IDelayedLineMutation Refract Verb (default)" ID="refract">refratar</string>
+  <string Context="IDelayedLineMutation Refract" ID="=subject.Does#verb= =object.the.name=!">=subject.Does#verb= =object.the.name=!</string>
+  <string Context="IDelayedLineMutation AutoAct Interrupt 'because'" ID="you are in the path of =object.the.name's:withTitles= =projectile.shortname|strip=">você está na trajetória de =projectile.shortname|strip= =object.the.name's:withTitles=</string>
+  <string Context="IDelayedLineMutation Focus" ID="=subject.Does:focus= =subject.directionIfAny= =subject.its.item#object=.">=subject.Does:focalizar= =subject.directionIfAny= =subject.its.item#object=.</string>
+  <string Context="Infiltrate Target Picker Title" ID="Infiltrate">Infiltrar</string>
+  <string Context="Infiltrate notify player enemy teleported them" ID="You are teleported by =object.the.name=.">Você é teleportado por =object.the.name=.</string>
+  <string Context="Infiltrate targeting" ID="=subject.Does:focus= =subject.its= sensor somewhere else.">=subject.Does:focar= o sensor =subject.possessiveAfter= em outro lugar.</string>
+  <string Context="Infiltrate Activated Ablity Name" ID="Infiltrate">Infiltrar</string>
+  <string Context="Interdiction Begin Message" ID="=subject.Does:lock= onto =object.the.name=.">=subject.Does:travar= a mira em =object.the.name=.</string>
+  <string Context="IrisdualBeam Take Inflicted Damage" ID="=subject.Does:take= damage from =object.its.item#projectile=.">=subject.Does:sofrer= dano com =object.its.item#projectile=.</string>
+  <string Context="IrisdualBeam Refract" ID="=subject.Does:refract= =object.the.name=!">=subject.Does:refratar= =object.the.name=!</string>
+  <string Context="IrisdualBeam Start" ID="=subject.Does:start= to shine over the full spectrum!">=subject.Does:começar= a brilhar em todo o espectro!</string>
+  <string Context="IrisdualBeam Ability Name" ID="Irisdual Beam">Feixe Irisdual</string>
+  <string Context="IrisdualBeam AutoAct Interrupt 'because'" ID="you are in the path of =object.the.name's:withTitles= irisdual beam">você está na trajetória do raio irisdual =object.the.name's:withTitles=</string>
+  <string Context="MagneticPulse Emit" ID="=subject.Does:emit= a powerful magnetic pulse!">=subject.Does:emitir= um poderoso pulso magnético!</string>
+  <string Context="MagneticPulse AutoAct Interrupt 'because' (from player)" ID="=subject.does:have= been ripped from =object.their= body">=subject.does:sair= à força do corpo =object.possessiveAfter=</string>
+  <string Context="MagneticPulse Rips Item From Player" ID="=subject.Does:are= ripped from =object.its= body!">=subject.Does:sair= à força do corpo =object.possessiveAfter=!</string>
+  <string Context="MagneticPulse AutoAct Interrupt 'because' (from companion)" ID="your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body">seu companheiro, =subject.a.name:withTitles=, =subject.verb:ter= o corpo =subject.possessiveAfter= despojado de =object.a.name=</string>
+  <string Context="MagneticPulse Rips Item From Companion" ID="Your companion, =subject.a.name:withTitles=, =subject.verb:has= had =object.a.name= ripped from =subject.its= body!">Seu companheiro, =subject.a.name:withTitles=, =subject.verb:ter= o corpo =subject.possessiveAfter= despojado de =object.a.name=!</string>
+  <string Context="MagneticPulse Pulls Item (source visible)" ID="=subject.Does:are= pulled toward =object.the.name=.">=subject.Does:deslizar= em direção =object.a.the.name=.</string>
+  <string Context="MagneticPulse Pulls Item" ID="=subject.Does:are= pulled toward something.">=subject.Does:deslizar= em direção a algo.</string>
+  <string Context="MagneticPulse Ability Name" ID="Magnetic Pulse">Pulso Magnético</string>
+  <string Context="MultiHorns PickTarget Label" ID="Wrecking Charge">Investida Devastadora</string>
+  <string Context="MultiHorns Charge" ID="=subject.Does:charge=!">=subject.Does:investir=!</string>
+  <string Context="MultiHorns Charge Stopped (by robot stopper)" ID="=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!">=subject.Does:frear= bruscamente ao topar com =object.the.name=!</string>
+  <string Context="MultiHorns Charge Stopped (by wall)" ID="=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!">=subject.Does:frear= bruscamente ao topar com =object.the.name=!</string>
+  <string Context="MultiHorns Charge Stopped (by combatant)" ID="=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!">=subject.Does:frear= bruscamente ao topar com =object.the.name=!</string>
+  <string Context="MultiHorns Charge Stopped (by physics object)" ID="=subject.Does:are= stopped in =subject.its= tracks by =object.the.name=!">=subject.Does:frear= bruscamente ao topar com =object.the.name=!</string>
+  <string Context="MultiHorns Charge Shove" ID="=subject.Does:are= shoved by =object.the.name's= charge!">=subject.Does:levar= um empurrão da investida =object.the.name's=!</string>
+  <string Context="MultiHorns Charge Fail Invalid" ID="You can't do that here.">Você não pode fazer isso aqui.</string>
+  <string Context="MultiHorns Charge Warmup" ID="=subject.Does:stomp= with bestial fury!">=subject.Does:pisotear= com fúria bestial!</string>
+  <string Context="QuantumFugue Cohere Message" ID="=subject.The.name= =subject.directionIfAny= =subject.verb:cohere=.">=subject.The.name= =subject.directionIfAny= =subject.verb:coalescer=.</string>
+  <string Context="SlogGlands Spew Fail missing" ID="Your bilge sphincter is missing.">Seu esfíncter de sentina está ausente.</string>
+  <string Context="SlogGlands Spew Fail no liquid" ID="There is no liquid here for you to spew.">Não há líquido aqui para você vomitar.</string>
+  <string Context="SlogGlands PickTarget Label" ID="Spew">Vomitar</string>
+  <string Context="SlogGlands Spew" ID="=subject.Does:spew= a pool of stinking liquid!">=subject.Does:vomitar= uma poça de líquido fedorento!</string>
+  <string Context="SlogGlands Ability Name" ID="Spew">Vomitar</string>
+  <string Context="SpiderWebs Message" ID="=subject.Does:spin= =object.a.name=.">=subject.Does:tecer= =object.a.name=.</string>
+  <string Context="SpiderWebs Activated Ability Name" ID="Spin Webs">Tecer Teias</string>
+  <string Context="StickyTongue Fail Glotrot" ID="You don't have a tongue!">Você não tem língua!</string>
+  <string Context="StickyTongue Fail None in Range" ID="There are no creatures in range.">Não há criaturas ao alcance.</string>
+  <string Context="StickyTongue Pull Fail" ID="=subject.Does:try= to pull =object.the.name= toward =subject.them=, but cannot!">=subject.Does:tentar= puxar =object.the.name= para perto de =subject.them=, mas não consegue!</string>
+  <string Context="StickyTongue Pull Success" ID="=subject.Does:pull= =object.the.name= to =subject.them=!">=subject.Does:puxar= =object.the.name= até =subject.them=!</string>
+  <string Context="StickyTongue Pull Partial" ID="=subject.Does:pull= =object.the.name= toward =subject.them=!">=subject.Does:puxar= =object.the.name= para perto de =subject.them=!</string>
+  <string Context="StickyTongue Ability Name" ID="Tongue">Língua</string>
+  <string Context="StoneGaze PickTarget Label" ID="Lithifying Gaze">Olhar Litificante</string>
+  <string Context="StoneGaze Ability Name" ID="Lithifying Gaze">Olhar Litificante</string>
+  <string Context="StoneGaze CreateStatueOf result QuestVerb" ID="pray at">rezar em</string>
+  <string Context="StoneGaze CreateStatueOf result QuestVerb" ID="desecrate">profanar</string>
+  <string Context="Waveform PickTarget Label" ID="Waveform Dash">Disparada de Forma de Onda</string>
+  <string Context="Waveform Dash" ID="=subject.Does:dash= through a tunnel in spacetime =subject.to.the.direction=.">=subject.Does:avançar= por um túnel no espaço-tempo =subject.to.the.direction=.</string>
+  <string Context="Waveform Ability Name" ID="Waveform Dash">Disparada de Forma de Onda</string>
+  <string Context="Mutation with Defect Display" ID="=mutationName= ({{r|D}})">=mutationName= ({{r|D}})</string>
+  <string ID="Your adrenaline subsides.">Sua adrenalina cede.</string>
+  <string ID="Your adrenaline starts to flow.">Sua adrenalina começa a fluir.</string>
+  <string ID="Release Adrenaline">Liberar Adrenalina</string>
+  <string ID="{{R|adrenaline flowing}}">{{R|adrenalina fluindo}}</string>
+  <string ID="You can't excavate with hostiles nearby.">Você não pode escavar com hostis por perto.</string>
+  <string ID="=subject.Does:dig= a passage down.">=subject.Does:cavar= uma passagem para baixo.</string>
+  <string ID="You can't excavate the sky!">Você não pode escavar o céu!</string>
+  <string ID="=subject.Does:dig= a passage up.">=subject.Does:cavar= uma passagem para cima.</string>
+  <string Context="Carapace noun default" ID="carapace">carapaça</string>
+  <string Context="Carapace Tighten Fail" ID="=subject.Does:fail= to tighten =subject.possessive= =carapace.name=.">=subject.Does:falhar= ao apertar =carapace.name= =subject.possessiveAfter=.</string>
+  <string Context="Carapace Tighten Player" ID="You tighten your =carapace.name=. Your AV increases by {{G|=tightFactor=}}.">Você contrai a sua =carapace.name=. Seu AV aumenta em {{G|=tightFactor=}}.</string>
+  <string Context="Carapace Tighten Other" ID="=subject.Does:tighten= =subject.possessive= =carapace.name=.">=subject.Does:apertar= =carapace.name= =subject.possessiveAfter=.</string>
+  <string Context="Carapace Loosen Player" ID="Your =carapace.name= =carapace.verb:loosen=. =subject.The.name's= AV decreases by {{R|=tightFactor=}}.">Sua =carapace.name= =carapace.verb:afrouxar=. A AV =subject.the.name's= diminui em {{R|=tightFactor=}}.</string>
+  <string Context="Carapace Loosen Other" ID="=subject.The.name's= =carapace.name= =carapace.verb:loosen=.">A =carapace.name= =subject.the.name's= =carapace.verb:afrouxar=.</string>
+  <string Context="Carapace Ability Name" ID="Tighten =carapace.name=">Contrair =carapace.name=</string>
+  <string Context="Elec Gen Discharge Message" ID="=subject.Does:discharge= =amount.things:unit= of electrical charge!">=subject.Does:descarregar= =amount.things:unidade= de carga elétrica!</string>
+  <string Context="Elec Gen Discharge Message" ID="=subject.Does:discharge= an electrical arc!">=subject.Does:descarregar= um arco elétrico!</string>
+  <string Context="Elec Gen AbilityDisplay Discharge" ID="Discharge [=charge= charge]">Descarga [=charge= de carga]</string>
+  <string Context="Elec Gen DrinkCharge Fail Evaded" ID="=subject.Does:try= to touch =object.the.name=, but =object.it.does:evade= =subject.them=.">=subject.Does:tentar= tocar =object.the.name=, mas =object.it.does:evitar= =subject.them=.</string>
+  <string Context="Elec Gen DrinkCharge" ID="=subject.Does:drink= the juice from =object.the.name= and recharge =amount.things:unit= of electrical charge.">=subject.Does:beber= o suco =object.de.the.name= e recarrega =amount.things:unidade= de carga elétrica.</string>
+  <string Context="Elec Gen DrinkCharge Unretained" ID="=subject.Does:drink= the juice from =object.the.name= but don't seem to retain any of it.">=subject.Does:beber= o suco =object.de.the.name=, mas não parece reter nada dele.</string>
+  <string Context="Elec Gen DrinkCharge Unknown Amount" ID="=subject.Does:touch= =object.the.name=.">=subject.Does:tocar= =object.the.name=.</string>
+  <string Context="Elec Gen DrinkCharge None Player" ID="You can't seem to drink any of the juice from =object.the.name=.">Você não consegue beber nada do suco =object.de.the.name=.</string>
+  <string Context="Elec Gen DrinkCharge None" ID="=subject.Does:touch= =object.a.name=.">=subject.Does:tocar= =object.a.name=.</string>
+  <string Context="Elec Gen IPS Object Short Description Postfix" ID="Integrated power: When equipped, you can power =object.this.them= =object.nounIfBareIndicative:device= via Electrical Generation.">Energia integrada: quando equipado, você pode alimentar =object.this.them= =object.nounIfBareIndicative:device= por Geração Elétrica.</string>
+  <string Context="Elec Gen Damage Recharge" ID="=subject.Does:recharge= =amount.things:unit= of electrical charge from the damage.">=subject.Does:recarregar= =amount.things:unidade= de carga elétrica com o dano.</string>
+  <string Context="Elec Gen Damage Recharge Unknown" ID="=subject.Does:seem= to have absorbed some of the electrical charge.">=subject.Does:parecer= ter absorvido parte da carga elétrica.</string>
+  <string Context="Elec Gen Discharge Target Picker Label" ID="Discharge">Descarga</string>
+  <string Context="Elec Gen Discharge Fail No Target" ID="There is nothing there that your electrical discharge can ground into.">Não há nada ali onde a sua descarga elétrica possa se descarregar.</string>
+  <string Context="Elec Gen Discharge Target Confirm Self" ID="Are you sure you want to target yourself?">Tem certeza de que quer mirar em si mesmo?</string>
+  <string Context="Elec Gen ActivatedAbilityName Discharge" ID="Discharge">Descarga</string>
+  <string ID="You need at least =amount= charge to generate a discharge.">Você precisa de pelo menos =amount= de carga para gerar uma descarga.</string>
+  <string Context="Elec Gen ActivatedAbilityName Power" ID="Power Devices">Energizar Dispositivos</string>
+  <string ID="=squareSize=x=squareSize=">=squareSize=x=squareSize=</string>
+  <string Context="ElectromagneticPulse Emit Message" ID="=subject.Does:emit= an electromagnetic pulse.">=subject.Does:emitir= um pulso eletromagnético.</string>
+  <string Context="EMP Ability Name" ID="Emit Pulse">Emitir Pulso</string>
+  <string Context="Mutation Use Fail BodyPart Too Damaged" ID="Your =part.ordinalName= =part.is= too damaged to do that!">Seu =part.ordinalName= =part.is= danificado demais para fazer isso!</string>
+  <string Context="Mutation Use Fail BodyPart Too Damaged (null)" ID="Your =bodyPartType|lower= is too damaged to do that!">Seu(sua) =bodyPartType|lower= está danificado(a) demais para isso!</string>
+  <string Context="FlamingRay Chargen Variant" ID="=mutation.name= (=bodyPartType=)">=mutation.name= (=bodyPartType=)</string>
+  <string Context="Flaming Ray Targeting Screen Title" ID="Flaming Ray">Raio Flamejante</string>
+  <string Context="FlamingRay emit" ID="=subject.Does:emit= a flaming ray from =subject.its= =part.ordinalName=!">=subject.Does:emitir= um raio flamejante de =part.ordinalName= =subject.possessiveAfter=!</string>
+  <string Context="FlamingRay emit no part" ID="=subject.Does:emit= a flaming ray!">=subject.Does:emitir= um raio flamejante!</string>
+  <string Context="Flaming Ray Ability Name" ID="Flaming Ray">Raio Flamejante</string>
+  <string Context="Flaming Ray Missing Limb Message" ID="Missing =part.name=">=part.name= ausente</string>
+  <string Context="FreezeBreath PickTarget Label" ID="Freezing Ultraray">Ultrarraio Congelante</string>
+  <string Context="FreezeBreath Confirm Target Self" ID="Are you sure you want to target =subject.itself=?">Tem certeza de que quer mirar em =subject.itself=?</string>
+  <string Context="FreezeBreath Emit" ID="=subject.Does:emit= a vast freezing ray from =subject.its= mouth!">=subject.Does:emitir= um vasto raio congelante da boca =subject.possessiveAfter=!</string>
+  <string Context="FreezeBreath Ability Name" ID="Freezing Ultraray">Ultrarraio Congelante</string>
+  <string Context="FreezingRay Chargen Variant" ID="=mutation.name= (=bodyPartType=)">=mutation.name= (=bodyPartType=)</string>
+  <string Context="FreezingRay TargetPicker Label" ID="Freezing Ray">Raio Congelante</string>
+  <string Context="FreezingRay emit" ID="=subject.Does:emit= a freezing ray from =subject.its= =part.ordinalName=!">=subject.Does:emitir= um raio congelante de =part.ordinalName= =subject.possessiveAfter=!</string>
+  <string Context="FreezingRay emit no part" ID="=subject.Does:emit= a freezing ray!">=subject.Does:emitir= um raio congelante!</string>
+  <string Context="Freezing Ray Ability Name" ID="Freezing Ray">Raio Congelante</string>
+  <string Context="Freezing Ray Missing Limb Message" ID="Missing =part.name=">=part.name= ausente</string>
+  <string Context="FrostWebs Message" ID="=subject.Does:shoot= a swatch of frost webs!">=subject.Does:disparar= uma mancha de teias de gelo!</string>
+  <string Context="FrostWebs PickTarget Label" ID="Knit Frosty Webs">Tricotar Teias Gélidas</string>
+  <string Context="FrostWebs Activated Ability Name" ID="Knit Frosty Webs">Tricotar Teias Gélidas</string>
+  <string Context="mutation sleep gas ability name" ID="Release Sleep Gas">Liberar Gás Sonífero</string>
+  <string Context="mutation corrosive gas ability name" ID="Release Corrosive Gas">Liberar Gás Corrosivo</string>
+  <string Context="mutation plasma gas ability name" ID="Release Plasma">Liberar Plasma</string>
+  <string Context="mutation poison gas ability name" ID="Release Poison Gas">Liberar Gás Venenoso</string>
+  <string Context="mutation defoliant gas ability name" ID="Release Defoliant">Liberar Desfolhante</string>
+  <string Context="mutation fungicide gas ability name" ID="Release Fungicide">Liberar Fungicida</string>
+  <string Context="mutation confusion gas ability name" ID="Release Confusion Gas">Liberar Gás Confusor</string>
+  <string Context="mutation normality gas ability name" ID="Release Normality Gas">Liberar Gás de Normalidade</string>
+  <string Context="mutation glitter dust ability name" ID="Release Glitter Dust">Liberar Pó Cintilante</string>
+  <string Context="mutation gas generation display name" ID="=gas.name|title= Generation">Geração de =gas.name|title=</string>
+  <string Context="mutation gas generation ability name" ID="Gas Generation">Geração de Gás</string>
+  <string ID="=subject.Does:stop= releasing =gas.name=.">=subject.Does:parar= de liberar =gas.name=.</string>
+  <string ID="=subject.Does:start= releasing =gas.name=.">=subject.Does:começar= a liberar =gas.name=.</string>
+  <string Context="HeatAbsorption heal message (player only)" ID="You are healed for =amount= by the heat.">Você é curado em =amount= pelo calor.</string>
+  <string Context="Triple-Jointed Triggered Message Log" ID="You do that with ease.">Você faz isso com facilidade.</string>
+  <string Context="Triple-Jointed Triggered Combat Text" ID="No cooldown!">Sem recarga!</string>
+  <string Context="HeightenedHearing hostile perception verb" ID="hear">ouvir</string>
+  <string Context="HeightenedSmell hostile perception verb" ID="smell">farejar</string>
+  <string Context="LiquidSpitter Fail No Liquids" ID="You lack a liquid to spit!">Você não tem um líquido para cuspir!</string>
+  <string Context="LiquidSpitter PickTarget Label" ID="Spit">Cuspir</string>
+  <string Context="LiquidSpitter Spit" ID="=subject.Does:spit= a puddle of =liquidName=!">=subject.Does:cuspir= uma poça de =liquidName=!</string>
+  <string Context="LiquidSpitter Ability Name" ID="Spit Liquid">Cuspir Líquido</string>
+  <string Context="Metamorphed Effect DisplayName" ID="metamorphed">metamorfoseado</string>
+  <string Context="Metamorphed Effect ActiveAbility Name" ID="End Metamorphosis">Encerrar Metamorfose</string>
+  <string ID="=subject.Does:revert= to =subject.its= original form.">=subject.Does:voltar= à forma original =subject.possessiveAfter=.</string>
+  <string Context="Metamorphosis Target Picker Title" ID="Metamorphosis">Metamorfose</string>
+  <string Context="Metamorphosis assume form" ID="=subject.Does:assume= the form of =newBody.a.shortname:withTitles=.">=subject.Does:assumir= a forma de =newBody.a.shortname:withTitles=.</string>
+  <string Context="Metamorphosis Error" ID="That creature is of too high a level to duplicate!">Essa criatura é de nível alto demais para ser duplicada!</string>
+  <string Context="Metamorphosis ActivatedAbility Name" ID="Metamorphosis">Metamorfose</string>
+  <string Context="Phasing Activated Ability Name" ID="Phase">Defasar</string>
+  <string Context="Photosynthetic Skin Bask HostilesNearby" ID="You can't bask with hostiles nearby.">Você não pode se aquecer ao sol com hostis por perto.</string>
+  <string Context="Photosynthetic Skin Bask NoSunlight" ID="You need sunlight to bask in.">Você precisa de luz solar para se aquecer.</string>
+  <string Context="Photosynthetic Skin Bask Success" ID="=subject.Does:bask= in the sunlight and =subject.verb:absorb= the nourishing rays.">=subject.Does:aproveitar= o sol e =subject.verb:absorver= os raios nutritivos.</string>
+  <string Context="Photosynthetic Skin Bask Metabolize popup" ID="You start to metabolize the meal, gaining the following effect for the rest of the day:&#10;&#10;{{W|=effect.details=}}" Value="Você começa a metabolizar a refeição, obtendo o seguinte efeito pelo resto do dia:&#10;&#10;{{W|=effect.details=}}" />
+  <string Context="Photosynthetic Skin DV Bonus Description" ID="camouflage">camuflagem</string>
+  <string Context="Photosynthetic Skin ActivatedAbility Name" ID="Bask">Aquecer ao Sol</string>
+  <string Context="Quills ActivatedAbility Name" ID="=abilityName= [=quillsAmount.things#quillsSingular#quillsName= left]">=abilityName= [=quillsAmount.things#quillsSingular#quillsName= restantes]</string>
+  <string Context="Quills AbilityName" ID="=blueprint.tag:AbilityName:Quill Fling=">=blueprint.tag:AbilityName:Quill Fling=</string>
+  <string Context="Quills ObjectName" ID="=blueprint.name=">=blueprint.name=</string>
+  <string Context="Quills ObjectNameSingular" ID="=blueprint.tag:DisplayNameSingular:quill=">=blueprint.tag:DisplayNameSingular:quill=</string>
+  <string Context="Quill Reflected Damage - impaled" ID="=subject.Does:impale= =subject.itself= on =object.the.name's= =quillsName= and =subject.verb:take= =damage= damage!">=subject.Does:empalar= =subject.itself= em =quillsName= =object.the.name's= e =subject.verb:sofrer= =damage= de dano!</string>
+  </strings>

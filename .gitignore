@@ -1,0 +1,10 @@
+# Cópias de arquivos do jogo (propriedade da Freehold Games): nunca publicar
+original/
+# Backups e pacotes gerados
+backup-*/
+release/
+*.dll
+*.pyc
+__pycache__/
+QudPTBR-diag.txt
+Thumbs.db

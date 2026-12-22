@@ -1,0 +1,248 @@
+{
+  "quests=": {
+    "questContext": {
+      "itemNameMutation": [
+        "=itemName= =adj=",
+        "=itemName= =adj=",
+        "=itemName= =adj=",
+        "=itemName|title= do =spice:nouns.!random|title= =adj|title="
+      ]
+    },
+    "intro": [
+      "Estou procurando trabalho.",
+      "Você tem trabalho a ser feito?",
+      "Meus serviços estão à disposição, se tiver trabalho a oferecer.",
+      "Há trabalho por aqui?"
+    ],
+    "thanks": [
+      "nossos agradecimentos, =spice:commonPhrases.adventurer.!random=",
+      "obrigado por seu serviço, =spice:commonPhrases.adventurer.!random=",
+      "=spice:commonPhrases.adventurer.!random=, você tem a nossa gratidão"
+    ],
+    "FindaSpecificItem": {
+      "sacred": {
+        "intro": [
+          "=spice:instancesOf.comeClose.!random= =^:weUsedTo.!random|capitalize=",
+          "=^:heyWeUsedTo.!random="
+        ],
+        "afterLearning": [
+          "mas depois de =spice:commonPhrases.learning.!random= =sanctityOfSacredThing=, nós =^:changedAndComposed.!random="
+        ],
+        "weUsedTo": [
+          "meus =spice:commonPhrases.kin.!random= =^:spentOurDays.!random=",
+          "sabe, certa vez meus =spice:commonPhrases.kin.!random= =^:spentOurDays.!random=",
+          "houve um tempo em que meus =spice:commonPhrases.kin.!random= =^:spentOurDays.!random="
+        ],
+        "heyWeUsedTo": [
+          "=spice:commonPhrases.greetingFriend.!random=, =^:weUsedTo.!random="
+        ],
+        "spentOurDays": [
+          "costumavam passar os dias =sample.fragment:Activity:activity=",
+          "passavam todo o tempo =sample.fragment:Activity:activity=",
+          "ficavam =sample.fragment:Activity:activity= o dia inteiro",
+          "passavam os dias =sample.fragment:Activity:activity="
+        ],
+        "changedAndComposed": [
+          "=^:changedWays.!random= e =^:composedRituals.!random="
+        ],
+        "changedWays": [
+          "mudamos nossos =spice:commonPhrases.ways.!random="
+        ],
+        "composedRituals": [
+          "=spice:commonPhrases.composed.!random= novos =spice:commonPhrases.rituals.!random="
+        ],
+        "lostOur": [
+          "=villager.basename|strip= perdeu nosso(a) =item.name=",
+          "nosso(a) =item.name= =item.verb:ser= objeto de furto contra nós",
+          "=spice:instancesOf.fate.!random= nos separou de nosso(a) =item.name="
+        ],
+        "willingToRecover": [
+          "você estaria disposto a recuperar =item.them= para nós?",
+          "você procuraria =item.them= e devolveria =item.them= a nós?",
+          "precisamos de alguém para recuperar =item.them=, =spice:commonPhrases.greetingFriend.!random=. Você fará isso?"
+        ],
+        "takenTo": [
+          "meus =spice:commonPhrases.kin.!random= me dizem que =item.it.does:ter= como destino =deliveryTarget|initLowerIfArticle=",
+          "ouvimos dizer que =item.it.does:ter= como destino =deliveryTarget|initLowerIfArticle=",
+          "ouvi dizer que =item.it.does:ter= como destino =deliveryTarget|initLowerIfArticle="
+        ],
+        "rewardYou": [
+          "nós =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random="
+        ]
+      },
+      "personal": {
+        "intro": [
+          "=spice:instancesOf.comeClose.!random=",
+          "=spice:instancesOf.thank.!random= o(a) =spice:nouns.!random= =spice:adjectives.!random= por você estar aqui, =spice:commonPhrases.greetingFriend.!random=."
+        ],
+        "iHaveATask": [
+          "tenho um(a) =spice:commonPhrases.task.!random= para você",
+          "tenho um(a) =spice:commonPhrases.task.!random= pendente",
+          "eu poderia contar com você para um(a) =spice:commonPhrases.task.!random=",
+          "há um(a) =spice:commonPhrases.task.!random= que você poderia fazer por mim"
+        ],
+        "rumor": [
+          "=spice:instancesOf.recently.!random= =^:someoneLearned.!random=",
+          "=spice:instancesOf.recently.!random= =^:iVisited.!random=",
+          "=spice:instancesOf.recently.!random= =^:iLost.!random="
+        ],
+        "someoneLearned": [
+          "eu =spice:commonPhrases.learned.!random= que =^:itemAtPlace.!random=",
+          "=villager.basename|strip= =spice:commonPhrases.learned.!random= que =^:itemAtPlace.!random=",
+          "me chamaram a atenção para o fato de que =^:itemAtPlace.!random="
+        ],
+        "itemAtPlace": [
+          "há =item.a.name= por perto, em =deliveryTarget|initLowerIfArticle|colorSafe=",
+          "=deliveryTarget|initLowerIfArticle|colorSafe= abriga =item.a.name=",
+          "=item.a.name= =item.verb:chegar= a =deliveryTarget|initLowerIfArticle|colorSafe="
+        ],
+        "iVisited": [
+          "eu =spice:commonPhrases.visited.!random= =deliveryTarget|initLowerIfArticle|colorSafe= e =spice:commonPhrases.saw.!random= =item.a.name="
+        ],
+        "iLost": [
+          "eu =spice:commonPhrases.visited.!random= =deliveryTarget|initLowerIfArticle|colorSafe= e perdi =item.a.name=",
+          "perdi meu(minha) =item.name= em =deliveryTarget|initLowerIfArticle|colorSafe="
+        ],
+        "loveToHave": [
+          "=subject.fragment:NeedsItemFor=, eu =spice:instancesOf.desire.!random= =item.them=",
+          "=subject.fragment:NeedsItemFor=, eu =spice:instancesOf.wouldLikeTo.!random= =spice:instancesOf.have.!random= =item.them="
+        ],
+        "ifYouRetrieveIt": [
+          "se você =spice:commonPhrases.retrieve.!random= =item.them= para mim, eu =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random=",
+          "=spice:commonPhrases.retrieve.!random= =item.them= e eu =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random=",
+          "estou disposto a =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random= se você =spice:commonPhrases.retrieve.!random= =item.them= para mim"
+        ],
+        "willYouDoIt": [
+          "você fará isso?",
+          "você fará?",
+          "o que me diz?",
+          "o que acha?"
+        ]
+      }
+    },
+    "FindaSite": {
+      "travelers": {
+        "intro": [
+          "=spice:quests.FindaSpecificItem.personal.intro.!random="
+        ],
+        "cameToOurVillage": [
+          "=spice:commonPhrases.traveling.!random= =spice:personNouns.!random|pluralize= vieram a nossa vila outro dia"
+        ],
+        "spokeOfPlace": [
+          "enquanto =sample.fragment:GuestActivity:breaking bread=, falaram de um lugar =spice:commonPhrases.interesting.!random=, =siteName="
+        ],
+        "wouldYouFindIt": [
+          "você o encontrará para nós?",
+          "você estaria disposto a localizá-lo?"
+        ],
+        "greatBoon": [
+          "seria um(a) grande =spice:commonPhrases.gift.!random= para as perspectivas =spice:instancesOf.villageActivityAdj.!random= de nossa vila"
+        ],
+        "rewardYou": [
+          "nós =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random="
+        ]
+      },
+      "records": {
+        "intro": [
+          "=spice:commonPhrases.adventurer.!random=, estivemos =^:poringOver.!random= e =^:weHaveLearned.!random= um local próximo esquecido por nosso povo, =siteName|initLowerIfArticle="
+        ],
+        "whatTreasures": [
+          "que =spice:commonPhrases.treasures.!random= este lugar pode =spice:commonPhrases.hold.!random="
+        ],
+        "ifYouFindIt": [
+          "se você o =spice:commonPhrases.find.!random= para nós, =spice:quests.FindaSpecificItem.sacred.rewardYou.!random="
+        ],
+        "poringOver": [
+          "remexendo nossos registros",
+          "trocando histórias entre nós",
+          "lendo os anais da vila",
+          "conversando com =spice:personNouns.!random|pluralize="
+        ],
+        "weHaveLearned": [
+          "nós =spice:commonPhrases.learnedOf.!random="
+        ]
+      },
+      "typeOfDirections": {
+        "radius": {
+          "intro": [
+            "ouvimos dizer que fica ao lado de =landmark.text="
+          ]
+        },
+        "direction": {
+          "intro": [
+            "ouvimos dizer que fica em algum lugar entre =min= e =max= parasangas =direction.expandedDirection= de =landmark.text="
+          ]
+        },
+        "path": {
+          "intro": [
+            "ouvimos dizer que você pode encontrá-lo seguindo o(a) =path= que passa por =landmark.text= =direction.expandedDirection="
+          ]
+        }
+      }
+    },
+    "InteractWithAnObject": {
+      "holyitem": {
+        "intro": [
+          "=spice:commonPhrases.adventurer.!random=, =spice:instancesOf.haveYouHeardOf.!random= =item.the.name|strip= em =deliveryTarget|initLowerIfArticle|strip="
+        ],
+        "itIsHoly": [
+          "=item.they= =item.is= um(a) =spice:commonPhrases.shrine.!random= =spice:commonPhrases.sacred.!random= para nós"
+        ],
+        "itIsDespicable": [
+          "=item.they= =item.is= um(a) =spice:commonPhrases.horror.!random= =spice:commonPhrases.despicable.!random= para =sacredThing= e tudo o mais que =spice:instancesOf.holdDear.!random="
+        ],
+        "willInteract": [
+          "com frequência fazemos peregrinações para =verb= =item.them= e contemplar =sacredThing="
+        ],
+        "honorUs": [
+          "nos honraria =spice:instancesOf.ifYouWouldDoTheSame.!random=",
+          "seria um(a) =spice:commonPhrases.blessing.!random= =spice:instancesOf.ifYouWouldDoTheSame.!random="
+        ],
+        "honorUsDesecrate": [
+          "nos honraria =spice:commonPhrases.greatly.!random= se você =verb= =item.them=",
+          "seria um(a) =spice:commonPhrases.blessing.!random= se você =verb= =item.them="
+        ],
+        "willYou": [
+          "=spice:instancesOf.willYou.!random="
+        ],
+        "rewardYou": [
+          "nós =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random="
+        ]
+      },
+      "strangeplan": {
+        "intro": [
+          "*olha ao redor =spice:commonPhrases.suspiciously.!random=*",
+          "*olha ao redor =spice:commonPhrases.suspiciously.!random= e =spice:instancesOf.leansIn.!random=*"
+        ],
+        "comeClose": [
+          "=spice:instancesOf.comeClose.!random="
+        ],
+        "myPlan": [
+          "meu =plan= está quase se concretizando. =^:oneMoreStep.!random|capitalize=",
+          "meu =plan= está quase completo. =^:oneMoreStep.!random|capitalize=",
+          "tenho um =plan= secreto que estou =spice:commonPhrases.enacting.!random="
+        ],
+        "oneMoreStep": [
+          "falta apenas mais um passo",
+          "resta apenas um único passo",
+          "só mais uma coisa precisa ser feita"
+        ],
+        "goTo": [
+          "preciso de alguém que vá a =deliveryTarget|initLowerIfArticle= e =verb= =item.the.name|strip= lá"
+        ],
+        "IRewardYou": [
+          "eu =spice:instancesOf.reward.!random= seus =spice:commonPhrases.services.!random="
+        ],
+        "byThe_TellNoOne": [
+          "por =sacredThing=, =^:tellNoOne.!random=",
+          "=^:tellNoOne.!random="
+        ],
+        "tellNoOne": [
+          "não conte isso a ninguém",
+          "não fale com ninguém sobre isto",
+          "esta conversa nunca aconteceu"
+        ]
+      }
+    }
+  }
+}

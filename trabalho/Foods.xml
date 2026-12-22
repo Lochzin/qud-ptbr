@@ -1,0 +1,605 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="Preservable" Load="Merge">
+    <part Name="Description" Short="" />
+    <tag Name="CustomStackerDisplay" Value="{{y|[{{C|=number=}} =number.pluralize:porção:porções=]}}" />
+    <xtagGrammar iArticle="uma" adjunctNoun="porção" massNoun="true" />
+  </object>
+  <object Name="Raw Meat" Load="Merge">
+    <part Name="Food" Message="A carne é dura, mas a refeição sacia." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Raw Bear Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|carne crua de urso}}" />
+    <part Name="Description" Short="A carne crua de urso está tingida do próprio sangue derramado." />
+    <part Name="Food" Message="Tem gosto horrível, mas atende ao mínimo necessário." />
+  </object>
+  <object Name="Raw Pig Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|carne crua de porco}}" />
+    <part Name="Description" Short="A carne crua de porco está tingida do próprio sangue derramado." />
+    <part Name="Food" Message="Ficaria melhor com sal." />
+  </object>
+  <object Name="Raw Boar Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|carne crua de javali}}" />
+    <part Name="Description" Short="A carne crua de javali está tingida do próprio sangue derramado." />
+    <part Name="Food" Message="Ficaria melhor com sal." />
+  </object>
+  <object Name="Raw Barkbiter Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|carne crua de mordecasca}}" />
+    <part Name="Description" Short="A carne crua de mordecasca está tingida do próprio sangue derramado." />
+    <part Name="Food" Message="Ficaria melhor com sal." />
+  </object>
+  <object Name="Raw Beetle Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{y|carne crua de besouro}}" />
+    <part Name="Description" Short="Músculo de inseto amontoado e disposto sobre uma carapaça quebrada." />
+    <part Name="Food" Message="O gosto é amargo e salgado." />
+  </object>
+  <object Name="Raw Goat Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|carne crua de bode}}" />
+    <part Name="Description" Short="A carne crua de bode está tingida do próprio sangue derramado." />
+    <part Name="Food" Message="As tiras de carne se dissolvem em sal e gordura." />
+  </object>
+  <object Name="Raw Scorpiock Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|carne crua de escorpigalo}}" />
+    <part Name="Description" Short="Músculo de inseto amontoado e disposto sobre exo-osso quebrado." />
+    <part Name="Food" Message="É azedinho." />
+  </object>
+  <object Name="Raw Frog Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|carne crua de sapo}}" />
+    <part Name="Description" Short="Perna de sapo tingida do próprio sangue derramado." />
+  </object>
+  <object Name="Raw Fish Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|carne crua de peixe}}" />
+    <part Name="Description" Short="Carne de bochecha e papada impregnada do cheiro de sal." />
+    <part Name="Food" Message="Desmancha em lascas e é saborosa." />
+  </object>
+  <object Name="Raw Worm Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|carne crua de verme}}" />
+    <part Name="Description" Short="A carne de verme está tingida da própria mucosidade derramada." />
+  </object>
+  <object Name="Dawnglider Tail" Load="Merge">
+    <part Name="Render" DisplayName="{{G|cauda de planador-d'alva}}" />
+    <part Name="Description" Short="Um mosaico de escamas carenadas se enrola como uma corda enovelada. Está coberta de crosta carbonizada e cheira a fumaça." />
+    <part Name="Food" Message="Tem gosto de carvão temperado, com um calor que vai crescendo." />
+  </object>
+  <object Name="Albino Ape Heart" Load="Merge">
+    <part Name="Render" DisplayName="{{r|coração de macaco albino}}" />
+    <part Name="Description" Short="Uma placa de quatro câmaras de tecido úmido e cru desaba sob o próprio peso encharcado." />
+    <part Name="Food" Message="É borrachudo e tem gosto de ferrugem morna." />
+  </object>
+  <object Name="Ogre Ape Heart" Load="Merge">
+    <part Name="Render" DisplayName="{{r|coração de macaco ogro}}" />
+    <part Name="Description" Short="Uma placa de quatro câmaras de tecido úmido e cru desaba sob o próprio peso encharcado." />
+    <part Name="Food" Message="É borrachudo e tem gosto de ferrugem morna." />
+  </object>
+  <object Name="Black Puma Haunch" Load="Merge">
+    <part Name="Render" DisplayName="coxa de {{K|puma negro}}" />
+    <part Name="Description" Short="Tufos de pelo preto opalino grudam na carne úmida da perna." />
+    <part Name="Food" Message="Defumada e saborosa." />
+  </object>
+  <object Name="Tongue Twist" Load="Merge">
+    <part Name="Render" DisplayName="{{r|trança de línguas}}" />
+    <part Name="Description" Short="Três línguas estão entrelaçadas numa trança fibrosa. Reluzem sob uma camada de saliva." />
+    <part Name="Food" Message="O gosto é familiar à sua língua." />
+  </object>
+  <object Name="Eyeless Crab Legs" Load="Merge">
+    <part Name="Render" DisplayName="patas de caranguejo sem olhos" />
+    <part Name="Description" Short="Patas articuladas e espinhosas dispostas numa poça de geleia de osso." />
+  </object>
+  <object Name="Eyeless King Crab Legs" Load="Merge">
+    <part Name="Render" DisplayName="patas de caranguejo-rei sem olhos" />
+    <part Name="Description" Short="Enormes patas articuladas e espinhosas dispostas numa poça de geleia de osso." />
+  </object>
+  <object Name="Fire Ant Gaster" Load="Merge">
+    <part Name="Render" DisplayName="{{R|gáster de formiga-de-fogo}}" />
+    <part Name="Description" Short="Um halo de fumaça se ergue do orbe calcificado." />
+    <part Name="Food" Message="É duro de mastigar e tem um tempero em brasa." />
+  </object>
+  <object Name="Spark Tick Scutum" Load="Merge">
+    <part Name="Render" DisplayName="{{W|escudo de carrapato-faísca}}" />
+    <part Name="Description" Short="Uma tigela de osso fina como papel está gravada com as marcas brilhantes e bifurcadas de relâmpagos." />
+    <part Name="Food" Message="Crepita em suas papilas gustativas." />
+  </object>
+  <object Name="Voider Gland" Load="Merge">
+    <part Name="Render" DisplayName="{{B|glândula de esvaziador}}" />
+    <part Name="Food" Message="Derrete na sua boca." />
+    <part Name="Description" Short="O espaço é repartido por três câmaras de deslocamento para criar pressão negativa em torno do órgão de desvio." />
+  </object>
+  <object Name="Psychal Gland" Load="Merge">
+    <part Name="Render" DisplayName="{{m|glândula psíquica}}" />
+    <part Name="Description" Short="Um labirinto de nervos desponta através de seu invólucro de tecido límpido." />
+    <part Name="Food" Message="A glândula se rompe com um estalo e enche sua boca de um fluido frio. As memórias de outra pessoa se infiltram nas suas" />
+  </object>
+  <object Name="Compacted Bone Matter" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|matéria óssea compactada}}" />
+    <part Name="Description" Short="Osso sem idade foi pulverizado e compactado dentro do intestino cicatrizado de um verme-de-osso." />
+    <part Name="Food" Message="Há um estalo satisfatório." />
+    <xtagGrammar iArticle="um" adjunctNoun="pedaço" massNoun="true" />
+  </object>
+  <object Name="BaseBreatherGland" Load="Merge">
+    <part Name="Food" Message="A glândula se rompe com um estalo e enche sua boca de seu fluido repugnante." />
+  </object>
+  <object Name="FireBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{r|glândula de barba-de-chama}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e chamusca o ar ao redor." />
+  </object>
+  <object Name="ElderFireBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{R|glândula de barba-de-chama anciã}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e chamusca o ar ao redor." />
+  </object>
+  <object Name="IceBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{c|glândula de barba-de-granizo}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e congela o ar ao redor." />
+  </object>
+  <object Name="ElderIceBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{c|glândula de barba-de-granizo anciã}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e congela o ar ao redor." />
+  </object>
+  <object Name="CorrosiveBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{g|glândula de barba-azeda}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e pica o ar ao redor." />
+  </object>
+  <object Name="ElderCorrosiveBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{G|glândula de barba-azeda anciã}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e pica o ar ao redor." />
+  </object>
+  <object Name="NormalityBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{y|glândula de barba-nula}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e polariza o ar ao redor." />
+  </object>
+  <object Name="ElderNormalityBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|glândula de barba-nula anciã}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e polariza o ar ao redor." />
+  </object>
+  <object Name="PoisonBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{g|glândula de barba-de-fel}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e pica o ar ao redor." />
+  </object>
+  <object Name="ElderPoisonBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{G|glândula de barba-de-fel anciã}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e pica o ar ao redor." />
+  </object>
+  <object Name="SleepBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{w|glândula de barba-de-sonho}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e torna úmido o ar ao redor." />
+  </object>
+  <object Name="ElderSleepBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{W|glândula de barba-de-sonho anciã}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e torna úmido o ar ao redor." />
+  </object>
+  <object Name="StunBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{c|glândula de barba-quieta}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e detém o ar ao redor." />
+  </object>
+  <object Name="ElderStunBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{C|glândula de barba-quieta anciã}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e detém o ar ao redor." />
+  </object>
+  <object Name="ConfusionBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{b|glândula de barba-de-labirinto}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e turva o ar ao redor." />
+  </object>
+  <object Name="ElderConfusionBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{B|glândula de barba-de-labirinto anciã}}" />
+    <part Name="Description" Short="Um orvalho aromático umedece as abas murchas de tecido e turva o ar ao redor." />
+  </object>
+  <object Name="Yondercane" Load="Merge">
+    <part Name="Render" DisplayName="{{W|cana-do-além}}" />
+    <part Name="Description" Short="O caule canelado da moita-do-além franjada se curva até um ponto distante, fora de foco." />
+    <part Name="Food" Message="Tem gosto de longe." />
+  </object>
+  <object Name="Vinewafer" Load="Merge">
+    <part Name="Render" DisplayName="bolacha-de-vinha" />
+    <part Name="Description" Short="Um pequeno nó de cortiça incha de umidade. Foi regado ao longo de semanas quentes por uma fronde aberta, investida de paciência desumana, que sugou uma partícula de chuva de um vento de cem milhas." />
+  </object>
+  <object Name="Dreadroot Tuber" Load="Merge">
+    <part Name="Render" DisplayName="{{K|tubérculo de raiz-pavor}}" />
+    <part Name="Description" Short="Cicatrizes da terra marcam o bulbo cor de canela, deformado pelas pressões do solo e do cromo numa forma que codifica um milhar de ruínas." />
+  </object>
+  <object Name="Starapple" Load="Merge">
+    <part Name="Render" DisplayName="maçã-estrela" />
+    <part Name="Description" Short="O suco escorre da casca brilhante que reveste o miolo em quincunce. Para olhos úmidos de fome, brilha como uma granada no sal vulcânico." />
+  </object>
+  <object Name="Spine Fruit" Load="Merge">
+    <part Name="Render" DisplayName="fruta-espinho" />
+    <part Name="Description" Short="Uma costela de fractus lança uma pera úmida e pontuda de sua folhagem inchada de sol." />
+  </object>
+  <object Name="Plump Mushroom" Load="Merge">
+    <part Name="Render" DisplayName="cogumelo rechonchudo" />
+    <part Name="Description" Short="Sob um chapéu de lamelas abertas, o caule se contorna numa cintura prestes a estourar. O fungo engordou com os mortos de seu pedaço de solo." />
+  </object>
+  <object Name="Smoldered Mushroom" Load="Merge">
+    <part Name="Render" DisplayName="cogumelo cozido em brasa" />
+    <part Name="Description" Short="A trufa está incrustada de um resíduo carbonizado cor de vinho, nascido de gases desconhecidos da superfície do mundo. Nas profundezas da terra e além do Mar Pálido, foi cozida em brasa até a suculência." />
+  </object>
+  <object Name="Hoarshroom" Load="Merge">
+    <part Name="Render" DisplayName="geadomelo {{C|luminoso}}" />
+    <part Name="Description" Short="A geada cintila no chapéu em forma de abajur, que brilha com uma suave bioluminescência." />
+    <part Name="RulesDescription" Text="Duração: 180-220 rodadas&#10;Você emite luz em um raio de 2.&#10;Nas primeiras 5 rodadas após ingerir, você ganha 0,6 pontos de vida por nível (mínimo 3) a cada rodada.&#10;+20 de resistência ao frio&#10;Você não pode ser envenenado." />
+  </object>
+  <object Name="Godshroom Cap" Load="Merge">
+    <part Name="Render" DisplayName="{{o|carne de Devorador}}" />
+    <part Name="Description" Short="Os sentidos da visão se turvam sobre crateras esponjosas de uma lua de coral inchada. Será esta a carne dos deuses?" />
+  </object>
+  <object Name="Lah Petals" Load="Merge">
+    <part Name="Render" DisplayName="{{lah|pétalas de lah}}" />
+    <part Name="Description" Short="Pétalas pungentes de tom ocre parecem uma erva aromática, mas seu sabor salgado está mais próximo de caldo que de infusão." />
+    <part Name="Food" Message="Saboroso, mas não particularmente saciante." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Clump of Grave Moss" Load="Merge">
+    <part Name="Render" DisplayName="tufo de {{C|musgo-de-túmulo}}" />
+    <part Name="Description" Short="Musgo-de-túmulo ciano desbotado cresceu num tufo raro e flexível." />
+    <part Name="Food" Message="Esfarela em lascas crocantes na sua boca." />
+  </object>
+  <object Name="Banana" Load="Merge">
+    <part Name="Render" DisplayName="{{W|banana}}" />
+    <part Name="Description" Short="Sua curva é de um matiz rico de maturidade, e o brilho do Fuso pontilha a casca." />
+  </object>
+  <object Name="Yuckwheat Stem" Load="Merge">
+    <part Name="Render" DisplayName="{{w|caule de trigo-eca}}" />
+    <part Name="Food" Message="Tem um gosto nojento de tão amargo." />
+    <part Name="Description" Short="Crianças choram ao estalo seco do corte de um caule de trigo-eca, como fazem há centenas de anos. Berram, esperneiam e se contorcem para escapar dos braços das mães, surdas às garantias da potência medicinal da planta. Cortado e esmagado, o caule tem gosto ácido na língua delas, e seus rostos se contorcem na agonia das crianças. Mas elas dormem melhor à noite, ao menos é o que dizem as mães." />
+  </object>
+  <object Name="Lagroot Tuber" Load="Merge">
+    <part Name="Render" DisplayName="tubérculo de raiz-lag" />
+    <part Name="Description" Short="Dendritos amiláceos foram arrancados da terra e raspados." />
+  </object>
+  <object Name="Vanta Petals" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pétalas de vanta}}" />
+    <part Name="Description" Short="A luz escorre dos limites de influência das lúnulas e se infiltra no vazio." />
+    <part Name="Food" Message="Estão geladas pela ausência de calor e de luz." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Urberry" Load="Merge">
+    <part Name="Render" DisplayName="{{m|uramora}}" />
+    <part Name="Food" Message="Prototipicamente delicioso." />
+    <part Name="Description" Short="Um suco denso como a terra pressiona a casca da baga numa esfera perfeita que curva a luz. Lá dentro, uma semente codifica um conjunto de milhões de instruções para a forma das formas." />
+  </object>
+  <object Name="Arsplice Seed" Load="Merge">
+    <part Name="Render" DisplayName="semente de {{C-C-c-m-m-c-C-C sequence|arsplice}}" />
+    <part Name="Description" Short="Milênios de metrópole quimificada, que alimentaram o híbrido de capim, coral e fungo que se bifurca como sombra em suas entranhas, são reabsorvidos dentro da casca da semente de um bolo ecológico." />
+    <part Name="Food" Message="Feixes de calor aconchegante brotam como fractais dentro do seu corpo." />
+  </object>
+  <object Name="Bop Cheek" Load="Merge">
+    <part Name="Render" DisplayName="{{B|bochecha de bop}}" />
+    <part Name="Description" Short="É um corte nobre de esponja laminada. Balança ao toque." />
+    <part Name="Food" Message="É mais borrachuda que qualquer coisa que você já comeu." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Mirror Shard" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|caco de espelho}}" />
+    <part Name="Description" Short="Um caco de vidro reluz nas arestas afiadas, com padrões de rachadura característicos da têmpera por pressão geológica." />
+    <part Name="Food" Message="É afiado e cintilante." />
+  </object>
+  <object Name="Bundle of Noisegrass" Load="Merge">
+    <part Name="Render" DisplayName="feixe de capim-ruído" />
+    <part Name="Description" Short="O capim claro como estrela atingiu um máximo local de significado e então foi cortado e atado." />
+    <part Name="Food" Message="Tem gosto de penugem." />
+  </object>
+  <object Name="Qudzu Stem" Load="Merge">
+    <part Name="Render" DisplayName="{{r|caule de qudzu}}" />
+    <part Name="Description" Short="Um talo de aipo vermelho está enfarinhado no pó abrasado de séculos." />
+  </object>
+  <object Name="Lover's Blossom" Load="Merge">
+    <part Name="Render" DisplayName="{{R|flor do amante}}" />
+    <part Name="Description" Short="O coração do amante rejeitado arde sob pétalas em brasa, apertado até a angústia em anteras de citrino e deitado num leito choroso de sépalas de jade." />
+  </object>
+  <object Name="Humble Pie" Load="Merge">
+    <part Name="Render" DisplayName="torta humilde" />
+    <part Name="Description" Short="Tempera a carne moída presa sob a crosta uma pitada de pó de yyffur, raspado do caule do cogumelo homônimo e finamente moído. O cogumelo inteiro é potente demais para uma psique de mamífero (consumir um aniquilaria o ego em instantes), mas uma pitada de pó numa torta saborosa pode lembrar a alguém seu lugar no cosmos." />
+    <part Name="RulesDescription" Text="-1 de Ego permanentemente" />
+    <xtagGrammar massNoun="true" />
+    <part Name="Food" Message="Tem gosto amargo.&#10;Seu {{Y|Ego}} é reduzido em {{C|1}}" />
+  </object>
+  <object Name="Ripe Cucumber" Load="Merge">
+    <part Name="Render" DisplayName="{{G|pepino maduro}}" />
+    <part Name="Description" Short="Um longo pescoço verruguento de verde-menta frutificou numa videira fértil e foi colhido crocante." />
+    <part Name="Food" Message="A mordida é crocante, e então estoura em água." />
+  </object>
+  <object Name="Taco Suprema" Load="Merge">
+    <part Name="Render" DisplayName="{{m|taco suprema}}" />
+    <part Name="Food" Message="Uma crocância divina se dissolve em maná salgado." />
+    <part Name="Description" Short="Um papel fino e antigo, palimpsesto de gordura, envolve a sela crocante de wafer frito. Sete estratos de néctar coagulado preenchem a fenda crocante." />
+  </object>
+  <object Name="Crystal of Eve" Load="Merge">
+    <part Name="Render" DisplayName="{{crystalline|cristal de Eva}}" />
+    <part Name="Description" Short="A energia psíquica paira perto do ponto zero como uma penugem suave, mas atinge o pico no hábito tetraédrico. Este cristal foi lascado de um buquê de raízes antes que o sistema pudesse desenvolver senciência de sinos. Vibra com pensamento e sentimento nascentes." />
+    <part Name="Food" Message="O cristal se estilhaça e a matéria-pensamento concentrada se avoluma em maré e encharca sua mente." />
+  </object>
+  <object Name="Hunk of Cheese" Load="Merge">
+    <part Name="Render" DisplayName="naco de {{W|queijo}}" />
+    <part Name="Description" Short="Gaze de queijo gruda nas faces gordurosas de um cuboide feito de porco. Por dois anos micróbios colonizaram suas faces, maturando-o até um sabor requintado." />
+  </object>
+  <object Name="Rubber Tree Seed" Load="Merge">
+    <part Name="Render" DisplayName="{{r|semente de seringueira}}" />
+    <part Name="Description" Short="Cascas lisas e listradas de sol isolam o futuro broto explosivo da árvore." />
+  </object>
+  <object Name="Starapple Preserves" Load="Merge">
+    <part Name="Render" DisplayName="{{R|geleia de maçã-estrela}}" />
+    <part Name="Description" Short="Maçãs-estrela doces foram amassados, postos sobre chama aberta, deixados esfriar e envasados para uso posterior. Fiapos de polpa fibrosa jazem suspensos no éter frutado." />
+  </object>
+  <object Name="Spine Fruit Jam" Load="Merge">
+    <part Name="Render" DisplayName="{{M|geleia de fruta-espinho}}" />
+    <part Name="Description" Short="O fruto espinhoso dos fractus foi amassado, posto sobre chama aberta, deixado esfriar e envasado para uso posterior. Fiapos de polpa espinhosa jazem suspensos no éter frutado." />
+  </object>
+  <object Name="Vinewafer Sheaf" Load="Merge">
+    <part Name="Render" DisplayName="{{g|feixe de bolachas-de-vinha}}" />
+    <part Name="Description" Short="Wafers agrupados, colhidos da planta vinha-d'água sugadora de umidade e atados com barbante." />
+    <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" />
+  </object>
+  <object Name="Pickled Mushrooms" Load="Merge">
+    <part Name="Render" DisplayName="{{K|cogumelos em conserva}}" />
+    <part Name="Description" Short="Arrancados da terra, vivem suas novas vidas vadeando na salmoura." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Freeze-Dried Hoarshrooms" Load="Merge">
+    <part Name="Render" DisplayName="{{C|geadomelos liofilizados}}" />
+    <part Name="Description" Short="Cogumelos enrugados foram resfriados e desidratados na própria geada." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Pickles" Load="Merge">
+    <part Name="Render" DisplayName="{{g|picles}}" />
+    <part Name="Description" Short="Frutos verrugosos estão dispostos como ilhas num oceano de salmoura e envasados num vidro-mundo. Agora apodrecem no ritmo do sal." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Fire Ant Gaster Paste" Load="Merge">
+    <part Name="Render" DisplayName="{{R|pasta de gáster de formiga-de-fogo}}" />
+    <part Name="Description" Short="O calor foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="Cured Dawnglider Tail" Load="Merge">
+    <part Name="Render" DisplayName="{{W|cauda de planador-d'alva curada}}" />
+    <part Name="Description" Short="O sal desbotou o prisma de cores dos cortes de carne enrolada, mas resta um traço do cheiro de fumaça." />
+  </object>
+  <object Name="Salthopper Chip" Load="Merge">
+    <part Name="Render" DisplayName="lasca de gafanhoto-de-sal" />
+    <part Name="Description" Short="Quitina foi raspada do flanco exoesquelético de um gafanhoto-de-sal capturado e batida a seco até uma crocância estalante." />
+    <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" />
+  </object>
+  <object Name="Phase Silk" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|seda de fase}}" />
+    <part Name="Description" Short="Fio enrolado, cortado da malha-lareira bidimensional de uma aranha de fase." />
+  </object>
+  <object Name="Fermented Yondercane" Load="Merge">
+    <part Name="Render" DisplayName="{{B|cana-do-além fermentada}}" />
+    <part Name="Description" Short="Cristais de sal de semanas forram os vales canelados de um talo úmido." />
+  </object>
+  <object Name="Fermented Yuckwheat Stem" Load="Merge">
+    <part Name="Render" DisplayName="{{w|caule de trigo-eca fermentado}}" />
+    <part Name="Description" Short="Cristais de sal de semanas se aglomeram nas bifurcações em cotovelo do caule." />
+  </object>
+  <object Name="Voider Gland Paste" Load="Merge">
+    <part Name="Render" DisplayName="{{B|pasta de glândula de esvaziador}}" />
+    <part Name="Description" Short="Arciformes desviadores de ar foram moídos num almofariz, cozidos em salmoura e coagulados." />
+  </object>
+  <object Name="Spark Tick Plasma" Load="Merge">
+    <part Name="Render" DisplayName="{{W|plasma de carrapato-faísca}}" />
+    <part Name="Description" Short="O escudo foi raspado até secar, esmagado e moído. Pedaços do carrapato foram espremidos de seu sangue vital magnético e envasados em frascos." />
+  </object>
+  <object Name="Dried Lah Petals" Load="Merge">
+    <part Name="Render" DisplayName="{{lah|pétalas de lah}} secas" />
+    <part Name="Description" Short="Secas, estas grossas pétalas amarelo-amarronzadas lembram mais charque do que a maioria das outras flores." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Dried Vanta Petals" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pétalas de vanta secas}}" />
+    <part Name="Description" Short="A luz escorre dos limites de influência das lúnulas secas e se infiltra no vazio." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Compacted Bone Meal" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|farinha de osso}}" />
+    <part Name="Description" Short="Osso sem idade foi pulverizado e compactado dentro do intestino cicatrizado de um verme-de-osso. Depois foi moído em farinha." />
+  </object>
+  <object Name="Crushed Grave Moss" Load="Merge">
+    <part Name="Render" DisplayName="{{C|musgo-de-túmulo esmagado}}" />
+    <part Name="Description" Short="O musgo-de-túmulo cresceu num tufo raro e flexível, que depois foi esmagado e posto numa bandeja de temperos." />
+  </object>
+  <object Name="Mashed Lag" Load="Merge">
+    <part Name="Render" DisplayName="{{W|purê de lag}}" />
+    <part Name="Description" Short="Tubérculo de raiz-lag descascado foi amassado, salgado e envasado." />
+  </object>
+  <object Name="Sun-Dried Banana" Load="Merge">
+    <part Name="Render" DisplayName="{{W|banana seca ao sol}}" />
+    <part Name="Description" Short="A umidade foi assada para fora da fruta pelo sol de sal, mas o brilho do Fuso ainda ilumina o disco-lasca." />
+  </object>
+  <object Name="Psychal Gland Paste" Load="Merge">
+    <part Name="Render" DisplayName="{{m|pasta de glândula psíquica}}" />
+    <part Name="Description" Short="Nervos encharcados de memória foram moídos num almofariz, cozidos em salmoura e coagulados." />
+  </object>
+  <object Name="Mirror Dust" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pó de espelho}}" />
+    <part Name="Description" Short="Um artefato do mundo-espelho foi estilhaçado e moído até virar pó fino." />
+  </object>
+  <object Name="Canned Have-It-All" Load="Merge">
+    <part Name="Render" DisplayName="{{w|Have-It-All enlatado}}" />
+    <part Name="Description" Short="O estêncil na lata retrata um animal com garras, ou serão cascos? Redes (ou chifres? galhadas?) franzem seu focinho e sua testa. Pelo desgrenhado e emaranhado, ou penas eriçadas, o protege do calor (ou do frio)." />
+  </object>
+  <object Name="Crusty Loaf" Load="Merge">
+    <part Name="Render" DisplayName="pão crocante" />
+    <part Name="Description" Short="Todo outono, muitos moradores das ravinas caminham até o Stiltgrounds para comprar o vinho da Queda. Voltam para casa, embebem farelo de trigo no vinho e fermentam a massa em seus fornos de barro. Alguns têm mais sorte; os moradores dos bosques de fungos só precisam sair para colher fermento, e os amigos dos fungos só precisam sacudir seus apêndices carregados de levedura." />
+    <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" />
+  </object>
+  <object Name="Ekuemekiyyen Greens" Load="Merge">
+    <part Name="Render" DisplayName="{{g|verduras de Ekuemekiyyen}}" />
+    <part Name="Description" Short="Folhas de malaquita e pistaches são atadas com barbante de estrela. As verduras se enchem galantemente ante a ausência de toxinas no ar." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Food Cube" Load="Merge">
+    <part Name="Render" DisplayName="cubo de comida" />
+    <part Name="Description" Short="Alimento esponjoso moldado num cubo cor de ardósia de proporções perfeitas. Que forças casaram a bagunça de comer com a precisão dos cubos?" />
+    <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" />
+  </object>
+  <object Name="Fermented Tongue" Load="Merge">
+    <part Name="Render" DisplayName="{{r|língua fermentada}}" />
+    <part Name="Description" Short="Uma língua picada foi azedada na própria saliva e enrolada num pedaço de pau." />
+  </object>
+  <object Name="Sliced Bop Cheek" Load="Merge">
+    <part Name="Render" DisplayName="{{B|bochecha de bop fatiada}}" />
+    <part Name="Description" Short="Um corte nobre de esponja laminada foi entalhado em fatias para servir. Balançam ao toque." />
+  </object>
+  <object Name="Wild Rice" Load="Merge">
+    <part Name="Render" DisplayName="arroz {{m-M-m-M sequence|selvagem}}" />
+    <part Name="Description" Short="Cascas de arroz branco-ameixa chiam ao toque e suas arestas gemem um som errático e lírico." />
+  </object>
+  <object Name="Dream Smoke" Load="Merge">
+    <part Name="Render" DisplayName="{{dreamsmoke|fumaça onírica}}" />
+    <part Name="Description" Short="A matéria dos sonhos foi vivificada em memória e engarrafada antes que pudesse evaporar em umidade emocional." />
+  </object>
+  <object Name="Barkbiter Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{W|charque de mordecasca}}" />
+    <part Name="Description" Short="A carne de urso foi cortada em tiras certinhas, salgada e defumada." />
+  </object>
+  <object Name="Bear Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{w|charque de urso}}" />
+    <part Name="Description" Short="A carne de urso foi cortada em tiras certinhas, salgada e defumada." />
+  </object>
+  <object Name="Boar Jerky" Load="Merge">
+    <part Name="Render" DisplayName="charque de javali" />
+    <part Name="Description" Short="A carne de javali foi cortada em tiras certinhas, salgada e defumada." />
+  </object>
+  <object Name="Beetle Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{K|charque de besouro}}" />
+    <part Name="Description" Short="A carne amassada de besouro foi cortada em tiras certinhas, salgada e defumada." />
+  </object>
+  <object Name="Croc Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{g|charque de crocodilo}}" />
+    <part Name="Description" Short="A carne de crocodilo foi cortada em tiras certinhas, salgada e defumada." />
+  </object>
+  <object Name="Crab Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|charque de caranguejo}}" />
+    <part Name="Description" Short="Patas de caranguejo foram cortadas em tiras certinhas, salgadas e defumadas." />
+  </object>
+  <object Name="Frog Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{w|charque de sapo}}" />
+    <part Name="Description" Short="A carne de sapo foi cortada em tiras certinhas, salgada e defumada." />
+  </object>
+  <object Name="Goat Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{w|charque de bode}}" />
+    <part Name="Description" Short="A carne de bode foi cortada em tiras certinhas, salgada e defumada." />
+  </object>
+  <object Name="Worm Jerky" Load="Merge">
+    <part Name="Render" DisplayName="charque de verme" />
+    <part Name="Description" Short="A carne de verme foi cortada em tiras certinhas, salgada e defumada." />
+  </object>
+  <object Name="Scorpiock Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{W|charque de escorpigalo}}" />
+    <part Name="Description" Short="A carne amassada de escorpigalo foi cortada em tiras certinhas, salgada e defumada." />
+  </object>
+  <object Name="Fish Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|charque de peixe}}" />
+    <part Name="Description" Short="A carne de peixe foi cortada em tiras certinhas, salgada e defumada." />
+  </object>
+  <object Name="BaseBreatherGlandPaste" Load="Merge">
+    <part Name="Description" Short="Tecidos úmidos de névoa foram moídos num almofariz, cozidos em salmoura e coagulados." />
+  </object>
+  <object Name="FireBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{r|pasta de glândula de barba-de-chama}}" />
+    <part Name="Description" Short="Tecido chamuscado foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="ElderFireBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{R|pasta concentrada de glândula de barba-de-chama}}" />
+    <part Name="Description" Short="Tecido chamuscado foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="IceBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pasta de glândula de barba-de-granizo}}" />
+    <part Name="Description" Short="Tecido gelado foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="ElderIceBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pasta concentrada de glândula de barba-de-granizo}}" />
+    <part Name="Description" Short="Tecido gelado foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="CorrosiveBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{g|pasta de glândula de barba-azeda}}" />
+    <part Name="Description" Short="Tecido azedo foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="ElderCorrosiveBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{G|pasta concentrada de glândula de barba-azeda}}" />
+    <part Name="Description" Short="Tecido azedo foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="NormalityBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{y|pasta de glândula de barba-nula}}" />
+    <part Name="Description" Short="Tecido hexagonal foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="ElderNormalityBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pasta concentrada de glândula de barba-nula}}" />
+    <part Name="Description" Short="Tecido hexagonal foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="PoisonBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{g|pasta de glândula de barba-de-fel}}" />
+    <part Name="Description" Short="Tecido tóxico foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="ElderPoisonBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{G|pasta concentrada de glândula de barba-de-fel}}" />
+    <part Name="Description" Short="Tecido tóxico foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="SleepBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{w|pasta de glândula de barba-de-sonho}}" />
+    <part Name="Description" Short="Tecido murcho foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="ElderSleepBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{W|pasta concentrada de glândula de barba-de-sonho}}" />
+    <part Name="Description" Short="Tecido murcho foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="StunBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pasta de glândula de barba-quieta}}" />
+    <part Name="Description" Short="Tecido imóvel foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="ElderStunBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{C|pasta concentrada de glândula de barba-quieta}}" />
+    <part Name="Description" Short="Tecido imóvel foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="ConfusionBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{b|pasta de glândula de barba-de-labirinto}}" />
+    <part Name="Description" Short="Tecido estranho foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="ElderConfusionBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{B|pasta concentrada de glândula de barba-de-labirinto}}" />
+    <part Name="Description" Short="Tecido estranho foi moído num almofariz, cozido em salmoura e coagulado." />
+  </object>
+  <object Name="Starch" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|amido}}" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Lignin" Load="Merge">
+    <part Name="Render" DisplayName="{{G|lignina}}" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Congealed Shade Oil" Load="Merge">
+    <part Name="Render" DisplayName="{{shade|óleo de sombra}} coagulado" />
+    <part Name="Description" Short="O óleo de sombra foi extraído de seu injetor, espessado no ar acre e engarrafado para uso culinário." />
+  </object>
+  <object Name="Congealed Blaze" Load="Merge">
+    <part Name="Render" DisplayName="{{blaze|labareda}} coagulado" />
+    <part Name="Description" Short="A labareda foi extraída de seu injetor, espessado no ar acre e engarrafado para uso culinário." />
+  </object>
+  <object Name="Congealed Salve" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|salve}} coagulado" />
+    <part Name="Description" Short="O salve foi extraído de seu injetor, espessado no ar acre e engarrafado para uso culinário." />
+  </object>
+  <object Name="Soul Curd" Load="Merge">
+    <part Name="Render" DisplayName="{{soul|coalhada de alma}}" />
+    <part Name="Description" Short="A uberpanaceia foi extraída de seu injetor, espessado no ar acre e engarrafado para uso culinário." />
+  </object>
+  <object Name="Drop of Nectar" Load="Merge">
+    <part Name="Render" DisplayName="gota de {{nectar|néctar}}" />
+    <part Name="Description" Short="O néctar dos Devoradores foi extraído de seu injetor, espessado no ar acre e engarrafado para uso culinário." />
+    <tag Name="ServingType" Value="gota" />
+    <tag Name="ServingName" Value="{{nectar|néctar}}" />
+  </object>
+  <object Name="Congealed Hulk Honey" Load="Merge">
+    <part Name="Render" DisplayName="{{w|mel}} de {{G|hulk}} coagulado" />
+    <part Name="Description" Short="O mel de hulk foi extraído de seu injetor, espessado no ar acre e engarrafado para uso culinário." />
+  </object>
+  <object Name="Congealed Skulk" Load="Merge">
+    <part Name="Render" DisplayName="{{skulk|espreita}} coagulado" />
+    <part Name="Description" Short="A espreita foi extraída de seu injetor, espessado no ar acre e engarrafado para uso culinário." />
+  </object>
+  <object Name="Congealed Love" Load="Merge">
+    <part Name="Render" DisplayName="{{love|love}} coagulado" />
+    <part Name="Description" Short="O love foi extraído de seu injetor, espessado no ar acre e engarrafado para uso culinário." />
+  </object>
+  <object Name="Congealed Rubbergum" Load="Merge">
+    <part Name="Render" DisplayName="{{rubbergum|gomaborracha}} coagulado" />
+    <part Name="Description" Short="A gomaborracha foi extraída de seu injetor, espessado no ar acre e engarrafado para uso culinário." />
+  </object>
+</objects>

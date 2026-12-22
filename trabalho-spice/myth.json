@@ -1,0 +1,19 @@
+{
+  "myth=": {
+    "mythicDays": [
+      "primeiro dia do outono",
+      "primeiro dia da primavera",
+      "primeiro dia do verão",
+      "primeiro dia do inverno",
+      "solstício de verão",
+      "solstício de inverno"
+    ],
+    "mythicPrepPlaces": [
+      "sobre um sagrado monte de pedras",
+      "à margem de um rio ancestral",
+      "na boca de uma loba",
+      "num bosque de árvores sagradas",
+      "sobre uma plataforma flutuante de cromo polido"
+    ]
+  }
+}

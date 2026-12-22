@@ -1,0 +1,500 @@
+{
+  "cooking": {
+    "terrain": {
+      "General=": {
+        "someIngredients": [
+          "=^:someEdible.!random=",
+          "=^:someEdible.!random=",
+          "=^:someInedible.!random="
+        ],
+        "someEdible": [
+          "sal",
+          "ossos",
+          "água",
+          "hortelã",
+          "açafrão",
+          "gergelim",
+          "bulgur",
+          "cardamomo",
+          "anis",
+          "bagas",
+          "canela",
+          "cominho",
+          "feno-grego",
+          "uuyr",
+          "yyrabra",
+          "páprica",
+          "baunilha"
+        ],
+        "someInedible": [
+          "lasca de espumacreto",
+          "ferrugem",
+          "lasca de fulcreto",
+          "cromo",
+          "cinza",
+          "lixo",
+          "=tonicName= coagulado"
+        ],
+        "aIngredients": [
+          "=^:aEdible.!random=",
+          "=^:aEdible.!random=",
+          "=^:aInedible.!random="
+        ],
+        "aEdible": [
+          "naco de queijo",
+          "casca de pão",
+          "feijão-mungo",
+          "grão de soja",
+          "grão-de-bico",
+          "semente de gergelim",
+          "semente de anis",
+          "baga",
+          "damasco",
+          "semente de uuyr",
+          "raiz de yyrabra"
+        ],
+        "aInedible": [
+          "pedrinha",
+          "lente rachada",
+          "microchip fraturado",
+          "capacitor queimado",
+          "placa de circuito corroída",
+          "página arrancada de =bookName=",
+          "=spice:commonPhrases.puff.!random= de =gasName="
+        ]
+      },
+      "Saltdunes=": {
+        "someIngredients": [
+          "sal",
+          "salmoureira",
+          "espinho-de-cão",
+          "larvas de kraken-de-sal",
+          "pelo de camelita",
+          "caspa de camelita",
+          "cinza",
+          "pelo de nômade Issachari"
+        ],
+        "aIngredients": [
+          "pena de planador-d'alva",
+          "ovo de planador-d'alva",
+          "folha de espinho-de-cão",
+          "fio de um estandarte Issachari",
+          "espinho de fractus",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "Saltmarsh=": {
+        "someIngredients": [
+          "=^:someEdible.!random=",
+          "=^:someEdible.!random=",
+          "=^:someInedible.!random="
+        ],
+        "aIngredients": [
+          "=^:aEdible.!random=",
+          "=^:aEdible.!random=",
+          "=^:aInedible.!random="
+        ],
+        "someEdible": [
+          "erva-de-salmoura",
+          "salmoura",
+          "pau-bruxo",
+          "sal",
+          "bochecha de peixe-lume",
+          "tórax de libélula",
+          "salmoureira",
+          "espinho-de-cão",
+          "carne de crocodilo",
+          "carne de peixe"
+        ],
+        "someInedible": [
+          "erva-de-salmoura",
+          "salmoura",
+          "pau-bruxo",
+          "sal",
+          "bochecha de peixe-lume",
+          "tórax de libélula",
+          "salmoureira",
+          "espinho-de-cão",
+          "carne de crocodilo",
+          "carne de peixe"
+        ],
+        "aEdible": [
+          "pedaço de folha-lume",
+          "folha de capim",
+          "asa diáfana",
+          "dose de água",
+          "folha de espinho-de-cão",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ],
+        "aInedible": [
+          "pedaço de folha-lume",
+          "folha de capim",
+          "asa diáfana",
+          "dose de água",
+          "folha de espinho-de-cão",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "DesertCanyon=": {
+        "someIngredients": [
+          "ferrugem",
+          "cuspe de semente",
+          "pelo de cachorro",
+          "raspas de casco de tartaruga",
+          "pelo de equimax",
+          "espinho-de-cão",
+          "xisto"
+        ],
+        "aIngredients": [
+          "lasca de xisto",
+          "espinho de um amante rejeitado",
+          "dente de javali",
+          "chifre de camaleão",
+          "asa de gafanhoto-de-sal",
+          "pena de corvo-lume",
+          "asa diáfana",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "Hills=": {
+        "someIngredients": [
+          "xisto",
+          "calcário",
+          "pó",
+          "argila",
+          "cascalho",
+          "pelo de equimax",
+          "silte",
+          "casco de tartaruga",
+          "caspa de eremita",
+          "pelo de bode"
+        ],
+        "aIngredients": [
+          "folha de capim",
+          "lasca de xisto",
+          "chifre de camaleão",
+          "pedrinha",
+          "seixo",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive=",
+          "presa de estalaqueixo"
+        ]
+      },
+      "Flowerfields=": {
+        "someIngredients": [
+          "ferrugem",
+          "cuspe de semente",
+          "pelo de cachorro",
+          "raspas de casco de tartaruga",
+          "pelo de equimax",
+          "espinho-de-cão",
+          "xisto",
+          "pétalas de flor",
+          "flores"
+        ],
+        "aIngredients": [
+          "pétala de flor",
+          "espinho de um amante rejeitado",
+          "dente de javali",
+          "chifre de camaleão",
+          "asa de gafanhoto-de-sal",
+          "pena de corvo-lume",
+          "asa diáfana",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "Jungle=": {
+        "someIngredients": [
+          "ferrugem",
+          "pelo de javali",
+          "cuspe de sapo-do-gelo",
+          "pelo de símio albino",
+          "sangue de sanguessuga",
+          "quitina de besouro-vadio",
+          "pelo de gambá",
+          "caspa de eremita",
+          "baba de lesma",
+          "quitina de besouro"
+        ],
+        "aIngredients": [
+          "asa diáfana",
+          "chifre de camaleão",
+          "lasca do chifre de um homem-bode",
+          "folha de sombra-enxame",
+          "raiz de sombra-enxame",
+          "folha de ziv",
+          "raiz de ziv",
+          "folha de shimscale",
+          "palma-estrela",
+          "raiz de shimscale",
+          "espinho de espinhípede",
+          "chapéu de cogumelo",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "DeepJungle=": {
+        "someIngredients": [
+          "ferrugem",
+          "pelo de símio-ogro",
+          "estilhaços de cristaço",
+          "pétalas de flor",
+          "ácido viçoso",
+          "membrana roxa",
+          "uramora esmagada",
+          "casca de nimbo",
+          "pó de orquídea-estrela",
+          "ar deslocado",
+          "raiz-de-lama"
+        ],
+        "aIngredients": [
+          "pétala de girassol",
+          "gavinha de nachash",
+          "raiz de nachash",
+          "lasca do chifre de um homem-bode",
+          "folha de nimbo",
+          "fragmento de prisma",
+          "asa diáfana",
+          "folha de ziv",
+          "raiz de ziv",
+          "palma-estrela",
+          "folha de shimscale",
+          "raiz de shimscale",
+          "tijolo de fulcreto",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "Ruins=": {
+        "someIngredients": [
+          "ferrugem",
+          "sucata",
+          "cromo",
+          "cristal de sucata",
+          "sucata de metal",
+          "sucata eletrônica",
+          "liga pura",
+          "pelo de javali",
+          "cuspe de sapo-do-gelo",
+          "pelo de símio albino",
+          "pólvora",
+          "sangue de sanguessuga",
+          "quitina de besouro-vadio",
+          "pelo de gambá",
+          "caspa de eremita",
+          "baba de lesma",
+          "quitina de besouro"
+        ],
+        "aIngredients": [
+          "antena assada",
+          "boca de mosquete",
+          "ferrolho de uma torre de rifle",
+          "atenuador de luz",
+          "asa diáfana",
+          "chifre de camaleão",
+          "lasca do chifre de um homem-bode",
+          "folha de shimscale",
+          "raiz de shimscale",
+          "espinho de espinhípede",
+          "chapéu de cogumelo",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "BaroqueRuins=": {
+        "someIngredients": [
+          "ferrugem",
+          "sucata",
+          "cromo",
+          "cristal de sucata",
+          "sucata de metal",
+          "sucata eletrônica",
+          "liga pura",
+          "cuspe de svardym",
+          "pelo de símio-ogro",
+          "pólvora",
+          "caspa de eremita",
+          "baba de lesma",
+          "caspa astral",
+          "membrana roxa",
+          "uramora esmagada",
+          "casca de nimbo",
+          "pó de orquídea-estrela",
+          "ar deslocado",
+          "raiz-de-lama",
+          "estilhaços de cristaço",
+          "líquido refrigerante",
+          "anticongelante",
+          "microtubulação de vidro",
+          "tetraxenonovidro",
+          "resíduo psiônico",
+          "plasma",
+          "nanomateriais",
+          "matéria fotônica",
+          "seixos vetorizados"
+        ],
+        "aIngredients": [
+          "atenuador de luz",
+          "pétala de girassol",
+          "gavinha de nachash",
+          "raiz de nachash",
+          "lasca do chifre de um homem-bode",
+          "folha de nimbo",
+          "fragmento de prisma",
+          "asa diáfana",
+          "folha de ziv",
+          "raiz de ziv",
+          "palma-estrela",
+          "folha de shimscale",
+          "raiz de shimscale",
+          "tijolo de fulcreto",
+          "ímã",
+          "microcontrolador",
+          "circuito intacto",
+          "fóssil vetorizado",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "TheSpindle=": {
+        "someIngredients": [
+          "ferrugem",
+          "sucata",
+          "cromo",
+          "cristal de sucata",
+          "sucata de metal",
+          "sucata eletrônica",
+          "caspa de Devorador",
+          "brilho do Fuso",
+          "cinza",
+          "flocos de musgo de sepultura",
+          "pó de osso",
+          "cabelo petrificado",
+          "objetos funerários",
+          "geleia digestiva",
+          "giz de mármore",
+          "suco de sarcófago",
+          "salmoura de osso"
+        ],
+        "aIngredients": [
+          "osso",
+          "crânio",
+          "tufo de cabelo",
+          "pedaço de mármore",
+          "folha de vinha-parada",
+          "asa sintética",
+          "osso",
+          "osso carbonizado",
+          "escama de Mopango",
+          "placa de circuito",
+          "cubo de gelatina",
+          "unha",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "Water=": {
+        "someIngredients": [
+          "carne de crocodilo",
+          "bochecha de peixe-lume",
+          "carne de peixe",
+          "salmoura",
+          "erva-de-salmoura",
+          "bochecha de girino-louco"
+        ],
+        "aIngredients": [
+          "folha de sombra-enxame",
+          "raiz de sombra-enxame",
+          "folha de ziv",
+          "raiz de ziv",
+          "palma-estrela",
+          "folha de shimscale",
+          "raiz de shimscale",
+          "asa diáfana",
+          "pedaço de folha-lume",
+          "dente de girino-louco",
+          "tórax de libélula",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "Mountains=": {
+        "someIngredients": [
+          "xisto",
+          "calcário",
+          "pó",
+          "argila",
+          "cascalho",
+          "pelo de cachorro",
+          "pelo de bode",
+          "silte"
+        ],
+        "aIngredients": [
+          "lasca de xisto",
+          "osso de um canibal",
+          "pedrinha",
+          "seixo",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "Fungal=": {
+        "someIngredients": [
+          "líquen",
+          "mofo",
+          "fungo",
+          "meleca",
+          "fuligem",
+          "ferrugem",
+          "lodo"
+        ],
+        "aIngredients": [
+          "talo de cogumelo",
+          "chapéu-de-sapo",
+          "chapéu de cogumelo",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      },
+      "BananaGrove=": {
+        "someIngredients": [
+          "cromo",
+          "ferrugem",
+          "musa",
+          "caspa de Devorador",
+          "brilho do Fuso",
+          "pelo de bode",
+          "giz de mármore",
+          "matéria vegetal",
+          "pelo de gibão",
+          "pétalas de asfodelita",
+          "sucata",
+          "cristal de sucata",
+          "sucata de metal",
+          "sucata eletrônica",
+          "pedra desgastada"
+        ],
+        "aIngredients": [
+          "folha de bananeira",
+          "casca de banana",
+          "folha de capim",
+          "lasca arrancada do Fuso",
+          "seixo",
+          "asa diáfana",
+          "fronde de palmeira",
+          "raiz de dacca",
+          "folha de diacalipto",
+          "olho de gibão",
+          "raspa de mural",
+          "=creatureBodyPart= =creaturePossessive=",
+          "=creatureBodyPart= =creaturePossessive="
+        ]
+      }
+    }
+  }
+}

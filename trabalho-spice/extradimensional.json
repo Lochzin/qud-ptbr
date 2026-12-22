@@ -1,0 +1,200 @@
+{
+  "extradimensional=": {
+    "cultSymbols": [
+      "244",
+      "225",
+      "227",
+      "228",
+      "229",
+      "230",
+      "231",
+      "232",
+      "233",
+      "234",
+      "235",
+      "236",
+      "237",
+      "238",
+      "239",
+      "252",
+      "11",
+      "12",
+      "20",
+      "157",
+      "158",
+      "168"
+    ],
+    "cultForms": [
+      "=spice:commonPhrases.cult.!random= de =cultSymbol="
+    ],
+    "dimensionNames": [
+      "=^:realm.!random= de =spice:colors.!random=",
+      "=^:realm.!random= de =spice:metals.!random=",
+      "=^:void.!random= de =spice:colors.!random=",
+      "=^:void.!random= de =spice:metals.!random=",
+      "=^:realm.!random= de =dimensionSymbol=",
+      "=^:void.!random= de =dimensionSymbol=",
+      "=spice:geometricPatterns.!random= =^:vacuous.!random=",
+      "=spice:geometricPatterns.!random= =^:immense.!random=",
+      "=spice:2Dshapes.!random= =^:vacuous.!random=",
+      "=spice:3Dshapes.!random= =^:vacuous.!random=",
+      "=spice:2Dshapes.!random= =^:immense.!random=",
+      "=spice:3Dshapes.!random= =^:immense.!random=",
+      "=spice:geometricPatterns.!random= =^:vacuous.!random=",
+      "=spice:bigNumbers.!random=",
+      "=spice:bigNumbers.!random=",
+      "=spice:bigNumbers.!random="
+    ],
+    "realm": [
+      "reino",
+      "esfera",
+      "zona",
+      "domínio",
+      "senhorio",
+      "órbita",
+      "plano",
+      "extensão",
+      "unidade",
+      "quantidade",
+      "raio",
+      "espaço",
+      "grau",
+      "estrato"
+    ],
+    "void": [
+      "vazio",
+      "ínfero",
+      "vácuo",
+      "nulidade",
+      "anulação",
+      "abismo",
+      "precipício",
+      "fenda",
+      "golfo",
+      "brecha",
+      "lacuna",
+      "ventre",
+      "nada",
+      "cisma"
+    ],
+    "vacuous": [
+      "vazio",
+      "vago",
+      "oco",
+      "estéril",
+      "pálido",
+      "imaculado",
+      "em branco",
+      "vazio",
+      "prosaico",
+      "sombrio",
+      "morto",
+      "plano",
+      "inerte",
+      "abandonado"
+    ],
+    "immense": [
+      "colossal",
+      "vasto",
+      "eterno",
+      "ilimitado",
+      "infinito"
+    ],
+    "Beguiling": [
+      "=cult= de Encanto",
+      "=cult= e o Amor"
+    ],
+    "Burgeoning": [
+      "=cult= Verdejante",
+      "=cult=, Aspecto das Plantas"
+    ],
+    "Clairvoyance": [
+      "=cult= Onividente",
+      "=cult= e o Olho"
+    ],
+    "Confusion": [
+      "=cult= Entrópico",
+      "=cult= e a Entropia"
+    ],
+    "Cryokinesis": [
+      "=cult= Glacial",
+      "=cult=, Aspecto do Inverno"
+    ],
+    "Domination": [
+      "=cult= Tirânico"
+    ],
+    "Disintegration": [
+      "=cult=, Aspecto do(a) =^:void.!random="
+    ],
+    "Ego Projection": [
+      "=cult= Astral",
+      "=cult= e a Projeção Astral"
+    ],
+    "Force Bubble": [
+      "=cult= Oculto",
+      "=cult= Perdido"
+    ],
+    "Force Wall": [
+      "=cult= Desconexo",
+      "=cult=, o Dividido"
+    ],
+    "Light Manipulation": [
+      "=cult= Resplandecente",
+      "=cult= e a Luz"
+    ],
+    "Mass Mind": [
+      "=cult= Unificado",
+      "=cult=, Aspecto da Unidade"
+    ],
+    "Mental Mirror": [
+      "=cult= de Duas Faces",
+      "=cult= e o Paralelo"
+    ],
+    "Precognition": [
+      "=cult= e o Antes",
+      "=cult= Oracular"
+    ],
+    "Psychometry": [
+      "=cult=, Cromo e Latão",
+      "=cult=, o Labirinto de Circuitos"
+    ],
+    "Pyrokinesis": [
+      "=cult= Febril",
+      "=cult=, Aspecto do Fogo"
+    ],
+    "Spacetime Vortex": [
+      "=cult= Viajante",
+      "=cult= Cósmico",
+      "=cult=, a Porta"
+    ],
+    "Stunning Force": [
+      "=cult= Violento",
+      "=cult=, Aspecto da Inércia"
+    ],
+    "Sunder Mind": [
+      "=cult= Cerebral",
+      "=cult= e a Mente"
+    ],
+    "Syphon Vim": [
+      "=cult= Vampírico",
+      "=cult=, a Súcubo"
+    ],
+    "Teleportation": [
+      "=cult=, o Aqui e o Lá",
+      "=cult= Emaranhado"
+    ],
+    "Teleport Other": [
+      "=cult= Volúvel",
+      "=cult= Caprichoso"
+    ],
+    "Time Dilation": [
+      "=cult=, Agora e Outrora",
+      "=cult= Imortal"
+    ],
+    "Temporal Fugue": [
+      "=cult=, os Muitos",
+      "=cult= Popular"
+    ],
+    "_failureredirect": "spice.extradimensional.cultForms"
+  }
+}

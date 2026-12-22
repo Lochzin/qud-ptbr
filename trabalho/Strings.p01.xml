@@ -1,0 +1,485 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="Loading Status Bar" ID="Loading Colors.xml">Carregando Colors.xml</string>
+  <string Context="Redeem Code - Invalid code" ID="That code is invalid.">Esse código é inválido.</string>
+  <string Context="Redeem Code" ID="Redeeming code...">Resgatando código...</string>
+  <string Context="Redeem Code" ID="Downloading pet...">Baixando mascote...</string>
+  <string Context="Redeem Code - Error" ID="Error downloading pet: =exception=">Erro ao baixar mascote: =exception=</string>
+  <string Context="Redeem Code" ID="Installing pet...">Instalando mascote...</string>
+  <string Context="Redeem Code" ID="Reloading configuration...">Recarregando configuração...</string>
+  <string Context="Redeem Code" ID="Your new pet is ready to love.">Seu novo mascote está pronto para ser amado.</string>
+  <string Context="Redeem Code" ID="The pet finished downloading!">O mascote terminou de baixar!</string>
+  <string Context="Ability bar, skill cooldown update" ID=" [=turns.things:turn=]" Value=" [=turns.things:turno=]" />
+  <string Context="GameManager - Restart status bar" ID="Restarting application...">Reiniciando o aplicativo...</string>
+  <string Context="Tutorial BattleRemains inventory nudge" ID="You should view the tooltip before equipping the axe.">Você deveria ver a dica antes de equipar o machado.</string>
+  <string Context="Tutorial BattleRemains odd event" ID="Huh, you somehow destroyed the battle axe. Let's move on.">Hã, de algum jeito você destruiu o machado de batalha. Vamos em frente.</string>
+  <string Context="Tutorial BattleRemains info" ID="The battle axe has better penetration and deals more damage than your dagger.">O machado de batalha tem penetração melhor e causa mais dano que sua adaga.</string>
+  <string Context="Tutorial BattleRemains info" ID="Let's take another look at weapon stats. Next to the {{c|→}} is 5. That means you'll usually penetrate the armor of a creature with AV equal to 5.&#10;&#10;You can penetrate armor multiple times, though, and each time you penetrate, you deal the weapon's damage.&#10;&#10;Let's equip it." Value="Vamos olhar de novo as estatísticas da arma. Ao lado do {{c|→}} está 5. Isso significa que você geralmente vai penetrar a armadura de uma criatura com AV igual a 5.&#10;&#10;Mas você pode penetrar a armadura várias vezes, e cada vez que penetra, causa o dano da arma.&#10;&#10;Vamos equipá-lo." />
+  <string Context="Tutorial BattleRemains instruction (gamepad)" ID="A battle axe. Get it.&#10;&#10;Hit =commandKey:CmdUse=" Value="Um machado de batalha. Pegue-o.&#10;&#10;Aperte =commandKey:CmdUse=" />
+  <string Context="Tutorial BattleRemains instruction (kbm)" ID="A battle axe. Get it.&#10;&#10;Hit =commandKey:CmdGet=" Value="Um machado de batalha. Pegue-o.&#10;&#10;Aperte =commandKey:CmdGet=" />
+  <string Context="Tutorial BattleRemains instruction" ID="Looks like there was some sort of battle to the north. Let's grab the gear that was left behind.">Parece que houve algum tipo de batalha ao norte. Vamos pegar o equipamento que ficou para trás.</string>
+  <string Context="Tutorial BattleRemains instruction" ID="Keep moving forward.">Continue em frente.</string>
+  <string Context="Tutorial BattleRemains instruction (gamepad)" ID="Let's take a look at the Equipment screen.&#10;&#10;Press =commandKey:CmdCharacter=" Value="Vamos dar uma olhada na tela de Equipamento.&#10;&#10;Aperte =commandKey:CmdCharacter=" />
+  <string Context="Tutorial BattleRemains instruction (kbm)" ID="Let's take a look at the Equipment screen.&#10;&#10;Press =commandKey:CmdEquipment=" Value="Vamos dar uma olhada na tela de Equipamento.&#10;&#10;Aperte =commandKey:CmdEquipment=" />
+  <string Context="Tutorial BattleRemains nudge" ID="Hold on, we want to show you the tooltip compare feature.">Espere, queremos mostrar o recurso de comparar dicas.</string>
+  <string Context="Tutorial BattleRemains instruction" ID="Equip the battle axe.">Equipe o machado de batalha.</string>
+  <string Context="Tutorial BattleRemains instruction" ID="A battle axe. Get it.">Um machado de batalha. Pegue-o.</string>
+  <string Context="Tutorial BattleRemains instruction (gamepad)" ID="Press =commandKey:GamepadAlt= + =commandKey:Take A Step= to view the tooltip.">Aperte =commandKey:GamepadAlt= + =commandKey:Take A Step= para ver a dica.</string>
+  <string Context="Tutorial BattleRemains instruction (kbm)" ID="Mouse over the battle axe and hover or press {{W|Alt}} to view the tooltip.">Passe o mouse sobre o machado de batalha e espere ou aperte {{W|Alt}} para ver a dica.</string>
+  <string Context="Tutorial BattleRemains instruction" ID="Equip the battle axe since it's better than your dagger.">Equipe o machado de batalha, já que é melhor que sua adaga.</string>
+  <string Context="Tutorial BattleRemains instruction" ID="Select the Inventory &amp;&amp; Equipment tab.&#10;&#10;You can use =commandKey:Page Left= and =commandKey:Page Right= to navigate between tabs." Value="Selecione a aba Inventário &amp;&amp; Equipamento.&#10;&#10;Você pode usar =commandKey:Page Left= e =commandKey:Page Right= para navegar entre as abas." />
+  <string Context="Tutorial ExamineChemcell info" ID="The bear is dead! Looks like it dropped something, too.&#10;&#10;But first, let's use this opportunity to heal." Value="O urso está morto! Parece que ele deixou cair alguma coisa, também.&#10;&#10;Mas primeiro, vamos aproveitar a oportunidade para nos curar." />
+  <string Context="Tutorial ExamineChemcell instruction" ID="You regain hitpoints naturally as turns pass. You can pass a few turns by waiting, or if there are no hostile creatures around, you can {{W|rest until healed}}.&#10;&#10;Press =commandKey:CmdWaitUntilHealed=" Value="Você recupera pontos de vida naturalmente com o passar dos turnos. Você pode passar alguns turnos esperando ou, se não houver criaturas hostis por perto, pode {{W|descansar até se curar}}.&#10;&#10;Aperte =commandKey:CmdWaitUntilHealed=" />
+  <string Context="Tutorial ExamineChemcell info" ID="It's a chem cell. It can be used later to power other artifacts you find.">É uma célula química. Pode ser usada depois para energizar outros artefatos que você encontrar.</string>
+  <string Context="Tutorial ExamineChemcell instruction (gamepad)" ID="You picked up the odd trinket automatically because it is an artifact.&#10;&#10;Press =commandKey:CmdCharacter= to investigate it." Value="Você pegou a estranha bugiganga automaticamente porque ela é um artefato.&#10;&#10;Aperte =commandKey:CmdCharacter= para investigá-la." />
+  <string Context="Tutorial ExamineChemcell instruction (kbm)" ID="You picked up the odd trinket automatically because it is an artifact.&#10;&#10;Press =commandKey:CmdInventory= to investigate it." Value="Você pegou a estranha bugiganga automaticamente porque ela é um artefato.&#10;&#10;Aperte =commandKey:CmdInventory= para investigá-la." />
+  <string Context="Tutorial ExamineChemcell info" ID="The bear is dead! Looks like it dropped something, too.">O urso está morto! Parece que ele deixou cair alguma coisa, também.</string>
+  <string Context="Tutorial ExamineChemcell info" ID="What's that???">O que é aquilo???</string>
+  <string Context="Tutorial ExamineChemcell info" ID="This is an artifact beyond simple understanding. Try examining it.">Este é um artefato além da compreensão simples. Tente examiná-lo.</string>
+  <string Context="Tutorial ExamineChemcell instruction" ID="Select the Inventory &amp;&amp; Equipment tab.&#10;&#10;You can use =commandKey:Page Left= and =commandKey:Page Right= to navigate between tabs." Value="Selecione a aba Inventário &amp;&amp; Equipamento.&#10;&#10;Você pode usar =commandKey:Page Left= e =commandKey:Page Right= para navegar entre as abas." />
+  <string Context="Tutorial ExploreDeeper instruction" ID="The whole game world is a series of contiguous maps. Our passage continues off screen. Let's follow it. Walk north.">O mundo inteiro do jogo é uma série de mapas contíguos. Nossa passagem continua fora da tela. Vamos segui-la. Ande para o norte.</string>
+  <string Context="Tutorial ExploreDeeper instruction" ID="Let's move on. Keep exploring.">Vamos em frente. Continue explorando.</string>
+  <string Context="Tutorial ExploreJoppa nudge" ID="Choose Mehmet.">Escolha Mehmet.</string>
+  <string Context="Tutorial ExploreJoppa odd event" ID="Oh! it looks like Warden Yrame killed Mehmet. Why, you ask?&#10;&#10;Well, named creatures who you can perform the water ritual with, like Mehmet, generate with dynamic faction relationships. In your game, Mehmet must have been hated by the Fellowship of Wardens for some reason." Value="Ah! Parece que a Guardiã Yrame matou Mehmet. Por quê, você pergunta?&#10;&#10;Bem, criaturas com nome com quem você pode realizar o ritual da água, como Mehmet, são geradas com relações dinâmicas entre facções. No seu jogo, Mehmet devia ser odiado pela Irmandade dos Guardiões por algum motivo." />
+  <string Context="Tutorial ExploreJoppa odd event" ID="And so Warden Yrame took her revenge. In Qud, sometimes even our best efforts at providing a safe starter village are foiled by the simulation!&#10;&#10;What a charmed run! It's quite rare for this to happen, but now you get to see this hidden section of the tutorial. Good job." Value="E assim a Guardiã Yrame se vingou. Em Qud, às vezes até nossos melhores esforços para oferecer uma vila inicial segura são frustrados pela simulação!&#10;&#10;Que partida encantada! É bem raro isso acontecer, mas agora você pode ver esta seção oculta do tutorial. Muito bem." />
+  <string Context="Tutorial ExploreJoppa odd event" ID="You have a few options now. You can roll with it and continue in this world where Mehmet's been revenge-slain. The early game will be a bit harder, but the main quest is not impacted.&#10;&#10;You can start over and play the tutorial again, for the &quot;normal&quot; ending, which you were about to reach.&#10;&#10;Or, since you were near the end anyway, you can start a new game and begin your journey proper!" Value="Você tem algumas opções agora. Pode seguir assim e continuar neste mundo onde Mehmet foi morto por vingança. O começo do jogo será um pouco mais difícil, mas a missão principal não é afetada.&#10;&#10;Você pode recomeçar e jogar o tutorial de novo, para ver o final &quot;normal&quot;, que você estava prestes a alcançar.&#10;&#10;Ou, já que estava quase no fim mesmo, pode começar um jogo novo e iniciar sua jornada de verdade!" />
+  <string Context="Tutorial ExploreJoppa end" ID="Whatever you choose, good luck, and feel free to return here for a refresher.&#10;&#10;Live and drink." Value="Seja qual for sua escolha, boa sorte, e fique à vontade para voltar aqui para relembrar.&#10;&#10;Viva e beba." />
+  <string Context="Tutorial ExploreJoppa info" ID="Quetzal! That's all for the tutorial, friend.&#10;&#10;We just scratched the very tip of the surface. Quests, secrets, leveling up, physics, reputation, limbs... we leave that for you to discover." Value="Quetzal! Isso é tudo do tutorial, amigo.&#10;&#10;Mal arranhamos a ponta da superfície. Missões, segredos, subir de nível, física, reputação, membros... deixamos isso para você descobrir." />
+  <string Context="Tutorial ExploreJoppa info" ID="You're ready to continue the journey on your own, but don't hesitate to play the tutorial again if you need a refresher.">Você está pronto para continuar a jornada por conta própria, mas não hesite em jogar o tutorial de novo se precisar relembrar.</string>
+  <string Context="Tutorial ExploreJoppa end" ID="Live and drink.">Viva e beba.</string>
+  <string Context="Tutorial ExploreJoppa info" ID="Joppa is a village. Everything you learned in the cave applies here too. Villages are like caves with very high roofs.">Joppa é uma vila. Tudo o que você aprendeu na caverna vale aqui também. Vilas são como cavernas com tetos muito altos.</string>
+  <string Context="Tutorial ExploreJoppa instruction (gamepad)" ID="You can see a list of points of interest by pressing =commandKey:CmdMoveToPointOfInterest=.&#10;&#10;The list will grow as you explore more of the map." Value="Você pode ver uma lista de pontos de interesse apertando =commandKey:CmdMoveToPointOfInterest=.&#10;&#10;A lista vai crescer à medida que você explorar mais o mapa." />
+  <string Context="Tutorial ExploreJoppa instruction (kbm)" ID="You can see a list of points of interest by clicking this button or pressing =commandKey:CmdMoveToPointOfInterest=.&#10;&#10;The list will grow as you explore more of the map." Value="Você pode ver uma lista de pontos de interesse clicando neste botão ou apertando =commandKey:CmdMoveToPointOfInterest=.&#10;&#10;A lista vai crescer à medida que você explorar mais o mapa." />
+  <string Context="Tutorial ExploreStairs instruction (gamepad)" ID="Ascend.&#10;&#10;Press =commandKey:CmdMoveU=." Value="Suba.&#10;&#10;Aperte =commandKey:CmdMoveU=." />
+  <string Context="Tutorial ExploreStairs instruction (kbm)" ID="Ascend.&#10;&#10;You can click this button or press =commandKey:CmdMoveU=." Value="Suba.&#10;&#10;Você pode clicar neste botão ou apertar =commandKey:CmdMoveU=." />
+  <string Context="Tutorial ExploreStairs instruction" ID="Finally, a staircase. Walk over to it.">Finalmente, uma escada. Vá até ela.</string>
+  <string Context="Tutorial ExploreStairs nudge" ID="Keep exploring.">Continue explorando.</string>
+  <string Context="Tutorial ExploreWorldMap info" ID="You'll be able to explore the world freely after the tutorial.&#10;&#10;For now, let's visit Joppa." Value="Você poderá explorar o mundo livremente depois do tutorial.&#10;&#10;Por enquanto, vamos visitar Joppa." />
+  <string Context="Tutorial ExploreWorldMap instruction (gamepad)" ID="You can look around here just like on a local map.&#10;&#10;Use =commandKey:LookDirection=" Value="Você pode olhar em volta aqui como num mapa local.&#10;&#10;Use =commandKey:LookDirection=" />
+  <string Context="Tutorial ExploreWorldMap instruction (kbm)" ID="You can look around here just like on a local map.&#10;&#10;Press =commandKey:CmdLook=" Value="Você pode olhar em volta aqui como num mapa local.&#10;&#10;Aperte =commandKey:CmdLook=" />
+  <string Context="Tutorial ExploreWorldMap instruction (gamepad)" ID="Descend.&#10;&#10;Press =commandKey:CmdMoveD=." Value="Desça.&#10;&#10;Aperte =commandKey:CmdMoveD=." />
+  <string Context="Tutorial ExploreWorldMap instruction (kbm)" ID="Descend.&#10;&#10;You can click this button or press =commandKey:CmdMoveD=." Value="Desça.&#10;&#10;Você pode clicar neste botão ou apertar =commandKey:CmdMoveD=." />
+  <string Context="Tutorial ExploreWorldMap instruction (gamepad)" ID="There's a village to the north called Joppa. Let's go there.&#10;&#10;Hold =commandKey:IndicateDirection= towards the north and press =commandKey:Take A Step=." Value="Há uma vila ao norte chamada Joppa. Vamos até lá.&#10;&#10;Segure =commandKey:IndicateDirection= para o norte e aperte =commandKey:Take A Step=." />
+  <string Context="Tutorial ExploreWorldMap instruction (kbm)" ID="There's a village to the north called Joppa. Let's go there.&#10;&#10;Press =commandKey:CmdMoveN= or =commandKey:AdventureMouseContextAction=." Value="Há uma vila ao norte chamada Joppa. Vamos até lá.&#10;&#10;Aperte =commandKey:CmdMoveN= ou =commandKey:AdventureMouseContextAction=." />
+  <string Context="Tutorial FightBear instruction" ID="Wait for the bear to take a step towards you.">Espere o urso dar um passo na sua direção.</string>
+  <string Context="Tutorial FightBear instruction" ID="Make sure the bear is in the path of your freezing ray.">Garanta que o urso esteja no caminho do seu raio congelante.</string>
+  <string Context="Tutorial FightBear instruction" ID="What's that??? Some sort of creature. Take a closer look at it.">O que é aquilo??? Algum tipo de criatura. Olhe mais de perto.</string>
+  <string Context="Tutorial FightBear instruction" ID="It's quite dangerous to fight this bear in melee combat! Try backing away and using Freezing Ray.">É bem perigoso enfrentar este urso em combate corpo a corpo! Tente recuar e usar Raio Congelante.</string>
+  <string Context="Tutorial FightBear nudge" ID="Let's take a look at the bear before we continue.">Vamos dar uma olhada no urso antes de continuar.</string>
+  <string Context="Tutorial FightBear nudge" ID="Keep moving down the passage...">Continue descendo pela passagem...</string>
+  <string Context="Tutorial FightBear info" ID="Oh! Another creature. Let's look at it more closely.&#10;&#10;When you come across something new, it's always a good idea to inspect it." Value="Ah! Outra criatura. Vamos olhá-la mais de perto.&#10;&#10;Quando você encontrar algo novo, é sempre uma boa ideia inspecioná-lo." />
+  <string Context="Tutorial FightBear info" ID="It's a bear.">É um urso.</string>
+  <string Context="Tutorial FightBear info" ID="The bear is wounded, but it's tough. This'll be a harder fight.">O urso está ferido, mas é durão. Esta luta vai ser mais difícil.</string>
+  <string Context="Tutorial FightBear instruction" ID="Inspect the bear.">Inspecione o urso.</string>
+  <string Context="Tutorial FightBear instruction (gamepad)" ID="Use =commandKey:LookDirection= to look at the bear.">Use =commandKey:LookDirection= para olhar o urso.</string>
+  <string Context="Tutorial FightBear instruction (kbm)" ID="Press =commandKey:CmdLook= or =commandKey:AdventureMouseInteract= the bear.">Aperte =commandKey:CmdLook= ou =commandKey:AdventureMouseInteract= no urso.</string>
+  <string Context="Tutorial FightBear info" ID="Look view lets you look around and investigate your surroundings.&#10;&#10;Move the cursor to the bear." Value="O modo Olhar permite olhar em volta e investigar o ambiente.&#10;&#10;Mova o cursor até o urso." />
+  <string Context="Tutorial FightBear instruction" ID="Bump attack the bear.">Ataque o urso esbarrando nele.</string>
+  <string Context="Tutorial FightBear instruction (gamepad)" ID="You can wait a turn for the bear to approach. That way, it won't be in range to attack you when it takes its turn.&#10;&#10;Tap =commandKey:Take A Step= without choosing a direction with the stick to pass a turn." Value="Você pode esperar um turno até o urso se aproximar. Assim, ele não estará ao alcance para atacar você quando chegar a vez dele.&#10;&#10;Toque em =commandKey:Take A Step= sem escolher uma direção com o analógico para passar um turno." />
+  <string Context="Tutorial FightBear instruction (kbm)" ID="You can wait a turn for the bear to approach. That way, it won't be in range to attack you when it takes its turn.&#10;&#10;Press =commandKey:CmdWait:allbinds= or =commandKey:AdventureMouseContextAction= on your character to pass a turn." Value="Você pode esperar um turno até o urso se aproximar. Assim, ele não estará ao alcance para atacar você quando chegar a vez dele.&#10;&#10;Aperte =commandKey:CmdWait:allbinds= ou =commandKey:AdventureMouseContextAction= no seu personagem para passar um turno." />
+  <string Context="Tutorial FightBear info" ID="You missed, then the bear attacked and missed.&#10;&#10;Attack again." Value="Você errou, depois o urso atacou e errou.&#10;&#10;Ataque de novo." />
+  <string Context="Tutorial FightBear info" ID="This time you hit, but you failed to penetrate the bear's armor.&#10;&#10;Then, the bear hit you and DID penetrate your armor. You took 4 damage." Value="Desta vez você acertou, mas não conseguiu penetrar a armadura do urso.&#10;&#10;Depois, o urso acertou você e PENETROU sua armadura. Você sofreu 4 de dano." />
+  <string Context="Tutorial instruction (gamepad)" ID="Let's try using an ability. Look at your ability bar. Let's start sprinting. &#10;&#10;Select it with =commandKey:Next Ability= and =commandKey:Previous Ability= then press =commandKey:Use Ability=." Value="Vamos tentar usar uma habilidade. Olhe sua barra de habilidades. Vamos começar a correr. &#10;&#10;Selecione com =commandKey:Next Ability= e =commandKey:Previous Ability= e aperte =commandKey:Use Ability=." />
+  <string Context="Tutorial FightBear instruction (kbm)" ID="Let's try using an ability. Look at your ability bar. Let's start sprinting. You can click the button or hit the hotkey =commandKey:CmdAbility1=.">Vamos tentar usar uma habilidade. Olhe sua barra de habilidades. Vamos começar a correr. Você pode clicar no botão ou apertar o atalho =commandKey:CmdAbility1=.</string>
+  <string Context="Tutorial FightBear info" ID="Sprinting doubles your movespeed but ends if you make an attack. Let's sprint back down the corridor to put some distance between us and the bear.">Correr dobra sua velocidade de movimento, mas acaba se você atacar. Vamos correr de volta pelo corredor para abrir distância entre nós e o urso.</string>
+  <string Context="Tutorial FightBear instruction (gamepad)" ID="Every character has Sprint, but most of your abilities are determined by traits like your mutations. You have Freezing Ray, so you can shoot frost out of your hands.&#10;&#10;Select it with =commandKey:Next Ability= and =commandKey:Previous Ability= then press =commandKey:Use Ability=." Value="Todo personagem tem Correr, mas a maioria das suas habilidades vem de traços como suas mutações. Você tem Raio Congelante, então pode disparar gelo das mãos.&#10;&#10;Selecione com =commandKey:Next Ability= e =commandKey:Previous Ability= e aperte =commandKey:Use Ability=." />
+  <string Context="Tutorial FightBear instruction (kbm)" ID="Every character has Sprint, but most of your abilities are determined by traits like your mutations. You have Freezing Ray, so you can shoot frost out of your hands. Select it.&#10;&#10;Press =commandKey:CmdAbility2=" Value="Todo personagem tem Correr, mas a maioria das suas habilidades vem de traços como suas mutações. Você tem Raio Congelante, então pode disparar gelo das mãos. Selecione-o.&#10;&#10;Aperte =commandKey:CmdAbility2=" />
+  <string Context="Tutorial FightSnapjaw nudge" ID="What's that??? Some sort of creature. Take a closer look at it.">O que é aquilo??? Algum tipo de criatura. Olhe mais de perto.</string>
+  <string Context="Tutorial FightSnapjaw nudge" ID="Before you move on, you should loot the corpse of the snapjaw.">Antes de seguir, você deveria saquear o cadáver do estalaqueixo.</string>
+  <string Context="Tutorial FightSnapjaw nudge" ID="Take a look at the snapjaw before we continue.">Dê uma olhada no estalaqueixo antes de continuar.</string>
+  <string Context="Tutorial FightSnapjaw odd event" ID="Huh, you somehow destroyed the leather armor. Let's move on.">Hã, de algum jeito você destruiu a armadura de couro. Vamos em frente.</string>
+  <string Context="Tutorial FightSnapjaw nudge" ID="Let's explore further into the cave.">Vamos explorar mais fundo na caverna.</string>
+  <string Context="Tutorial FightSnapjaw nudge" ID="Let's explore further into the cave.&#10;&#10;Walk down the passage." Value="Vamos explorar mais fundo na caverna.&#10;&#10;Desça pela passagem." />
+  <string Context="Tutorial FightSnapjaw info" ID="Looking at a creature shows its description and some other important details. Every object in the world can be looked at.">Olhar uma criatura mostra sua descrição e alguns outros detalhes importantes. Todo objeto do mundo pode ser olhado.</string>
+  <string Context="Tutorial FightSnapjaw nudge" ID="The snapjaw is hostile! Let's get ready for a fight.">O estalaqueixo é hostil! Vamos nos preparar para uma luta.</string>
+  <string Context="Tutorial nudge" ID="Inspect the snapjaw.">Inspecione o estalaqueixo.</string>
+  <string Context="Tutorial FightSnapjaw instruction (gamepad)" ID="Use =commandKey:LookDirection= to look at the snapjaw.">Use =commandKey:LookDirection= para olhar o estalaqueixo.</string>
+  <string Context="Tutorial FightSnapjaw instruction (kbm)" ID="Press =commandKey:CmdLook= or =commandKey:AdventureMouseInteract= the snapjaw.">Aperte =commandKey:CmdLook= ou =commandKey:AdventureMouseInteract= no estalaqueixo.</string>
+  <string Context="Tutorial FightSnapjaw info" ID="Here we have a description of the creature, along with some details about them.">Aqui temos uma descrição da criatura, junto com alguns detalhes sobre ela.</string>
+  <string Context="Tutorial FightSnapjaw info" ID="The snapjaw is hostile! Let's get ready for a fight.">O estalaqueixo é hostil! Vamos nos preparar para uma luta.</string>
+  <string Context="Tutorial FightSnapjaw instruction" ID="Look view lets you look around and investigate your surroundings.&#10;&#10;Move the cursor to the snapjaw." Value="O modo Olhar permite olhar em volta e investigar o ambiente.&#10;&#10;Mova o cursor até o estalaqueixo." />
+  <string Context="Tutorial FightSnapjaw info" ID="All actions are turn-based, meaning you take a turn, then other creatures take a turn. For the most part, creatures won't act until you do.&#10;&#10;If you ever get panicked, just slow down and consider your next move. There's no rush." Value="Todas as ações são por turnos: você age num turno, depois as outras criaturas agem no delas. Na maior parte do tempo, as criaturas não agem até você agir.&#10;&#10;Se entrar em pânico, vá com calma e pense no próximo passo. Não há pressa." />
+  <string Context="Tutorial FightSnapjaw info" ID="You can attack a hostile creature by moving into its square. This is called {{W|bump attacking}}.">Você pode atacar uma criatura hostil movendo-se para o quadrado dela. Isso se chama {{W|ataque de esbarrão}}.</string>
+  <string Context="Tutorial FightSnapjaw nudge" ID="Take a step toward the snapjaw.">Dê um passo em direção ao estalaqueixo.</string>
+  <string Context="Tutorial FightSnapjaw instruction (gamepad)" ID="You can pick up things that are in the same space as you.&#10;&#10;Press =commandKey:CmdUse=" Value="Você pode pegar coisas que estão no mesmo espaço que você.&#10;&#10;Aperte =commandKey:CmdUse=" />
+  <string Context="Tutorial FightSnapjaw instruction (kbm)" ID="You can pick up things that are in the same space as you.&#10;&#10;Press =commandKey:CmdGet=" Value="Você pode pegar coisas que estão no mesmo espaço que você.&#10;&#10;Aperte =commandKey:CmdGet=" />
+  <string Context="Tutorial FightSnapjaw instruction (gamepad)" ID="Whew! You killed the snapjaw and earned some experience. It looks like they dropped a piece of equipment, too.&#10;&#10;Press =commandKey:CmdGetFrom= and then choose a direction." Value="Ufa! Você matou o estalaqueixo e ganhou alguma experiência. Parece que ele deixou cair uma peça de equipamento, também.&#10;&#10;Aperte =commandKey:CmdGetFrom= e escolha uma direção." />
+  <string Context="Tutorial FightSnapjaw instruction" ID="Whew! You killed the snapjaw and earned some experience. It looks like they dropped a piece of equipment, too.&#10;&#10;Press =commandKey:CmdGetFrom= and then choose a direction or press =commandKey:AdventureMouseInteract=." Value="Ufa! Você matou o estalaqueixo e ganhou alguma experiência. Parece que ele deixou cair uma peça de equipamento, também.&#10;&#10;Aperte =commandKey:CmdGetFrom= e escolha uma direção ou aperte =commandKey:AdventureMouseInteract=." />
+  <string Context="Tutorial FightSnapjaw info" ID="Let's look at the leather armor you picked up.&#10;&#10;Armor has an armor value (=av:2=) and a dodge value (=dv:0=)&#10;&#10;Both help you avoid damage." Value="Vamos olhar a armadura de couro que você pegou.&#10;&#10;Armaduras têm um valor de armadura (=av:2=) e um valor de esquiva (=dv:0=)&#10;&#10;Ambos ajudam você a evitar dano." />
+  <string Context="Tutorial FightSnapjaw nudge" ID="Let's equip it.">Vamos equipá-la.</string>
+  <string Context="Tutorial FightSnapjaw instruction" ID="It's leather armor. This time, get it instead of equipping it.">É uma armadura de couro. Desta vez, pegue-a em vez de equipá-la.</string>
+  <string Context="Tutorial FightSnapjaw instruction (gamepad)" ID="Let's take a look at the Equipment screen.&#10;&#10;Press =commandKey:CmdCharacter=" Value="Vamos dar uma olhada na tela de Equipamento.&#10;&#10;Aperte =commandKey:CmdCharacter=" />
+  <string Context="Tutorial FightSnapjaw instruction (kbm)" ID="Let's take a look at the Equipment screen.&#10;&#10;Press =commandKey:CmdEquipment=" Value="Vamos dar uma olhada na tela de Equipamento.&#10;&#10;Aperte =commandKey:CmdEquipment=" />
+  <string Context="Tutorial FightSnapjaw info" ID="This is your equipment and inventory screen. Equipped items on the left, and inventory on the right.">Esta é sua tela de equipamento e inventário. Itens equipados à esquerda, inventário à direita.</string>
+  <string Context="Tutorial FightSnapjaw info" ID="You can also equip items by dragging them from your inventory to their equipment slot.&#10;&#10;By the way, you have several other tabs in your character sheet. Feel free to explore them later." Value="Você também pode equipar itens arrastando-os do inventário para o espaço de equipamento.&#10;&#10;Aliás, sua ficha de personagem tem várias outras abas. Fique à vontade para explorá-las depois." />
+  <string Context="Tutorial FightSnapjaw instruction" ID="Select the Inventory &amp;&amp; Equipment tab.&#10;&#10;You can use =commandKey:Page Left= and =commandKey:Page Right= to navigate between tabs." Value="Selecione a aba Inventário &amp;&amp; Equipamento.&#10;&#10;Você pode usar =commandKey:Page Left= e =commandKey:Page Right= para navegar entre as abas." />
+  <string Context="Tutorial GetBooks nudge" ID="There's something else over here.">Tem mais alguma coisa ali.</string>
+  <string Context="Tutorial GetBooks instruction (gamepad)" ID="Sometimes squares have multiple items in them.&#10;&#10;To see everything in a space, press =commandKey:CmdGetFrom= and then choose a direction." Value="Às vezes um quadrado tem vários itens.&#10;&#10;Para ver tudo num espaço, aperte =commandKey:CmdGetFrom= e escolha uma direção." />
+  <string Context="Tutorial GetBooks instruction" ID="Sometimes squares have multiple items in them.&#10;&#10;To see everything in a space, press =commandKey:CmdGetFrom= and then choose a direction or press =commandKey:AdventureMouseInteractAll=." Value="Às vezes um quadrado tem vários itens.&#10;&#10;Para ver tudo num espaço, aperte =commandKey:CmdGetFrom= e escolha uma direção ou aperte =commandKey:AdventureMouseInteractAll=." />
+  <string Context="Tutorial GetBooks info" ID="Whoever this was, they had some books. All books can be read in game.&#10;&#10;Books with {{Y|white}} titles are generated and usually contain nonsense, but the nonsense can occasionally be useful.&#10;&#10;Books with {{W|gold}} titles are more valuable: they are handwritten by in-world beings and contain interesting takes on the world." Value="Seja quem for, tinha alguns livros. Todos os livros podem ser lidos no jogo.&#10;&#10;Livros com títulos {{Y|brancos}} são gerados e geralmente contêm bobagens, mas as bobagens podem às vezes ser úteis.&#10;&#10;Livros com títulos {{W|dourados}} são mais valiosos: foram escritos à mão por seres do mundo e trazem visões interessantes sobre ele." />
+  <string Context="Tutorial GetBooks nudge" ID="Get the books.">Pegue os livros.</string>
+  <string Context="Tutorial GetBooks nudge" ID="This water is valuable too. Take it all.">Esta água também é valiosa. Pegue tudo.</string>
+  <string Context="IntroTutorial info" ID="Welcome to the Caves of Qud tutorial. We'll just be scratching the surface here, learning enough of the basics to help you get your footing.&#10;&#10;In Caves of Qud, you play as a mutated human or true kin.&#10;&#10;For the tutorial, we're picking mutated human." Value="Bem-vindo ao tutorial de Caves of Qud. Vamos só arranhar a superfície, aprendendo o básico para você se firmar.&#10;&#10;Em Caves of Qud, você joga como um humano mutante ou uma Verdadeira Parentela.&#10;&#10;Para o tutorial, vamos escolher humano mutante." />
+  <string Context="IntroTutorial info" ID="Character creation is a deep and sometimes long process. We included some preset builds to help you get started. After the tutorial, you can try another build, or make a character from scratch. (The recommended way! Once you get your footing.) &#10;&#10;For now, pick the marsh taur." Value="A criação de personagem é um processo profundo e às vezes longo. Incluímos algumas montagens prontas para ajudar você a começar. Depois do tutorial, você pode tentar outra montagem ou criar um personagem do zero. (O jeito recomendado! Depois que você se firmar.) &#10;&#10;Por enquanto, escolha o taur do pântano." />
+  <string Context="IntroTutorial info" ID="Here is a summary of your attributes and mutations, which grant your character unique abilities.">Aqui está um resumo dos seus atributos e mutações, que dão habilidades únicas ao seu personagem.</string>
+  <string Context="IntroTutorial info" ID="You can name your character or choose Next for a random name.">Você pode dar um nome ao seu personagem ou escolher Próximo para um nome aleatório.</string>
+  <string Context="IntroTutorial embarkIntroText" ID="On the =day= of =month=, you scuttle down a dark shaft at the edge of a sunken trade path and arrive at a caravanserai. It's powdered in salt and dust from across the ribbon of time.">No =day= de =month=, você desce às pressas por um poço escuro à beira de uma rota comercial afundada e chega a um caravançará. Ele está polvilhado de sal e poeira trazidos de toda a fita do tempo.</string>
+  <string Context="Tutorial MakeCamp info" ID="Tastes good.">Que gostoso.</string>
+  <string Context="Tutorial MakeCamp info" ID="We're on the surface now. We can walk the whole world this way, or we can access the worldmap to fast travel.">Agora estamos na superfície. Podemos percorrer o mundo inteiro assim, ou acessar o mapa-múndi para viajar rápido.</string>
+  <string Context="Tutorial MakeCamp info" ID="But first, you just became hungry. You need to eat.">Mas antes, você acabou de ficar com fome. Precisa comer.</string>
+  <string Context="Tutorial MakeCamp nudge" ID="Let's make camp. How about next to that beetle over there.">Vamos acampar. Que tal ao lado daquele besouro ali?</string>
+  <string Context="Tutorial MakeCamp nudge" ID="Use the campfire.">Use a fogueira.</string>
+  <string Context="Tutorial MakeCamp nudge" ID="Make camp.">Acampe.</string>
+  <string Context="Tutorial MakeCamp nudge (gamepad)" ID="Let's not be rude. Talk to the beetle.&#10;&#10;Press =commandKey:CmdUse=." Value="Não sejamos mal-educados. Fale com o besouro.&#10;&#10;Aperte =commandKey:CmdUse=." />
+  <string Context="Tutorial MakeCamp nudge" ID="Let's not be rude. Talk to the beetle.&#10;&#10;Press =commandKey:CmdUse= or =commandKey:AdventureMouseContextAction=." Value="Não sejamos mal-educados. Fale com o besouro.&#10;&#10;Aperte =commandKey:CmdUse= ou =commandKey:AdventureMouseContextAction=." />
+  <string Context="Tutorial MakeCamp nudge" ID="Let's not be rude. Talk to the beetle.">Não sejamos mal-educados. Fale com o besouro.</string>
+  <string Context="Tutorial MakeCamp info" ID="Not much of a talker. But that's not true for everyone. As long as a creature isn't hostile, you can try to chat with them.&#10;&#10;Let's see what the beetle has for trade." Value="Não é de muita conversa. Mas isso não vale para todos. Desde que uma criatura não seja hostil, você pode tentar conversar com ela.&#10;&#10;Vamos ver o que o besouro tem para negociar." />
+  <string Context="Tutorial MakeCamp info" ID="The beetle's inventory is on the left, and your inventory is on the right.&#10;&#10;The beetle has some witchwood bark. That's useful -- it heals you when you eat it. Let's trade for it." Value="O inventário do besouro fica à esquerda, e o seu fica à direita.&#10;&#10;O besouro tem um pouco de casca de pau-bruxo. Isso é útil -- ela cura você quando é comida. Vamos trocar por ela." />
+  <string Context="Tutorial MakeCamp instruction (gamepad)" ID="The beetle has some witchwood bark. That's useful -- it heals you when you eat it. Let's trade for it.&#10;&#10;Press =commandKey:CmdTradeAdd=" Value="O besouro tem um pouco de casca de pau-bruxo. Isso é útil -- ela cura você quando é comida. Vamos trocar por ela.&#10;&#10;Aperte =commandKey:CmdTradeAdd=" />
+  <string Context="Tutorial MakeCamp instruction" ID="The beetle has some witchwood bark. That's useful -- it heals you when you eat it. Let's trade for it.&#10;&#10;Press =commandKey:CmdTradeAdd= or =commandKey:AdventureMouseContextAction=" Value="O besouro tem um pouco de casca de pau-bruxo. Isso é útil -- ela cura você quando é comida. Vamos trocar por ela.&#10;&#10;Aperte =commandKey:CmdTradeAdd= ou =commandKey:AdventureMouseContextAction=" />
+  <string Context="Tutorial MakeCamp instruction (gamepad)" ID="We don't need this dagger any more, so we can trade it away.&#10;&#10;Press =commandKey:CmdTradeAdd=" Value="Não precisamos mais desta adaga, então podemos trocá-la.&#10;&#10;Aperte =commandKey:CmdTradeAdd=" />
+  <string Context="Tutorial MakeCamp instruction" ID="We don't need this dagger any more, so we can trade it away.&#10;&#10;Press =commandKey:CmdTradeAdd= or =commandKey:AdventureMouseContextAction=" Value="Não precisamos mais desta adaga, então podemos trocá-la.&#10;&#10;Aperte =commandKey:CmdTradeAdd= ou =commandKey:AdventureMouseContextAction=" />
+  <string Context="Tutorial MakeCamp nudge" ID="Complete the trade.">Conclua a troca.</string>
+  <string Context="Tutorial MakeCamp info" ID="The trade is uneven, so we'll have to pony up some money.&#10;&#10;In the salt-stippled ecosystem of Qud, {{B|fresh water}} is currency. You need to drink it, too, so don't spend it all." Value="A troca está desigual, então vamos ter que desembolsar algum dinheiro.&#10;&#10;No ecossistema salpicado de sal de Qud, a {{B|água fresca}} é a moeda. Você também precisa bebê-la, então não gaste tudo." />
+  <string Context="Tutorial MakeCamp instruction (gamepad)" ID="Now to go to the world map. Try ascending again.&#10;&#10;Press =commandKey:CmdMoveU=." Value="Agora, para o mapa-múndi. Tente subir de novo.&#10;&#10;Aperte =commandKey:CmdMoveU=." />
+  <string Context="Tutorial MakeCamp instruction (kbm)" ID="Now to go to the world map. Try ascending again.&#10;&#10;You can click this button or press =commandKey:CmdMoveU=." Value="Agora, para o mapa-múndi. Tente subir de novo.&#10;&#10;Você pode clicar neste botão ou apertar =commandKey:CmdMoveU=." />
+  <string Context="Tutorial MoveToChest nudge" ID="Before you move on, you should equip yourself from the nearby chest.">Antes de seguir, você deveria se equipar com o baú aqui perto.</string>
+  <string Context="Tutorial MoveToChest info" ID="This is the main gameplay stage. At the top of the screen are your attributes, HP, and XP.&#10;&#10;On the right are action buttons, minimap, and the message log.&#10;&#10;At the bottom is your ability hotbar." Value="Esta é a tela principal de jogo. No topo da tela ficam seus atributos, HP e XP.&#10;&#10;À direita ficam os botões de ação, o minimapa e o registro de mensagens.&#10;&#10;Embaixo fica sua barra de habilidades." />
+  <string Context="Tutorial MoveToChest nudge" ID="Let's explore this cave we've found ourselves in.">Vamos explorar esta caverna onde viemos parar.</string>
+  <string Context="Tutorial MoveToChest odd event" ID="Huh, you destroyed the tutorial chest we were going to teach you how to use.&#10;&#10;Go ahead and pick of the torch and dagger from the floor." Value="Hã, você destruiu o baú do tutorial que íamos ensinar você a usar.&#10;&#10;Vá em frente e pegue a tocha e a adaga do chão." />
+  <string Context="Tutorial MoveToChest info" ID="A torch. When it's nighttime or when you're underground, you need a torch equipped to see. Select it.">Uma tocha. À noite ou no subterrâneo, você precisa de uma tocha equipada para enxergar. Selecione-a.</string>
+  <string Context="Tutorial MoveToChest nudge" ID="Equip the dagger too.">Equipe a adaga também.</string>
+  <string Context="Tutorial MoveToChest instruction (gamepad)" ID="You can interact with objects you're next to. Open the chest.&#10;&#10;Press =commandKey:Accept=" Value="Você pode interagir com objetos ao seu lado. Abra o baú.&#10;&#10;Aperte =commandKey:Accept=" />
+  <string Context="Tutorial MoveToChest instruction (kbm)" ID="You can interact with objects you're next to. Open the chest.&#10;&#10;Press =commandKey:Accept= or =commandKey:AdventureMouseContextAction=" Value="Você pode interagir com objetos ao seu lado. Abra o baú.&#10;&#10;Aperte =commandKey:Accept= ou =commandKey:AdventureMouseContextAction=" />
+  <string Context="Tutorial MoveToChest instruction (gamepad)" ID="Looks like there's a chest over at the end of the room. Let's walk over to it.&#10;&#10;Hold =commandKey:IndicateDirection= in the direction you want to move and press =commandKey:Take A Step=." Value="Parece que há um baú no fim da sala. Vamos até ele.&#10;&#10;Segure =commandKey:IndicateDirection= na direção em que quer se mover e aperte =commandKey:Take A Step=." />
+  <string Context="Tutorial MoveToChest instruction (kbm)" ID="Looks like there's a chest over at the end of the room. Let's walk over to it.&#10;&#10;You can click =commandKey:AdventureNavMouseLeftClick= the square you want to move to, or use the {{hotkey|arrow keys}} or {{hotkey|numpad.}}&#10;&#10;With arrow keys, you can press {{hotkey|shift+arrow keys}} to move diagonally." Value="Parece que há um baú no fim da sala. Vamos até ele.&#10;&#10;Você pode clicar =commandKey:AdventureNavMouseLeftClick= no quadrado para onde quer ir, ou usar as {{hotkey|setas}} ou o {{hotkey|teclado numérico.}}&#10;&#10;Com as setas, você pode apertar {{hotkey|shift+setas}} para andar na diagonal." />
+  <string Context="TutorialManager popup title" ID="TUTORIAL GUIDE">GUIA DO TUTORIAL</string>
+  <string Context="TutorialManager popup Continue button" ID="[=commandKey:Accept=] Continue">[=commandKey:Accept=] Continuar</string>
+  <string Context="TutorialStep nudge" ID="We're not quite ready to leave yet.">Ainda não estamos prontos para sair.</string>
+  <string Context="GenericCheckbox UI element box" ID="=checked.checkbox.basic=">=checked.checkbox.basic=</string>
+  <string Context="MouseBlocker - Clicking when mouse disabled popup" ID="Mouse input is disabled but you clicked on the screen several times. Would you like to enable mouse input?">A entrada do mouse está desativada, mas você clicou na tela várias vezes. Quer ativar a entrada do mouse?</string>
+  <string Context="AbilityManagerLine Category and Collapse" ID="=collapsed.collapsed= =category=">=collapsed.collapsed= =category=</string>
+  <string Context="AbilityManagerLine no quickkey available for =key= for this ability" ID="none">nenhuma</string>
+  <string Context="AbilityManagerLine NotEnabled IsAttack" ID="=key=) =ability.name= [attack] [disabled]">=key=) =ability.name= [ataque] [desativada]</string>
+  <string Context="AbilityManagerLine NotEnabled NotAttack" ID="=key=) =ability.name= [disabled]">=key=) =ability.name= [desativada]</string>
+  <string Context="AbilityManagerLine RealityDistortion IsAttack" ID="=key=) =ability.name= [attack] [astrally tethered]">=key=) =ability.name= [ataque] [presa ao astral]</string>
+  <string Context="AbilityManagerLine RealityDistortion NotAttack" ID="=key=) =ability.name= [astrally tethered]">=key=) =ability.name= [presa ao astral]</string>
+  <string Context="AbilityManagerLine Ready IsAttack" ID="=key=) =ability.name= [{{W|attack}}]">=key=) =ability.name= [{{W|ataque}}]</string>
+  <string Context="AbilityManagerLine Ready NotAttack" ID="=key=) =ability.name=">=key=) =ability.name=</string>
+  <string Context="AbilityManagerLine CoolingDown AstrallyTethered" ID="{{K|=key=}}) =ability.name= [{{C|=ability.cooldown=}} round cooldown, astrally tethered]">{{K|=key=}}) =ability.name= [recarga de {{C|=ability.cooldown=}} rodadas, presa ao astral]</string>
+  <string Context="AbilityManagerLine CoolingDown" ID="{{K|=key=}}) =ability.name= [{{C|=ability.cooldown=}} round cooldown]">{{K|=key=}}) =ability.name= [recarga de {{C|=ability.cooldown=}} rodadas]</string>
+  <string Context="AbilityManagerLine ToggleState On" ID="{{K|[{{g|Toggled on}}]}}">{{K|[{{g|Ligada}}]}}</string>
+  <string Context="AbilityManagerLine ToggleState Off" ID="{{K|[{{y|Toggled off}}]}}">{{K|[{{y|Desligada}}]}}</string>
+  <string Context="AbilityManagerLine HotkeyDescription" ID="&lt;{{w|=desc=}}&gt;">&lt;{{w|=desc=}}&gt;</string>
+  <string Context="AbilityManagerScreen sort name Custom" ID="Custom">Personalizada</string>
+  <string Context="AbilityManagerScreen sort name By Class" ID="By Class">Por classe</string>
+  <string Context="AbilityManagerScreen sort mode setting" ID="Sort: =modes.textSelector:w#selected=">Ordem: =modes.textSelector:w#selected=</string>
+  <string Context="AbilityManagerScreen MenuOption ActivateSelectedAbility" ID="Activate Selected Ability">Ativar habilidade selecionada</string>
+  <string Context="AbilityManagerScreen no activated abilities" ID="You have no activated abilities.">Você não tem habilidades ativadas.</string>
+  <string Context="AbilityManagerScreen choose sort mode" ID="Choose Sort Mode">Escolher ordenação</string>
+  <string Context="AbilityManagerScreen SearchText Prompt" ID="Search text:">Texto da busca:</string>
+  <string Context="AbilityManagerScreen Search No Match" ID="No activated abilities found for '=searchtext='.">Nenhuma habilidade ativada encontrada para '=searchtext='.</string>
+  <string Context="AbilityManagerScreen MenuOption Search w/ Text" ID="Search: =searchtext|color:w=">Buscar: =searchtext|color:w=</string>
+  <string Context="AbilityManagerScreen Type: ClassDisplayName" ID="{{y|Type:}} =ability.class=">{{y|Tipo:}} =ability.class=</string>
+  <string Context="AbilityManagerScreen Cooldown Remaining" ID="{{C|Cooldown Remaining Rounds:}} =ability.cooldown=">{{C|Rodadas de recarga restantes:}} =ability.cooldown=</string>
+  <string Context="AbilityManagerScreen HandleRebind PressTheKeyToBind" ID="Press the keyboard key to bind to =ability.name|color:w=">Aperte a tecla do teclado para atribuir a =ability.name|color:w=</string>
+  <string Context="AbilityManagerScreen HandleRebind AlreadySystemMenu" ID="=bindingKey= is already bound to the system menu.">=bindingKey= já está atribuída ao menu do sistema.</string>
+  <string Context="AbilityManagerScreen HandleRebind AlreadyAbilityPicker" ID="=bindingKey= is already bound to the ability picker.">=bindingKey= já está atribuída ao seletor de habilidades.</string>
+  <string Context="AbilityManagerScreen HandleRemoveBindAsync AreYouSure" ID="Are you sure you wish to remove the binding for =ability.name=?">Tem certeza de que quer remover o atalho de =ability.name=?</string>
+  <string Context="Achievement View - Unlocked date" ID="Unlocked =time.fullDate=">Desbloqueada em =time.fullDate=</string>
+  <string Context="Achievement View - hidden remaining" ID="=num= hidden achievements remaining">=num= conquistas ocultas restantes</string>
+  <string Context="Achievement View - hidden remaining" ID="Details will be revealed once unlocked.">Os detalhes serão revelados quando desbloqueada.</string>
+  <string Context="AskNumberScreen - Accept Button Text" ID="Accept">Aceitar</string>
+  <string Context="AskNumberScreen - Accept Button Text" ID="Cancel">Cancelar</string>
+  <string Context="BookScreen - Prev Page Button" ID="Prev Page">Pág. anterior</string>
+  <string Context="BookScreen - Prev Page Button" ID="Next Page">Próxima pág.</string>
+  <string Context="BookScreen - Prev Page Button" ID="Close Book">Fechar livro</string>
+  <string Context="GameSummary Ultimate Brightsheol" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you freed the Spindle for another's ascent and crossed into Brightsheol" Value="Você anulou as pragas do Gyre.&#10;&#10;Depois libertou o Fuso para a ascensão de outrem e atravessou para Brightsheol" />
+  <string Context="GameSummary NonUltimate Brightsheol" ID="You freed the Spindle for another's ascent and crossed into Brightsheol.">Você libertou o Fuso para a ascensão de outrem e atravessou para Brightsheol.</string>
+  <string Context="GameSummary Ultimate Marooned" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you destroyed Resheph to save the burgeoning world but marooned yourself at the North Sheva." Value="Você anulou as pragas do Gyre.&#10;&#10;Depois destruiu Resheph para salvar o mundo nascente, mas ficou ilhado no North Sheva." />
+  <string Context="GameSummary NonUltimate Marooned" ID="You destroyed Resheph to save the burgeoning world but marooned yourself at the North Sheva.">Você destruiu Resheph para salvar o mundo nascente, mas ficou ilhado no North Sheva.</string>
+  <string Context="GameSummary Ultimate Covenant" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you entered into a covenant with Resheph to help prepare Qud for the Coven's return." Value="Você anulou as pragas do Gyre.&#10;&#10;Depois firmou um pacto com Resheph para ajudar a preparar Qud para o retorno do Coven." />
+  <string Context="GameSummary NonUltimate Covenant" ID="You entered into a covenant with Resheph to help prepare Qud for the Coven's return.">Você firmou um pacto com Resheph para ajudar a preparar Qud para o retorno do Coven.</string>
+  <string Context="GameSummary Ultimate Return OpenArk" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you destroyed Resheph and returned to Qud to help garden the burgeoning world." Value="Você anulou as pragas do Gyre.&#10;&#10;Depois destruiu Resheph e voltou a Qud para ajudar a cultivar o mundo nascente." />
+  <string Context="GameSummary NonUltimate Return OpenArk" ID="You destroyed Resheph and returned to Qud to help garden the burgeoning world.">Você destruiu Resheph e voltou a Qud para ajudar a cultivar o mundo nascente.</string>
+  <string Context="GameSummary Ultimate Return NotOpenArk" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you returned to Qud to help garden the burgeoning world." Value="Você anulou as pragas do Gyre.&#10;&#10;Depois voltou a Qud para ajudar a cultivar o mundo nascente." />
+  <string Context="GameSummary NonUltimate Return NotOpenArk" ID="You rebuked Resheph and returned to Qud to help garden the burgeoning world.">Você repreendeu Resheph e voltou a Qud para ajudar a cultivar o mundo nascente.</string>
+  <string Context="GameSummary Ultimate Accede" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you reversed course and acceded to Resheph's plan to purge the world of higher life, in preparation for the Coven's return." Value="Você anulou as pragas do Gyre.&#10;&#10;Depois mudou de rumo e aderiu ao plano de Resheph de expurgar o mundo da vida superior, em preparação para o retorno do Coven." />
+  <string Context="GameSummary NonUltimate Accede" ID="You acceded to Resheph's plan to purge the world of higher life in preparation for the Coven's return.">Você aderiu ao plano de Resheph de expurgar o mundo da vida superior em preparação para o retorno do Coven.</string>
+  <string Context="GameSummary Ultimate Launch ArkOpen WithBarathrum" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you destroyed Resheph and launched yourself into the dusted cosmos to ply the stars with Barathrum." Value="Você anulou as pragas do Gyre.&#10;&#10;Depois destruiu Resheph e lançou-se ao cosmos empoeirado para singrar as estrelas com Barathrum." />
+  <string Context="GameSummary NonUltimate Launch ArkOpen WithBarathrum" ID="You destroyed Resheph and launched yourself into the dusted cosmos to ply the stars with Barathrum.">Você destruiu Resheph e lançou-se ao cosmos empoeirado para singrar as estrelas com Barathrum.</string>
+  <string Context="GameSummary Ultimate Launch ArkOpen WithoutBarathrum" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you destroyed Resheph and launched yourself into the dusted cosmos to ply the stars." Value="Você anulou as pragas do Gyre.&#10;&#10;Depois destruiu Resheph e lançou-se ao cosmos empoeirado para singrar as estrelas." />
+  <string Context="GameSummary NonUltimate Launch ArkOpen WithoutBarathrum" ID="You destroyed Resheph and launched yourself into the dusted cosmos to ply the stars.">Você destruiu Resheph e lançou-se ao cosmos empoeirado para singrar as estrelas.</string>
+  <string Context="GameSummary Ultimate Launch ArkNotOpen WithBarathrum" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you launched yourself into the dusted cosmos to ply the stars with Barathrum." Value="Você anulou as pragas do Gyre.&#10;&#10;Depois lançou-se ao cosmos empoeirado para singrar as estrelas com Barathrum." />
+  <string Context="GameSummary NonUltimate Launch ArkNotOpen WithBarathrum" ID="You launched yourself into the dusted cosmos to ply the stars with Barathrum.">Você lançou-se ao cosmos empoeirado para singrar as estrelas com Barathrum.</string>
+  <string Context="GameSummary Ultimate Launch ArkNotOpen WithoutBarathrum" ID="You annulled the plagues of the Gyre.&#10;&#10;Then you launched yourself into the dusted cosmos to ply the stars." Value="Você anulou as pragas do Gyre.&#10;&#10;Depois lançou-se ao cosmos empoeirado para singrar as estrelas." />
+  <string Context="GameSummary NonUltimate Launch ArkNotOpen WithoutBarathrum" ID="You launched yourself into the dusted cosmos to ply the stars.">Você lançou-se ao cosmos empoeirado para singrar as estrelas.</string>
+  <string Context="GameSummary Tombstone Save" ID="Save Tombstone File">Salvar arquivo da lápide</string>
+  <string Context="GameSummary Exit" ID="Exit">Sair</string>
+  <string Context="Tombstone Save Popup" ID="Your tombstone file was saved:&#10;&#10;=filename=" Value="Seu arquivo da lápide foi salvo:&#10;&#10;=filename=" />
+  <string Context="Tombstone Error Popup" ID="There was an error saving: =filename=">Houve um erro ao salvar: =filename=</string>
+  <string Context="HighScoresRow - Top Line" ID="=score.name= :: Level =score.level= :: =score.gameMode=">=score.name= :: Nível =score.level= :: =score.gameMode=</string>
+  <string Context="HighScoresScreen MenuOption Achievements" ID="Achievements">Conquistas</string>
+  <string Context="HighScoresScreen MenuOption EndedRuns" ID="Ended Runs">Partidas encerradas</string>
+  <string Context="HighScoresScreen MenuOption Global(Daily)" ID="Daily (global)">Diário (global)</string>
+  <string Context="HighScoresScreen MenuOption Friends(daily)" ID="Daily (friends)">Diário (amigos)</string>
+  <string Context="HighScoresScreen MenuOption Previous Day" ID="Previous Day">Dia anterior</string>
+  <string Context="HighScoresScreen MenuOption NextDay" ID="Next Day">Próximo dia</string>
+  <string Context="HighScoresScreen Achievements Title" ID="{{W|ACHIEVEMENTS}}">{{W|CONQUISTAS}}</string>
+  <string Context="HighScoresScreen Ended Runs Title" ID="{{W|ENDED RUNS}}">{{W|PARTIDAS ENCERRADAS}}</string>
+  <string Context="HighScoresScreen Fetching Leaderboard" ID="Fetching leaderboard">Buscando ranking</string>
+  <string ID="=leaderboard|upper= =friendsOnly.if:(friends only)=">=leaderboard|upper= =friendsOnly.if:(friends only)=</string>
+  <string Context="HighScoresScreen FetchLeaderboard GameRunningOffline" ID="{{R|The game is currently running offline.}}">{{R|O jogo está rodando offline no momento.}}</string>
+  <string Context="HighScoresScreen FetchLeaderboard ErrorRetry" ID="An error has occurred, would you like to try again?">Ocorreu um erro. Quer tentar de novo?</string>
+  <string Context="HighScoresScreen FetchLeaderboard Empty Leaderboard" ID="Empty leaderboard">Ranking vazio</string>
+  <string Context="HighScoreScreen FetchLoaderboard ErrorWithStacktrace" ID="{{R|Error: &#10;=stacktrace=}}" Value="{{R|Erro: &#10;=stacktrace=}}" />
+  <string Context="HighScoresScreen FetchLeaderboard ErrorOccurred" ID="{{R|An error has occurred.}}">{{R|Ocorreu um erro.}}</string>
+  <string Context="HighScoresScreen FetchLoaderboard ErrorTryAgain" ID="An error has occurred, would you like to try again?">Ocorreu um erro. Quer tentar de novo?</string>
+  <string Context="HighScoresScreen HandleDelete AreYouSure" ID="Are you sure you want to delete this?&#10;&#10;=highscore=" Value="Tem certeza de que quer apagar isto?&#10;&#10;=highscore=" />
+  <string Context="Keybind Screen Box - no key bound" ID="{{c|None}}">{{c|Nenhuma}}</string>
+  <string Context="Keybind Screen Box - waiting press - console" ID="{{R|...}}">{{R|...}}</string>
+  <string Context="Keybind Screen Box - waiting press" ID="{{R|press key...}}">{{R|aperte a tecla...}}</string>
+  <string Context="KeybindRow Bind" ID="{{w|=bind=}}">{{w|=bind=}}</string>
+  <string Context="KeybindRow No Bind" ID="{{K|None}}">{{K|Nenhuma}}</string>
+  <string Context="KeybindRow Key Description Text" ID="{{C|=description=}}">{{C|=description=}}</string>
+  <string Context="KeybindRow Category Description Text" ID="{{C|=description|upper=}}">{{C|=description|upper=}}</string>
+  <string Context="KeybindRow Category Collapser" ID="{{C|=expand.expanded=}}">{{C|=expand.expanded=}}</string>
+  <string Context="KeybindsScreen Exit SaveYourChanges" ID="Would you like to save your changes?">Quer salvar suas alterações?</string>
+  <string Context="KeybindsScreen HandleMenuOption RestoreDefaults Confirm" ID="Are you sure you want to override your bindings with the default?">Tem certeza de que quer substituir seus atalhos pelos padrões?</string>
+  <string Context="KeybindsScreen HandleMenuOption RemoveBind Not Allowed" ID="Cannot remove the last binding for =commandText|color:C=.">Não é possível remover o último atalho de =commandText|color:C=.</string>
+  <string Context="KeybindsScreen HandleMenuOption RemoveBind Confirm" ID="Are you sure you want to clear the binding for =description|color:C=?">Tem certeza de que quer limpar o atalho de =description|color:C=?</string>
+  <string Context="KeybindsScreen MenuOption RemoveBind" ID="Remove Keybind">Remover atalho</string>
+  <string Context="KeybindsScreen MenuOption RestoreDefaults" ID="Restore Defaults">Restaurar padrões</string>
+  <string Context="KeybindsScreen InputDevice Keyboard" ID="Keyboard &amp;&amp; Mouse">Teclado &amp;&amp; Mouse</string>
+  <string Context="KeybindsScreen InputDevice Gamepad" ID="Gamepad">Controle</string>
+  <string Context="KeybindsScreen Select Controller" ID="Select Controller">Selecionar controle</string>
+  <string Context="KeybindsScreen ConfirmConflictBind" ID="=description|color:W= is already bound to =conflicting.andList=.&#10;&#10;Do you want to bind it to =newcommand|color:C= instead?" Value="=description|color:W= já está atribuída a =conflicting.andList=.&#10;&#10;Quer atribuí-la a =newcommand|color:C= em vez disso?" />
+  <string Context="KeybindsScreen ConfirmDynamicConflictBind" ID="=description|color:W= is already bound to =conflicting.andList=.&#10;&#10;Do you want to bind it to =newcommand|color:C= anyway?" Value="=description|color:W= já está atribuída a =conflicting.andList=.&#10;&#10;Quer atribuí-la a =newcommand|color:C= mesmo assim?" />
+  <string Context="KeybindsScreen RequiredConflictBind" ID="=description|color:W= is already bound to =commandname|color:C=.  This is a required bind and can't be removed.&#10;&#10;Choose a new bind for =commandname|color:C= first, and then rebind =description|color:W=." Value="=description|color:W= já está atribuída a =commandname|color:C=.  Este é um atalho obrigatório e não pode ser removido.&#10;&#10;Escolha primeiro um novo atalho para =commandname|color:C= e depois reatribua =description|color:W=." />
+  <string Context="KeybindsScreen QueryKeyBinds Configuring Keyboard-and-Mouse" ID="{{C|Configuring Controller:}} {{c|Keyboard &amp;&amp; Mouse}}">{{C|Configurando controle:}} {{c|Teclado &amp;&amp; Mouse}}</string>
+  <string Context="KeybindsScreen QueryKeyBinds Configuring Controller" ID="{{C|Configuring Controller:}} {{c|=gamepadname=}}">{{C|Configurando controle:}} {{c|=gamepadname=}}</string>
+  <string Context="KeybindsScreen QueryKeyBinds Controller (none)" ID="&lt;no controller detected&gt;">&lt;nenhum controle detectado&gt;</string>
+  <string Context="MainMenu Main" ID="New Game">Novo jogo</string>
+  <string Context="MainMenu Main" ID="Continue">Continuar</string>
+  <string Context="MainMenu Main" ID="Records">Recordes</string>
+  <string Context="MainMenu Main" ID="Options">Opções</string>
+  <string Context="MainMenu Main" ID="Mods">Mods</string>
+  <string Context="MainMenu Other" ID="Redeem Code">Resgatar código</string>
+  <string Context="MainMenu Other" ID="Modding Toolkit">Kit de modding</string>
+  <string Context="MainMenu Other" ID="Credits">Créditos</string>
+  <string Context="MainMenu Other" ID="Help">Ajuda</string>
+  <string Context="MainMenu Language" ID="Language (=currentLanguage=)">Idioma (=currentLanguage=)</string>
+  <string Context="MainMenu Language Select Popup" ID="Select Language">Selecionar idioma</string>
+  <string Context="MainMenu Language Select Popup Intro" ID="Note: Playing a saved game in a language other than that game's original language will result in partial and incomplete translations.&#10;&#10;Changing language requires restart." Value="Nota: jogar um jogo salvo num idioma diferente do idioma original desse jogo resultará em traduções parciais e incompletas.&#10;&#10;Trocar de idioma exige reiniciar." />
+  <string Context="MainMenu Continue Menu Popup older save" ID="That save file looks like it's from an older save format revision (=gameVersion=). Sorry!&#10;&#10;You can probably change to a previous branch in your game client and get it to load if you want to finish it off." Value="Esse arquivo salvo parece ser de uma revisão antiga do formato de salvamento (=gameVersion=). Desculpe!&#10;&#10;Você provavelmente pode mudar para um branch anterior no seu cliente do jogo e carregá-lo, se quiser terminá-lo." />
+  <string Context="MainMenu Quit Popup" ID="Are you sure you want to quit?">Tem certeza de que quer sair?</string>
+  <string Context="OptionsCategoryControl category title" ID="=title|upper=">=title|upper=</string>
+  <string Context="OptionsCategoryControl category expander" ID="=expand.expanded=">=expand.expanded=</string>
+  <string Context="OptionsCheckboxControl Toggle Option" ID="Toggle Option">Alternar opção</string>
+  <string Context="OptionsCheckboxControl checkbox control wasSelectedTrue" ID="{{=checkcolor=|=checked.checkbox.basic=}} {{W|=title=}}">{{=checkcolor=|=checked.checkbox.basic=}} {{W|=title=}}</string>
+  <string Context="OptionsCheckboxControl checkbox control wasSelectedFalse" ID="=checked.checkbox.basic= =title=">=checked.checkbox.basic= =title=</string>
+  <string Context="OptionsScreen PopupTitle" ID="Option: =selectedoptiontitlefield=">Opção: =selectedoptiontitlefield=</string>
+  <string Context="OptionsScreen Help" ID="Help">Ajuda</string>
+  <string Context="OptionsSliderControl Change Value" ID="Change Value">Alterar valor</string>
+  <string Context="OptionsSliderControl Arrows Change Value" ID="Change Value">Alterar valor</string>
+  <string Context="OptionsSliderControl Save Value" ID="Save">Salvar</string>
+  <string Context="OptionsSliderControl Cancel Value" ID="Cancel">Cancelar</string>
+  <string Context="PickGameObjectLine CategoryExpanderAndName" ID="=expand.expanded= =category|color:K=">=expand.expanded= =category|color:K=</string>
+  <string Context="PickGameObjectLine OwnedByYou" ID="{{G|[owned by you]}}">{{G|[seu]}}</string>
+  <string Context="PickGameObjectScreen sort mode setting" ID="Sort Mode: =modes.textSelector:w#selected=">Ordenação: =modes.textSelector:w#selected=</string>
+  <string Context="PickGameObjectScreen SortMode az" ID="A-Z">A-Z</string>
+  <string Context="PickGameObjectScreen SortMode category" ID="By Class">Por classe</string>
+  <string Context="PickGameObjectScreen TakeAll Desc" ID="Take All">Pegar tudo</string>
+  <string Context="PickGameObjectScreen TakeAuto Desc" ID="Autoget">Pegar automático</string>
+  <string Context="PickGameObjectScreen StoreItems Desc" ID="Store an Item">Guardar um item</string>
+  <string Context="PickGameObjectScreen ChooseSort" ID="Choose Sort Mode">Escolher ordenação</string>
+  <string Context="SaveManagement Screen Title" ID="{{W|LOAD GAME}}">{{W|CARREGAR JOGO}}</string>
+  <string Context="SaveManagment - Incompatible Version Update (older version)" ID="That save file looks like it's from an older save format revision (=gameVersion=). Sorry!&#10;&#10;You can probably change to a previous branch in your game client and get it to load if you want to finish it off." Value="Esse arquivo salvo parece ser de uma revisão antiga do formato de salvamento (=gameVersion=). Desculpe!&#10;&#10;Você provavelmente pode mudar para um branch anterior no seu cliente do jogo e carregá-lo, se quiser terminá-lo." />
+  <string Context="SaveManagment - Delete Game Popup Title" ID="{{R|Delete =gameName=}}">{{R|Apagar =gameName=}}</string>
+  <string Context="SaveManagment - Delete Game Popup Message" ID="Are you sure you want to delete the save game for =gameName=?">Tem certeza de que quer apagar o jogo salvo de =gameName=?</string>
+  <string Context="SaveManagment - Deleted Game Popup" ID="Game Deleted!">Jogo apagado!</string>
+  <string Context="SaveManagementRow - Line 1" ID="=gameName= :: =description=">=gameName= :: =description=</string>
+  <string Context="SaveManagementRow - Line 2" ID="{{C|Location:}} =location=">{{C|Local:}} =location=</string>
+  <string Context="SaveManagementRow - Line 3" ID="{{C|Last saved:}} =saveTime=">{{C|Último salvamento:}} =saveTime=</string>
+  <string Context="SaveManagementRow - Line 4" ID="{{K|=size= =gameID=}}">{{K|=size= =gameID=}}</string>
+  <string Context="CharacterAttributeLine modifiertext" ID="{{=color=|[=value.signed=]}}">{{=color=|[=value.signed=]}}</string>
+  <string Context="CharacterMutationLine mutation no level" ID="{{y|=mutation.name:withAnnotations=}}">{{y|=mutation.name:withAnnotations=}}</string>
+  <string Context="CharacterMutationLine mutation with level" ID="{{y|=mutation.name:withAnnotations= ({{=levelcolor=|=mutation.level=}})}}">{{y|=mutation.name:withAnnotations= ({{=levelcolor=|=mutation.level=}})}}</string>
+  <string Context="Character Status Screen Tab Name (Short)" ID="Attributes">Atributos</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Attributes &amp;&amp; Powers">Atributos &amp;&amp; Poderes</string>
+  <string Context="CharacterStatusScreen mutationsTerm" ID="=term|pluralize|title=">=term|pluralize|title=</string>
+  <string Context="CharacterStatusScreen mutationTermCapital" ID="=term|title=">=term|title=</string>
+  <string Context="CharacterStatusScreen mutationTermText (header, from mutationsTerm)" ID="=term|upper=">=term|upper=</string>
+  <string Context="CharacterStatusScreen classtext line" ID="=subject.genotype.name= =subject.subtype.name=">=subject.genotype.name= =subject.subtype.name=</string>
+  <string Context="CharacterStatusScreen stats line level hp xp weight" ID="Level: =level= » HP: =hp=/=hpfull= » XP: =xp=/=xpnextlevel= » Weight: =weight=#">Nível: =level= » HP: =hp=/=hpfull= » XP: =xp=/=xpnextlevel= » Peso: =weight=#</string>
+  <string Context="CharacterStatusScreen attribute points" ID="Attribute Points: {{=color=|=ap=}}">Pontos de atributo: {{=color=|=ap=}}</string>
+  <string Context="CharacterStatusScreen mutation points short" ID="MP: {{=color=|=mp=}}">MP: {{=color=|=mp=}}</string>
+  <string Context="CharacterStatusScreen mutation points long" ID="=subject.mutationTerm|initUpper= Points: {{=color=|=mp=}}">Pontos de =subject.mutationTerm|initUpper=: {{=color=|=mp=}}</string>
+  <string Context="CharacterStatusScreen MutationRankText" ID="{{G|RANK =level=/10}}">{{G|GRAU =level=/10}}</string>
+  <string Context="CharacterStatusScreen MutationType Morphotype" ID="{{C|[Morphotype]}}">{{C|[Morfotipo]}}</string>
+  <string Context="CharacterStatusScreen MutationType Physical Defect" ID="{{R|[Physical Defect]}}">{{R|[Defeito físico]}}</string>
+  <string Context="CharacterStatusScreen MutationType Mental Defect" ID="{{r|[Mental Defect]}}">{{r|[Defeito mental]}}</string>
+  <string Context="CharacterStatusScreen MutationType Physical" ID="{{c|[Physical =subject.MutationTerm=]}}">{{c|[=subject.MutationTerm= física]}}</string>
+  <string Context="CharacterStatusScreen MutationType Mental" ID="{{c|[Mental =subject.MutationTerm=]}}">{{c|[=subject.MutationTerm= mental]}}</string>
+  <string Context="CharacterStatusScreen MutationDetailsShort" ID="=mutation.details:short=">=mutation.details:short=</string>
+  <string Context="CharacterStatusScreen MutationDetails" ID="=mutation.details=">=mutation.details=</string>
+  <string Context="CharacterStatusScreen highlight cp" ID="Your {{W|Compute Power (CP)}} scales the bonuses of certain compute-enabled items and cybernetic implants. Your base compute power is 0.">Seu {{W|Poder de Computação (CP)}} escala os bônus de certos itens com computação e implantes cibernéticos. Seu poder de computação base é 0.</string>
+  <string Context="CharacterStatusScreen Statistic HelpText BaseValue" ID="Your base =statName= is =statValue=.">Seu =statName= base é =statValue=.</string>
+  <string Context="CharacterStatusScreen Show Effects description" ID="Show Effects">Mostrar efeitos</string>
+  <string Context="CharacterStatusScreen Buy Mutation description" ID="Buy =subject.MutationTerm=">Comprar =subject.MutationTerm=</string>
+  <string Context="CharacterStatusScreen Attributes Short" ID="ATTRIBUTES">ATRIBUTOS</string>
+  <string Context="CharacterStatusScreen Attributes Long" ID="MAIN ATTRIBUTES">ATRIBUTOS PRINCIPAIS</string>
+  <string Context="FactionsLine expander" ID="=expand.expanded|color:C=">=expand.expanded|color:C=</string>
+  <string Context="FactionsLine reputation" ID="Reputation: =reputation=">Reputação: =reputation=</string>
+  <string Context="FactionsLine middle box text" ID="=rank|spaceAfter==pet|spaceAfter==holy=">=rank|spaceAfter==pet|spaceAfter==holy=</string>
+  <string Context="Character Status Screen Tab Name (Short)" ID="Reputation">Reputação</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Reputation">Reputação</string>
+  <string Context="FactionStatusScreen SortMode Title" ID="Sort by">Ordenar por</string>
+  <string Context="FactionsStatusScreen sort options" ID="Sort Options">Opções de ordenação</string>
+  <string Context="FactionStatusScreen sort mode name highrep" ID="Highest Reputation">Maior reputação</string>
+  <string Context="FactionStatusScreen sort mode name lowrep" ID="Lowest Reputation">Menor reputação</string>
+  <string Context="FactionStatusScreen sort mode name alphabetical" ID="Alphabetical">Alfabética</string>
+  <string Context="EquipmentLine primary hand glyph" ID="{{G|*}}">{{G|*}}</string>
+  <string Context="Character Status Screen Tab Name (Short)" ID="Eq">Eq</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Equipment">Equipamento</string>
+  <string Context="Choose equipment" ID="Choose equipment">Escolher equipamento</string>
+  <string Context="Create new equipment set" ID="Create a new equipment set starting with this equipment">Criar um novo conjunto de equipamento começando com este equipamento</string>
+  <string Context="Add body part to current equipment set" ID="Add body part to current equipment set">Adicionar parte do corpo ao conjunto de equipamento atual</string>
+  <string Context="Remove body part from current equipment set" ID="Remove body part from current equipment set">Remover parte do corpo do conjunto de equipamento atual</string>
+  <string Context="InventoryAndEquipmentScreen weighttext summary" ID="{{C|=carried={{K|/=max=}} lbs. }}">{{C|=carried={{K|/=max=}} lbs. }}</string>
+  <string Context="InventoryAndEquipmentStatusScreen show equipment" ID="=commandKey:Toggle= show equipment">=commandKey:Toggle= mostrar equipamento</string>
+  <string Context="InventoryAndEquipmentStatusScreen show cybernetics" ID="=commandKey:Toggle= show cybernetics">=commandKey:Toggle= mostrar cibernética</string>
+  <string ID="current set [{{=widgetColor=|=currentLoadoutName=}}] | [{{hotkey|~CmdDelete}}] manage sets">conjunto atual [{{=widgetColor=|=currentLoadoutName=}}] | [{{hotkey|~CmdDelete}}] gerenciar conjuntos</string>
+  <string Context="InventoryAndEquipmentStatusScreen equipment sets setting" ID="Equipment Sets: =modes.textSelector:W#selected=">Conjuntos de equipamento: =modes.textSelector:W#selected=</string>
+  <string Context="InventoryAndEquipmentStatusScreen equipment view setting" ID="Equipment View: =modes.textSelector:W#selected=">Visão do equipamento: =modes.textSelector:W#selected=</string>
+  <string Context="InventoryAndEquipmentStatusScreen search mode setting" ID="Search Mode: =modes.textSelector:W#selected=">Modo de busca: =modes.textSelector:W#selected=</string>
+  <string Context="InventoryAndEquipmentStatusScreen sort mode setting" ID="Sort Mode: =modes.textSelector:W#selected=">Ordenação: =modes.textSelector:W#selected=</string>
+  <string Context="InventoryAndEquipmentStatusScreen choose sort mode" ID="Choose Inventory Sort Mode">Escolher ordenação do inventário</string>
+  <string Context="InventoryAndEquipmentStatusScreen UpdateLoadoutsTooltip Title" ID="Current Equipment Set">Conjunto de equipamento atual</string>
+  <string Context="InventoryAndEquipmentStatusScreen UpdateLoadoutsTooltip Main Description" ID="Equipment sets let you switch between multiple pieces of gear rapidly, for example swapping out multiple weapons or pieces of armor all at the same time.&#10;&#10;Shift+Click equipped slots to add/remove from a set.&#10;Alt+Click an equipped slot to start a new set.&#10;" Value="Conjuntos de equipamento permitem alternar rapidamente entre várias peças de equipamento, por exemplo, trocando várias armas ou peças de armadura ao mesmo tempo.&#10;&#10;Shift+Clique em espaços equipados para adicionar/remover de um conjunto.&#10;Alt+Clique num espaço equipado para começar um novo conjunto.&#10;" />
+  <string Context="InventoryAndEquipmentStatusScreen A-Z sort mode name" ID="A-Z">A-Z</string>
+  <string Context="InventoryAndEquipmentStatusScreen Category sort mode name" ID="Category">Categoria</string>
+  <string Context="InventoryAndEquipmentStatusScreen equipment view setting paperdoll" ID="Paperdoll">Boneco</string>
+  <string Context="InventoryAndEquipmentStatusScreen equipment view setting list" ID="List">Lista</string>
+  <string Context="InventoryAndEquipmentStatusScreen search mode setting strict" ID="Strict">Estrita</string>
+  <string Context="InventoryAndEquipmentStatusScreen search mode setting fuzzy" ID="Fuzzy">Aproximada</string>
+  <string Context="InventoryAndEquipmentStatusScreen equipment sets setting disabled" ID="Disabled">Desativados</string>
+  <string Context="InventoryAndEquipmentStatusScreen equipment sets setting enabled" ID="Enabled">Ativados</string>
+  <string Context="InventoryAndEquipmentStatusScreen toggle cybernetics command description" ID="Toggle Cybernetics">Alternar cibernética</string>
+  <string Context="InventoryAndEquipmentStatusScreen display options command description" ID="Display Options">Opções de exibição</string>
+  <string Context="InventoryAndEquipmentStatusScreen set primary limb command description" ID="Set Primary Limb">Definir membro principal</string>
+  <string Context="InventoryAndEquipmentStatusScreen show tooltip command description" ID="Show Tooltip">Mostrar dica</string>
+  <string Context="InventoryAndEquipmentStatusScreen quick drop command description" ID="Quick Drop">Largar rápido</string>
+  <string Context="InventoryAndEquipmentStatusScreen quick eat command description" ID="Quick Eat">Comer rápido</string>
+  <string Context="InventoryAndEquipmentStatusScreen quick drink command description" ID="Quick Drink">Beber rápido</string>
+  <string Context="InventoryAndEquipmentStatusScreen quick apply command description" ID="Quick Apply">Aplicar rápido</string>
+  <string Context="InventoryLine category expander" ID="=expand.expanded=">=expand.expanded=</string>
+  <string Context="InventoryLine category title items and weight" ID="|=amount= items|=weight= lbs.|">|=amount= itens|=weight= lbs.|</string>
+  <string Context="InventoryLine category title weight" ID="|=weight= lbs.|">|=weight= lbs.|</string>
+  <string Context="Inventory Window - Right side item info" ID="[=item.weight= lbs.]">[=item.weight= lbs.]</string>
+  <string Context="Inventory Window - Left side item name" ID="=item.long=">=item.long=</string>
+  <string Context="JournalLine category with expander" ID="=expand.expanded= =category=">=expand.expanded= =category=</string>
+  <string Context="JournalLine category no expander" ID="=category=">=category=</string>
+  <string Context="Recipe UI Name Favorite" ID="=glyph:FavHeart= =recipe.name=">=glyph:FavHeart= =recipe.name=</string>
+  <string Context="Recipe UI Name" ID="=recipe.name=">=recipe.name=</string>
+  <string Context="JournalLine Recipe Effects Description" ID="=recipe.ingredients=&#10;=recipe.effects= &#10; &#10;" Value="=recipe.ingredients=&#10;=recipe.effects= &#10; &#10;" />
+  <string Context="JournalLine Recipe Effects Description" ID="=recipe.ingredients=&#10; &#10; &#10;" Value="=recipe.ingredients=&#10; &#10; &#10;" />
+  <string Context="JournalLine MapNote" ID="=tracked.checkbox.basic= {{=tradeablecolor=|$}} =journaltext=">=tracked.checkbox.basic= {{=tradeablecolor=|$}} =journaltext=</string>
+  <string Context="JournalLine SultanNote" ID="{{=tradeablecolor=|$}} {{w|[tomb engraving] =journaltext=}}">{{=tradeablecolor=|$}} {{w|[inscrição tumular] =journaltext=}}</string>
+  <string Context="JournalLine StandardNote" ID="{{=tradeablecolor=|$}} =journaltext=">{{=tradeablecolor=|$}} =journaltext=</string>
+  <string Context="Character Status Screen Tab Name (Short)" ID="Journal">Diário</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Journal">Diário</string>
+  <string Context="JournalStatusScreen History Of Sultan Category Label" ID="{{W|HISTORY OF =sultan|upper=}}">{{W|HISTÓRIA DE =sultan|upper=}}</string>
+  <string Context="JournalStatusScreen SortModeRecentlyLearned Selected" ID="{{W|Most recently learned}}">{{W|Aprendidas mais recentemente}}</string>
+  <string Context="JournalStatusScreen SortModeRecentlyLearned NotSelected" ID="{{y|Most recently learned}}">{{y|Aprendidas mais recentemente}}</string>
+  <string Context="JournalStatusScreen SortModeFrequentlyCooked Selected" ID="{{W|Most frequently cooked}}">{{W|Cozinhadas com mais frequência}}</string>
+  <string Context="JournalStatusScreen SortModeFrequentlyCooked NotSelected" ID="{{y|Most frequently cooked}}">{{y|Cozinhadas com mais frequência}}</string>
+  <string Context="JournalStatusScreen SortModeFavoritesFirst Selected" ID="{{W|Alphabetical, favorites first}}">{{W|Alfabética, favoritas primeiro}}</string>
+  <string Context="JournalStatusScreen SortModeFavoritesFirst NotSelected" ID="{{y|Alphabetical, favorites first}}">{{y|Alfabética, favoritas primeiro}}</string>
+  <string Context="JournalStatusScreen SortModeAlphabetical Selected" ID="{{W|Alphabetical}}">{{W|Alfabética}}</string>
+  <string Context="JournalStatusScreen SortModeAlphabetical NotSelected" ID="{{y|Alphabetical}}">{{y|Alfabética}}</string>
+  <string Context="JournalStatusScreen Recipe Unfavorite" ID="Remove from favorites">Remover dos favoritos</string>
+  <string Context="JournalStatusScreen Recipe Favorite" ID="Add to favorites">Adicionar aos favoritos</string>
+  <string Context="JournalStatusScreen Recipe Rename" ID="Rename recipe">Renomear receita</string>
+  <string Context="JournalStatusScreen Recipe Forget" ID="Forget recipe">Esquecer receita</string>
+  <string Context="JournslStatusScreen no entries text" ID=" No entries found." Value=" Nenhuma entrada encontrada." />
+  <string Context="JournalStatusScreen CMD_INSERT Button Add" ID="Add">Adicionar</string>
+  <string Context="JournalStatusScreen CMD_FORGET Button Forget" ID="Forget">Esquecer</string>
+  <string Context="JournalStatusScreen CMD_RENAME Button Rename" ID="Rename">Renomear</string>
+  <string Context="JournalStatusScreen CMD_SORT Button Sort" ID="Sort Options">Opções de ordenação</string>
+  <string Context="JournalStatusScreen CMD_FAVORITE Button Favorite" ID="Toggle Favorite">Alternar favorito</string>
+  <string Context="JournalSultanStatusLine category expander" ID="=expand.expanded= =category=">=expand.expanded= =category=</string>
+  <string Context="JournalSultanStatusLine tradeable status line" ID="{{=tradeablecolor=|$}} =journalline=">{{=tradeablecolor=|$}} =journalline=</string>
+  <string Context="Character Status Screen Tab Name (Short)" ID="Log">Registro</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Message Log">Registro de mensagens</string>
+  <string Context="Quest UI QuestsLine no active quests" ID="You have no active quests.">Você não tem missões ativas.</string>
+  <string Context="Quest UI QuestsLine Quest Giver Label" ID="Quest Giver:">Quem deu a missão:</string>
+  <string Context="Quest UI Questsline Title" ID="=expand.expanded= =name|strip=">=expand.expanded= =name|strip=</string>
+  <string Context="Quest UI QuestsLine Quest Giver Text" ID="=questGiverName= / =questGiverLocationName=">=questGiverName= / =questGiverLocationName=</string>
+  <string Context="Character Status Screen Tab Name (Short)" ID="Quests">Missões</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Quests">Missões</string>
+  <string Context="Quests UI Map Pin Quest Label" ID="{{B|quest:}} =quest.name|strip=">{{B|missão:}} =quest.name|strip=</string>
+  <string Context="Skill UI Expander" ID="=expand.expanded=">=expand.expanded=</string>
+  <string Context="Skill UI Line Unlearned Enough" ID="Starting Cost {{g|[=skill.cost= sp]}}">Custo inicial {{g|[=skill.cost= SP]}}</string>
+  <string Context="Skill UI Line Unlearned Not Enough" ID="Starting Cost {{r|[=skill.cost= sp]}}">Custo inicial {{r|[=skill.cost= SP]}}</string>
+  <string Context="Skill UI Line Right Partial Enough" ID="Starting Cost {{g|[=skill.cost= sp]}} [=learned=/=total=]">Custo inicial {{g|[=skill.cost= SP]}} [=learned=/=total=]</string>
+  <string Context="Skill UI Line Right Partial Not Enough" ID="Starting Cost {{r|[=skill.cost= sp]}} [=learned=/=total=]">Custo inicial {{r|[=skill.cost= SP]}} [=learned=/=total=]</string>
+  <string Context="Skill UI Line Right Learned" ID="{{g|Learned}} [=learned=/=total=]">{{g|Aprendida}} [=learned=/=total=]</string>
+  <string Context="Character Status Screen Tab Name (Short)" ID="Skills">Perícias</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Skills">Perícias</string>
+  <string Context="SkillsAndPowersStatusScreen a skill that has not been learned" ID="{{R|[Unlearned]}}">{{R|[Não aprendida]}}</string>
+  <string Context="SkillsAndPowersStatusScreen a power is known but not the base skill" ID="{{W|[Unlearned]}}">{{W|[Não aprendida]}}</string>
+  <string Context="SkillsAndPowersStatusScreen a known power and skill" ID="{{G|[Learned]}}">{{G|[Aprendida]}}</string>
+  <string Context="Skill UI Skill Cost OK" ID=":: {{C|=skill.cost=}} SP ::">:: {{C|=skill.cost=}} SP ::</string>
+  <string Context="Skill UI Skill Cost Too High" ID=":: {{R|=skill.cost=}} SP ::">:: {{R|=skill.cost=}} SP ::</string>
+  <string Context="Skill UI Power Cost OK" ID=":: {{C|=power.cost=}} SP ::">:: {{C|=power.cost=}} SP ::</string>
+  <string Context="Skill UI Power Cost Too High" ID=":: {{R|=power.cost=}} SP ::">:: {{R|=power.cost=}} SP ::</string>
+  <string Context="Skill UI Either Stat Separator" ID=" or " Value=" ou " />
+  <string Context="Skill UI No Requirements" ID="{{K|[none]}}">{{K|[nenhum]}}</string>
+  <string Context="Skill UI Requirement Met" ID="{{G|[=requisite.name=]}}">{{G|[=requisite.name=]}}</string>
+  <string Context="Skill UI Requirement Not Met" ID="{{R|[=requisite.name=]}}">{{R|[=requisite.name=]}}</string>
+  <string Context="Skill UI Exclusion Met" ID="Ex: {{g|[=exclusion.name=]}}">Ex: {{g|[=exclusion.name=]}}</string>
+  <string Context="Skill UI Exclusion Not Met" ID="Ex: {{R|[=exclusion.name=]}}">Ex: {{R|[=exclusion.name=]}}</string>
+  <string Context="Skill UI Stat Header" ID="{{K|{{g|=str=}}: {{g|=go.str=}} ■ {{g|=agi=}}: {{g|=go.agi=}} ■ {{g|=tou=}}: {{g|=go.tou=}} ■ {{g|=int=}}: {{g|=go.int=}} ■ {{g|=wil=}}: {{g|=go.wil=}} ■ {{g|=ego=}}: {{g|=go.ego=}}}}">{{K|{{g|=str=}}: {{g|=go.str=}} ■ {{g|=agi=}}: {{g|=go.agi=}} ■ {{g|=tou=}}: {{g|=go.tou=}} ■ {{g|=int=}}: {{g|=go.int=}} ■ {{g|=wil=}}: {{g|=go.wil=}} ■ {{g|=ego=}}: {{g|=go.ego=}}}}</string>
+  <string Context="Skill UI SP Available" ID="Skill Points (SP): {{C|=go.sp=}}">Pontos de perícia (SP): {{C|=go.sp=}}</string>
+  <string Context="Skill UI Required Skills Label" ID="[REQUIRED SKILLS]">[PERÍCIAS EXIGIDAS]</string>
+  <string Context="TinkeringDetailsLine Cost" ID="=tinkerable.cost=">=tinkerable.cost=</string>
+  <string Context="TinkeringDetails ModCostRules" ID="{{rules|=description=}}">{{rules|=description=}}</string>
+  <string Context="TinkeringLine NoSchematics" ID="{{K|You don't have any schematics.}}">{{K|Você não tem nenhum esquema.}}</string>
+  <string Context="TinkeringLine Category and Expander" ID="=expand.expanded= =category= [=count=]">=expand.expanded= =category= [=count=]</string>
+  <string Context="TinkeringLine BuildDisplayNameAndCost" ID="=name= [=coststring=]">=name= [=coststring=]</string>
+  <string Context="TinkeringLine Mods NoApplicableItems" ID="&lt;no applicable items&gt;">&lt;nenhum item aplicável&gt;</string>
+  <string Context="Character Status Screen Tab Name (Short)" ID="Tinkering">Funilaria</string>
+  <string Context="Character Status Screen Tab Name (Long)" ID="Tinkering">Funilaria</string>
+  <string Context="TinkeringStatusScreen SwitchToMods" ID="{{hotkey||[=commandKey:Toggle|strip=]}} switch to modifications">{{hotkey||[=commandKey:Toggle|strip=]}} mudar para modificações</string>
+  <string Context="TinkeringStatusScreen SwitchToBuild" ID="{{hotkey||[=commandKey:Toggle|strip=]}} switch to build">{{hotkey||[=commandKey:Toggle|strip=]}} mudar para construção</string>
+  <string Context="TradeLine Category and Collapse" ID="=collapsed.collapsed= =category=">=collapsed.collapsed= =category=</string>
+  <string Context="TradeWindow left column item" ID="=item.long=">=item.long=</string>
+  <string Context="TradeWindow right column weight" ID="[{{K|=weight= lbs.}}]">[{{K|=weight= lbs.}}]</string>
+  <string Context="TradeWindow right column value" ID="[=value:0.00|tradeColor#item=]">[=value:0.00|tradeColor#item=]</string>
+  <string Context="" ID="Add how many =subject.name= to trade.">Adicionar quantos =subject.name= à troca.</string>
+  <string Context="TradeScreen sort mode setting" ID="Sort Mode: =modes.textSelector:w#selected=">Ordenação: =modes.textSelector:w#selected=</string>
+  <string Context="TradeScreen sort name a-z" ID="A-Z">A-Z</string>
+  <string Context="TradeScreen sort name by class" ID="By Class">Por classe</string>
+  <string Context="TradeScreen offer command desc" ID="Offer">Oferecer</string>
+  <string Context="TradeScreen add one command desc" ID="Add One">Adicionar um</string>
+  <string Context="TradeScreen remove one command desc" ID="Remove One">Remover um</string>
+  <string Context="TradeScreen toggle all command desc" ID="Toggle All">Alternar todos</string>
+  <string Context="TradeScreen vendor actions command desc" ID="Vendor Actions">Ações do vendedor</string>
+  <string Context="TradeScreen left side total actively trading drams" ID="{{=price|color:B= drams →}}">{{=price|color:B= dracmas →}}</string>
+  <string Context="TradeScreen right side total actively trading drams" ID="← {{=price|color:B= drams}}">← {{=price|color:B= dracmas}}</string>
+  <string Context="TradeScreen left side companion weight totals" ID="{{=color=| =currentweight=/=maxweight= lbs.}}">{{=color=| =currentweight=/=maxweight= lbs.}}</string>
+  <string Context="TradeScreen trader free drams" ID="{{W|$=drams=}}">{{W|$=drams=}}</string>
+  <string Context="TradeScreen player free drams and weight" ID="{{W|$=drams=}} | {{=weightcolor=|=weight=/=maxweight= lbs.}}">{{W|$=drams=}} | {{=weightcolor=|=weight=/=maxweight= lbs.}}</string>
+  <string Context="TradeScreen choose sort mode" ID="Choose Sort Mode">Escolher ordenação</string>
+  <string Context="TradeScreenLine - right side text" ID="=subject.weightEach|color:K={{K|#}} =subject.tradeLinePrice#traderInventory#costMultiple=">=subject.weightEach|color:K={{K|#}} =subject.tradeLinePrice#traderInventory#costMultiple=</string>
+  <string Context="TradeScreenLine - right side text" ID="=subject.weightEach|color:K={{K|#}}">=subject.weightEach|color:K={{K|#}}</string>
+  <string Context="Chargen Worldgen Title" ID="{{W|Creating World}}">{{W|Criando o mundo}}</string>
+  <string Context="Ability Bar effects line" ID="{{W|ACTIVE EFFECTS:}} =effects.commaList=">{{W|EFEITOS ATIVOS:}} =effects.commaList=</string>
+  <string Context="Ability Bar target details" ID="{{C|{{B|TARGET:}} =target.name=}}">{{C|{{B|ALVO:}} =target.name=}}</string>
+  <string Context="Ability Bar target descriptors" ID="=descriptors.commaList=">=descriptors.commaList=</string>
+  <string Context="Ability Bar no target message" ID="{{K|TARGET: [none]}}">{{K|ALVO: [nenhum]}}</string>
+  <string Context="AbilityBar AbilityName" ID="{{=color=|=ability.name=}}">{{=color=|=ability.name=}}</string>
+  <string Context="AbilityBar disabled tag" ID="{{K|[disabled]}}">{{K|[desativada]}}</string>
+  <string Context="AbilityBar cooldownrounds tag" ID="{{C|[=ability.cooldown=]}}">{{C|[=ability.cooldown=]}}</string>
+  </strings>

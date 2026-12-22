@@ -1,0 +1,14 @@
+{
+  "personNouns=": [
+    "=spice:commonPhrases.scion.!random=",
+    "=spice:commonPhrases.pretender.!random=",
+    "=spice:commonPhrases.ghost.!random=",
+    "=spice:commonPhrases.spouse.!random=",
+    "=spice:commonPhrases.adventurer.!random=",
+    "=spice:commonPhrases.savior.!random=",
+    "=spice:professions.!random.singular=",
+    "=spice:instancesOf.warrior.!random=",
+    "=spice:instancesOf.tutor.!random=",
+    "=spice:instancesOf.priest.!random="
+  ]
+}

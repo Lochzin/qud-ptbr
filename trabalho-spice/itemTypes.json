@@ -1,0 +1,115 @@
+{
+  "itemTypes=": {
+    "Axe": [
+      "gume",
+      "machadinha",
+      "talhadeira",
+      "cutelo"
+    ],
+    "ShortBlade": [
+      "punhal",
+      "ponta",
+      "estilete",
+      "naifa",
+      "kris"
+    ],
+    "LongBlade": [
+      "fio",
+      "espadão",
+      "glaive"
+    ],
+    "Cudgel": [
+      "maça",
+      "vara",
+      "cajado",
+      "cacete"
+    ],
+    "Rifle": [
+      "rifle",
+      "canhão",
+      "bacamarte",
+      "arma longa"
+    ],
+    "Pistol": [
+      "pistola",
+      "arma",
+      "arma curta"
+    ],
+    "Head": [
+      "elmo",
+      "gorro",
+      "tampa",
+      "capuz"
+    ],
+    "Face": [
+      "véu",
+      "disfarce",
+      "máscara"
+    ],
+    "Body": [
+      "peitoral",
+      "colete",
+      "malha"
+    ],
+    "Arm": [
+      "corrente",
+      "elo",
+      "faixa"
+    ],
+    "Feet": [
+      "tamancos",
+      "travas",
+      "sapatilhas"
+    ],
+    "Hands": [
+      "mitenes",
+      "regalos",
+      "luvas"
+    ],
+    "Floating": [
+      "orbe",
+      "esfera"
+    ],
+    "Artifact": [
+      "enfeite",
+      "brinquedo",
+      "quinquilharia"
+    ],
+    "Curio": [
+      "enfeite",
+      "brinquedo",
+      "quinquilharia"
+    ],
+    "Shield": [
+      "guarda",
+      "égide",
+      "resguardo",
+      "escudo"
+    ],
+    "Food": [
+      "pão",
+      "ração",
+      "carne",
+      "comida"
+    ],
+    "Book": [
+      "códice",
+      "tomo",
+      "volume",
+      "atlas",
+      "léxico",
+      "fólio",
+      "compêndio",
+      "opus"
+    ],
+    "Implant": [
+      "órgão",
+      "cromo",
+      "engrenagem",
+      "aparato",
+      "fiação",
+      "devir",
+      "aprimoramento"
+    ]
+  }
+}

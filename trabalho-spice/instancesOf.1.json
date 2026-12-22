@@ -1,0 +1,556 @@
+{
+  "instancesOf": {
+    "approach=": [
+      "abordar",
+      "enfrentar",
+      "atacar",
+      "igualar-se a",
+      "investir contra",
+      "cercar",
+      "ameaçar",
+      "interpelar"
+    ],
+    "build=": [
+      "construir",
+      "transferir",
+      "manifestar"
+    ],
+    "observeInWonder=": [
+      "=spice:commonPhrases.observe.!random= com =spice:commonPhrases.wonder.!random=",
+      "=spice:commonPhrases.marvel.!random= diante de"
+    ],
+    "explosives=": [
+      "explosivos",
+      "implosivos",
+      "munições",
+      "fluxo de nêutrons"
+    ],
+    "justice=": [
+      "justiça",
+      "amor",
+      "verdade",
+      "igualdade",
+      "paridade",
+      "fé",
+      "graça",
+      "virtude",
+      "honra",
+      "benevolência"
+    ],
+    "criedOut=": [
+      "gritou",
+      "bradou",
+      "berrou"
+    ],
+    "dearOnes=": [
+      "amigos",
+      "amantes",
+      "filhos",
+      "aliados",
+      "camaradas"
+    ],
+    "rejoicedAt=": [
+      "celebrou",
+      "regozijou-se com",
+      "festejou",
+      "celebrou"
+    ],
+    "unseated=": [
+      "destituiu",
+      "expulsou",
+      "depôs",
+      "destronou",
+      "=^:murderedVerb.!random="
+    ],
+    "ofCourse=": [
+      "é claro",
+      "naturalmente",
+      "sem dúvida",
+      "obviamente",
+      "de fato"
+    ],
+    "careFor=": [
+      "cuidar de",
+      "zelar por",
+      "lavar",
+      "manter",
+      "tomar conta de",
+      "proteger",
+      "limpar",
+      "esfregar",
+      "consertar",
+      "reparar",
+      "restaurar"
+    ],
+    "reemerged=": [
+      "ressurgiu",
+      "reapareceu",
+      "emergiu de novo",
+      "voltou a aparecer"
+    ],
+    "commonFolk=": [
+      "plebeus",
+      "gente comum",
+      "ralé",
+      "populacho",
+      "rebanho",
+      "massas"
+    ],
+    "dwellOrWork=": [
+      "habitar",
+      "morar",
+      "trabalhar",
+      "labutar",
+      "penar"
+    ],
+    "seceded=": [
+      "separaram-se",
+      "apartaram-se",
+      "isolaram-se",
+      "enclausuraram-se",
+      "recolheram-se",
+      "partiram"
+    ],
+    "specialPlace=": [
+      "cofre",
+      "cripta",
+      "templo",
+      "santuário",
+      "sacrário",
+      "reator",
+      "núcleo"
+    ],
+    "brokeFaithWith=": [
+      "quebraram a fé em",
+      "traíram",
+      "cometeram traição contra",
+      "romperam a confiança com",
+      "enganaram"
+    ],
+    "yeGodless=": [
+      "ó ímpios",
+      "ó pagãos",
+      "ó céticos",
+      "ó incrédulos"
+    ],
+    "venerated=": [
+      "erguido em cadeirinhas",
+      "lançado ao ar com júbilo",
+      "venerado como ídolo",
+      "presenteado com um banquete delicioso"
+    ],
+    "disparaged=": [
+      "jogado de um penhasco",
+      "humilhado num banquete",
+      "lançado em órbita",
+      "aprisionado em =spice:elements.!random.nounsPlural.!random="
+    ],
+    "stamped_VAR=": [
+      "=spice:commonPhrases.stamped.!random= com minúsculas imagens de =var=",
+      "=spice:commonPhrases.stamped.!random= com representações fantasiosas de =var=",
+      "=spice:commonPhrases.stamped.!random= com belos =var="
+    ],
+    "backToLife=": [
+      "=spice.entity:name= forjou =spice.entity:possessivePronoun= morte =^:fakedDeath.!random=",
+      "=spice:commonPhrases.sultanClone.!random= foi quem morreu",
+      "a vida =spice.entity:name|'s= foi salva em segredo =^:lifeSaveReasons.!random="
+    ],
+    "fakedDeath=": [
+      "forçando um camponês a se passar por =spice.entity:objectPronoun=",
+      "trocando de lugar com =spice.entity:possessivePronoun= gêmeo",
+      "com o uso engenhoso de um holograma realista"
+    ],
+    "lifeSaveReasons=": [
+      "com cirurgia cibernética",
+      "com projeção astral",
+      "por um pacto com seres altamente entrópicos"
+    ],
+    "inYear=": [
+      "em",
+      "no início de",
+      "no final de",
+      "em algum momento de"
+    ],
+    "afterTumultuousYears=": [
+      "após vários anos tumultuados",
+      "após um surto de =^:illness.!random=",
+      "após fazer inimigos entre um coletivo de =spice:professions.!random.plural=",
+      "após assassinar um rival popular =spice:elements.!random.murdermethods.!random="
+    ],
+    "illness=": [
+      "depressão",
+      "gota",
+      "tísica",
+      "ferrugem cerebral",
+      "pé-de-ferro",
+      "escorbuto",
+      "ácaros cerebrais",
+      "lepra",
+      "desespero existencial"
+    ],
+    "abdicated=": [
+      "abdicou do trono",
+      "morreu em circunstâncias misteriosas",
+      "desapareceu",
+      "foi assassinado"
+    ],
+    "abdicate=": [
+      "abdicar do trono",
+      "deixar um regente governar em =spice.entity:possessivePronoun= lugar",
+      "tirar um longo sabá",
+      "renunciar"
+    ],
+    "ascensionReasons_VAR=": [
+      "de =var= =var2=",
+      "=spice.entity:name= assim exigiu",
+      "de =var= =var2="
+    ],
+    "sultanKnownFor=": [
+      "=spice:elements.entity@elements[random].quality.!random=",
+      "sua fama em =spice:elements.entity@elements[random].practices.!random="
+    ],
+    "countered=": [
+      "matou cada um deles =spice:elements.entity@elements[random].murdermethods.!random=",
+      "passou o dia =spice:elements.entity@elements[random].practices.!random= e depois continuou =spice.entity:possessivePronoun= reinado como se nada tivesse acontecido",
+      "tranquilizou =spice.entity:possessivePronoun= conselheiros explicando =spice:commonPhrases.calmly.!random= por que =spice.entity:subjectPronoun= discordava"
+    ],
+    "forestPlaces=": [
+      "vale",
+      "clareira",
+      "grota",
+      "várzea",
+      "garganta",
+      "prado",
+      "bosquete",
+      "arvoredo",
+      "mata",
+      "vertente",
+      "charneca",
+      "raiz",
+      "ravina"
+    ],
+    "farmyPrefixes=": [
+      "sal",
+      "longe",
+      "abaixo",
+      "estreito"
+    ],
+    "starapplefarmyPrefixes=": [
+      "fruta",
+      "maçã",
+      "vermelho",
+      "doce",
+      "=^:farmyPrefixes.!random=",
+      "=^:farmyPrefixes.!random=",
+      "=^:farmyPrefixes.!random="
+    ],
+    "pigfarmyPrefixes=": [
+      "lama",
+      "porco",
+      "focinho",
+      "=^:farmyPrefixes.!random=",
+      "=^:farmyPrefixes.!random=",
+      "=^:farmyPrefixes.!random="
+    ],
+    "twoToTen=": [
+      "dois",
+      "três",
+      "quatro",
+      "cinco",
+      "seis",
+      "sete",
+      "oito",
+      "nove",
+      "dez"
+    ],
+    "tinyBodyPart=": [
+      "cabelo",
+      "unha",
+      "dedo",
+      "pele"
+    ],
+    "openingTime=": [
+      "=^:inYear.!random= =year=",
+      "=spice:commonPhrases.oneStarryNight.!random="
+    ],
+    "divineFeeling=": [
+      "sabedoria",
+      "prudência",
+      "julgamento",
+      "amor",
+      "santidade",
+      "divindade"
+    ],
+    "profaneFeeling=": [
+      "profanidade",
+      "crueldade",
+      "blasfêmia",
+      "imundície",
+      "podridão",
+      "vulgaridade"
+    ],
+    "aCurseUpon=": [
+      "uma =spice:commonPhrases.curse.!random= sobre",
+      "=spice:commonPhrases.curse.!random=",
+      "=spice:commonPhrases.woe.!random= a",
+      "=spice:commonPhrases.woe.!random= a"
+    ],
+    "comeClose=": [
+      "venha, chegue perto!",
+      "=spice:commonPhrases.greetingFriend.!random=!",
+      "viva e beba, =spice:commonPhrases.greetingFriend.!random=.",
+      "=spice:commonPhrases.listen.!random=, =spice:commonPhrases.greetingFriend.!random=.",
+      "pelo =spice:nouns.!random= =spice:adjectives.!random=, =spice:commonPhrases.greetingFriend.!random=, =spice:commonPhrases.listen.!random=."
+    ],
+    "unfortunately=": [
+      "infelizmente",
+      "para nossa grande =spice:commonPhrases.woe.!random=",
+      "tristemente",
+      "que =^:illness.!random= nos leve"
+    ],
+    "fate=": [
+      "destino",
+      "sorte",
+      "o jeito como a musa descasca",
+      "infortúnio",
+      "o =spice:commonPhrases.ghost.!random= de =^:fate.!random="
+    ],
+    "reward=": [
+      "recompensar",
+      "pagar por",
+      "compensar"
+    ],
+    "thank=": [
+      "agradeço",
+      "abençoo",
+      "louvo",
+      "sou grato a",
+      "me curvo diante de",
+      "sorrio para",
+      "beijo"
+    ],
+    "recently=": [
+      "recentemente",
+      "há pouco tempo",
+      "há pouco",
+      "outro dia"
+    ],
+    "desire=": [
+      "desejo",
+      "quero",
+      "necessito",
+      "cobiço",
+      "requeiro",
+      "almejo",
+      "ambiciono",
+      "aproveitaria",
+      "preciso ter",
+      "tenho de conseguir"
+    ],
+    "wouldLikeTo=": [
+      "gostaria de",
+      "adoraria",
+      "preciso",
+      "devo"
+    ],
+    "have=": [
+      "ter",
+      "adquirir",
+      "conseguir",
+      "obter",
+      "arranjar",
+      "pegar"
+    ],
+    "villageActivityAdj=": [
+      "comercial",
+      "artística",
+      "monetária",
+      "espiritual",
+      "de oração",
+      "festiva",
+      "de segurança",
+      "musical",
+      "arquitetônica",
+      "tecnológica"
+    ],
+    "haveYouHeardOf=": [
+      "já ouviu falar de",
+      "tem conhecimento de",
+      "conhece",
+      "foi apresentado a"
+    ],
+    "ifYouWouldDoTheSame=": [
+      "se você fizesse o mesmo",
+      "se você também o fizesse",
+      "se você mesmo o fizesse"
+    ],
+    "willYou=": [
+      "você vai",
+      "você iria",
+      "o que me diz"
+    ],
+    "holdDear=": [
+      "tem em alta estima",
+      "preza",
+      "valoriza tanto"
+    ],
+    "leansIn=": [
+      "se inclina",
+      "chega perto",
+      "se debruça",
+      "sussurra"
+    ],
+    "bless=": [
+      "abençoar",
+      "agradecer",
+      "exaltar",
+      "dar graças por",
+      "louvar",
+      "honrar"
+    ],
+    "curse=": [
+      "amaldiçoar",
+      "uma praga sobre",
+      "uma maldição sobre"
+    ],
+    "speakTo=": [
+      "falar com",
+      "conversar com",
+      "procurar"
+    ],
+    "aboveAllElse=": [
+      "acima de tudo",
+      "aconteça o que acontecer",
+      "desde que haja respeito",
+      "conforme nosso costume"
+    ],
+    "letItAlwaysBeSo=": [
+      "que seja sempre assim",
+      "que isso nunca mude",
+      "que assim seja =spice:commonPhrases.forever.!random="
+    ],
+    "flockedTo=": [
+      "acorreu a",
+      "reuniu-se em massa em",
+      "aglomerou-se em",
+      "foi arrebanhado para"
+    ],
+    "stepDown=": [
+      "renunciar",
+      "abdicar",
+      "ceder o poder"
+    ],
+    "murderedVerb=": [
+      "esfaqueado até a morte",
+      "apunhalado",
+      "fuzilado",
+      "envenenado",
+      "empurrado de um penhasco",
+      "enganado a pular numa poça de =^:deadlyLiquids.!random=",
+      "afogado num lago de =^:deadlyLiquids.!random=",
+      "jogado numa poça de =^:deadlyLiquids.!random=",
+      "devorado vivo",
+      "assassinado",
+      "cozido para sustento",
+      "picado em pedacinhos",
+      "coberto de =^:deadlyLiquids.!random="
+    ],
+    "murdered=": [
+      "esfaqueou até a morte",
+      "apunhalou",
+      "fuzilou",
+      "envenenou",
+      "empurrou de um penhasco",
+      "enganou a pular numa poça de =^:deadlyLiquids.!random=",
+      "afogou num lago de =liquid=",
+      "jogou numa poça de =^:deadlyLiquids.!random=",
+      "matou em circunstâncias misteriosas",
+      "devorou vivo",
+      "assassinou após desdenhar",
+      "cozinhou para sustento",
+      "picou em pedacinhos",
+      "cobriu de =^:deadlyLiquids.!random="
+    ],
+    "groupMurdered=": [
+      "=^:groupMurdered_By.!random= por",
+      "=^:groupMurdered_By.!random= por",
+      "=^:groupMurdered_NotBy.!random="
+    ],
+    "groupMurdered_By=": [
+      "sacrificado",
+      "queimado na fogueira",
+      "enterrado vivo",
+      "esquartejado",
+      "mumificado",
+      "decapitado"
+    ],
+    "groupMurdered_NotBy=": [
+      "morto após cozinhar uma refeição rançosa para",
+      "=^:murderedSimple.!random= em retaliação por roubar de"
+    ],
+    "deadlyLiquids=": [
+      "lava",
+      "ácido",
+      "fluxo de nêutrons",
+      "lava",
+      "ácido",
+      "lodo negro",
+      "gosma verde",
+      "borra marrom",
+      "asfalto",
+      "lava",
+      "ácido",
+      "cera derretida"
+    ],
+    "murderedSimple=": [
+      "=spice:commonPhrases.bludgeoned.!random=",
+      "=spice:commonPhrases.stabbed.!random=",
+      "baleado"
+    ],
+    "overTime=": [
+      "com o tempo",
+      "ao longo dos anos",
+      "com o passar dos anos",
+      "por fim",
+      "em breve"
+    ],
+    "lostInterestIn=": [
+      "perdeu o interesse em",
+      "esqueceu a =spice:commonPhrases.importance.!random= de",
+      "renunciou a",
+      "rejeitou"
+    ],
+    "lostFaithIn=": [
+      "perdeu a fé em",
+      "começou a =spice:commonPhrases.abhor.!random="
+    ],
+    "forAllTime=": [
+      "para todo o sempre",
+      "por toda a eternidade",
+      "de novo",
+      "nunca mais"
+    ],
+    "furnitureStuckPreposition=": [
+      "em",
+      "sob",
+      "dentro de",
+      "atrás de"
+    ],
+    "bodyPartMaimed=": [
+      "mutilado",
+      "desmembrado",
+      "esmagado",
+      "achatado",
+      "decepado",
+      "perfurado"
+    ],
+    "sandOrSalt=": [
+      "areia",
+      "sal",
+      "torrão",
+      "terra fértil",
+      "chão",
+      "solo"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "pronouns=": {
+    "subject": [
+      "ele",
+      "ela"
+    ],
+    "object": [
+      "ele",
+      "ela"
+    ],
+    "possessive": [
+      "dele",
+      "dela"
+    ]
+  }
+}

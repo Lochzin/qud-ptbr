@@ -1,0 +1,475 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="Plant" Load="Merge">
+    <stag Name="Plank" Value="tábua" />
+    <stag Name="Fiber" Value="tira" />
+    <stag Name="FiberMaterial" Value="casca" />
+  </object>
+  <object Name="Shimscale Mangrove Tree_blue" Load="Merge">
+    <part Name="Render" DisplayName="mangue-shimscale" />
+    <part Name="Description" Short="A luz espia por suas folhas úmidas em rajadas, e suas raízes parecem uma colunata de cera derretida em labirinto e solidificada de novo." />
+  </object>
+  <object Name="Shimscale Mangrove Tree" Load="Merge">
+    <part Name="Render" DisplayName="mangue-shimscale" />
+    <part Name="Description" Short="A luz espia por suas folhas úmidas em rajadas, e suas raízes parecem uma colunata de cera derretida em labirinto e solidificada de novo." />
+  </object>
+  <object Name="Banana Tree" Load="Merge">
+    <part Name="Render" DisplayName="bananeira" />
+    <part Name="Description" Short="Pencas de frutos sobem pelos caules da árvore trapaceira. Quando a luz toca a superfície do cormo exposto, o brilho do Fuso a devolve ao bananal dilatado." />
+  </object>
+  <object Name="Dogthorn Tree" Load="Merge">
+    <part Name="Render" DisplayName="árvore-dogthorn" />
+    <part Name="Description" Short="Um ninho emaranhado de raízes transborda pela terra. A casca se estilhaça em espinhos pontiagudos. As folhas são oleosas e fedorentas." />
+  </object>
+  <object Name="Leafless Dogthorn Tree" Load="Merge">
+    <part Name="Render" DisplayName="árvore-dogthorn" />
+    <part Name="Description" Short="Um ninho emaranhado de raízes transborda pela terra. A casca se estilhaça em espinhos pontiagudos." />
+  </object>
+  <object Name="Fracti" Load="Merge">
+    <part Name="Render" DisplayName="fractus" />
+    <part Name="Description" Short="Um canteiro peano particularmente espinhoso." />
+    <stag Name="Plank" Value="tira" />
+    <stag Name="Fiber" Value="tira" />
+    <stag Name="FiberMaterial" Value="fibra" />
+  </object>
+  <object Name="Starapple Tree" Load="Merge">
+    <part Name="Render" DisplayName="árvore-starapple" />
+    <part Name="Description" Short="Maçãs-estrela pendem de ramos cinzentos, partículas de luz vermelha e suculenta num quadro desbotado." />
+  </object>
+  <object Name="Starapple Tree Ripe" Load="Merge">
+    <part Name="Render" DisplayName="árvore-starapple" />
+    <part Name="Description" Short="Maçãs-estrela pendem de ramos cinzentos, partículas de luz vermelha e suculenta num quadro desbotado." />
+  </object>
+  <object Name="Witchwood Tree" Load="Merge">
+    <part Name="Render" DisplayName="árvore-witchwood" />
+    <part Name="Description" Short="Frondes douradas se desenrolam quando o vento do deserto umedece. Pedaços de casca, ordenados em minúsculos anéis que se cruzam, foram mastigados por pastadores de madeira." />
+  </object>
+  <object Name="Dreadroot" Load="Merge">
+    <part Name="Render" DisplayName="raiz-pavor" />
+    <part Name="Description" Short="A pele descasca no ventre do tubérculo enquanto ele zumbe com um baixo aterrador, e os brotos pulsam num staccato perturbador." />
+    <stag Name="Plank" Value="massa" />
+  </object>
+  <object Name="Sunflower" Load="Merge">
+    <part Name="Render" DisplayName="girassol" />
+    <part Name="Description" Short="Floretes brilhantes explodem de um disco central de floretes mais escuros, em espiral. Juntos são como um minúsculo sol." />
+  </object>
+  <object Name="Dicalyptus Tree" Load="Merge">
+    <part Name="Render" DisplayName="árvore diacalipto" />
+    <part Name="Description" Short="Uma casca roída por insetos, larga como uma cabana, se projeta ao céu etéreo e se abre numa copa de folhagem." />
+  </object>
+  <object Name="Lahbloom" Load="Merge">
+    <part Name="Render" DisplayName="flor-lah" />
+    <part Name="Description" Short="Insetos circundam e zumbem em torno de um quarteto de pétalas marrom-douradas que pendem sobre o caule grossinho. Quando algo o toca, o florete se ergue chicoteando numa fúria sonhadora." />
+  </object>
+  <object Name="Yuckwheat" Load="Merge">
+    <part Name="Render" DisplayName="trigo-eca" />
+    <part Name="Description" Short="Pétalas de coral brotam do alto de um caule frágil. Um casco de metal ou osso esmagou suas irmãs e espalhou suas fibras ácidas pelo solo." />
+    <stag Name="Fiber" Value="cordão" />
+    <stag Name="FiberMaterial" Value="palha" />
+  </object>
+  <object Name="Watervine" Load="Merge">
+    <part Name="Render" DisplayName="vinha-d'água" />
+    <part Name="Description" Short="O sal se acumula em seus sulcos. É atado de wafers inchados de umidade no lugar de folhas." />
+    <stag Name="Plank" Value="palha" />
+    <stag Name="Fiber" Value="corda" />
+    <stag Name="FiberMaterial" Value="vinha" />
+  </object>
+  <object Name="Gnawed Watervine" Load="Merge">
+    <part Name="Render" DisplayName="vinha-d'água roída" />
+    <part Name="Description" Short="O sal se acumula em seus sulcos. É atado de wafers inchados de umidade no lugar de folhas, e parece meio comido." />
+  </object>
+  <object Name="Brinestalk" Load="Merge">
+    <part Name="Render" DisplayName="canossalgue" />
+    <part Name="Description" Short="Estacas grossas de podridão salina fibrosa demarcam estas poças de salmoura. Não pertencem a ninguém." />
+    <stag Name="Plank" Value="feixe" />
+    <stag Name="Fiber" Value="corda" />
+    <stag Name="FiberMaterial" Value="fibra" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Swarmshade Tree_blue" Load="Merge">
+    <part Name="Render" DisplayName="árvore sombra-enxame" />
+    <part Name="Description" Short="Uma nebulosa de folhas em forma de pá farfalha com estalos secos e mastigar de besouros." />
+  </object>
+  <object Name="Swarmshade Tree" Load="Merge">
+    <part Name="Render" DisplayName="árvore sombra-enxame" />
+    <part Name="Description" Short="Uma nebulosa de folhas em forma de pá farfalha com estalos secos e mastigar de besouros." />
+  </object>
+  <object Name="Ziv Bough_blue" Load="Merge">
+    <part Name="Render" DisplayName="ramo-ziv" />
+    <part Name="Description" Short="A coluna do tronco se enrosca em saca-rolhas no caminho radial da luz e floresce numa coroa de louro da vitória." />
+  </object>
+  <object Name="Ziv Bough" Load="Merge">
+    <part Name="Render" DisplayName="ramo-ziv" />
+    <part Name="Description" Short="A coluna do tronco se enrosca em saca-rolhas no caminho radial da luz e floresce numa coroa de louro da vitória." />
+  </object>
+  <object Name="Star Palm" Load="Merge">
+    <part Name="Render" DisplayName="palmeira-estrela" />
+    <part Name="Description" Short="Frondes fartas de sol pendem contra um tronco marcado por insetos, em forma de estrela derretida." />
+  </object>
+  <object Name="Slime Grass" Load="Merge">
+    <part Name="Render" DisplayName="capim-gosma" />
+    <part Name="Description" Short="Os fios reluzem com uma película espumante." />
+    <xtagGrammar iArticle="um pouco de" adjunctNoun="tufo" />
+    <stag Name="Plank" Value="palha" />
+    <stag Name="Fiber" Value="barbante" />
+    <stag Name="FiberMaterial" Value="palha" />
+  </object>
+  <object Name="Grave Moss" Load="Merge">
+    <part Name="Render" DisplayName="musgo-de-túmulo" />
+    <part Name="Description" Short="É acrômico e quebradiço; estala sob o pé. O modo como se agrupa em mantos deve seguir a forma dos bancos de corpos úmidos de vida de que um dia floresceu, e com sangue vermelho-escuro florescerá de novo." />
+    <xtagGrammar iArticle="um pouco de" />
+  </object>
+  <object Name="Stillvine" Load="Merge">
+    <part Name="Render" DisplayName="vinha-parada" />
+    <part Name="Description" Short="Cânes-fantasma são torcidas até uma quietude pictórica, e a umidade se acumula em seus brotos." />
+    <stag Name="Plank" Value="palha" />
+    <stag Name="Fiber" Value="corda" />
+    <stag Name="FiberMaterial" Value="vinha" />
+  </object>
+  <object Name="Nimbus Beam" Load="Merge">
+    <part Name="Render" DisplayName="nimbus beam" />
+    <part Name="Description" Short="Halos fofos de folhas verde-ácido e verde-mirto cingem toda a extensão de um minarete de madeira voltado ao céu. O cume rompe o dossel para vencer o jogo de beber sol." />
+  </object>
+  <object Name="Nachash Tree" Load="Merge">
+    <part Name="Render" DisplayName="árvore-nachash" />
+    <part Name="Description" Short="Brotos escorregadios de musgo se enrolam na copa de um tronco curvado como a medusa. O ar os desgrenha ainda mais." />
+  </object>
+  <object Name="Urberry Bush" Load="Merge">
+    <part Name="Render" DisplayName="arbusto-urberry" />
+    <part Name="Description" Short="Pelo recesso de uma treliça de raízes abobadada, folhas apontam em ângulos perfeitos para peneirar a luz do sol e banhar ur-botões em morno ouro suave." />
+  </object>
+  <object Name="n-Ary Tree" Load="Merge">
+    <part Name="Render" DisplayName="árvore-n-ária" />
+    <part Name="Description" Short="Folhas de lantejoula brilhantes cintilam em constelações índigo, e os ramos se bifurcam pelo fungo da entropia." />
+  </object>
+  <object Name="Glitchwood Tree" Load="Merge">
+    <part Name="Render" DisplayName="árvore de pau-falha" />
+    <part Name="Description" Short="Raízes curvas escavam túneis para cima, rumo a um dossel de penugem. O olho tenta traçar um limite em torno de folhas isoladas, mas suas linhas de luz falham e perdem as derivadas." />
+  </object>
+  <object Name="Icosahedar" Load="Merge">
+    <part Name="Render" DisplayName="icosacedro" />
+    <part Name="Description" Short="Raminhos cerosos pendem ao peso dos tubérculos algébricos. Cada um é perfeito e regular, suas faces foscas de orvalho platônico sem brilho." />
+  </object>
+  <object Name="Noisegrass" Load="Merge">
+    <part Name="Render" DisplayName="capim-ruído" />
+    <part Name="Description" Short="O potencial real surfa o rizoma em ondas picadas e se quantiza em lâminas lenhosas de capim." />
+    <xtagGrammar iArticle="um pouco de" />
+  </object>
+  <object Name="Yempuris" Load="Merge">
+    <part Name="Render" DisplayName="yempuris phi" />
+    <part Name="Description" Short="Bolhas de estípulas verdes se dispõem em anéis de crescimento reticulado acelerado. O ritmo é feiticeiro; a vontade sincera e sempre avante do mundo vegetal é capturada aqui milhões de vezes." />
+    <stag Name="Plank" Value="fronde" />
+  </object>
+  <object Name="Fungus" Load="Merge">
+    <stag Name="Plank" Value="massa" />
+  </object>
+  <object Name="Godshroom" Load="Merge">
+    <part Name="Render" DisplayName="{{o|elcatl}}" />
+    <part Name="Description" Short="Seu aspecto imbuído de coral lúcido, este cogumelo chama a atenção como nenhum outro. Qud não conhece tal tom, e então você pergunta a =player.reflexive=: que tipo de chuva radiante tingiu sua carne? Poderia ser um iota dos próprios Devoradores, mumificado no solo do Rainbow Wood?" />
+  </object>
+  <object Name="Brightshroom" Load="Merge">
+    <part Name="Render" DisplayName="lucimelo" />
+    <part Name="Description" Short="Hifas reluzentes vertem sua luz suave para cima, no chapéu orbicular do lampião-da-terra." />
+    <stag Name="HardMaterial" Value="carne" />
+  </object>
+  <object Name="Spotted Shagspook" Load="Merge">
+    <part Name="Render" DisplayName="felpassombro-pintado" />
+    <part Name="Description" Short="Seu caule é grosso como um tronco, e pó reveste as manchas de seu chapéu descomunal. O pigmento de sua pele é corante líquido de um choro de seiva próximo." />
+  </object>
+  <object Name="Dandy Cap" Load="Merge">
+    <part Name="Render" DisplayName="dandy cap" />
+    <part Name="Description" Short="A natureza legou um chapéu garboso ao caule esguio e curvo e às lamelas que se franzem em sua parte de baixo. O pigmento de sua pele é corante líquido de um choro de seiva próximo." />
+  </object>
+  <object Name="Arsplice Hyphae" Load="Merge">
+    <part Name="Render" DisplayName="hifas de arsplice" />
+    <part Name="Description" Short="Anéis de fadas de híbridos trançados de capim, coral e fungo despontam ao longo de sua rede de sombra e excretam escoras replicadas como revestimento." />
+  </object>
+  <object Name="Coral" Load="Merge">
+    <stag Name="Plank" Value="colônia" />
+    <stag Name="Fiber" Value="pólipo" />
+    <stag Name="FiberMaterial" Value="calcário" />
+  </object>
+  <object Name="PolypCache" Load="Merge">
+    <part Name="Render" DisplayName="bulbo inchado" />
+    <part Name="Description" Short="Preso aos tentáculos de um aglomerado de pólipos e pendendo de uma escora corroída, há um caroço inchado de película. Um caldo brilhante de gosma de platina derretida em carbono arde lá dentro." />
+  </object>
+  <object Name="Coral Polyp" Load="Merge">
+    <part Name="Render" DisplayName="pólipo de coral" />
+    <part Name="Description" Short="Tentáculos oscilam em coroa sobre uma coluna-vaso esquelética. O lado aboral está atrelado a outros pólipos, formando uma arcologia fossilizada." />
+  </object>
+  <object Name="Coral and Palladium Strut" Load="Merge">
+    <part Name="Render" DisplayName="escora de paládio" />
+    <part Name="Description" Short="Pólipos arqueados colonizam a topologia cilíndrica do reticulado e desenham uma vizinhança ortogonal numa rede de vida." />
+  </object>
+  <object Name="Finger Coral" Load="Merge">
+    <part Name="Render" DisplayName="coral-dedo" />
+    <part Name="Description" Short="Seres de corpo mole excretam as paredes calcificadas de suas arcologias como pináculos que escalam o ar. Têm textura de pedra e abrigam microvida em suas cavidades." />
+    <stag Name="Plank" Value="dedo" />
+    <stag Name="Fiber" Value="pólipo" />
+    <stag Name="FiberMaterial" Value="calcário" />
+  </object>
+  <object Name="Palladium Strut" Load="Merge">
+    <part Name="Render" DisplayName="escora de paládio" />
+    <part Name="Description" Short="Uma carcaça de crio-embalagem pinta cilindros unidos em ângulos retos. O brilho do metal mais macio desponta, paládio branco-prateado que um dia conduziu água e eletricidade por um vasto reticulado arcológico." />
+  </object>
+  <object Name="Sponge" Load="Merge">
+    <stag Name="Plank" Value="aglomerado" />
+    <stag Name="Fiber" Value="bola" />
+    <stag Name="FiberMaterial" Value="esponja" />
+  </object>
+  <object Name="Tunnel Sponge" Load="Merge">
+    <part Name="Render" DisplayName="esponja-túnel" />
+    <part Name="Description" Short="Esqueletos porosos de espongina projetam em ângulos, como pedra, os morros de túneis invertidos." />
+    <stag Name="Plank" Value="túnel" />
+    <stag Name="Fiber" Value="anel" />
+    <stag Name="FiberMaterial" Value="esponja" />
+  </object>
+  <object Name="Bop Sponge" Load="Merge">
+    <part Name="Render" DisplayName="esponja-bop" />
+    <part Name="Description" Short="É geleia laminada moldada em globoide com poros para filtrar e petiscar algas, e balança." />
+    <stag Name="Plank" Value="tira" />
+    <stag Name="Fiber" Value="bochecha" />
+    <stag Name="FiberMaterial" Value="esponja" />
+  </object>
+  <object Name="Crystal" Load="Merge">
+    <stag Name="Plank" Value="prisma" />
+    <stag Name="Fiber" Value="caco" />
+    <stag Name="FiberMaterial" Value="cristal" />
+  </object>
+  <object Name="Psychal Rhythm Rock" Load="Merge">
+    <part Name="Render" DisplayName="rocha de ritmo psíquico" />
+    <part Name="Description" Short="Prismas estalactíticos gaguejam e zumbem a matéria-pensamento comprimida de trilhões pelo mar psíquico." />
+  </object>
+  <object Name="Chavvah Branch" Load="Merge">
+    <part Name="Render" DisplayName="ramo cristalino" />
+    <part Name="Description" Short="Microcolunas de cristal incandescente se agrupam em densos buquês e se ramificam pelo céu como magníficos fractais. Lançam luar de um lado a outro entre si." />
+  </object>
+  <object Name="Chavvah Dense Leaves" Load="Merge">
+    <part Name="Render" DisplayName="folhas de cristal densas" />
+    <part Name="Description" Short="Gotas de orvalho estático felpudam as arestas afiadas do cristal. As faces planas são radiantes e farfalham numa brisa psíquica. Em gestalt, fluem como lantejoulas reversíveis pela divisão entre mente e corpo." />
+  </object>
+  <object Name="Chavvah Sparse Leaves" Load="Merge">
+    <part Name="Render" DisplayName="folhas de cristal esparsas" />
+    <part Name="Description" Short="Gotas de orvalho estático felpudam as arestas afiadas do cristal. As faces planas são radiantes e farfalham numa brisa psíquica. Em gestalt, fluem como lantejoulas reversíveis pela divisão entre mente e corpo." />
+  </object>
+  <object Name="Chavvah Chime Left" Load="Merge">
+    <part Name="Render" DisplayName="rocha tilintante" />
+    <part Name="Description" Short="Seus cantos foram polidos pela estática e seus cormos de cristal ardem com luar transduzido. Tilinta em tons próximos e distantes." />
+  </object>
+  <object Name="Chavvah Chime Right" Load="Merge">
+    <part Name="Render" DisplayName="rocha tilintante" />
+    <part Name="Description" Short="Seus cantos foram polidos pela estática e seus cormos de cristal ardem com luar transduzido. Tilinta em tons próximos e distantes." />
+  </object>
+  <object Name="Chavvah Taproot Floor" Load="Merge">
+    <part Name="Render" DisplayName="raiz pivotante cristalina" />
+    <part Name="Description" Short="Pequenos brotos de cristal foram esmagados pelo puro peso do ego num transdutor grosso, robusto e equidimensional de suave pensamento transitório. Emoção e memória decoerentes se cristalizam ao subir pela raiz." />
+  </object>
+  <object Name="Crystalline Root" Load="Merge">
+    <part Name="Render" DisplayName="raiz cristalina" />
+    <part Name="Description" Short="Fibras hexagonais de cristal delicado serpenteiam pela terra e empurram o brilho psíquico ambiente pelo floema até os sinos sencientes." />
+  </object>
+  <object Name="Crystalline Radicle" Load="Merge">
+    <part Name="Render" DisplayName="raiz cristalina jovem" />
+    <part Name="Description" Short="Fibras hexagonais de cristal delicado, recém-mudado, serpenteiam pela terra e vibram com uma plenitude pré-psíquica. Irradiam um brilho precoce." />
+  </object>
+  <object Name="TauSoft" Load="Merge">
+    <part Name="Render" DisplayName="suave luminoso" />
+    <part Name="Description" Short="Raízes-coração se emaranham no nexo psíquico escancarado da árvore de cristal. Ardem com a luz de uma matéria-sentimento gasosa, todos os fragmentos de ordem ambiente no solo e na rocha animados por uma distorção dimensional mais profunda. Esta é uma praia do mar psíquico." />
+  </object>
+  <object Name="BaseStalagmite" Load="Merge">
+    <part Name="Render" DisplayName="estalagmite" />
+  </object>
+  <object Name="MiasmaticStalagmite" Load="Merge">
+    <part Name="Description" Short="Um esquadrão de membros de travertino agarra o chão da caverna, e um tronco listrado de calcita fura o ar podre. Seu ápice giratório está envolto em osso feito vapor." />
+    <part Name="Render" DisplayName="estalagmite cinzenta" />
+  </object>
+  <object Name="DirtFloor" Load="Merge">
+    <part Name="Render" DisplayName="piso de terra batida" />
+  </object>
+  <object Name="DirtPath" Load="Merge">
+    <part Name="Render" DisplayName="trilha de terra" />
+  </object>
+  <object Name="DirtRoad" Load="Merge">
+    <part Name="Render" DisplayName="trilha de terra" />
+  </object>
+  <object Name="SaltPath" Load="Merge">
+    <part Name="Render" DisplayName="trilha de pedra de sal" />
+  </object>
+  <object Name="PaintedFlowers" Load="Merge">
+    <part Name="Render" DisplayName="trilha de pedra de sal" />
+  </object>
+  <object Name="WhiteTile" Load="Merge">
+    <part Name="Render" DisplayName="ladrilho branco" />
+  </object>
+  <object Name="GreenTile" Load="Merge">
+    <part Name="Render" DisplayName="ladrilho verde" />
+  </object>
+  <object Name="RedTile" Load="Merge">
+    <part Name="Render" DisplayName="ladrilho vermelho" />
+  </object>
+  <object Name="FungalTrailBrick" Load="Merge">
+    <part Name="Render" DisplayName="trilha de coral" />
+    <part Name="Description" Short="Tijolos de coral tesselam a trilha rumo a um outro lugar." />
+  </object>
+  <object Name="CryptTrail" Load="Merge">
+    <part Name="Render" DisplayName="passarela de mármore negro" />
+    <part Name="Description" Short="Retângulos de mármore negro tesselam a trilha." />
+  </object>
+  <object Name="StiltTile" Load="Merge">
+    <part Name="Render" DisplayName="ladrilho branco" />
+  </object>
+  <object Name="Bridge" Load="Merge">
+    <part Name="Render" DisplayName="ponte" />
+    <part Name="Description" Short="Retângulos de tijolo tesselam a trilha." />
+  </object>
+  <object Name="MetalWalkway" Load="Merge">
+    <part Name="Render" DisplayName="passarela de metal" />
+    <part Name="Description" Short="Retângulos de metal tesselam a trilha." />
+  </object>
+  <object Name="BrickWalkway" Load="Merge">
+    <part Name="Render" DisplayName="passarela de tijolo" />
+    <part Name="Description" Short="Retângulos de tijolo tesselam a trilha." />
+  </object>
+  <object Name="MarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="passarela de mármore" />
+    <part Name="Description" Short="Retângulos de mármore tesselam a trilha." />
+  </object>
+  <object Name="CyanMarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="passarela de mármore" />
+    <part Name="Description" Short="Retângulos de mármore tesselam a trilha." />
+  </object>
+  <object Name="BlackMarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="passarela de mármore negro" />
+    <part Name="Description" Short="Retângulos de mármore negro tesselam a trilha." />
+  </object>
+  <object Name="GreyMarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="passarela de mármore" />
+    <part Name="Description" Short="Retângulos de mármore cinza tesselam a trilha." />
+  </object>
+  <object Name="WoodFloor" Load="Merge">
+    <part Name="Render" DisplayName="piso de madeira" />
+  </object>
+  <object Name="BrineBridge" Load="Merge">
+    <part Name="Render" DisplayName="ponte" />
+    <part Name="Description" Short="Uma ponte feita de canossalgue seco." />
+  </object>
+  <object Name="SaltDune" Load="Merge">
+    <part Name="Render" DisplayName="duna de sal" />
+  </object>
+  <object Name="HighSaltDune" Load="Merge">
+    <part Name="Render" DisplayName="duna de sal" />
+  </object>
+  <object Name="Sunken Room Stairs" Load="Merge">
+    <part Name="Render" DisplayName="degraus de mármore" />
+    <part Name="Description" Short="Retângulos de mármore malhados são pedras de apoio para entrar e sair do fosso." />
+  </object>
+  <object Name="Primal Grass" Load="Merge">
+    <part Name="Render" DisplayName="capim primordial" />
+    <stag Name="Plank" Value="palha" />
+    <stag Name="Fiber" Value="folha" />
+    <stag Name="FiberMaterial" Value="capim" />
+  </object>
+  <object Name="SmallHexFloor" Load="Merge">
+    <part Name="Render" DisplayName="piso estranho" />
+  </object>
+  <object Name="FoamcreteFloor" Load="Merge">
+    <part Name="Render" DisplayName="piso de concreto espumado" />
+  </object>
+  <object Name="Web" Load="Merge">
+    <part Name="Render" DisplayName="teia" />
+    <part Name="Description" Short="Seda reluzente foi fiada em espiral de captura e montada sobre uma série de fios-ponte." />
+  </object>
+  <object Name="FrostWeb" Load="Merge">
+    <part Name="Render" DisplayName="teia gélida" />
+    <part Name="Description" Short="Seda reluzente foi fiada em espiral de captura e montada sobre uma série de fios-ponte. Fractais de geada texturizam os fios para fora do plano 2D." />
+  </object>
+  <object Name="PhaseWeb" Load="Merge">
+    <part Name="Render" DisplayName="teia de fase" />
+    <part Name="Description" Short="Seda reluzente foi fiada em espiral de captura e montada sobre uma série de fios-ponte. O filamento vibra através das dimensões na variedade." />
+  </object>
+  <object Name="Stairs" Load="Merge">
+    <part Name="Render" DisplayName="escada" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="StairsUp" Load="Merge">
+    <part Name="Render" DisplayName="escada para cima" />
+    <part Name="Description" Short="A poeira floresce na escada ascendente." />
+  </object>
+  <object Name="StairsDown" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo" />
+    <part Name="Description" Short="A luz se esvai da escada descendente." />
+  </object>
+  <object Name="SlimyShaft" Load="Merge">
+    <part Name="Render" DisplayName="poço viscoso" />
+    <part Name="StairsDown" PullMessage="Você despenca pelo poço viscoso!" />
+    <part Name="Description" Short="Tons maquínicos se suavizam contra as paredes úmidas de lodo de um poço sombrio. Um vazio jaz abaixo." />
+  </object>
+  <object Name="OpenShaft" Load="Merge">
+    <part Name="Render" DisplayName="poço profundo" />
+    <part Name="Description" Short="A escuridão jorra do espaço vazio." />
+    <xtagGrammar massNoun="false" />
+  </object>
+  <object Name="Air" Load="Merge">
+    <part Name="Render" DisplayName="ar livre" />
+    <part Name="StairsDown" PullMessage="Você cai!" JumpPrompt="Parece uma queda terrivelmente longa. Tem certeza de que quer pular?" />
+    <part Name="Description" Short="O espaço está esvaziado de obstáculos sólidos." />
+    <tag Name="FallPreposition" Value="através de" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Pit" Load="Merge">
+    <part Name="Render" DisplayName="ar livre" />
+    <part Name="StairsDown" PullMessage="Você desce aos trancos por uma saliência rochosa." JumpPrompt="Parece uma queda terrivelmente longa. Tem certeza de que quer pular?" />
+    <part Name="Description" Short="O espaço está esvaziado de obstáculos sólidos." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="ElevatorShaft" Load="Merge">
+    <part Name="Render" DisplayName="poço de elevador" />
+    <part Name="Description" Short="Um cabo sem carga pende por um vasto e escuro canal." />
+  </object>
+  <object Name="ReefOpenShaft" Load="Merge">
+    <part Name="Render" DisplayName="fosso de coral" />
+    <part Name="StairsDown" PullMessage="" />
+    <part Name="Description" Short="A escuridão jorra pelas bordas, cobertas de pólipos, de um fosso aberto." />
+  </object>
+  <object Name="PondDown" Load="Merge">
+    <part Name="Render" DisplayName="pequena fenda" />
+    <part Name="Description" Short="Uma fenda na pedra vermelha se abre para uma borrifada d'água da terra subterrânea." />
+  </object>
+  <object Name="Yd StairsDown Kitchen" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até a cozinha" />
+  </object>
+  <object Name="Yd StairsDown Columbarium" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até o columbário" />
+  </object>
+  <object Name="Yd StairsDown Library" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até a biblioteca" />
+  </object>
+  <object Name="Yd StairsDown Living Quarters" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até os aposentos" />
+  </object>
+  <object Name="Yd StairsDown Workshop" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até a oficina" />
+  </object>
+  <object Name="Yd StairsDown Infirmary" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até o setor de convalescença" />
+  </object>
+  <object Name="Yd StairsDown Market" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até o mercado" />
+  </object>
+  <object Name="Yd StairsDown Many Eyes" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até Many Eyes" />
+  </object>
+  <object Name="Yd StairsDown Salon" Load="Merge">
+    <part Name="Render" DisplayName="escada para baixo até o salão" />
+  </object>
+  <object Name="Chavvah Spiral StairsUp" Load="Merge">
+    <part Name="Render" DisplayName="escada em espiral para cima" />
+    <part Name="Description" Short="Troncos de cone lisos e nebulosos pairam numa hélice de suspensão psiônica." />
+    <xtagGrammar iArticle="uma" />
+  </object>
+  <object Name="Chavvah Spiral StairsDown" Load="Merge">
+    <part Name="Render" DisplayName="escada em espiral para baixo" />
+    <part Name="Description" Short="Troncos de cone lisos e nebulosos pairam numa hélice de suspensão psiônica." />
+    <xtagGrammar iArticle="uma" />
+  </object>
+</objects>

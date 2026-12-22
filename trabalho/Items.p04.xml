@@ -1,0 +1,499 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="Neuro Animator" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|animador}} {{nanoneuro|nanoneuro}}" />
+    <part Name="Description" Short="Impulsionado pela aspiração a um bananal totalmente autônomo e climatizado, o setor de Pesquisa e Desenvolvimento da Hegemonic Fruit concebeu o neuroanimador, que tece um sistema nervoso na matéria inorgânica de objetos inanimados. De início, a senciência plena era o diferencial do produto, mas em poucos meses alternativas mais baratas, como o Spray-a-Brain, passaram a dominar o mercado." />
+  </object>
+  <object Name="Droid Scrambler" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|embaralhador de droides}}" />
+    <part Name="Description" Short="Um discoide transmissor emite ruído em staccato para criar interferência em faixas de frequência de curto alcance." />
+  </object>
+  <object Name="BaseRecoiler" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|recuador}}" />
+    <part Name="Description" Short="Um cassete é cortado com sulcos hexagonais e embebido na carga magnética certa para enrolar uma amarra de espaço-tempo (e gerar seu característico cheiro de goma quente). No alto, um botão embutido solta o potencial e inicia o recuo." />
+  </object>
+  <object Name="Joppa Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="recuador de Joppa" />
+  </object>
+  <object Name="Grit Gate Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="recuador de {{c|Grit Gate}}" />
+  </object>
+  <object Name="Golgotha Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="recuador de {{g|Golgotha}}" />
+  </object>
+  <object Name="Kyakukya Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="recuador de {{R|Kyakukya}}" />
+  </object>
+  <object Name="Six Day Stilt Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="recuador do {{Y|Palafita dos Seis Dias}}" />
+  </object>
+  <object Name="Bethesda Susa Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="recuador de {{C|Bethesda Susa}}" />
+  </object>
+  <object Name="Ezra Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="recuador de {{W|Ezra}}" />
+  </object>
+  <object Name="Yd Freehold Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="recuador de {{W|Yd Freehold}}" />
+  </object>
+  <object Name="Ruin Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="recuador de ponto aleatório" />
+  </object>
+  <object Name="Programmable Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="recuador programável" />
+  </object>
+  <object Name="Reprogrammable Recoiler" Load="Merge">
+    <part Name="Render" DisplayName="recuador reprogramável" />
+  </object>
+  <object Name="Spraybottle" Load="Merge">
+    <part Name="Render" DisplayName="frasco borrifador" />
+    <part Name="Description" Short="Algum funileiro engendrou um tubo de sifão e um bico pressurizado para borrifar líquido que não queria despejar." />
+  </object>
+  <object Name="Fixit Spray" Load="Merge">
+    <part Name="Render" DisplayName="espuma em spray Fix-It" />
+    <part Name="Description" Short="Uma lata de aerossol soprada cheia de calafetagem espumante." />
+  </object>
+  <object Name="Desalination Pellet" Load="Merge">
+    <part Name="Render" DisplayName="pastilha de dessalinização" />
+    <part Name="Description" Short="Uma tampa branca e calcária de treliça de arroz suga o sal de volumes de líquido. A letra 'H' está gravada em sua face." />
+    <part Name="DesalinationPellet" Message="=subject.T= =verb:bruxulear= por vários segundos." DestroyMessage="=subject.T= =verb:bruxulear= por vários segundos, e então =verb:evaporar=." ConvertMessage="=object.T= =object.verb:reagir= de modo estranho com =subject.t= e =object.verb:converter= =pronouns.objective= em =volume.drams.of.liquid|strip=." />
+  </object>
+  <object Name="Metamorphic Polygel" Load="Merge">
+    <part Name="Render" DisplayName="{{metamorphic|poligel metamórfico}}" />
+    <part Name="Description" Short="Uma gosma rosa amassa a parede interna de um frasco de vidro e começa a tomar a forma do que está do outro lado." />
+    <xtagGrammar adjunctNoun="tubo" massNoun="true" />
+  </object>
+  <object Name="Spray-a-Brain" Load="Merge">
+    <part Name="Render" DisplayName="Spray{{r|-}}a{{r|-}}Brain" />
+    <part Name="Description" Short="&quot;SPRAY-A-BRAIN: Se estas paredes pudessem falar...&quot;" />
+  </object>
+  <object Name="High-Powered Magnet" Load="Merge">
+    <part Name="Render" DisplayName="ímã de alta potência" />
+    <part Name="Description" Short="Fragmentos de ferro salpicam suas superfícies carcomidas." />
+  </object>
+  <object Name="Jewel-Encrusted Item" Load="Merge">
+    <part Name="Render" DisplayName="item" />
+  </object>
+  <object Name="Bronze Ingot" Load="Merge">
+    <part Name="Render" DisplayName="{{w|lingote de bronze}}" />
+    <part Name="Description" Short="Um bloco pesado e afilado foi moldado da sopa bicolor de cobre e estanho líquidos." />
+  </object>
+  <object Name="Grave Goods" Load="Merge">
+    <part Name="Render" DisplayName="oferendas funerárias" />
+    <part Name="Description" Short="Para ritualizar a passagem a Brightsheol ou a outro lugar tênue, vários adornos foram sepultados: moeda, boneco, medalhão e cachimbo." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Copper Nugget" Load="Merge">
+    <part Name="Render" DisplayName="{{w|pepita de cobre}}" />
+    <part Name="Description" Short="Um torrão de metal acobreado foi rolado para fora da rocha-mãe." />
+  </object>
+  <object Name="Silver Nugget" Load="Merge">
+    <part Name="Render" DisplayName="{{silvery|pepita de prata}}" />
+    <part Name="Description" Short="Um torrão de metal brilha no matiz claro das estrelas." />
+  </object>
+  <object Name="Gold Nugget" Load="Merge">
+    <part Name="Render" DisplayName="{{W|pepita de ouro}}" />
+    <part Name="Description" Short="Um torrão de metal brilha no matiz de joalheiro da clara escória do sol." />
+  </object>
+  <object Name="Gemstone" Load="Merge">
+    <part Name="Render" DisplayName="gema bruta" />
+  </object>
+  <object Name="Rough Agate" Load="Merge">
+    <part Name="Render" DisplayName="gema bruta de {{K|ágata}}" />
+    <part Name="Description" Short="As sombras de minúsculas nebulosas estão esmagadas nos contornos de uma pequena pedra." />
+  </object>
+  <object Name="Rough Topaz" Load="Merge">
+    <part Name="Render" DisplayName="gema bruta de {{W|topázio}}" />
+    <part Name="Description" Short="Mil raios de sol se refratam pelo prisma de uma pequena pedra." />
+  </object>
+  <object Name="Rough Jasper" Load="Merge">
+    <part Name="Render" DisplayName="gema bruta de {{R|jaspe}}" />
+    <part Name="Description" Short="Os foles negros da terra estão gravados num polimento vermelho." />
+  </object>
+  <object Name="Rough Amethyst" Load="Merge">
+    <part Name="Render" DisplayName="gema bruta de {{M|ametista}}" />
+    <part Name="Description" Short="Passou milhões de anos aninhada nas dobras do sedimento terrestre. Então foi libertada de seu casulo, uma borboleta brilhante." />
+  </object>
+  <object Name="Rough Sapphire" Load="Merge">
+    <part Name="Render" DisplayName="gema bruta de {{B|safira}}" />
+    <part Name="Description" Short="Oceanos que refletem os céus de mil mundos fractais estão aninhados num volume geométrico." />
+  </object>
+  <object Name="Rough Emerald" Load="Merge">
+    <part Name="Render" DisplayName="gema bruta de {{G|esmeralda}}" />
+    <part Name="Description" Short="Impurezas na pedra geram coisas verdejantes, o padrão da vida repetido em menor escala." />
+  </object>
+  <object Name="Rough Peridot" Load="Merge">
+    <part Name="Render" DisplayName="gema bruta de {{peridot|peridoto}}" />
+    <part Name="Description" Short="Atravessou o vazio encravada numa rocha negra e se chocou, brilhante e livre, contra o nosso mundo." />
+  </object>
+  <object Name="Polished Gemstone" Load="Merge">
+    <part Name="Render" DisplayName="gema lapidada" />
+  </object>
+  <object Name="Polished Agate" Load="Merge">
+    <part Name="Render" DisplayName="gema lapidada de {{K|ágata}}" />
+    <part Name="Description" Short="As sombras de minúsculas nebulosas estão esmagadas nos contornos de uma pequena pedra. Todas as suas arestas ásperas foram polidas até brilhar." />
+  </object>
+  <object Name="Polished Topaz" Load="Merge">
+    <part Name="Render" DisplayName="gema lapidada de {{W|topázio}}" />
+    <part Name="Description" Short="Mil raios de sol se refratam pelo prisma de uma pequena pedra. Todas as suas arestas ásperas foram polidas até brilhar." />
+  </object>
+  <object Name="Polished Jasper" Load="Merge">
+    <part Name="Render" DisplayName="gema lapidada de {{R|jaspe}}" />
+    <part Name="Description" Short="Os foles negros da terra estão gravados num ovo vermelho. Todas as suas arestas ásperas foram polidas até brilhar." />
+  </object>
+  <object Name="Polished Amethyst" Load="Merge">
+    <part Name="Render" DisplayName="gema lapidada de {{M|ametista}}" />
+    <part Name="Description" Short="Passou milhões de anos aninhada nas dobras do sedimento terrestre. Então foi libertada de seu casulo, uma borboleta brilhante. Todas as suas arestas ásperas foram polidas até brilhar." />
+  </object>
+  <object Name="Polished Sapphire" Load="Merge">
+    <part Name="Render" DisplayName="gema lapidada de {{B|safira}}" />
+    <part Name="Description" Short="Oceanos que refletem os céus de mil mundos fractais estão aninhados num volume geométrico. Todas as suas arestas ásperas foram polidas até brilhar." />
+  </object>
+  <object Name="Polished Emerald" Load="Merge">
+    <part Name="Render" DisplayName="gema lapidada de {{G|esmeralda}}" />
+    <part Name="Description" Short="Impurezas na pedra geram coisas verdejantes, o padrão da vida repetido em menor escala. Suas arestas ásperas foram polidas até brilhar." />
+  </object>
+  <object Name="Polished Peridot" Load="Merge">
+    <part Name="Render" DisplayName="gema lapidada de {{peridot|peridoto}}" />
+    <part Name="Description" Short="Atravessou o vazio encravada numa rocha negra e se chocou, brilhante e livre, contra o nosso mundo. Todas as suas arestas ásperas foram polidas até brilhar." />
+  </object>
+  <object Name="Random Figurine" Load="Merge">
+    <part Name="Description" Short="Esta estatueta, trabalhada em =material=, retrata com minúcia =creature.a.name:withTitles|strip=:&#10;&#10;=creature.description.very.short=" />
+  </object>
+  <object Name="Random Copper Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{w|cobre}}" />
+  </object>
+  <object Name="Rhinox figure" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{w|cobre}}" />
+  </object>
+  <object Name="Random Silver Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{silvery|prata}}" />
+  </object>
+  <object Name="Random Gold Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{W|ouro}}" />
+  </object>
+  <object Name="Random Agate Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{K|ágata}}" />
+  </object>
+  <object Name="Random Topaz Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{W|topázio}}" />
+  </object>
+  <object Name="Random Jasper Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{R|jaspe}}" />
+  </object>
+  <object Name="Random Amethyst Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{M|ametista}}" />
+  </object>
+  <object Name="Random Sapphire Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{B|safira}}" />
+  </object>
+  <object Name="Random Emerald Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de {{|=creature.name|strip=}} em {{G|esmeralda}}" />
+  </object>
+  <object Name="Random Peridot Figurine" Load="Merge">
+    <part Name="Render" DisplayName="estatueta de =creature.name|strip= em {{peridot|peridoto}}" />
+  </object>
+  <object Name="Trinket" Load="Merge">
+    <part Name="Render" DisplayName="{{c|bugiganga}}" />
+  </object>
+  <object Name="BoxOfCrayons" Load="Merge">
+    <part Name="Render" DisplayName="{{w|caixa de {{R-W-G-B-M-C-Y sequence|gizes de cera}}}}" />
+    <part Name="Description" Short="Cera das colmeias de Odrum é misturada a corante e moldada em forma de estiletes. Juntos na caixa, amostram a iridescência do mundo e oferecem as ferramentas para ampliá-la." />
+  </object>
+  <object Name="Salt Mill" Load="Merge">
+    <part Name="Render" DisplayName="moedor de sal" />
+    <part Name="Description" Short="Madeira de oliveira entalhada e tingida abriga os dentes de aço que moem as irregularidades do sal de cozinha." />
+  </object>
+  <object Name="Spiral Iron" Load="Merge">
+    <part Name="Render" DisplayName="ferro de giro" />
+    <part Name="Description" Short="Uma pinça de metal quente obriga o cabelo a arder nas curvas giratórias do giro." />
+  </object>
+  <object Name="Bubble Level" Load="Merge">
+    <part Name="Render" DisplayName="nível de bolha" />
+    <part Name="Description" Short="Uma lâmina tórica de cristal divide ao meio a borda reta e põe uma bolha oleosa no centro da vista." />
+  </object>
+  <object Name="FoldingChair" Load="Merge">
+    <part Name="Render" DisplayName="{{c|cadeira dobrável de metal}}" />
+    <part Name="Description" Short="Tubos de propósito conhecido se abrem em juntas soldadas e sustentam uma tábua para sentar." />
+  </object>
+  <object Name="PlasticTree" Load="Merge">
+    <part Name="Description" Short="Frondes se abrem numa imitação cerosa da vida. De perto parece duro e gorduroso, mas ao se afastar suas bordas se dissolvem em maciez e ele cumpre a função de árvore." />
+    <part Name="Render" DisplayName="árvore de plástico" />
+  </object>
+  <object Name="Small Sphere of Negative Weight" Load="Merge">
+    <part Name="Render" DisplayName="pequena esfera de peso negativo" />
+    <part Name="Description" Short="Uma esfera de algum metal negro e pirítico sucumbe às pressões negativas da gravidade e tenta cair para cima." />
+  </object>
+  <object Name="Timecube" Load="Merge">
+    <part Name="Render" DisplayName="{{K|cubo do tempo}}" />
+    <part Name="Description" Short="Um cubo com meros quatro cantos. Pictogramas nas faces, para nascer do sol, meio-dia, pôr do sol e meia-noite, insistem numa nova divisão dos dias. É entalhado com representações fantasiosas de relógios quebrados." />
+  </object>
+  <object Name="Waterskin" Load="Merge">
+    <part Name="Render" DisplayName="odre" />
+    <part Name="Description" Short="Uma bexiga de bode é atada no fundo e suspensa por uma tira de intestino." />
+  </object>
+  <object Name="Oilskin" Load="Merge">
+    <part Name="Render" DisplayName="odre de óleo" />
+    <part Name="Description" Short="Uma bexiga de bode é atada no fundo e suspensa por uma tira de intestino." />
+  </object>
+  <object Name="Camel Bladder" Load="Merge">
+    <part Name="Render" DisplayName="bexiga de camelo" />
+    <part Name="Description" Short="Uma grande bexiga de camelo é atada no fundo e suspensa por uma tira de intestino." />
+    <part Name="RulesDescription" Text="Quando vestido, o líquido deste item não conta para sua carga." />
+  </object>
+  <object Name="Canteen" Load="Merge">
+    <part Name="Render" DisplayName="cantil" />
+    <part Name="Description" Short="Um jarro de alumínio foi revestido de pano verde-oliva para guardar água." />
+  </object>
+  <object Name="Phial" Load="Merge">
+    <part Name="Render" DisplayName="fiola" />
+    <part Name="Description" Short="Um curto canal de vidro para guardar líquidos preciosos reluz quando girado." />
+  </object>
+  <object Name="SoupPhial" Load="Merge">
+    <part Name="Description" Short="Uma fiola de vidro." />
+  </object>
+  <object Name="BrainBrinePhial" Load="Merge">
+    <part Name="Description" Short="Uma fiola de vidro." />
+  </object>
+  <object Name="SunSlagPhial" Load="Merge">
+    <part Name="Description" Short="Uma fiola de vidro." />
+  </object>
+  <object Name="StorageTank" Load="Merge">
+    <part Name="Render" DisplayName="tanque de armazenamento" />
+    <part Name="Description" Short="Cromo foi moldado num cilindro e preso com um suporte de latão." />
+  </object>
+  <object Name="Gourd" Load="Merge">
+    <part Name="Render" DisplayName="cabaça" />
+    <part Name="Description" Short="Colágeno foi moldado num vaso para líquidos." />
+  </object>
+  <object Name="Entropy Cyst" Load="Merge">
+    <part Name="Render" DisplayName="cisto de entropia" />
+    <part Name="Description" Short="Uma bolha trêmula de estática alonga suas dimensões, excitada, como um ser vivo ansioso." />
+  </object>
+  <object Name="Magnetic Bottle" Load="Merge">
+    <part Name="Render" DisplayName="garrafa magnética" />
+    <part Name="Description" Short="Vidro magnético entorta em espinhos os plácidos ferrofluidos contidos em seu interior." />
+    <part Name="RulesDescription" Text="Energizado, este recipiente pode receber fluxo de nêutrons de qualquer fonte com segurança, e o fluxo de nêutrons pode ser despejado dele em outros recipientes adequados com segurança." />
+  </object>
+  <object Name="FactionDeed" Load="Merge">
+    <part Name="Render" DisplayName="página de Schrödinger dos {{K|Anais de Qud}}" />
+    <part Name="Description" Short="Nenhum erudito sabe quem compõe os Anais de Qud nem quando começou a crônica. Mas os Quantivistas conceberam um modo de emaranhar suas próprias páginas com o registro oficial, o que lhes permitia se inserir nas histórias sob luz favorável. Restam algumas dessas páginas." />
+  </object>
+  <object Name="FungalInfection" Load="Merge">
+    <part Name="Render" DisplayName="infecção" />
+  </object>
+  <object Name="LuminousInfection" Load="Merge">
+    <part Name="Render" DisplayName="{{C|crosta-lume}}" />
+    <part Name="Description" Short="Nódulos pontilhados de geada se incrustam na pele infectada, onde se agarra uma névoa álgida. A colônia de fungos terraformou a epiderme numa espécie de cordilheira em miniatura de picos coroados de gelo." />
+  </object>
+  <object Name="PuffInfection" Load="Merge">
+    <part Name="Render" DisplayName="{{G|lamela volúvel}}" />
+    <part Name="Description" Short="Minúsculos ciscos de esporos esvoaçam das lamelas carnudas que tremem na pele estriada. Presos lá dentro, mais mil esporos esperam ser sacudidos para fora." />
+  </object>
+  <object Name="MumblesInfection" Load="Merge">
+    <part Name="Render" DisplayName="{{R|boca}}{{M| de }}{{R|murmúrio}}" />
+    <part Name="Description" Short="Dezenas de minúsculas bocas tesselam a pele infectada, os lábios úmidos se franzindo fora de sincronia e arquejando tagarelice. De vez em quando, a cacofonia se harmoniza numa fala sensata." />
+  </object>
+  <object Name="WaxInfection" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|waxflab}}" />
+    <part Name="Description" Short="Um fungo que chora cera envolveu o apêndice num molde lúcido. O calor do corpo derrete a camada mais interna, e um leite espesso e ceroso se agita contra sua prisão endurecida." />
+  </object>
+  <object Name="PaxInfection" Load="Merge">
+    <part Name="Render" DisplayName="{{O|Klanq}}" />
+    <part Name="Description" Short="Lóbulos afilados de carne fúngica transdimensional tamborilam um broto central na sequência dos números primos. Lá dentro, a vida de esporos se prepara para ser expelida." />
+  </object>
+  <object Name="Security Card" Load="Merge">
+    <part Name="Description" Short="Um retângulo codificado de metal fino como papel pode ser passado por mecanismos de fechadura para abrir certos tipos de porta." />
+  </object>
+  <object Name="Red Security Card" Load="Merge">
+    <part Name="Render" DisplayName="{{r|cartão de segurança de operário}}" />
+  </object>
+  <object Name="Yellow Security Card" Load="Merge">
+    <part Name="Render" DisplayName="{{W|cartão de segurança de manutenção}}" />
+  </object>
+  <object Name="Green Security Card" Load="Merge">
+    <part Name="Render" DisplayName="{{G|cartão de segurança de serviços de emergência}}" />
+  </object>
+  <object Name="Blue Security Card" Load="Merge">
+    <part Name="Render" DisplayName="{{B|cartão de segurança das forças da lei}}" />
+  </object>
+  <object Name="Purple Security Card" Load="Merge">
+    <part Name="Render" DisplayName="{{M|cartão de segurança militar}}" />
+  </object>
+  <object Name="Copper Trollking Key" Load="Merge">
+    <part Name="Render" DisplayName="chave de {{w|bronze}}" />
+    <part Name="Description" Short="Uma haste dentada de bronze brunido espera para destravar a fechadura certa." />
+  </object>
+  <object Name="Silver Trollking Key" Load="Merge">
+    <part Name="Render" DisplayName="chave de {{silvery|prata}}" />
+    <part Name="Description" Short="Uma haste dentada de prata brilhante espera para destravar a fechadura certa." />
+  </object>
+  <object Name="Gold Trollking Key" Load="Merge">
+    <part Name="Render" DisplayName="chave de {{W|ouro}}" />
+    <part Name="Description" Short="Uma haste dentada de cobre dourado ardente espera para destravar a fechadura certa." />
+  </object>
+  <object Name="BarathrumKey" Load="Merge">
+    <part Name="Render" DisplayName="chave {{c|cromada}}" />
+    <part Name="Description" Short="Uma haste dentada de cromo polido espera para destravar a fechadura certa." />
+  </object>
+  <object Name="GritGateGridKey" Load="Merge">
+    <part Name="Render" DisplayName="cartão de segurança {{c|cromado}}" />
+    <part Name="Description" Short="Um retângulo codificado de metal fino como papel pode ser passado por mecanismos de fechadura para abrir certos tipos de porta." />
+  </object>
+  <object Name="CrystalKey" Load="Merge">
+    <part Name="Render" DisplayName="chave de {{m|cristal}}" />
+    <part Name="Description" Short="Imperfeições dentadas no cristal são os cortes mordentes de uma chave secreta." />
+  </object>
+  <object Name="HurdyGurdy" Load="Merge">
+    <part Name="Render" DisplayName="sanfona de roda" />
+    <part Name="Description" Short="A torção de uma manivela externa arrasta uma roda lambuzada de breu contra um cabo de metal, cujos protestos emergem da caixa de madeira num gemido baixo e melódico." />
+  </object>
+  <object Name="Farmers Token" Load="Merge">
+    <part Name="Render" DisplayName="{{G|ficha do fazendeiro}}" />
+    <part Name="Description" Short="A antiga moeda de bronze tem um quadrado recortado no centro. O tempo lhe deu uma pátina cor de espuma do mar." />
+  </object>
+  <object Name="Merchant's Token" Load="Merge">
+    <part Name="Render" DisplayName="{{W|ficha do mercador}}" />
+    <part Name="Description" Short="Um siclo de prata foi cunhado com a balança do bazar envolta em vinhas." />
+  </object>
+  <object Name="Minstrel's Token" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|ficha do menestrel}}" />
+    <part Name="Description" Short="Um velho siclo de platina foi incisado com a imagem da Ave Muito Antiga." />
+  </object>
+  <object Name="Barathrumite Token" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|ficha barathrumita}}" />
+    <part Name="Description" Short="Um disco de aço fino como papel foi cunhado com o perfil de Barathrum, o Velho." />
+  </object>
+  <object Name="Wire Strand" Load="Merge">
+    <part Name="Render" DisplayName="{{r|fio de arame}}" />
+    <part Name="Description" Short="Um cordão extrudado de minério de metal conduz corrente quando disposto em conjunto." />
+    <part Name="DeployableInfrastructure" DeployNoun="fiação" MessageByCountSuffix="' de fio" />
+  </object>
+  <object Name="Garbage" Load="Merge">
+    <part Name="Render" DisplayName="lixo" />
+    <part Name="Description" Short="Pedaços do velho e dolorido mundo foram raspados de seu ponto no tempo e esmagados até a vizinhança do presente. Restam alguns fragmentos reconhecíveis:  lente de vidro, serifa de tinta, alça corroída por ácido e fita de arame." />
+    <xtagGrammar adjunctNoun="monte" massNoun="true" />
+  </object>
+  <object Name="Wax Nodule" Load="Merge">
+    <part Name="Render" DisplayName="nódulo de cera" />
+    <part Name="Description" Short="É um volume de matéria cerosa, secretada por plantas e esfriada em bloco." />
+  </object>
+  <object Name="Bouquet" Load="Merge">
+    <part Name="Render" DisplayName="buquê de flores" />
+    <part Name="Description" Short="Uma beleza colorida e úmida de vida foi reunida em barbante para provar algo. Agora hastes e pétalas mortas se agarram desesperadamente umas às outras." />
+    <part Name="Food" Message="Saboroso, mas não particularmente saciante." />
+  </object>
+  <object Name="Flowers" Load="Merge">
+    <part Name="Render" DisplayName="flores" />
+    <part Name="Description" Short="São arcas sombreadas de pétalas, cheias de segredos nectarosos." />
+    <part Name="Food" Message="Saboroso, mas não particularmente saciante." />
+    <xtagGrammar adjunctNoun="punhado" massNoun="true" />
+  </object>
+  <object Name="Crystal Flowers" Load="Merge">
+    <part Name="Render" DisplayName="flores de cristal" />
+    <part Name="Description" Short="Uma flor de quartzo-vela espalha a luz por todo o espectro de cores e a concentra em baldes de pétalas." />
+  </object>
+  <object Name="BaseDataDisk" Load="Merge">
+    <part Name="Description" Short="Sob a portinhola de metal, um disco cristalino é sulcado de cavidades microscópicas que codificam dados." />
+  </object>
+  <object Name="Argyve's Data Disk" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|disco de dados estampado}}" />
+  </object>
+  <object Name="Scratched Data Disk" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|disco de dados riscado}}" />
+  </object>
+  <object Name="Stamped Data Disk" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|disco de dados estampado}}" />
+  </object>
+  <object Name="Argyve's Data Disk Encoded" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|disco de dados estampado}} [com instruções de {{m|Q Girl}} codificadas]" />
+  </object>
+  <object Name="ClimberBlueprints" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|plantas do projeto de escalador de {{m|Q Girl}}}}" />
+  </object>
+  <object Name="Decrypted Signal Data Disk" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|disco de dados estampado}} [com {{C|sinal}} codificado]" />
+  </object>
+  <object Name="Scrapped Waydroid" Load="Merge">
+    <part Name="Render" DisplayName="viadroide sucateado" />
+    <part Name="Description" Short="Aqui jaz a carcaça metálica de um viadroide inativo. Foi despojada de seus valores: fio de cobre, luzes de LED e rolamentos de cromo. Não apita nem zumbe mais." />
+  </object>
+  <object Name="Dormant Waydroid" Load="Merge">
+    <part Name="Render" DisplayName="{{c|viadroide adormecido}}" />
+    <part Name="Description" Short="Aqui jaz um viadroide em sono inconsciente. Haverá um funileiro disposto a lhe dar vida de novo?" />
+  </object>
+  <object Name="Grit Gate Dormant Waydroid" Load="Merge">
+    <part Name="Render" DisplayName="{{c|viadroide adormecido}}" />
+  </object>
+  <object Name="Clue_BloodyPatchOfFur" Load="Merge">
+    <part Name="Render" DisplayName="retalho de pelo" />
+    <part Name="Description" Short="Este retalho de pele peluda está pintado de sangue seco." />
+  </object>
+  <object Name="Clue_BloodyWatervine" Load="Merge">
+    <part Name="Render" DisplayName="retalho de vinha-d'água" />
+    <part Name="Description" Short="Há sangue seco nos sulcos salgados deste retalho de vinha-d'água." />
+  </object>
+  <object Name="Clue_SplinteredWeaponHaft" Load="Merge">
+    <part Name="Render" DisplayName="cabo estilhaçado" />
+    <part Name="Description" Short="Estes cacos de madeira estilhaçada formaram um dia o cabo de uma arma, que deve ter se quebrado em combate." />
+  </object>
+  <object Name="Clue_BulgingWaterskin" Load="Merge">
+    <part Name="Render" DisplayName="odre abarrotado" />
+    <part Name="Description" Short="Este odre está cheio até a borda e selado com cera, como se viesse do estoque de um mercador." />
+  </object>
+  <object Name="Clue_CopperNugget" Load="Merge">
+    <part Name="Render" DisplayName="pepita de cobre riscada" />
+    <part Name="Description" Short="Cobre foi esmagado em pepita e colhido de seu depósito natural. É cortada ao meio por um risco." />
+  </object>
+  <object Name="Clue_GreatSaltbackPrint" Load="Merge">
+    <part Name="Render" DisplayName="pegada gargantuesca" />
+    <part Name="Description" Short="Só um grande lombo-de-sal poderia deixar uma marca do tamanho de uma fonte termal." />
+  </object>
+  <object Name="Clue_SeveredTongue" Load="Merge">
+    <part Name="Render" DisplayName="língua decepada" />
+    <part Name="Description" Short="Este caroço de carne fibrosa, negro de podridão, pode ter sido a língua doente de alguém." />
+  </object>
+  <object Name="Clue_YuckwheatChaff" Load="Merge">
+    <part Name="Render" DisplayName="palha de trigo-eca" />
+    <part Name="Description" Short="A palha do caule de trigo-eca tem gosto ainda pior que o próprio caule e não tem valor medicinal, então não admira que alguém a tenha jogado fora." />
+  </object>
+  <object Name="Clue_Putrescence" Load="Merge">
+    <part Name="Render" DisplayName="putrescência" />
+    <part Name="Description" Short="Tripas reviradas foram viradas para fora e expostas à podridão no ar viciado." />
+  </object>
+  <object Name="Clue_LeatherScraps" Load="Merge">
+    <part Name="Render" DisplayName="retalhos de couro" />
+    <part Name="Description" Short="Retalhos de couro foram cortados de uma faixa maior para algum projeto desconhecido de couraria." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Clue_DiscardedBracer" Load="Merge">
+    <part Name="Render" DisplayName="braçadeira de couro rasgada" />
+    <part Name="Description" Short="A braçadeira de couro se desfia onde foi rasgada." />
+  </object>
+  <object Name="Clue_LeatherworkingHammer" Load="Merge">
+    <part Name="Render" DisplayName="martelo de couraria" />
+    <part Name="Description" Short="Este martelo tosco é do tipo usado para golpear rebitadores e punções no trabalho com couro." />
+  </object>
+  <object Name="Clue_EmptyInjector" Load="Merge">
+    <part Name="Render" DisplayName="injetor usado" />
+    <part Name="Description" Short="Um resíduo gosmento de analéptico ainda reveste o tubo de vidro." />
+  </object>
+  <object Name="Clue_BloodyArrow" Load="Merge">
+    <part Name="Render" DisplayName="flecha" />
+    <part Name="Description" Short="Sangue seco pinta a ponta e a haste da flecha de madeira, mas sua plumagem colorida permanece intacta." />
+  </object>
+  <object Name="Clue_VillageStores" Load="Merge">
+    <part Name="Render" DisplayName="provisões da vila" />
+    <part Name="Description" Short="Marcas de contagem na parte de baixo da tampa do baú registram seu conteúdo: pétalas secas de lah, bolachas-de-vinha e odres." />
+    <tag Name="IndefiniteArticle" Value="as" />
+    <tag Name="DefiniteArticle" Value="as" />
+  </object>
+  <object Name="Clue_WornBracer" Load="Merge">
+    <part Name="Render" DisplayName="braçadeira de couro gasta" />
+    <part Name="Description" Short="Esta braçadeira de couro é estriada de veios de sal corporal seco, as marcas de uso intenso." />
+  </object>
+  <object Name="Clue_ForeignLeatherworkingTools" Load="Merge">
+    <part Name="Render" DisplayName="ferramentas de couraria" />
+    <part Name="Description" Short="Goiva, colher, punção, formão, lâmina e tesoura. Estas ferramentas foram feitas por um artesão exímio para a arte da couraria." />
+  </object>
+</objects>

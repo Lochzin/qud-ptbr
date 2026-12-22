@@ -1,0 +1,10 @@
+{
+  "@siteModifiers1=": [
+    "anatomicalLocation",
+    "2Dshapes",
+    "3Dshapes",
+    "typeOfVillage",
+    "geometricPatterns",
+    "ordinal"
+  ]
+}

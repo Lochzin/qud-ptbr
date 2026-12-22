@@ -1,0 +1,577 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="Oboroqoru Statue" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Oboroqoru" />
+    <part Name="Description" Short="Este ídolo de pedra de Oboroqoru ergue-se a vinte palmos de altura. Seu escultor anônimo escolheu retratar o deus símio sentado de pernas cruzadas, com cada um de seus três pares de braços gargantuescos agarrando o outro. O ídolo está envolto em vinhas, e seus cuidadores cedem à natureza, exceto onde a vegetação ameaçou ocultar o semblante gentil de Oboroqoru. Guirlandas de flores de todos os matizes que a floresta gera -- azul-celeste, verde-chartreuse, índigo, cornalina -- cobrem a base do santuário, oferendas insignificantes a um deus que parece insensível." />
+    <tag Name="WorshippedAs" Value="Oboroqoru" />
+  </object>
+  <object Name="Keresh Statue" Load="Merge">
+    <part Name="Render" DisplayName="estátua de um cervo" />
+    <part Name="Description" Short="Abandonada numa cabana isolada nos arredores de Bey Lah, esta enorme estátua de hornsfel definha sob uma camada de vegetação seca. Retrata um cervo majestoso com um casco erguido do chão, seus olhos quase humanos julgando o entorno e achando-o deficiente. A placa de metal na base da estátua não resistiu bem aos séculos, e os únicos glifos que se distinguem são 'K', 'R', 'S' e 'H'." />
+    <tag Name="WorshippedAs" Value="Keresh" />
+  </object>
+  <object Name="statue of mason" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Nisroch" />
+    <part Name="Description" Short="Nisroch, o pedreiro das estrelas, é retratado aqui montado sobre a terra com suas pernas poderosas. Veste sua faixa favorita, cujas dobras são primorosamente trabalhadas em ouro." />
+    <tag Name="WorshippedAs" Value="Nisroch" />
+  </object>
+  <object Name="statue of knight" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Bel" />
+    <part Name="Description" Short="A estátua de Bel carrega seu peso tremendo em mármore polido. Ele empunha sua égide epocal, famosa por ter barrado uma nuvem de gás rodopiante na aurora estrelada." />
+    <tag Name="WorshippedAs" Value="Bel" />
+  </object>
+  <object Name="statue of Shekhinah" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Shekhinah" />
+    <part Name="Description" Short="Aqui Shekhinah foi esculpido para a permanência em magnífico mármore cerúleo. Seu corpo está cinzelado até a perfeição abençoada. Seu diadema dourado o coroa Pai entre os Pais." />
+    <tag Name="WorshippedAs" Value="Shekhinah" />
+  </object>
+  <object Name="statue of wizard" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Dagon" />
+    <part Name="Description" Short="Dagon, o orador, domina a abside oeste com sua pose descarada. Seu coronel dourado brilha esplendidamente no brilho do fogo." />
+    <tag Name="WorshippedAs" Value="Dagon" />
+  </object>
+  <object Name="statue of athlete" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Carthax" />
+    <part Name="Description" Short="Carthax, o atleta, é retratado aqui em pleno passo. Seus cabelos prateados e reluzentes estão atados atrás da cabeça, segundo a tradição astral, enquanto ele salta pelo firmamento." />
+    <tag Name="WorshippedAs" Value="Carthax" />
+  </object>
+  <object Name="statue of scholar" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Resheph" />
+    <part Name="Description" Short="Resheph, chamado 'o Acima', ergue um dedo enigmático para curar as feridas dos enfermos." />
+    <tag Name="WorshippedAs" Value="Resheph" />
+  </object>
+  <object Name="SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+    <part Name="Description" Short="" />
+    <tag Name="QuestableVerb" Value="rezar em,profanar" />
+  </object>
+  <object Name="JoppaSultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+  </object>
+  <object Name="Period1SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+  </object>
+  <object Name="Period2SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+  </object>
+  <object Name="Period3SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+  </object>
+  <object Name="Period4SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+  </object>
+  <object Name="Period5SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+  </object>
+  <object Name="Period6SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário" />
+  </object>
+  <object Name="NephilimShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário nephilim" />
+    <tag Name="QuestableVerb" Value="rezar em,profanar" />
+  </object>
+  <object Name="AgolgotShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Girsh Agolgot" />
+    <part Name="Description" Short="Uma cabeça monstruosa pende em pedra antiga, cistos gravados brotando da espinha central para evocar o alastrar da doença de sua fonte semideusa. Gerações de musgo orlam as pernas verrugosas da fera." />
+    <tag Name="WorshippedAs" Value="Agolgot" />
+  </object>
+  <object Name="BethsaidaShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Girsh Bethsaida" />
+    <part Name="Description" Short="Ombros caídos margeiam o vale de um dorso de pedra rachada, e dois pares de braços emparelhados se unem em seus cem nós de dedos na representação do entalhador do despertar da semideusa. Gerações de musgo orlam as pernas varicosas da fera." />
+    <tag Name="WorshippedAs" Value="Bethsaida" />
+  </object>
+  <object Name="RermadonShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Girsh Rermadon" />
+    <part Name="Description" Short="Um peixe monstruoso e espinhoso repousa numa poça de água talhada em pedra. Por baixo está a cauda com nadadeiras que, segundo os poetas, bate uma salmoura espumante pelos canos de Maqqom para formar o lago Hinnom. Gerações de musgo orlam sua nadadeira inferior." />
+    <tag Name="WorshippedAs" Value="Rermadon" />
+  </object>
+  <object Name="ShugruithShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Shug'ruith, o Escavador" />
+    <part Name="Description" Short="Espinhos cinzelados coroam o sinuoso devorador de mundos, que escavou as cavernas terrenas povoadas por troglodytas tardios. Os cento e nove olhos da lenda espiam através do tempo, e gerações de musgo orlam o ventre listrado da fera." />
+    <tag Name="WorshippedAs" Value="Shug'ruith" />
+  </object>
+  <object Name="QasShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Girsh Qas" />
+    <part Name="Description" Short="O semideus se ajoelha sobre quartos traseiros largos trabalhados em pedra antiga. Polígonos ladrilhados escorrem da base da estátua para evocar o endireitamento de Qas do espaço, do tempo, da montanha e da vila. Gerações de musgo orlam os cascos cortadores de árvores da fera." />
+    <tag Name="WorshippedAs" Value="Qas" />
+  </object>
+  <object Name="QonShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Girsh Qon" />
+    <part Name="Description" Short="Um cisne-deus repousa em graça de pedra, com sua gigantesca cauda de pipa enrolada num giro vertiginoso. Ela exibe uma expressão vazia e ilegível, para evocar a percepção do entalhador sobre ela como o íncubo da incerteza. Gerações de musgo orlam as penas macias da fera." />
+    <tag Name="WorshippedAs" Value="Qon" />
+  </object>
+  <object Name="RuinedNephilimShrime" Load="Merge">
+    <part Name="Render" DisplayName="santuário em ruínas" />
+  </object>
+  <object Name="JoppaReshephShrine" Load="Merge">
+    <part Name="Render" DisplayName="santuário de Resheph" />
+    <part Name="Epithets" Primary=", o Último Sultão" />
+    <part Name="ZoneLandmarkObject" Preposition="junto a" />
+    <tag Name="WorshippedAs" Value="Resheph" />
+  </object>
+  <object Name="Eater Hologram" Load="Merge">
+    <part Name="Render" DisplayName="holograma de Devorador" />
+    <part Name="Description" Short="A luz queimada irrompe na placa de cromo e se estilhaça numa figura do passado profundo. Cabelo, pele, sobrancelha, coxa: os traços chocam em você uma nova emoção, a sensação do estranho-familiar. Ao se mover, a figura se move em paralaxe; você se pergunta como este Devorador conseguiu se gravar na trança do seu espaço-tempo." />
+  </object>
+  <object Name="hologram of Shekhinah" Load="Merge">
+    <part Name="Render" DisplayName="holograma de Shekhinah" />
+    <part Name="Description" Short="O glorioso Shekhinah, Adônis Argênteo e Primeiro Pai, posa em luminosa encenação. Com a estatura das estrelas sem idade, fixo e permanente, Ele avalia o templo erguido em Sua honra e inclina a cabeça em aprovação. Condizente com a memória de Sua união com a Kasaphescência, Ele veste Sua manifestação em tons cerúleos, renegando os viridianos e ferrugens das humildes plantas e da terra de barro." />
+    <part Name="Chat" Says="[Shekhinah se vira para você, de braços abertos.]" />
+    <tag Name="WorshippedAs" Value="Shekhinah" />
+  </object>
+  <object Name="Village Monument" Load="Merge">
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Village Monument Obelisk" Load="Merge">
+    <part Name="Render" DisplayName="obelisco de pedra" />
+    <part Name="Description" Short="A pedra afirma sua importância voltando-se ao firmamento, de onde a sabedoria mais antiga se agita." />
+  </object>
+  <object Name="Village Monument Amphora" Load="Merge">
+    <part Name="Render" DisplayName="ânfora de cerâmica" />
+    <part Name="Description" Short="O ventre dos vasos é sagrado, pois carrega as águas da vida e projeta o passado fluido sobre o presente convexo." />
+  </object>
+  <object Name="Village Monument Birdhouse" Load="Merge">
+    <part Name="Render" DisplayName="pombal de pedra" />
+    <part Name="Description" Short="Gravadas neste salão de hidromel para pequenos amigos alados há histórias que eles não conseguem entender." />
+  </object>
+  <object Name="Village Monument Diptych" Load="Merge">
+    <part Name="Render" DisplayName="díptico entalhado" />
+    <part Name="Description" Short="Uma narrativa está confinada aos limites gravados desta pedra, à dualidade redutora de sua forma." />
+  </object>
+  <object Name="Village Monument Stele" Load="Merge">
+    <part Name="Render" DisplayName="estela de pedra" />
+    <part Name="Description" Short="Glifos inscritos na pedra antiga são refratados para o presente." />
+  </object>
+  <object Name="Village Monument Monolith" Load="Merge">
+    <part Name="Render" DisplayName="monólito de pedra" />
+    <part Name="Description" Short="A matéria de musgo se insere no mundo-história evocado à existência pela rocha entalhada." />
+  </object>
+  <object Name="Village Monument Sculpture" Load="Merge">
+    <part Name="Render" DisplayName="escultura de cromo" />
+    <part Name="Description" Short="Das mãos de um metalúrgico, hastes e tiras irromperam e esfriaram até tomar forma." />
+  </object>
+  <object Name="Village Monument Orb" Load="Merge">
+    <part Name="Render" DisplayName="orbe colossal" />
+    <part Name="Description" Short="Prestou-se reverência ao orbe, alisado rumo à idealidade e erguido sobre pernas de latão." />
+  </object>
+  <object Name="Village Hologram 1" Load="Merge">
+    <part Name="Render" DisplayName="holograma histórico" />
+    <part Name="Description" Short="Padrões de interferência de luz tremeluzentes formam um quadro de cascata de moiré." />
+  </object>
+  <object Name="Village Hologram 2" Load="Merge">
+    <part Name="Render" DisplayName="holograma histórico" />
+    <part Name="Description" Short="Padrões de interferência de luz tremeluzentes formam um quadro de cascata de moiré." />
+  </object>
+  <object Name="Kyakukya Monument 1" Load="Merge">
+    <part Name="RulesDescription" Text="Este objeto é um monumento a uma cena da história de {{M|Kyakukya}}.&#10;&#10;Sob a Lua do Besouro, o povo se estabeleceu aqui para reunir bens de passagem para o Ape Saad Oboroqoru, e assim Kyakukya foi fundada.&#10;" />
+  </object>
+  <object Name="Kyakukya Monument 2" Load="Merge">
+    <part Name="RulesDescription" Text="Este objeto é um monumento a uma cena da história de {{M|Kyakukya}}.&#10;&#10;Em 979, Nuntu, o lendário macaco albino, cansou-se de espancar coisas até a morte e viajou até um lugar estrangulado por raízes às margens do Rio Svy. Lá encontrou Kyakukya e seus habitantes. Os aldeões de Kyakukya pediram a Nuntu que empregasse suas habilidades magisteriais e liderasse a vila.&#10;" />
+  </object>
+  <object Name="Yd Village Monument 1" Load="Merge">
+    <part Name="RulesDescription" Text="Este objeto é um monumento a uma cena da história do {{M|Yd Freehold}}.&#10;&#10;Séculos após o auge do Gyre, os svardym Goek, Mak e Geeub conheceram o galgal Many Eyes enquanto definhavam dentro de uma esponja de recife. Juntos fundaram o Yd Freehold para viver o resto de suas vidas.&#10;" />
+  </object>
+  <object Name="Yd Village Monument 2" Load="Merge">
+    <part Name="RulesDescription" Text="Este objeto é um monumento a uma cena da história do {{M|Yd Freehold}}.&#10;&#10;Em 901, os aldeões do Yd Freehold e seus fundadores aboliram todas as formas de hierarquia de seu assentamento. Os dois pilares da vida cívica no Freehold tornaram-se assim a anarquia e a autenticidade.&#10;" />
+  </object>
+  <object Name="Sign" Load="Merge">
+    <part Name="Description" Short="Uma tábua de terracota foi pintada com ocre e ferro moído." />
+    <part Name="Chat" Says="[rabiscos indistintos.]" />
+  </object>
+  <object Name="AppleSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Maçãs-estrela e Sidra" />
+  </object>
+  <object Name="AppleSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Sidra Temperada" />
+  </object>
+  <object Name="AppleSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Maçãs. Hum." />
+  </object>
+  <object Name="BookSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Livros" />
+  </object>
+  <object Name="BookSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Sabedoria e Conhecimento" />
+  </object>
+  <object Name="BookSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Borrões de Tinta" />
+  </object>
+  <object Name="BottleSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Mel Doce" />
+  </object>
+  <object Name="BottleSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Beejuice" />
+  </object>
+  <object Name="BottleSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Mel Pegajoso" />
+  </object>
+  <object Name="BootSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Botas Aqui!" />
+  </object>
+  <object Name="BootSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Botas e Sapatos" />
+  </object>
+  <object Name="BootSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Sapateiro" />
+  </object>
+  <object Name="HatSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Chapéus e Bonés" />
+  </object>
+  <object Name="HatSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Cubra Suas Frágeis Cabeças" />
+  </object>
+  <object Name="HatSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Chapéus Elegantes" />
+  </object>
+  <object Name="GloveSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Luvas e Mitenes" />
+  </object>
+  <object Name="GloveSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Casacos de Dedos" />
+  </object>
+  <object Name="GloveSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Use Luvas Já" />
+  </object>
+  <object Name="CloakSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Mantos e Capas" />
+  </object>
+  <object Name="CloakSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Xales, Mantos e Mais" />
+  </object>
+  <object Name="CloakSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Mantos Elegantes" />
+  </object>
+  <object Name="ArmorSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Coletes e Cotas" />
+  </object>
+  <object Name="ArmorSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Armaduras de Todo Tipo" />
+  </object>
+  <object Name="ArmorSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Peitorais" />
+  </object>
+  <object Name="GunSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Armas e Munição" />
+  </object>
+  <object Name="GunSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Pistolas, Rifles e Mais" />
+  </object>
+  <object Name="GunSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Armas!" />
+  </object>
+  <object Name="DiscSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Discos de Dados" />
+  </object>
+  <object Name="DiscSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Esquemas" />
+  </object>
+  <object Name="DiscSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Construa Seus Próprios Artefatos" />
+  </object>
+  <object Name="LiquidSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Líquidos Exóticos" />
+  </object>
+  <object Name="LiquidSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Líquidos Exóticos" />
+  </object>
+  <object Name="LiquidSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Líquidos Exóticos" />
+  </object>
+  <object Name="JewelSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Joias e Bijuterias" />
+  </object>
+  <object Name="JewelSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Artigos Cravejados" />
+  </object>
+  <object Name="JewelSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Gemas e Joias" />
+  </object>
+  <object Name="HookahSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Fumaça de Menta e Vinho" />
+  </object>
+  <object Name="HookahSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Narguilé e Descanso" />
+  </object>
+  <object Name="HookahSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Salão de Fumaça" />
+  </object>
+  <object Name="GrenadeSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Explosivos" />
+  </object>
+  <object Name="GrenadeSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Esferas Explosivas" />
+  </object>
+  <object Name="GrenadeSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Granadas e Mais" />
+  </object>
+  <object Name="PepperSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Boticário" />
+  </object>
+  <object Name="PepperSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Ervas e Tônicos" />
+  </object>
+  <object Name="PepperSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Simples" />
+  </object>
+  <object Name="FoodSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Gêneros Alimentícios" />
+  </object>
+  <object Name="FoodSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Doce e Salgado" />
+  </object>
+  <object Name="FoodSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Comidas Picantes" />
+  </object>
+  <object Name="PreserveSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Alimentos em Conserva" />
+  </object>
+  <object Name="PreserveSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Comidas e Temperos" />
+  </object>
+  <object Name="PreserveSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Preparo de Culinária" />
+  </object>
+  <object Name="PigSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="[rabiscos indistintos.]" />
+  </object>
+  <object Name="WineSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Vinho" />
+  </object>
+  <object Name="WineSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Infusão de Grapewitch" />
+  </object>
+  <object Name="WineSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Vinicultor" />
+  </object>
+  <object Name="ImplantSign1" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Cibernética" />
+  </object>
+  <object Name="ImplantSign2" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Entranhas de Cromo" />
+  </object>
+  <object Name="ImplantSign3" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Órgãos para Máquina e Gente" />
+  </object>
+  <object Name="ArgyveSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Vá Embora" />
+  </object>
+  <object Name="JoppaNorthSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Ao cemitério e ao santuário" />
+  </object>
+  <object Name="EzraSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="← Para Ezra" />
+  </object>
+  <object Name="TamSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Miudezas de Sal" />
+  </object>
+  <object Name="YurlSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Finos Artigos do Consórcio de Phyta" />
+  </object>
+  <object Name="YlaSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Conserto de Engenhocas de Omonporch" />
+  </object>
+  <object Name="SixshrewSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Posto Comercial do Consórcio" />
+  </object>
+  <object Name="JoppaMillSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Moinho Comum" />
+  </object>
+  <object Name="YdColumbariumSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Columbário" />
+  </object>
+  <object Name="YdLivingQuartersSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Aposentos" />
+  </object>
+  <object Name="YdMedicalSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Convalescença" />
+  </object>
+  <object Name="YdKitchenSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Cozinha" />
+  </object>
+  <object Name="YdLibrarySign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Biblioteca" />
+  </object>
+  <object Name="YdMarketSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Mercado" />
+  </object>
+  <object Name="YdWorkshopSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Oficina" />
+  </object>
+  <object Name="YdManyEyesSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Many Eyes" />
+  </object>
+  <object Name="YdSalonSign" Load="Merge">
+    <part Name="Render" DisplayName="placa" />
+    <part Name="Chat" Says="Salão" />
+  </object>
+  <object Name="CryptPlaqueTutor" Load="Merge">
+    <part Name="Render" DisplayName="porta de mármore ricamente gravada com placa" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Tombstone" Load="Merge">
+    <part Name="Render" DisplayName="lápide" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="ReshephsCrypt" Load="Merge">
+    <part Name="Render" DisplayName="cripta" />
+  </object>
+  <object Name="Empty Urn" Load="Merge">
+    <part Name="Render" DisplayName="urna funerária" />
+    <part Name="Description" Short="Formas geométricas de significado tesselam as fileiras em anel em torno do vaso crematório: estrelas, triquetras, eneágonos e lúnulas." />
+  </object>
+  <object Name="Urn" Load="Merge">
+    <part Name="Render" DisplayName="urna funerária" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Sarcophagus" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago" />
+    <part Name="Description" Short="Mármore negro foi extraído dos vastos confins da terra subterrânea e cinzelado numa coberta de pedra para os mortos." />
+    <tag Name="QuestableVerb" Value="entrar em" />
+  </object>
+  <object Name="SultanSarcophagusW" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial" />
+    <part Name="Description" Short="Nuvens cirros de neon se agitam dentro de uma lúnula de vidro e projetam luz através da semelhança prefigurada do sultão. Uma forma turva paira assim, deitada de costas, sobre o gigantesco divã de rocha negra sem estrelas. O artista pode ter pretendido evocar uma tempestade de raios sobre uma planície escura ou um lírio na superfície de um rio: algo que represente a mente brilhante e gasosa vagando sobre o corpo inerte." />
+  </object>
+  <object Name="SultanSarcophagusE" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial" />
+    <part Name="Description" Short="Nuvens cirros de neon se agitam dentro de uma lúnula de vidro e projetam luz através da semelhança prefigurada do sultão. Uma forma turva paira assim, deitada de costas, sobre o gigantesco divã de rocha negra sem estrelas. O artista pode ter pretendido evocar uma tempestade de raios sobre uma planície escura ou um lírio na superfície de um rio: algo que represente a mente brilhante e gasosa vagando sobre o corpo inerte." />
+  </object>
+  <object Name="SultanSarcophagusWPeriod1" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:1=" />
+  </object>
+  <object Name="SultanSarcophagusWPeriod2" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:2=" />
+  </object>
+  <object Name="SultanSarcophagusWPeriod3" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:3=" />
+  </object>
+  <object Name="SultanSarcophagusWPeriod4" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:4=" />
+  </object>
+  <object Name="SultanSarcophagusWPeriod5" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:5=" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod1" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:1=" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod2" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:2=" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod3" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:3=" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod4" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:4=" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod5" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago imperial de =sultan:5=" />
+  </object>
+  <object Name="Golem Mound" Load="Merge">
+    <part Name="Render" DisplayName="monte de sucata e argila" />
+    <part Name="Description" Short="Argila úmida gruda numa roda e numa placa de soldagem. Está florida de diodos, circuitos, bombas de palhetas e ímãs." />
+  </object>
+  <object Name="VehicleGolemSupportColumn" Load="Merge">
+    <part Name="Render" DisplayName="viga de sustentação" />
+    <part Name="Description" Short="Argila foi queimada em torno de aço e erguida na caixa torácica como sustentação estrutural." />
+  </object>
+  <object Name="VehicleGolemExit" Load="Merge">
+    <part Name="Render" DisplayName="escotilha de saída" />
+    <part Name="Description" Short="Um par de painéis de cromo retráteis se encaixa em trilhos lubrificados." />
+    <xtagGrammar iArticle="" />
+  </object>
+  <object Name="VehicleGolemSeat" Load="Merge">
+    <part Name="Render" DisplayName="assento do piloto" />
+    <part Name="Description" Short="Espuma verde-azulada acolchoa o encosto interno e o fundo do assento, e mostradores adornam os apoios de braço curvos. A cadeira inteira gira sobre um motor de ejeção." />
+  </object>
+  <object Name="VehicleGolemPassengerSeat" Load="Merge">
+    <part Name="Render" DisplayName="assento do passageiro" />
+    <part Name="Description" Short="Espuma verde-azulada acolchoa o encosto interno e o fundo do assento, e um único mostrador adorna o apoio de braço direito. A cadeira inteira gira sobre um motor de ejeção." />
+  </object>
+  <object Name="VehicleConsole N" Load="Merge">
+    <part Name="Render" DisplayName="console do piloto" />
+    <part Name="Description" Short="Dentro de uma moldura de metal úmida de orvalho de sopa, uma lúnula de vidro é pintada com os glifos de dados de navegação e alinhamento de dois corpos. Modelos 3D de uma criatura grande e de uma menor giram em seus eixos verticais, e uma varredura psicoelétrica mostra o estado da fusão." />
+  </object>
+  <object Name="VehicleConsole S" Load="Merge">
+    <part Name="Render" DisplayName="console do piloto" />
+  </object>
+  <object Name="MechExitHatch" Load="Merge">
+    <part Name="Render" DisplayName="escotilha de saída" />
+  </object>
+  <object Name="MechPilotSeat" Load="Merge">
+    <part Name="Description" Short="Espuma verde-azulada acolchoa o encosto interno e o fundo do assento, e mostradores adornam os apoios de braço curvos. A cadeira inteira gira sobre um motor de ejeção." />
+  </object>
+</objects>

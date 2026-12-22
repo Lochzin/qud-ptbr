@@ -1,0 +1,1207 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="Two-Headed Slugsnout" Load="Merge">
+    <part Name="Render" DisplayName="focinholesma de duas cabeças" />
+    <part Name="Description" Short="Scood úmido escorre dos focinhos =pronouns.possessive= em forma de osso da sorte, empoçando no chão. =pronouns.Subjective= vomita nós de pelo em harmonias alternadas, e =pronouns.subjective= pisoteia com cascos fendidos em irritação." />
+  </object>
+  <object Name="Worker ant" Load="Merge">
+    <part Name="Render" DisplayName="formiga operária" />
+    <part Name="Description" Short="Um gás azedo e fragrante sai dos poros minúsculos espalhados pelo gáster largo =pronouns.possessive=, e antenas escaldadas se contorcem e roçam o ar espesso." />
+  </object>
+  <object Name="Voider" Load="Merge">
+    <part Name="Render" DisplayName="esvaziador" />
+    <part Name="Description" Short="Pernas ansiosas, alongadas no espaço vazio em torno =pronouns.objective=, lavram a terra mineral. Uma gota de fluxo gástrico chapinha dentro do estômago-orbe =pronouns.possessive=, movendo a rotação instintiva =pronouns.possessive= da ley local." />
+  </object>
+  <object Name="Voider_Bite" Load="Merge">
+    <part Name="Render" DisplayName="presas" />
+  </object>
+  <object Name="Voider Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de esvaziador" />
+    <part Name="Food" Message="Sua boca começa a efervescer." />
+  </object>
+  <object Name="Yonderbrush" Load="Merge">
+    <part Name="Render" DisplayName="{{B|moita-do-além}}" />
+    <part Name="Description" Short="Panículas desviadas para o azul em hastes longas dançam ao ritmo de redemoinhos quânticos invisíveis." />
+    <stag Name="Plank" Value="palha" />
+  </object>
+  <object Name="Goatfolk" Load="Merge">
+    <part Name="Render" DisplayName="homem-bode" />
+    <part Name="Description" Short="Uma trança de pele de rã assada se estica tensa sobre os peitorais inchados =pronouns.possessive= e prende uma bolsa ao quadril =pronouns.possessive=. Os cascos =pronouns.possessive= estão manchados de uma mistura inclassificável de sangue, e saliva voa da boca baliante =pronouns.possessive= para um tufo de pelo ralo no queixo." />
+    <xtagTextFragments YounglingNoise="*rrrraaah*,*rrraah*,*rrah*" Activity="empanturrando-se da carne de feras à luz das estrelas" VillageActivity="▶ramming things with @their@ horns" />
+  </object>
+  <object Name="Goatfolk_Horns" Load="Merge">
+    <part Name="Render" DisplayName="chifres encaracolados" />
+  </object>
+  <object Name="Goatfolk Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de homem-bode" />
+    <part Name="Description" Short="Um monte de pelo molhado e carne apodrecendo dá alguma elevação ao chão. Um único chifre lascado se enrola para fora da bagunça como um broto de fungo." />
+    <part Name="Food" Message="É cru, cheio de sangue, com gosto de caça." />
+  </object>
+  <object Name="Flayed Goatfolk Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver esfolado de homem-bode" />
+    <part Name="Food" Message="Está pútrido!" />
+    <part Name="Description" Short="Uma armação amarrotada e chifruda de tendões e músculos apodrece em sangue negro e pútrido." />
+  </object>
+  <object Name="Charred Goatfolk Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver carbonizado de homem-bode" />
+    <part Name="Food" Message="Pútrido!" />
+    <part Name="Description" Short="A carne foi tostada até virar uma lavagem negra e se esfarela dos ossos largos. Um par de chifres fumegantes desponta." />
+  </object>
+  <object Name="Goatfolk Bully" Load="Merge">
+    <part Name="Render" DisplayName="homem-bode valentão" />
+  </object>
+  <object Name="Goatfolk Hornblower" Load="Merge">
+    <part Name="Render" DisplayName="homem-bode corneteiro" />
+  </object>
+  <object Name="Goatfolk Sower" Load="Merge">
+    <part Name="Render" DisplayName="homem-bode semeador" />
+  </object>
+  <object Name="Sowers_Seed" Load="Merge">
+    <part Name="Render" DisplayName="semente do semeador" />
+    <part Name="Description" Short="Uma semente pequena e morna." />
+  </object>
+  <object Name="Goatfolk Yurtwarden" Load="Merge">
+    <part Name="Render" DisplayName="homem-bode guardião da yurta" />
+  </object>
+  <object Name="Goatfolk Shaman" Load="Merge">
+    <part Name="Render" DisplayName="homem-bode xamã" />
+  </object>
+  <object Name="Goatfolk Thrall" Load="Merge">
+    <part Name="Render" DisplayName="homem-bode servo" />
+  </object>
+  <object Name="Snapjaw Troglodyte" Load="Merge">
+    <part Name="Description" Short="O pelo se emaranha em tufos escovados de sangue sobre a pele =pronouns.possessive=; presas longas rompem o plano do focinho eriçado =pronouns.possessive=. As patas traseiras =pronouns.possessive= têm tiques e =pronouns.subjective= =verb:alcançar:afterpronoun= com as patas dianteiras =pronouns.possessive= em busca do conforto da terra. Nos recessos sem luz da terra, os trogloditas são reclamados pelas forças primais que um dia os empurraram rumo à civilização." />
+  </object>
+  <object Name="Snapjaw Feeder" Load="Merge">
+    <part Name="Render" DisplayName="estalaqueixo devorador" />
+  </object>
+  <object Name="SnapjawFeeder_Bite" Load="Merge">
+    <part Name="Render" DisplayName="{{r|presas pinceladas de sangue}}" />
+  </object>
+  <object Name="Snapjaw Spearfiend" Load="Merge">
+    <part Name="Render" DisplayName="estalaqueixo lanceiro demoníaco" />
+  </object>
+  <object Name="Poison-tipped Spear" Load="Merge">
+    <part Name="Render" DisplayName="lança de ponta envenenada" />
+    <part Name="Description" Short="Um gotejar quente de germes gruda numa ponta de ferro enferrujada." />
+  </object>
+  <object Name="Snapjaw Trapper" Load="Merge">
+    <part Name="Render" DisplayName="estalaqueixo armadilheiro" />
+  </object>
+  <object Name="Snapjaw Howler" Load="Merge">
+    <part Name="Render" DisplayName="estalaqueixo uivador" />
+  </object>
+  <object Name="Aloe Pyra" Load="Merge">
+    <part Name="Render" DisplayName="aloé pyra" />
+    <part Name="Description" Short="Calhas de folhas mosqueadas se abrem em roseta. Elas crepitam e ardem sem chama." />
+  </object>
+  <object Name="Asphodelyte" Load="Merge">
+    <part Name="Render" DisplayName="asphodelyte" />
+    <part Name="Description" Short="Um clã de pétalas contornadas se dobra para cima num cálice florido. Uma corrente afiada sobe pelo filamento =pronouns.possessive= e salta de antera em antera, enquanto a terra gagueja sob as raízes escavadoras =pronouns.possessive=." />
+  </object>
+  <object Name="Black Jel" Load="Merge">
+    <part Name="Render" DisplayName="{{K|geleia negra}}" />
+    <part Name="Description" Short="Um saco gorduroso de gosma gira sobre o chão em passos espirais. Sob a membrana =pronouns.possessive=, um cardume de enguias brilhantes de cuspe rasteja em busca de liberdade." />
+  </object>
+  <object Name="Oozing Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{K|pseudópode gotejante}}" />
+  </object>
+  <object Name="Blue Jel" Load="Merge">
+    <part Name="Render" DisplayName="{{C|geleia azul}}" />
+    <part Name="Description" Short="Um saco gorduroso de caldo luminoso gira sobre o chão em passos espirais e acende um caminho helicoidal." />
+  </object>
+  <object Name="Luminous Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{C|pseudópode luminoso}}" />
+  </object>
+  <object Name="Brown Sludge" Load="Merge">
+    <part Name="Render" DisplayName="{{w|geleia marrom}}" />
+    <part Name="Description" Short="Um saco gorduroso de gosma gira sobre o chão em passos espirais. Sob a membrana =pronouns.possessive=, um cardume de enguias brilhantes de cuspe rasteja em busca de liberdade." />
+  </object>
+  <object Name="Sludgy Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{w|pseudópode lamacento}}" />
+  </object>
+  <object Name="Chaingun Turret Tinker" Load="Merge">
+    <part Name="Render" DisplayName="funileiro de torreta de metralhadora em cadeia" />
+  </object>
+  <object Name="Cloneling" Load="Merge">
+    <part Name="Render" DisplayName="{{c|clonezinho}}" />
+    <part Name="Description" Short="Uma pirâmide de metal escovado flutua no lugar e sustenta um conjunto de articuladores em haste, alguns segurando bisturis, outros suturadores, e todos pingando o trago amniótico da vida." />
+  </object>
+  <object Name="Cloneling_Scalpel" Load="Merge">
+    <part Name="Render" DisplayName="bisturi" />
+  </object>
+  <object Name="Cragmensch" Load="Merge">
+    <part Name="Render" DisplayName="cragmensch" />
+    <part Name="Description" Short="Ideias como a tetravalência do carbono e do silício foram sufocadas no ar espesso dos vales dos povoados da selva. O coletor humano que sobe num outeiro trançado de raízes e contempla o horizonte maravilhado, que avista grãos de granito se mexendo na face da montanha e que, com pavor ancestral, pondera que tributo as próprias rochas foram animadas a cobrar, esse não pode conhecer os milagres da química que sofistas inscreveram em discos de dados no Long Before. Esses milagres são para ele as cifras de coisas-deuses." />
+  </object>
+  <object Name="Cragmensch Fist" Load="Merge">
+    <part Name="Render" DisplayName="punho encanecido" />
+  </object>
+  <object Name="Cragmensch Brainer" Load="Merge">
+    <part Name="Render" DisplayName="cragmensch esmaga-crânios" />
+  </object>
+  <object Name="Cragmensch Boulderer" Load="Merge">
+    <part Name="Render" DisplayName="cragmensch pedregulheiro" />
+    <part Name="FabricateFromSelf" FabricateVerb="escavar" />
+  </object>
+  <object Name="Cragmensch Luminary" Load="Merge">
+    <part Name="Render" DisplayName="cragmensch luminar" />
+  </object>
+  <object Name="Dervish of the Sightless Way" Load="Merge">
+    <part Name="Render" DisplayName="dervixe do Caminho Cego" />
+    <part Name="Description" Short="A gordura foi aparada dos membros do Fuso =pronouns.possessive= no torno psíquico. As íris dos olhos =pronouns.possessive= seguem formas que não se podem desenhar nas geometrias do mundo natural. A arma =pronouns.possessive= é imaterial, mas inseparável; foi fiada da mesma matéria-pensamento que o ego =pronouns.possessive=." />
+  </object>
+  <object Name="Drowsing Urchin" Load="Merge">
+    <part Name="Render" DisplayName="ouriço sonolento" />
+    <part Name="Description" Short="Uma bola-esponja estígia está grudada ao chão e salpicada de orvalho onírico." />
+  </object>
+  <object Name="Electric Snail" Load="Merge">
+    <part Name="Render" DisplayName="caracol elétrico" />
+    <part Name="Description" Short="Uma fita de fluxo de faíscas se contorce entre as antenas escorregadias de um caracol da altura de um matacão. O pé musculoso =pronouns.possessive= se tensiona no ar estático e some sob uma concha estriada." />
+  </object>
+  <object Name="ElectricSnail_Flail" Load="Merge">
+    <part Name="Render" DisplayName="{{W|mangual de caracol elétrico}}" />
+  </object>
+  <object Name="Electric Snail Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de caracol elétrico" />
+    <part Name="Food" Message="Você tritura a concha em pedaços e sua boca se enche de um lodo crepitante." />
+  </object>
+  <object Name="Eyeless King Crab" Load="Merge">
+    <part Name="Render" DisplayName="caranguejo-rei sem olhos" />
+    <part Name="Description" Short="Uma prateleira monstruosa de marfim sem sol se ergue em pernas pontudas. Os pedúnculos oculares =pronouns.possessive= são cascas de estalagmite -- só musgo cresce ali agora -- e =pronouns.subjective= =verb:empunhar:afterpronoun= um monólito de garra que corta pedra como capim seco." />
+  </object>
+  <object Name="Eyeless King Crab_Claw" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pinça monstruosa}}" />
+  </object>
+  <object Name="Eyeless King Crab Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de caranguejo-rei sem olhos" />
+    <part Name="Description" Short="Seu tronco monstruoso e encouraçado está de cabeça para baixo e brota um buquê de pernas amarrotadas." />
+  </object>
+  <object Name="Fire Ant Queen" Load="Merge">
+    <part Name="Render" DisplayName="rainha formiga-de-fogo" />
+    <part Name="Description" Short="Uma fumaça fragrante e giratória sai dos poros minúsculos espalhados pelo gáster largo =pronouns.possessive=, e antenas escaldadas se contorcem e roçam o ar espesso. =pronouns.Subjective= tem mais circunferência no tórax que a ninhada =pronouns.possessive=, e asas pintadas de veias reluzem nas costas =pronouns.possessive=." />
+  </object>
+  <object Name="Gelatinous Frustum" Load="Merge">
+    <part Name="Render" DisplayName="tronco de cone gelatinoso" />
+    <part Name="Description" Short="Matéria orgânica é liquefeita pelos agentes da decomposição e prensada por espaços apertados em formas de prismatoides. Galvanizada por um instinto primo da fome, a entidade gelatinosa agora se extruda adiante em forma de tronco de cone." />
+  </object>
+  <object Name="Green Goo" Load="Merge">
+    <part Name="Render" DisplayName="{{G|geleia verde}}" />
+    <part Name="Description" Short="Um saco gorduroso de gosma gira sobre o chão em passos espirais. Sob a membrana =pronouns.possessive=, um cardume de enguias brilhantes de cuspe rasteja em busca de liberdade." />
+  </object>
+  <object Name="Gooey Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{G|pseudópode pegajoso}}" />
+  </object>
+  <object Name="Gyre Wight of Bethsaida" Load="Merge">
+    <part Name="Render" DisplayName="espectro do giro de Bethsaida" />
+    <part Name="Description" Short="Um vulto é marcado por mantos de orquídea estelar como devoto do Gyre e folião do númen metamórfico. Unhas negras de imundície reluzem para fora da manga =pronouns.possessive= num poema-gesto que diz que a peste é só transmutação, a morte é a escada para a vida, e a existência das crianças prova a primazia do crescimento bruto. Uma umidade fria e luminosa se agarra =pronouns.objective=." />
+  </object>
+  <object Name="Gyre Wight of Shug'ruith" Load="Merge">
+    <part Name="Render" DisplayName="espectro do giro de Shug'ruith" />
+    <part Name="Description" Short="Um vulto é marcado por mantos de orquídea estelar como devoto do Gyre e folião do númen metamórfico. Unhas negras de imundície reluzem para fora da manga =pronouns.possessive= num poema-gesto que diz que a peste é só transmutação, a morte é a escada para a vida, e a existência das crianças prova a primazia do crescimento bruto. =pronouns.Subjective= =verb:estar:afterpronoun= salpicado de pó de xisto." />
+  </object>
+  <object Name="Holographic Ivory" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|marfim holográfico}}" />
+    <part Name="Description" Short="Enfiados nas fendas do xisto estão brotos espinescentes de marfim em flor." />
+    <stag Name="Plank" Value="aduela" />
+  </object>
+  <object Name="Humor" Load="Merge">
+    <part Name="Render" DisplayName="humor" />
+    <part Name="Description" Short="Humores são os pedacinhos erodidos da terra: poeira descascada de uma parede de xisto de um milhão de anos, salmoura escorrida por uma fissura fina no cromo, orvalho agarrado aos lábios de um cano depois de ele arrotar seu vapor séptico. Sob as condições certas, em escalas de tempo inescrutáveis a parentes e aderentes, os pedacinhos são amontoados pela geometria da entropia e remoldados de novo na matéria primordial." />
+  </object>
+  <object Name="Humor_Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{C|pseudópode gigante}}" />
+  </object>
+  <object Name="Hyrkhound" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|hyrkhound}}" />
+    <part Name="Description" Short="Uma bagunça de pelo queimado cobre as papadas de um mastim rosnante e malvado, e dois comprimentos de osso canino afiado pingam a saliva alvejante =pronouns.possessive=." />
+  </object>
+  <object Name="Hyrkhound_Bite" Load="Merge">
+    <part Name="Render" DisplayName="presas {{G|molhadas de ácido}}" />
+  </object>
+  <object Name="Ixlthyxl" Load="Merge">
+    <part Name="Render" DisplayName="ixlthyxl" />
+    <part Name="Description" Short="A nadadeira em vela de pipa e o semblante largo =pronouns.possessive= despontam no relevo de pedra dos frisos, na tinta borrada das margens, nos ossos fotônicos da escultura de luz. Onde quer que o olhar mediado se volte, o ixlthyxl se materializa. Mas vê-lo no mundo espesso e natural de madeira, coral e hera? O que isso significa?" />
+  </object>
+  <object Name="Juice Sap" Load="Merge">
+    <part Name="Render" DisplayName="seiva-suco" />
+    <part Name="Description" Short="Uma corrente salta pelo comprimento de uma probóscide como agulha, e as veias de circuito gravadas sob as asas =pronouns.possessive= reluzem." />
+  </object>
+  <object Name="Livid Creeper" Load="Merge">
+    <part Name="Render" DisplayName="trepadeira lívida" />
+    <part Name="Description" Short="Os caules anelados =pronouns.possessive= estão machucados e descorados onde a memória da rejeição inchou a seiva nos esporões frutíferos =pronouns.possessive=. =pronouns.Subjective= =verb:esgueirar-se:afterpronoun= pelo plano vertical, untando as hastes =pronouns.possessive= de lubrificante e depois dissolvendo-as com um chiado de fritura." />
+  </object>
+  <object Name="Creeper_Thorns" Load="Merge">
+    <part Name="Render" DisplayName="espinhos" />
+  </object>
+  <object Name="Low-Light Laser Turret Tinker" Load="Merge">
+    <part Name="Render" DisplayName="funileiro de torreta de laser de baixa luz" />
+  </object>
+  <object Name="Luminous Hoarshroom" Load="Merge">
+    <part Name="Render" DisplayName="geadomelo luminoso" />
+    <part Name="Description" Short="Verrugas de geada sibilam ao exalar vapor frio, e pingentes de gelo como dedos de bruxa congelados apontam para um trecho de solo sem significado aparente." />
+  </object>
+  <object Name="Lurking Beth" Load="Merge">
+    <part Name="Render" DisplayName="beth à espreita" />
+    <part Name="Description" Short="Nódulos minerais espinhosos alternam a forma entre rocha áspera talhada pela água e cromo polido para se camuflar em ambientes de materiais mistos." />
+    <stag Name="Plank" Value="aduela" />
+  </object>
+  <object Name="Mercurial" Load="Merge">
+    <part Name="Render" DisplayName="{{mercurial|mercurial}}" />
+    <part Name="Description" Short="Andadores digitígrados se postam em ângulo cruzado e sustentam um suporte de laser canelado. A carapaça de ouropel =pronouns.possessive= se estilhaça no impacto e se reconstitui longe do perigo." />
+  </object>
+  <object Name="Miner Mk II" Load="Merge">
+    <part Name="Render" DisplayName="mineiro Mk II" />
+  </object>
+  <object Name="Mysterious Gunslinger" Load="Merge">
+    <part Name="Render" DisplayName="pistoleiro misterioso" />
+    <part Name="Description" Short="A aba amassada do chapéu lança sombra sobre o enigma sem rosto, e só um punhado de pelos do queixo escapa para a luz. =pronouns.Subjective= =verb:vestir:afterpronoun= uma túnica cimeriana tecida de lã em fitas e bordada a pó, e os dedos =pronouns.possessive= tamborilam ao compasso da lua." />
+  </object>
+  <object Name="Plastronoid" Load="Merge">
+    <part Name="Render" DisplayName="plastronoide" />
+    <part Name="Description" Short="Esferas de cromo se lançam pelas órbitas de um giroscópio magnético invisível. A intervalos inescrutáveis, uma salta para fora do plano transversal com impulso violento." />
+  </object>
+  <object Name="Plastronoid_Whacker" Load="Merge">
+    <part Name="Render" DisplayName="{{c|cardã}}" />
+  </object>
+  <object Name="Psyberneticist" Load="Merge">
+    <part Name="Render" DisplayName="psiberneticista" />
+    <part Name="Description" Short="Os tendões =pronouns.possessive= foram enrolados sobre rodas de trapo e embainhados em fibra de vidro. Um metrônomo de biorrelógio faz os músculos =pronouns.possessive= espasmarem e os olhos estalarem em intervalos regulares, nivelando o Canto intrusivo e recentrando a concentração da mente mutante =pronouns.possessive=." />
+  </object>
+  <object Name="Spitting Slug" Load="Merge">
+    <part Name="Render" DisplayName="lesma cuspideira" />
+    <part Name="Description" Short="Uma quilha gigante e malhada empurra a membrana úmida de ácido =pronouns.possessive=. Ar queimado sopra pela rádula, e os poros =pronouns.possessive= vertem um licor digestivo." />
+  </object>
+  <object Name="Traipsing Mortar" Load="Merge">
+    <part Name="Render" DisplayName="{{c|morteiro andarilho}}" />
+    <part Name="Description" Short="Um tubo de morteiro esmaltado de bolhas de fogo balança num suporte giroscópico entre um par de pernas chutadoras de cascos de cromo." />
+    <part Name="FabricateFromSelf" FabricateAlternateSource="detritos e sucata" NameForStatus="MunitionsFab" />
+  </object>
+  <object Name="TraipsingMortar_LaunchAssembly" Load="Merge">
+    <part Name="Render" DisplayName="conjunto de lançamento" />
+  </object>
+  <object Name="Twinning Lamprey" Load="Merge">
+    <part Name="Render" DisplayName="lampreia gemelar" />
+    <part Name="Description" Short="Uma fita de tecido sem escamas treme em suspensão além de uma boca cercada de dentes triangulares repetidos. =pronouns.Subjective= =verb:extrudar:afterpronoun= um duplo pelos planos espelhados da realidade." />
+  </object>
+  <object Name="Lamprey Bite" Load="Merge">
+    <part Name="Render" DisplayName="{{B|mordida psíquica}}" />
+  </object>
+  <object Name="BaseBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-fôlego" />
+    <part Name="Description" Short="Escamas rolantes tesselam a forma robusta e curvada =pronouns.possessive=, e grãos de condensado pontilham o queixo inchado =pronouns.possessive=." />
+  </object>
+  <object Name="Breather_Bite" Load="Merge">
+    <part Name="Render" DisplayName="dentes tricúspides" />
+  </object>
+  <object Name="Breather_Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra" />
+  </object>
+  <object Name="BaseBreatherCorpse" Load="Merge">
+    <part Name="Description" Short="Névoa fumega das rachaduras entre suas escamas que secam." />
+    <part Name="Food" Message="Ele racha e enche sua boca de névoa." />
+  </object>
+  <object Name="FireBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-chama" />
+    <part Name="Description" Short="Escamas rolantes tesselam a forma robusta e curvada =pronouns.possessive=, e grãos de condensado fumegante pontilham o queixo inchado =pronouns.possessive=." />
+  </object>
+  <object Name="FireBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-chama" />
+  </object>
+  <object Name="IceBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-granizo" />
+    <part Name="Description" Short="Escamas rolantes tesselam a forma robusta e curvada =pronouns.possessive=, e grãos de condensado gélido pontilham o queixo inchado =pronouns.possessive=." />
+  </object>
+  <object Name="IceBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-granizo" />
+  </object>
+  <object Name="CorrosiveBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-azeda" />
+    <part Name="Description" Short="Escamas rolantes tesselam a forma robusta e curvada =pronouns.possessive=, e grãos de condensado chiante pontilham o queixo inchado =pronouns.possessive=." />
+  </object>
+  <object Name="CorrosiveBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-azeda" />
+  </object>
+  <object Name="NormalityBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-nula" />
+    <part Name="Description" Short="Escamas rolantes tesselam a forma robusta e curvada =pronouns.possessive=, e grãos de condensado hexagonal pontilham o queixo inchado =pronouns.possessive=." />
+  </object>
+  <object Name="NormalityBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-nula" />
+  </object>
+  <object Name="PoisonBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-fel" />
+    <part Name="Description" Short="Escamas rolantes tesselam a forma robusta e curvada =pronouns.possessive=, e grãos de condensado nocivo pontilham o queixo inchado =pronouns.possessive=." />
+  </object>
+  <object Name="PoisonBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-fel" />
+  </object>
+  <object Name="SleepBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-sonho" />
+    <part Name="Description" Short="Escamas rolantes tesselam a forma robusta e curvada =pronouns.possessive=, e grãos de condensado onírico pontilham o queixo inchado =pronouns.possessive=." />
+  </object>
+  <object Name="SleepBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-sonho" />
+  </object>
+  <object Name="StunBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-quieta" />
+    <part Name="Description" Short="Escamas rolantes tesselam a forma robusta e curvada =pronouns.possessive=, e grãos de condensado imóvel pontilham o queixo inchado =pronouns.possessive=." />
+  </object>
+  <object Name="StunBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-quieta" />
+  </object>
+  <object Name="ConfusionBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-labirinto" />
+    <part Name="Description" Short="Escamas rolantes tesselam a forma robusta e curvada =pronouns.possessive=, e grãos de condensado ofuscante pontilham o queixo inchado =pronouns.possessive=." />
+  </object>
+  <object Name="ConfusionBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-labirinto" />
+  </object>
+  <object Name="Troll" Load="Merge">
+    <part Name="Render" DisplayName="troll" />
+  </object>
+  <object Name="Troll Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de troll" />
+    <part Name="Description" Short="Um grande monte de pelo molhado e carne apodrecendo dá alguma elevação ao chão." />
+    <part Name="Food" Message="A carne é dura e coberta de pelos." />
+  </object>
+  <object Name="Troll Foal" Load="Merge">
+    <part Name="Render" DisplayName="filhote de troll" />
+    <part Name="Description" Short="Ombros ásperos e cheios de rebarbas, úmidos de limo de nascença, ancoram braços longos e desajeitados demais, e o dorso largo =pronouns.possessive= se tensiona com dorsais recém-flexionados." />
+  </object>
+  <object Name="Troll King" Load="Merge">
+    <part Name="Render" DisplayName="rei troll" />
+  </object>
+  <object Name="Troll King 1" Load="Merge">
+    <part Name="Render" DisplayName="Jotun" />
+    <part Name="Epithets" Primary=", Que Separa Membros" />
+    <part Name="Description" Short="Um humanoide encanecido se curva sob o peso do dorso largo e pedregoso =pronouns.possessive=. Fibras encharcadas de cabelo cor de tinta e desgrenhado envolvem os grandes ombros-rochedos pálidos, e cruzados sobre o peito largo =pronouns.possessive= estão dois machados de carbeto apodrecendo de ferrugem. Pálpebras amarrotadas jazem entrefechadas sobre os discos dos olhos lentos =pronouns.possessive=, vidrados no alívio de um banho de convalescença." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Troll King 2" Load="Merge">
+    <part Name="Render" DisplayName="Fjorn-Kosef" />
+    <part Name="Epithets" Primary=", Que Tece a Treliça Gélida" />
+    <part Name="Description" Short="Uma treliça de geada tricotada envolve a barba áspera e as sobrancelhas espessas =pronouns.possessive=. A grande laje óssea da cabeça =pronouns.possessive= está cingida por uma coroa de hálito de gelo, e os braços =pronouns.possessive=, longos, mirrados e pálidos como a morte, são tatuados em padrões de filamento cintilante." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Fjolnir Fist" Load="Merge">
+    <part Name="Render" DisplayName="{{C|punho incrustado de gelo}}" />
+  </object>
+  <object Name="Troll King 3" Load="Merge">
+    <part Name="Render" DisplayName="Haggabah" />
+    <part Name="Epithets" Primary=", Que Trilha o Caminho Umbral" />
+    <part Name="Description" Short="Onde luz sobre luz nada e dança, treva sobre treva chocalha e mastiga. Não há continuidade de movimento; em vez disso, o vazio negro de vez em quando parece arder de súbito numa forma antes de se borrar outra vez. Os olhos se crispam diante dessa ruptura, e a impressão de estar-aqui se perde de novo." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="HagHands" Load="Merge">
+    <part Name="Render" DisplayName="mão {{K|adumbral}}" />
+  </object>
+  <object Name="Addling Urchin" Load="Merge">
+    <part Name="Render" DisplayName="ouriço atordoante" />
+    <part Name="Description" Short="Uma bola-esponja estígia está grudada ao chão e salpicada de orvalho desorientador." />
+  </object>
+  <object Name="Adiyy" Load="Merge">
+    <part Name="Render" DisplayName="adiyy" />
+    <part Name="Description" Short="Purpurina do Fuso choveu do céu e semeou o vale holóptico do olho do adiyy. Dela brotaram moléculas gulosas que sugaram a cor da cabeça, do peito e das asas do inseto. Ela des-renderizou o adiyy e o deixou a esvoaçar de folha em folha, meio cego e fúnebre." />
+  </object>
+  <object Name="Adiyy_Bite" Load="Merge">
+    <part Name="Render" DisplayName="mordida acrômica" />
+  </object>
+  <object Name="Agolzvuv" Load="Merge">
+    <part Name="Render" DisplayName="agolzvuv" />
+    <part Name="Description" Short="Leite de cano apodrecido encharcou as asas =pronouns.possessive= e as colou para sempre aos flancos como uma segunda pele. Farpas úmidas de pus enluvam um par combinado de patas dianteiras e médias de mosca, enquanto um terceiro par se dobra sob o traseiro =pronouns.possessive=, magro e nu." />
+  </object>
+  <object Name="Agolzvuv_Foreleg_Barbs" Load="Merge">
+    <part Name="Render" DisplayName="pata dianteira farpada" />
+  </object>
+  <object Name="Agolzvuv_Midleg_Barbs" Load="Merge">
+    <part Name="Render" DisplayName="pata média farpada" />
+  </object>
+  <object Name="Aloe Fugues" Load="Merge">
+    <part Name="Render" DisplayName="aloé fugues" />
+    <part Name="Description" Short="Calhas de folhas mosqueadas se abrem em roseta. Todas trazem as mesmas imperfeições." />
+  </object>
+  <object Name="Baetyl" Load="Merge">
+    <part Name="Render" DisplayName="{{G|betilo}}" />
+    <part Name="PartsGas" NameForStatus="ParticulateRepulsion" />
+    <xtagTextFragments Skin="chassi" PoeticFeatures="brilho de cromo,diodos piscantes,saídas de ar" YounglingNoise="*bip*,*bup*" Activity="recompondo sentido a partir de séculos de bits invertidos" VillageActivity="emitindo um pulso monótono" SacredThing="a vida maquinal" />
+  </object>
+  <object Name="SparkingBaetyl" Load="Merge">
+    <part Name="Render" DisplayName="{{W|betilo faiscante}}" />
+    <part Name="Description" Short="Uma lente de vidro se formou como crosta sobre a pedra lisa onde o calor da matemática sagrada queimou o ar e depois esfriou em C.Q.D. Sob essa derme e a camada meteorítica, um coração elétrico mói contra o campo de ímãs do núcleo da terra e irradia uma chuva de faíscas." />
+  </object>
+  <object Name="BananaRancher" Load="Merge">
+    <part Name="Render" DisplayName="rancheiro de bananas" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:manobrar:afterpronoun= sob uma túnica feita de estopa e pelo de cabra trançado. A pele oliva e o cabelo de palha =pronouns.possessive= reluzem de pó do Fuso." />
+  </object>
+  <object Name="Bloated Pearlfrog" Load="Merge">
+    <part Name="Render" DisplayName="rã-pérola inchada" />
+    <part Name="Description" Short="A pele despigmentada da barriga está intumescida de matéria de inseto triturada até virar uma pérola gigantesca e madura. Suas pernas foram reabsorvidas pela gordura; a arte do salto dominada por seus antepassados sobrevive apenas na memória ancestral." />
+  </object>
+  <object Name="Bloated Pearlfrog Corpse" Load="Merge">
+    <part Name="Description" Short="Pés abertos e pernas rachadas estão dobrados sob um corpo gigante e achatado." />
+    <part Name="Render" DisplayName="cadáver de rã-pérola inchada" />
+    <part Name="Food" Message="A carne tem gosto de serragem imemorial." />
+  </object>
+  <object Name="Boosterbot" Load="Merge">
+    <part Name="Render" DisplayName="{{B|boosterbot}}" />
+    <part Name="Description" Short="Uma face em sela de material metálico escrutável exibe pictogramas de cura e transformação. Ela gira sobre uma argola que se bifurca em dois braços de cromo, cada um ostentando uma mão de disparo rápido com dedos sulcados para reforços." />
+  </object>
+  <object Name="Boosterbot_Claw" Load="Merge">
+    <part Name="Render" DisplayName="mão prestativa" />
+  </object>
+  <object Name="Boosterbot_Gun" Load="Merge">
+    <part Name="Render" DisplayName="arma de reforço" />
+    <part Name="Description" Short="É uma pequena besta de cano largo para comportar dardos." />
+  </object>
+  <object Name="Cyclopean Gibbon" Load="Merge">
+    <part Name="Render" DisplayName="gibão ciclópico" />
+    <part Name="Description" Short="Longos membros vestidos de pelo lançam a silhueta esguia =pronouns.possessive= pelo mundo braquiado. Um olho rompe o plano do rosto nu =pronouns.possessive=; a falta de percepção de profundidade poderia inibir a eficácia dos arremessos =pronouns.possessive=, se =pronouns.subjective= não pudesse triangular um alvo com seus duplicados." />
+  </object>
+  <object Name="Gibbon Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de gibão" />
+  </object>
+  <object Name="Diplomacy Droid" Load="Merge">
+    <part Name="Description" Short="Um vulto esguio se veste de cromo tênue, malhado a martelo e torno para parecer tecido franzido e aproximar o corpo político. A máscara facial =pronouns.possessive= é estampada com um rosto neutro." />
+    <part Name="Render" DisplayName="droide diplomático" />
+  </object>
+  <object Name="Gelatinous Prism" Load="Merge">
+    <part Name="Render" DisplayName="prisma gelatinoso" />
+    <part Name="Description" Short="Matéria orgânica é liquefeita pelos agentes da decomposição e prensada por espaços apertados em formas de prismatoides. Galvanizada por um instinto primo da fome, a entidade gelatinosa agora se extruda adiante em forma de prisma." />
+  </object>
+  <object Name="Gyrohumor" Load="Merge">
+    <part Name="Render" DisplayName="gyrohumor" />
+    <part Name="Description" Short="Humores são os pedacinhos erodidos da terra: poeira descascada de uma parede de xisto de um milhão de anos, salmoura escorrida por uma fissura fina no cromo, orvalho agarrado aos lábios de um cano depois de ele arrotar seu vapor séptico. Sob as condições certas, em escalas de tempo inescrutáveis a parentes e aderentes, os pedacinhos são amontoados pela geometria da entropia e remoldados de novo na matéria primordial." />
+  </object>
+  <object Name="Gyrohumor_Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="{{C|pseudópode gigante}}" />
+  </object>
+  <object Name="FungusPuffer" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|bolofofo taciturno}}" />
+  </object>
+  <object Name="FungusPuffer1" Load="Merge">
+    <part Name="Render" DisplayName="{{W|bolofofo-dourado taciturno}}" />
+    <part Name="Description" Short="Lamelas áuricas se tensionam e relaxam, tensionam e relaxam, tensionam e relaxam, como se puxassem fôlego para o caule do bolofofo. A cada exalação ele arrota uma nuvem de esporos dourados como partículas de luz do sol. Elas esvoaçam de volta ao chapéu e coagulam num plasma dourado." />
+  </object>
+  <object Name="FungusPuffer2" Load="Merge">
+    <part Name="Render" DisplayName="{{B|bolofofo-azul taciturno}}" />
+    <part Name="Description" Short="Lamelas azuis se tensionam e relaxam, tensionam e relaxam, tensionam e relaxam, como se puxassem fôlego para o caule do bolofofo. A cada exalação ele arrota uma nuvem de esporos índigo como partículas de crepúsculo. Elas esvoaçam de volta ao chapéu e coagulam num plasma azul." />
+  </object>
+  <object Name="FungusPuffer3" Load="Merge">
+    <part Name="Render" DisplayName="{{R|bolofofo-rosa taciturno}}" />
+    <part Name="Description" Short="Lamelas rosadas se tensionam e relaxam, tensionam e relaxam, tensionam e relaxam, como se puxassem fôlego para o caule do bolofofo. A cada exalação ele arrota uma nuvem de esporos rubis como partículas de crepúsculo. Elas esvoaçam de volta ao chapéu e coagulam num plasma rosado." />
+  </object>
+  <object Name="FungusPuffer4" Load="Merge">
+    <part Name="Render" DisplayName="{{g|bolofofo-jade taciturno}}" />
+    <part Name="Description" Short="Lamelas de jade se tensionam e relaxam, tensionam e relaxam, tensionam e relaxam, como se puxassem fôlego para o caule do bolofofo. A cada exalação ele arrota uma nuvem de esporos esmeralda como partículas de crepúsculo. Elas esvoaçam de volta ao chapéu e coagulam num plasma de jade." />
+  </object>
+  <object Name="Juicing Cannibal" Load="Merge">
+    <part Name="Render" DisplayName="canibal dopado" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:ser:afterpronoun= um =pronouns.personTerm= além do patógeno: músculos protuberantes em assimetria grotesca, pele rilhada e escamada, dentes limados em presas, pupilas trêmulas dilatadas ao tamanho de moedas e esclera crua de afluentes de sangue." />
+  </object>
+  <object Name="Juicing Cannibal Fist" Load="Merge">
+    <part Name="Render" DisplayName="punho" />
+  </object>
+  <object Name="Laser Turret Tinker" Load="Merge">
+    <part Name="Render" DisplayName="funileiro de torreta de laser" />
+  </object>
+  <object Name="Ickslug" Load="Merge">
+    <part Name="Render" DisplayName="lesma-eca" />
+    <part Name="Description" Short="Uma extensão encharcada de tecido mole se funde ao chão. =pronouns.Subjective= =verb:amassar-se:afterpronoun= de vida quente." />
+  </object>
+  <object Name="Ickslug Bite" Load="Merge">
+    <part Name="VibroWeapon" NameForStatus="VibroTeeth" />
+  </object>
+  <object Name="Irritable Palm" Load="Merge">
+    <part Name="Render" DisplayName="palmeira irritadiça" />
+    <part Name="Description" Short="Frondes de muscovita se curvam sob seu peso mineral. O que quer que se aproxime e eclipse sua luz do sol é açoitado por seu malfeito." />
+  </object>
+  <object Name="Irritable Palm Frond" Load="Merge">
+    <part Name="Render" DisplayName="fronde" />
+  </object>
+  <object Name="Lagroot" Load="Merge">
+    <part Name="Render" DisplayName="raiz-lag" />
+    <part Name="Description" Short="Raízes espinhosas se bifurcam à semelhança de neurônios. Seus tubérculos dendríticos aguardam a ligação." />
+    <stag Name="Plank" Value="aduela" />
+  </object>
+  <object Name="Mimic" Load="Merge">
+    <part Name="Render" DisplayName="mímico" />
+    <part Name="Description" Short="Uma estrela de tentáculo transparente e gomoso estremece no ponto zero. Quando =pronouns.subjective= =verb:sentir:afterpronoun= algo por perto, uma corrente elétrica carrega uma escama de fótons-espelho para replicar a imagem." />
+  </object>
+  <object Name="Mimic Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de mímico" />
+    <part Name="Food" Message="Ele se dissolve numa mistura de sabores." />
+  </object>
+  <object Name="Molting Basilisk" Load="Merge">
+    <part Name="Render" DisplayName="casca de basilisco em muda" />
+    <part Name="Description" Short="A pele desprendida é de quartzo baço e estatuesca." />
+  </object>
+  <object Name="Molting Basilisk Bite" Load="Merge">
+    <part Name="Render" DisplayName="mordida pétrea" />
+    <part Name="VibroWeapon" NameForStatus="VibroTeeth" />
+  </object>
+  <object Name="Molting Basilisk Husk" Load="Merge">
+    <part Name="Render" DisplayName="casca de basilisco em muda" />
+    <part Name="Description" Short="A pele desprendida é de quartzo baço e estatuesca." />
+  </object>
+  <object Name="Normality Bot" Load="Merge">
+    <part Name="Render" DisplayName="extintor de anomalias" />
+    <part Name="Description" Short="O código mais profundo =pronouns.possessive= é o imperativo moral: 'extinguir anomalias espaciais e temporais, sejam de acaso, malevolência ou fatalidade planar.'" />
+  </object>
+  <object Name="Point-Defense Laser" Load="Merge">
+    <part Name="Render" DisplayName="laser de defesa de ponto" />
+    <part Name="RespondToEvent" NameForStatus="TrackingDataProcessor" />
+    <part Name="Description" Short="É um meio-olho robótico com pálpebra de um chassi bifurcado e enfeitado de cílios-antenas. Um cano minúsculo desponta de sua pupila e vibra. A pálpebra interna é articulada, permitindo que o drone rastreie projéteis que se aproximam e os derrube a tiros." />
+  </object>
+  <object Name="Bot Mallet" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|marreta}}" />
+  </object>
+  <object Name="Phase Spider" Load="Merge">
+    <part Name="Render" DisplayName="aranha de fase" />
+    <part Name="Description" Short="O esterno aracnídeo e as oito pernas curvas =pronouns.possessive= estão achatados até a espessura de papel para passar pelas placas psicotectônicas do espaço-tempo. A luz de duas dimensões roça =pronouns.objective=." />
+  </object>
+  <object Name="Pulsed Field Magnet" Load="Merge">
+    <part Name="Render" DisplayName="ímã de campo pulsado" />
+    <part Name="Description" Short="Um obelisco de cromo escurece o chão com a sombra gigantesca =pronouns.possessive=, e o metal vem guinchando se genuflectir em sua base." />
+  </object>
+  <object Name="Quartz Baboon" Load="Merge">
+    <part Name="Render" DisplayName="babuíno de quartzo" />
+    <part Name="Description" Short="Outrora o quartzo cristalizou na pele de um macaco que se banhava nas poças fumegantes da subterra. =pronouns.Subjective= foi esculpido pela raspa da pressão e pela mão do tempo, e agora as vogais guturais =pronouns.possessive= ricocheteiam rumo ao ouvido do vazio." />
+  </object>
+  <object Name="Vicious_Baboon_Bite" Load="Merge">
+    <part Name="Render" DisplayName="mordida feroz" />
+  </object>
+  <object Name="Quartz Baboon Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de babuíno de quartzo" />
+    <part Name="Food" Message="A carne é dura como pedra." />
+  </object>
+  <object Name="Red Death Dacca" Load="Merge">
+    <part Name="Render" DisplayName="{{r|dacca da morte vermelha}}" />
+    <part Name="Description" Short="Mãos invertidas estão encharcadas no sangue de faunas cujas mentes foram enganadas pelos cachos estampados de suas não-bananas. Suas frondes são mais rígidas que sua sósia." />
+  </object>
+  <object Name="Red Death Dacca Hand" Load="Merge">
+    <part Name="Render" DisplayName="mão vermelha" />
+  </object>
+  <object Name="Rimewyk" Load="Merge">
+    <part Name="Render" DisplayName="rimewyk" />
+    <part Name="Description" Short="Grânulos de poeira congelados por eras pétreas marmorizam a barbela de uma iguana azul gigante." />
+  </object>
+  <object Name="Rimewyk_Bite" Load="Merge">
+    <part Name="Render" DisplayName="{{icy|mandíbulas gélidas}}" />
+  </object>
+  <object Name="Slumberling" Load="Merge">
+    <part Name="Render" DisplayName="dormidinho" />
+    <part Name="Description" Short="Você quase o toma por um matacão, e então avista uma ruga na pele =pronouns.possessive= quando =pronouns.subjective= =verb:puxar:afterpronoun= um fôlego lento, de hibernação. De repente você entende o ditado entre os criadores de porcos: tema sempre as pedras grandes." />
+  </object>
+  <object Name="Slumberling Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra" />
+  </object>
+  <object Name="Snailmother" Load="Merge">
+    <part Name="Render" DisplayName="mãe-caracol" />
+    <part Name="Description" Short="De uma concha imaculada de citrino rolante, azul congelado e jade polido, o pescoço pegajoso se estica reto para cima e solta um ovo pulsante da ninhada de gelatina =pronouns.possessive=." />
+  </object>
+  <object Name="Snailmother Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de mãe-caracol" />
+  </object>
+  <object Name="BrokenSnailmotherEgg" Load="Merge">
+    <part Name="Render" DisplayName="ovo de caracol quebrado" />
+    <part Name="Description" Short="Pedaços de casca implodida jazem numa sopa arruinada de muco." />
+  </object>
+  <object Name="SnailmotherEgg" Load="Merge">
+    <part Name="Render" DisplayName="ovo de caracol" />
+    <part Name="Description" Short="Um ovo cercado por um fosso de lodo, com rachaduras finas como fio de cabelo." />
+  </object>
+  <object Name="Urchin Belcher" Load="Merge">
+    <part Name="Render" DisplayName="arrotador de ouriços" />
+    <part Name="Description" Short="Ouriços grudam no tecido escorregadio de limo de uma boca cavernosa, enquanto barbatanas de raios moles arrastam o corpo de peixe colossal pelo chão." />
+  </object>
+  <object Name="Urchin Belcher Corpse" Load="Merge">
+    <part Name="Description" Short="Um monte de escamas molhadas jaz numa grinalda de morte inchada." />
+    <part Name="Render" DisplayName="cadáver de arrotador de ouriços" />
+    <part Name="Food" Message="A gordura umedecida se dissolve devagar." />
+  </object>
+  <object Name="Waveform Worm" Load="Merge">
+    <part Name="Description" Short="Anéis de carne metaméricos se juntam numa linha e se espremem ao longo de uma forma de onda. Quando uma das trilhões de flutuações aleatórias por segundo faz o tecido cósmico ondular, o verme se alinha a um padrão de interferência construtiva e é desviado para a frente." />
+    <part Name="Render" DisplayName="verme de forma de onda" />
+  </object>
+  <object Name="WaveformWorm_Crush" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|faixas esmagadoras}}" />
+  </object>
+  <object Name="White Esh" Load="Merge">
+    <part Name="Render" DisplayName="esh branco" />
+    <part Name="Description" Short="Penas brancas como chama se dobram numa curva sinuosa de repouso. As pernas de graveto e o bico de pescador =pronouns.possessive= emolduram o corpo em tons de coral e orquídea." />
+  </object>
+  <object Name="WhiteEsh_Beak" Load="Merge">
+    <part Name="Render" DisplayName="{{K|bico em gancho}}" />
+  </object>
+  <object Name="Mechanimist Zealot" Load="Merge">
+    <part Name="Render" DisplayName="zelote Mecanimista" />
+    <part Name="Description" Short="Engrenagens e rondures de todos os tamanhos estão grafadas nas margens do corpo =pronouns.possessive=, e os lábios =pronouns.possessive= tremem na recitação da liturgia cromática." />
+  </object>
+  <object Name="Mechanimist Catechist" Load="Merge">
+    <part Name="Render" DisplayName="catequista Mecanimista" />
+    <part Name="Description" Short="O mestre franjado de madeixas salgadas usa os dedos =pronouns.possessive= para contar a gematria e fazer girar os números sagrados em palavras de sentido." />
+  </object>
+  <object Name="Mechanimist Choraler" Load="Merge">
+    <part Name="Render" DisplayName="{{K|corista Mecanimista}}" />
+    <part Name="Description" Short="Mãos tintadas de pistão acenam em acompanhamento ao tilintar em falsete =pronouns.possessive=, destinado a replicar o som do eco das estrelas roçando o orbe da Kasaphescence na poeira macia do espaço." />
+  </object>
+  <object Name="Mechanimist Houndmaster" Load="Merge">
+    <part Name="Render" DisplayName="mestre dos cães Mecanimista" />
+    <part Name="Description" Short="Os lábios do tutor de cães estão escorregadios do fluxo constante de rosnados gemátricos =pronouns.possessive=, fonemas fiados por peneiras numerológicas, com que os cães são treinados." />
+  </object>
+  <object Name="Mechanimist Priest 1" Load="Merge">
+    <part Name="Render" DisplayName="sacerdote Mecanimista" />
+    <part Name="Description" Short="Num registro abaixo do tilintar em falsete dos coristas =pronouns.possessive=, o sacerdote entoa versos dos Cânticos Cromáticos. Gestos de ênfase dos braços inflam as mangas do manto =pronouns.possessive= em grandes velas, enfunadas no ar extático." />
+  </object>
+  <object Name="Mechanimist Preacher 1" Load="Merge">
+    <part Name="Render" DisplayName="pregador Mecanimista" />
+    <part Name="Preacher" Prefix="O pregador diz: {{W|'" Frozen="O pregador murmura de modo inaudível, envolto em gelo." />
+  </object>
+  <object Name="Mechanimist Preacher 2" Load="Merge">
+    <part Name="Render" DisplayName="pregador Mecanimista" />
+    <part Name="Preacher" Prefix="O pregador diz: {{W|'" Frozen="O pregador murmura de modo inaudível, envolto em gelo." />
+  </object>
+  <object Name="Mechanimist Preacher 3" Load="Merge">
+    <part Name="Render" DisplayName="pregador Mecanimista" />
+    <part Name="Preacher" Prefix="O pregador diz: {{W|'" Frozen="O pregador murmura de modo inaudível, envolto em gelo." />
+  </object>
+  <object Name="Mechanimist Preacher 4" Load="Merge">
+    <part Name="Render" DisplayName="pregador Mecanimista" />
+    <part Name="Preacher" Prefix="O pregador diz: {{W|'" Frozen="O pregador murmura de modo inaudível, envolto em gelo." />
+  </object>
+  <object Name="Mechanimist Temple Paladin" Load="Merge">
+    <part Name="Render" DisplayName="paladino Mecanimista" />
+    <part Name="Description" Short="Uma díade de tranças em escada emoldura o rosto =pronouns.possessive= como marginália de circuito nos Cânticos Cromáticos. Os ombros largos e trapézios =pronouns.possessive= trazem a assinatura marcada de manejar o feixe de solda e a égide, ferramentas de ofício que também são armas sagradas." />
+  </object>
+  <object Name="Mechanimist Warden" Load="Merge">
+    <part Name="Render" DisplayName="guardião do Sanctum" />
+  </object>
+  <object Name="Stilt Warden" Load="Merge">
+    <part Name="Render" DisplayName="protetor da Palafita" />
+  </object>
+  <object Name="Banner-Knight Templar" Load="Merge">
+    <part Name="Render" DisplayName="Cavaleiro-Porta-Estandarte Templar" />
+    <part Name="Description" Short="Uma cota lustrada e escovada pende sobre a espinha torta e o queixo saliente =pronouns.possessive=. A cor também foi sugada das íris =pronouns.possessive= pela linhagem emaranhada, e os lábios rosados e úmidos =pronouns.possessive= pegam a luz e a devolvem num sorriso de escárnio afiado. =pronouns.Subjective= =verb:ter:afterpronoun= sido carregado sob o peso do Santo Rombo." />
+  </object>
+  <object Name="Gunner-Knight Templar" Load="Merge">
+    <part Name="Render" DisplayName="Cavaleiro-Artilheiro Templar" />
+    <part Name="Description" Short="Uma cota lustrada e escovada pende sobre a espinha torta e o queixo saliente =pronouns.possessive=. A cor também foi sugada das íris =pronouns.possessive= pela linhagem emaranhada, e os lábios rosados e úmidos =pronouns.possessive= pegam a luz e a devolvem num sorriso de escárnio afiado. As mãos =pronouns.possessive= grudam no cano frio da arma =pronouns.possessive=." />
+  </object>
+  <object Name="Knight Commander of the Holy Temple" Load="Merge">
+    <part Name="Render" DisplayName="Cavaleiro Comandante do Templo Sagrado" />
+    <part Name="Description" Short="Uma cota lustrada e escovada pende sobre a espinha torta e o queixo saliente =pronouns.possessive=. A cor também foi sugada das íris =pronouns.possessive= pela linhagem emaranhada, e os lábios rosados e úmidos =pronouns.possessive= pegam a luz e a devolvem num sorriso de escárnio afiado. O peito =pronouns.possessive= se estufa para cima em emulação da linhagem elevada =pronouns.possessive=." />
+  </object>
+  <object Name="Knight Templar" Load="Merge">
+    <part Name="Render" DisplayName="Cavaleiro Templar" />
+    <part Name="Description" Short="Uma cota lustrada e escovada pende sobre a espinha torta e o queixo saliente =pronouns.possessive=. A cor também foi sugada das íris =pronouns.possessive= pela linhagem emaranhada, e os lábios rosados e úmidos =pronouns.possessive= pegam a luz e a devolvem num sorriso de escárnio afiado. =pronouns.Subjective= =verb:ter:afterpronoun= se enchido em emulação da nobreza =pronouns.possessive= e do símbolo da espada =pronouns.possessive=." />
+  </object>
+  <object Name="Newfather" Load="Merge">
+    <part Name="Render" DisplayName="neopadre" />
+    <part Name="Description" Short="Lábios brancos pendem do rosto encapuzado e de mandíbula excessiva =pronouns.possessive= na assimetria da decepção. A testa =pronouns.possessive= esmaga a suavidade dos olhos sem cor =pronouns.possessive=. =pronouns.Subjective= olha para os novifilhos =pronouns.possessive= com uma mistura de afeição cortante e nojo. Para =pronouns.objective=, eles são pequenos fantoches; seus membros precisam ser dobrados em torno das juntas com precisão amorosa, ou se abrem por vontade própria, inúteis e quebrados." />
+  </object>
+  <object Name="Phylactery Squire" Load="Merge">
+    <part Name="Render" DisplayName="escudeiro de filactério" />
+    <part Name="Description" Short="Pele úmida cintila atrás das orelhas =pronouns.possessive=. A espinha =pronouns.possessive= se arqueia na expectativa da curvatura que o sangue lhe destina, e =pronouns.subjective= =verb:projetar:afterpronoun= o queixo =pronouns.possessive= à imitação dos mais velhos =pronouns.possessive=. Polimento de madeira mancha as mãos =pronouns.possessive=, que =pronouns.subjective= =verb:esforçar-se:afterpronoun= por manter imóveis como a morte." />
+  </object>
+  <object Name="Wraith-Knight Templar" Load="Merge">
+    <part Name="Render" DisplayName="Cavaleiro-Espectro Templar do Honorum Binário" />
+    <part Name="Description" Short="Uma cota lustrada e escovada pende sobre a espinha torta e o queixo saliente =pronouns.possessive=. A cor também foi sugada das íris =pronouns.possessive= pela linhagem emaranhada, e os lábios rosados e úmidos =pronouns.possessive= pegam a luz e a devolvem num sorriso de escárnio afiado. =pronouns.Subjective= =verb:ter:afterpronoun= se enchido em emulação da nobreza =pronouns.possessive= e do símbolo da espada =pronouns.possessive=." />
+  </object>
+  <object Name="Gyre Wight of Rermadon" Load="Merge">
+    <part Name="Render" DisplayName="espectro do giro de Rermadon" />
+    <part Name="Description" Short="Um vulto é marcado por mantos de orquídea estelar como devoto do Gyre e folião do númen metamórfico. Unhas negras de imundície reluzem para fora da manga =pronouns.possessive= num poema-gesto que diz que a peste é só transmutação, a morte é a escada para a vida, e a existência das crianças prova a primazia do crescimento bruto. =pronouns.Subjective= =verb:cheirar:afterpronoun= a tripas de peixe queimadas." />
+  </object>
+  <object Name="Gyre Wight of Qas" Load="Merge">
+    <part Name="Render" DisplayName="espectro do giro de Qas" />
+    <part Name="Description" Short="Um vulto é marcado por mantos de orquídea estelar como devoto do Gyre e folião do númen metamórfico. Unhas negras de imundície reluzem para fora da manga =pronouns.possessive= num poema-gesto que diz que a peste é só transmutação, a morte é a escada para a vida, e a existência das crianças prova a primazia do crescimento bruto. =pronouns.Subjective= =verb:ostentar:afterpronoun= tinta na pele em forma de hexágonos." />
+  </object>
+  <object Name="Gyre Wight of Qon" Load="Merge">
+    <part Name="Render" DisplayName="espectro do giro de Qon" />
+    <part Name="Description" Short="Um vulto é marcado por mantos de orquídea estelar como devoto do Gyre e folião do númen metamórfico. Unhas negras de imundície reluzem para fora da manga =pronouns.possessive= num poema-gesto que diz que a peste é só transmutação, a morte é a escada para a vida, e a existência das crianças prova a primazia do crescimento bruto. O ritmo dos passos =pronouns.possessive= não contém padrão algum." />
+  </object>
+  <object Name="Bone Worm" Load="Merge">
+    <part Name="Render" DisplayName="verme de osso" />
+    <part Name="Description" Short="Bolhas de colágeno enfaixam seus cem segmentos, e matéria óssea compactada se contorce para fora de sua cauda." />
+  </object>
+  <object Name="BoneWorm_Crush" Load="Merge">
+    <part Name="Render" DisplayName="faixas esmagadoras" />
+  </object>
+  <object Name="Bone Worm Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de verme de osso" />
+    <part Name="Description" Short="Anéis de corpo de verme ossudo estão esmagados e imóveis. Pequenos esporões de osso nas bordas raspam a terra." />
+  </object>
+  <object Name="Caravan Guard" Load="Merge">
+    <part Name="Render" DisplayName="guarda de caravana" />
+  </object>
+  <object Name="BaseConservator" Load="Merge">
+    <part Name="Render" DisplayName="conservador" />
+    <part Name="Description" Short="Lantejoulas de cromo espelhado se juntam em ondas e quebram nas emendas do chassi galvanizado do colosso vigia-dos-mortos. Lantejoulas soltas, como radicais livres, são postas a rolar pelo tempo e pela gravidade." />
+  </object>
+  <object Name="LightLock" Load="Merge">
+    <part Name="Render" DisplayName="trancaluz" />
+  </object>
+  <object Name="ProjectileLightLock" Load="Merge">
+    <part Name="Render" DisplayName="{{W|fóton gordo}}" />
+    <part Name="Projectile" PassByVerb="crepitar" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+  </object>
+  <object Name="Eaters' Crest" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|brasão dos Devoradores}}" />
+  </object>
+  <object Name="Conservator" Load="Merge">
+    <part Name="Render" DisplayName="conservador" />
+  </object>
+  <object Name="Crypt Ferret" Load="Merge">
+    <part Name="Render" DisplayName="furão de cripta" />
+    <part Name="Description" Short="A doninha de nariz de pá se esgueira em frestas de cripta e revira seus cofres antigos. Uma linhagem prima de musgo-tumular simbiótico pontilha o pelo do dorso longo =pronouns.possessive= em falsa concordância com a Marca da Morte." />
+  </object>
+  <object Name="CryptFerret_Bite" Load="Merge">
+    <part Name="Render" DisplayName="mordida feroz" />
+  </object>
+  <object Name="Deep Slumberling" Load="Merge">
+    <part Name="Render" DisplayName="dormidinho profundo" />
+    <part Name="Description" Short="Quatro câmaras de uma corcova dorsal de carne de pedra se enchem de fôlego sonolento como um monte de entulho de terra trêmula. Patas dianteiras e traseiras do tamanho de velas de pipa terminam em garras curvas, e pelo desgrenhado veste os olhos de âmbar de pálpebras pesadas =pronouns.possessive=." />
+  </object>
+  <object Name="Fulcrete Catapult" Load="Merge">
+    <part Name="Render" DisplayName="catapulta de fulcreto" />
+    <part Name="Description" Short="Cromo reveste a concha e o braço oco do mangonel, por onde blocos de fulcreto são canalizados de seu arsenal cúbico e carregados no lugar." />
+  </object>
+  <object Name="Winch_Lever" Load="Merge">
+    <part Name="Render" DisplayName="{{c|alavanca de guincho}}" />
+  </object>
+  <object Name="Gelatinous Cupola" Load="Merge">
+    <part Name="Render" DisplayName="cúpula gelatinosa" />
+    <part Name="Description" Short="Matéria orgânica é liquefeita pelos agentes da decomposição e prensada por espaços apertados em formas de prismatoides. Galvanizada por um instinto primo da fome, a entidade gelatinosa agora se extruda adiante em forma de cúpula." />
+  </object>
+  <object Name="Graverobber" Load="Merge">
+    <part Name="Render" DisplayName="ladrão de túmulos" />
+    <part Name="Description" Short="Dedos cheios de cicatrizes e unhas encrustadas de musgo agarram uma bolsa de couro de porco entupida de instrumentos de escavação morta. Um capuz e uma capa negros envolvem um corpo ágil assentado sobre uma espinha torta; =pronouns.subjective= =verb:estar:afterpronoun= acostumado a se curvar rumo ao chão." />
+  </object>
+  <object Name="Goatfolk Qlippoth" Load="Merge">
+    <part Name="Render" DisplayName="homem-bode qlippoth" />
+    <part Name="Description" Short="Borlas trançadas escorrem das sombras para emoldurar um semblante vazio, e as pregas de um sarongue se agitam a um vento que não se sente. O movimento caprino =pronouns.possessive= se refrata nas fronteiras do prisma da visão; a figura chifruda =pronouns.possessive= parece sobreposta à realidade, como um sonho em tons de cinza." />
+  </object>
+  <object Name="Amaranthine Ashes" Load="Merge">
+    <part Name="Render" DisplayName="cinzas {{R|amarantinas}}" />
+    <part Name="Description" Short="Matéria onírica foi esmagada, queimada e granulada num pó astral macio." />
+  </object>
+  <object Name="Gorged Growth" Load="Merge">
+    <part Name="Render" DisplayName="excrescência empanturrada" />
+    <part Name="Description" Short="Um tapete de esporófitos gastos e úmidos estremece em êxtase saciado sobre a treliça calcificada. Eles sugaram sangue dos seres úmidos de vida ao seu redor e fizeram crescer o osso-andaime, cuja extremidade superior termina num bico monstruoso." />
+  </object>
+  <object Name="CalcifiedMossCasque" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|casquete de musgo calcificado}}" />
+  </object>
+  <object Name="Greater Voider" Load="Merge">
+    <part Name="Render" DisplayName="esvaziador maior" />
+    <part Name="Description" Short="Pressões evolutivas remodelaram a anatomia do esvaziador: presas desceram do segmento basal =pronouns.possessive=, as câmaras arciformes da glândula de desvio =pronouns.possessive= se fractalizaram, e a armação =pronouns.possessive= cresceu uma ordem de grandeza para igualar a potência predatória das demais vantagens =pronouns.possessive=." />
+  </object>
+  <object Name="Greater Voider Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de esvaziador maior" />
+    <part Name="Food" Message="Sua boca começa a efervescer." />
+  </object>
+  <object Name="High Dervish of the Sightless Way" Load="Merge">
+    <part Name="Render" DisplayName="alto dervixe do Caminho Cego" />
+    <part Name="Description" Short="A gordura foi aparada dos membros do Fuso =pronouns.possessive= no torno psíquico. As íris dos olhos =pronouns.possessive= seguem formas que não se podem desenhar nas geometrias do mundo natural, e =pronouns.subjective= =verb:usar:afterpronoun= uma venda para guardar seus segredos e marcar o alcance =pronouns.possessive=. A arma =pronouns.possessive= é imaterial, mas inseparável; foi fiada da mesma matéria-pensamento que o ego =pronouns.possessive=." />
+  </object>
+  <object Name="Holographic Beth" Load="Merge">
+    <part Name="Render" DisplayName="beth holográfico" />
+    <part Name="Description" Short="Nódulos minerais espinhosos estão camuflados contra pedra e cromo." />
+    <stag Name="Plank" Value="aduela" />
+  </object>
+  <object Name="Junk Dollar" Load="Merge">
+    <part Name="Render" DisplayName="dólar de sucata" />
+    <part Name="Description" Short="Pelos de veludo aquecem o bolo penta radial, e uma poeira farinácea paira como atmosfera. Algo reluz dentro da boca =pronouns.possessive=." />
+  </object>
+  <object Name="Life Sap" Load="Merge">
+    <part Name="Render" DisplayName="sugador de vida" />
+    <part Name="Description" Short="Ele se envolve em asas membranosas e brande uma probóscide sanguínea." />
+  </object>
+  <object Name="Madpole" Load="Merge">
+    <part Name="Render" DisplayName="girino-louco" />
+    <part Name="Description" Short="A mandíbula distendida deste grande peixe aureolina é forrada de dentes perversos como lâminas. Você estremece ao imaginar que tipo de terrível demônio anfíbio o girino-louco pode um dia se tornar." />
+  </object>
+  <object Name="Madpole_Jaws" Load="Merge">
+    <part Name="Render" DisplayName="mandíbulas" />
+  </object>
+  <object Name="Madpole Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de girino-louco" />
+  </object>
+  <object Name="Miner Mk III" Load="Merge">
+    <part Name="Render" DisplayName="mineiro Mk III" />
+  </object>
+  <object Name="Ogre Ape" Load="Merge">
+    <part Name="Render" DisplayName="{{W|símio-ogro}}" />
+    <part Name="Description" Short="Da grande fronte inclinada deste homem-símio não brota pelo algum, embora uma rica pelagem negra corra pelo resto do corpo =pronouns.possessive=. Nós largos dos dedos suportam o peso =pronouns.possessive= enquanto a fera =verb:avançar= em busca de algo para esmagar." />
+  </object>
+  <object Name="Ogre ape fist" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|punho de símio}}" />
+  </object>
+  <object Name="Ogre ape corpse" Load="Merge">
+    <part Name="Render" DisplayName="{{W|cadáver de símio-ogro}}" />
+  </object>
+  <object Name="Panhumor" Load="Merge">
+    <part Name="Render" DisplayName="panhumor" />
+    <part Name="Description" Short="Humores são os pedacinhos erodidos da terra: poeira descascada de uma parede de xisto de um milhão de anos, salmoura escorrida por uma fissura fina no cromo, orvalho agarrado aos lábios de um cano depois de ele arrotar seu vapor séptico. Sob as condições certas, em escalas de tempo inescrutáveis a parentes e aderentes, os pedacinhos são amontoados pela geometria da entropia e remoldados de novo na matéria primordial." />
+  </object>
+  <object Name="Purple Jell" Load="Merge">
+    <part Name="Render" DisplayName="{{m|geleia roxa}}" />
+    <part Name="Description" Short="Oceanos de vinho quente e ardente borrifam espuma sobre o interior do orbe monstruoso, enquanto o exterior do orbe é todo prensado de folhas dissolvidas." />
+  </object>
+  <object Name="Random Turret Tinker" Load="Merge">
+    <part Name="Render" DisplayName="funileiro de torreta dinâmica" />
+  </object>
+  <object Name="Rhinox" Load="Merge">
+    <part Name="Render" DisplayName="rinoboi" />
+    <part Name="Description" Short="Uma couraça de colágeno grossa como aço e marcada de balas amarra os ombros e a garupa enormes da fera pisoteante, e um único crânio gigante encerra um trio de cabeças sob uma série de placas parietais que se encristam como ondas do mar. De cada uma, um sabre de queratina afiada como navalha se curva rumo ao teto." />
+  </object>
+  <object Name="Rhinox Hoof" Load="Merge">
+    <part Name="Render" DisplayName="casco colossal" />
+  </object>
+  <object Name="Rhinox Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de rinoboi" />
+    <part Name="Description" Short="Um monte gigante de carne de ferro apodrecendo dá alguma elevação ao chão." />
+    <part Name="Food" Message="A carne está incrustada de carvão adamantino." />
+  </object>
+  <object Name="Rocket Turret Tinker" Load="Merge">
+    <part Name="Render" DisplayName="funileiro de torreta de foguetes" />
+  </object>
+  <object Name="BaseSlynth" Load="Merge">
+    <part Name="Render" DisplayName="slynth" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:espiar:afterpronoun= por baixo da larga folha-aba que se estende sobre a cabeça =pronouns.possessive= como um chapéu, e a flor que coroa o topo verdejante lança um brilho rosado em torno =pronouns.objective=. Nenhuma vitória-régia jamais andou, mas as raízes =pronouns.possessive= se recolhem a cada passo erguido, achatando-se de novo ao pousar." />
+  </object>
+  <object Name="Slynth Wanderer" Load="Merge">
+    <part Name="Description" Short="De longe, =pronouns.subjective= poderia ser confundido com um humano de chapéu de aba larga e lanterna, mas =pronouns.subjective= =verb:ser:afterpronoun= nada humano e o chapéu =pronouns.possessive= não é vestimenta. =pronouns.Subjective= =verb:carregar:afterpronoun= as armas e o equipamento =pronouns.possessive= em dígitos verdes e flexíveis, a folha larga no topo da cabeça =pronouns.possessive= riscada e castigada, a flor reluzente na coroa =pronouns.possessive= brilhando forte. =pronouns.Subjective= =verb:vestir-se:afterpronoun= como um andarilho e =verb:falar:afterpronoun= como se fosse novo na prática." />
+  </object>
+  <object Name="Strip Fly" Load="Merge">
+    <part Name="Render" DisplayName="mosca desmanchadora" />
+    <part Name="Description" Short="Asas tênues de ur-filamento, pintadas de vermelho pelo oxigênio, batem o ar parado 300 vezes por segundo. Elas erguem um tórax feito de feixes de tendão metalúrgico que se afunila num abdômen segmentado coroado por uma pinça de movimento fino." />
+  </object>
+  <object Name="StripFly_Pincer" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pinças mecânicas}}" />
+  </object>
+  <object Name="Trash Abbot" Load="Merge">
+    <part Name="Render" DisplayName="abade do lixo" />
+    <part Name="Description" Short="Estratos nos riscos de lixo encrustado de ferrugem envolvem =pronouns.objective= como um talit estampado. =pronouns.Subjective= =verb:usar:afterpronoun= também brincos de vidro de mil anos, ombreiras de placa de circuito pintada de gálio e tornozeleiras de cabelo de cadáver." />
+  </object>
+  <object Name="Urn Porter" Load="Merge">
+    <part Name="Render" DisplayName="espanador de urnas" />
+    <part Name="Description" Short="Correias giratórias zunem em tons suaves enquanto o barril cromático vagueia. O topo raspado e plano =pronouns.possessive= serve de superfície firme para vasos, e dobrados no corpo-barril estão instrumentos de inurnamento: vassoura, pá e espanador." />
+  </object>
+  <object Name="UrnPorter_AshShovel" Load="Merge">
+    <part Name="Render" DisplayName="pá de cinzas" />
+  </object>
+  <object Name="Vantabud" Load="Merge">
+    <part Name="Render" DisplayName="botão-vanta" />
+    <part Name="Description" Short="Pétalas sombrias se inclinam rumo a um ponto interior de harmonia e formam a promessa de uma bela taça floral. A luz escorre da fronteira de sua influência e se infiltra no vazio." />
+  </object>
+  <object Name="BaseElderBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-fôlego anciã" />
+    <part Name="Description" Short="Escamas rolantes tesselam a forma monstruosa e curvada =pronouns.possessive=, e grãos de condensado pontilham o queixo inchado =pronouns.possessive=. A cauda =pronouns.possessive= está esticada e rachada pela idade avançada." />
+  </object>
+  <object Name="ElderFireBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-chama anciã" />
+  </object>
+  <object Name="ElderFireBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-chama anciã" />
+  </object>
+  <object Name="ElderIceBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-granizo anciã" />
+  </object>
+  <object Name="ElderIceBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-granizo anciã" />
+  </object>
+  <object Name="ElderCorrosiveBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-azeda anciã" />
+  </object>
+  <object Name="ElderCorrosiveBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-azeda anciã" />
+  </object>
+  <object Name="ElderNormalityBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-nula anciã" />
+  </object>
+  <object Name="ElderNormalityBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-nula anciã" />
+  </object>
+  <object Name="ElderPoisonBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-fel anciã" />
+  </object>
+  <object Name="ElderPoisonBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-fel anciã" />
+  </object>
+  <object Name="ElderSleepBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-sonho anciã" />
+  </object>
+  <object Name="ElderSleepBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-sonho anciã" />
+  </object>
+  <object Name="ElderStunBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-quieta anciã" />
+  </object>
+  <object Name="ElderStunBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-quieta anciã" />
+  </object>
+  <object Name="ElderConfusionBreather" Load="Merge">
+    <part Name="Render" DisplayName="barba-de-labirinto anciã" />
+  </object>
+  <object Name="ElderConfusionBreatherCorpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de barba-de-labirinto anciã" />
+  </object>
+  <object Name="MopangoCharioteer" Load="Merge">
+    <part Name="Render" DisplayName="mopango auriga" />
+    <part Name="Description" Short="Esta criatura curvada, brilhante e encouraçada fica permanentemente fixada num chassi de veículo rente ao chão, sobre o qual se montam duas rodas imaculadas. =pronouns.Subjective= =verb:rolar:afterpronoun= com precisão treinada, numa velocidade que supera a dos parentes andantes =pronouns.possessive=." />
+  </object>
+  <object Name="MopangoPilgrim" Load="Merge">
+    <part Name="Render" DisplayName="mopango peregrino" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:agachar-se:afterpronoun= num halo suave de luz fria que emana direto das placas da armadura de carapaça =pronouns.possessive= e do pelo entre elas. Cada movimento é acompanhado de música sibilante enquanto essas placas deslizam umas sobre as outras, sussurrando uma prece sem palavras." />
+    <tag Name="HeroNameTitleWiseDescriptor" Value="Humilde,Inescrutável,Impassível,Simples,Singelo,Longevo,Deliberado" />
+    <tag Name="HeroNameTitleMayorSyn" Value="sábio,oráculo,vidente,farol" />
+    <tag Name="HeroNameTitleMayorSynCap" Value="Sábio,Oráculo,Vidente,Farol" />
+  </object>
+  <object Name="MopangoTombdweller" Load="Merge">
+    <part Name="Render" DisplayName="mopango morador de tumbas" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:agachar-se:afterpronoun= num halo suave de luz fria que emana direto das placas da armadura de carapaça =pronouns.possessive= e do pelo entre elas. Cada movimento é acompanhado de música sibilante enquanto essas placas deslizam umas sobre as outras, sussurrando uma prece sem palavras." />
+  </object>
+  <object Name="MopangoWatcher" Load="Merge">
+    <part Name="Render" DisplayName="mopango vigia" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:agachar-se:afterpronoun= num halo suave de luz fria que emana direto das placas da armadura de carapaça =pronouns.possessive= e do pelo entre elas. Cada movimento é acompanhado de música sibilante enquanto essas placas deslizam umas sobre as outras, sussurrando uma prece sem palavras." />
+  </object>
+  <object Name="Blast Cannon Tinker" Load="Merge">
+    <part Name="Render" DisplayName="funileiro de canhão de explosão" />
+  </object>
+  <object Name="Crypt Sitter" Load="Merge">
+    <part Name="Render" DisplayName="vigia de cripta" />
+    <part Name="Description" Short="Um olho monstruoso e sem pálpebra está empoleirado em três pernas finas como as de aranha. Sua lente é uma lúnula de tetraxenonovidro quente; sua íris, uma supernova de circuitos de gálio. Toda a luz espessa como mel que jorra pelo vazio de sua pupila é bombeada pela estrada arterial, bebida pelo nervo óptico e gotejada como tinta no campo em tons de cinza de seu cérebro que sonha." />
+  </object>
+  <object Name="Chrome Stilt" Load="Merge">
+    <part Name="Render" DisplayName="{{c|stilt de cromo}}" />
+  </object>
+  <object Name="Dream Wren" Load="Merge">
+    <part Name="Render" DisplayName="carriça-do-sonho" />
+    <part Name="Description" Short="Uma pena longa e fendida da cauda pende abaixo das garras =pronouns.possessive= numa flutuação imaterial. As dragonas =pronouns.possessive= são incandescentes e a gola =pronouns.possessive= é uma biruta para o clima astral." />
+  </object>
+  <object Name="DreamWren_Peck" Load="Merge">
+    <part Name="Render" DisplayName="bicada" />
+  </object>
+  <object Name="Enigma Snail" Load="Merge">
+    <part Name="Render" DisplayName="caracol-enigma" />
+    <part Name="Description" Short="Um cone gigante de concha calcária esconde um corpo de forma mole. Ele se inclina para o lado, e suas muitas espiras se sucedem para impressionar o olho com geometria agradável antes de desviar para uma desarmonia incômoda e vertiginosa." />
+  </object>
+  <object Name="EnigmaSnail_Bite" Load="Merge">
+    <part Name="Render" DisplayName="{{B|perplexcis}}" />
+  </object>
+  <object Name="Enigma Snail Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de caracol-enigma" />
+    <part Name="Food" Message="????" />
+  </object>
+  <object Name="LightRondure" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|esfera de luz}}" />
+    <part Name="EquipCharge" NameForStatus="PowerUplink" />
+  </object>
+  <object Name="ProjectileLaserColumn" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|coluna de laser}}" />
+    <part Name="Projectile" PassByVerb="vibrar" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+  </object>
+  <object Name="Eigenturret Tinker" Load="Merge">
+    <part Name="Render" DisplayName="funileiro de autotorreta" />
+  </object>
+  <object Name="Elder Lagroot" Load="Merge">
+    <part Name="Render" DisplayName="raiz-lag anciã" />
+    <part Name="Description" Short="Raízes espinhosas, inchadas pela idade, se bifurcam à semelhança de neurônios. Seus tubérculos dendríticos aguardam a ligação." />
+  </object>
+  <object Name="Gelatinous Antiprism" Load="Merge">
+    <part Name="Render" DisplayName="antiprisma gelatinoso" />
+    <part Name="Description" Short="Matéria orgânica é liquefeita pelos agentes da decomposição e prensada por espaços apertados em formas de prismatoides. Galvanizada por um instinto primo da fome, a entidade gelatinosa agora se extruda adiante em forma de antiprisma." />
+  </object>
+  <object Name="Glittermensch" Load="Merge">
+    <part Name="Render" DisplayName="glittermensch" />
+    <part Name="Description" Short="Calor, pressão, beleza e transformação são conceitos compreendidos por toda sorte de ser humano. Quando as diversas tribos comungam junto à fogueira e o povo das colinas afirma a divindade da face da montanha, assim também a troglodita fala maravilhada das coisas-cristais espalhadas que reluzem nas sombras de sua caverna. Embora nenhum deles tenha a linguagem para articular os mecanismos que os ligam, juntos sabem que essas coisas são a mesma." />
+  </object>
+  <object Name="Glittermensch_Fist" Load="Merge">
+    <part Name="Render" DisplayName="punho de cristal" />
+  </object>
+  <object Name="Glittermensch Brainer" Load="Merge">
+    <part Name="Render" DisplayName="glittermensch esmaga-crânios" />
+  </object>
+  <object Name="Glittermensch Boulderer" Load="Merge">
+    <part Name="Render" DisplayName="glittermensch pedregulheiro" />
+    <part Name="FabricateFromSelf" FabricateVerb="escavar" />
+  </object>
+  <object Name="Glittermensch Luminary" Load="Merge">
+    <part Name="Render" DisplayName="glittermensch luminar" />
+  </object>
+  <object Name="Great Saltback" Load="Merge">
+    <part Name="Render" DisplayName="grande lombo-de-sal" />
+    <part Name="Description" Short="Palavras falham em conter o paradoxo da imensidão domesticada =pronouns.possessive=.&#10;&#10;Correntes nos mares culturais trouxeram à sua atenção uma fábula particular. Há muito tempo, longe daqui, supunha-se que tudo repousava sobre o dorso de uma tartaruga-mundo. Decerto esse voo de fantasia ocorreu a alguém que contemplava um Great Lombo-de-sal... ou será que sua própria visão ecoa pelo passado para participar de sua criação?" />
+  </object>
+  <object Name="Saltback_Stomp" Load="Merge">
+    <part Name="Render" DisplayName="grande pisão" />
+  </object>
+  <object Name="Great Saltback Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de grande lombo-de-sal" />
+    <part Name="Food" Message="Da montanha de carapaça, algumas tiras de carne encaixotada em sal se conservam." />
+    <part Name="Description" Short="Aqui uma casca-mundo ossificada dá sombra à vida quente e ofegante da sobreterra. Leveduras colonizam a beira de sua borda que transpõe as nuvens e chiam." />
+  </object>
+  <object Name="Interdictor" Load="Merge">
+    <part Name="Description" Short="Há um óculo no centro do conjunto sensorial do drone-libélula. Ele se abre com um zumbido e emite um feixe brilhante de força." />
+    <part Name="Render" DisplayName="interditor" />
+  </object>
+  <object Name="Kaleidoslug" Load="Merge">
+    <part Name="Render" DisplayName="{{kaleidoslug|caleidolesma}}" />
+    <part Name="Description" Short="Sob luz forte o bastante, =pronouns.subjective= quase =verb:brilhar:afterpronoun=. Como a pele do tronco listrado =pronouns.possessive= reluz como fitas de vidro pintado suspensas numa concha de cristal -- e no entanto =pronouns.subjective= =verb:mover-se:afterpronoun=. As brânquias fractais =pronouns.possessive= ondulam numa corrente invisível, e de quando em quando =pronouns.subjective= =verb:cantarolar:afterpronoun= uma melodia suave e uivante." />
+  </object>
+  <object Name="Kaleidoslug Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de caleidolesma" />
+    <part Name="Description" Short="Anéis de corpo esponjoso de lesma estão murchos e imóveis. Cerdinhas raspam a terra." />
+    <part Name="Food" Message="Tem gosto de prisma, pois difunde a luz em todo o espectro." />
+  </object>
+  <object Name="ReefSlug_Foot" Load="Merge">
+    <part Name="Render" DisplayName="pé nacarado" />
+  </object>
+  <object Name="Lithofex" Load="Merge">
+    <part Name="Render" DisplayName="litófex" />
+    <part Name="Description" Short="Fendas nas escamas =pronouns.possessive= se alargam enquanto =pronouns.subjective= =verb:flexionar:afterpronoun= as juntas petrificadas =pronouns.possessive=, e pó empoeira o chão sob =pronouns.objective=. Sob as pálpebras de estalactite =pronouns.possessive=, um fardo litificante é trazido a foco." />
+  </object>
+  <object Name="ProjectileStoneGaze" Load="Merge">
+    <part Name="Render" DisplayName="{{K|olhar funesto}}" />
+    <part Name="Projectile" PassByVerb="crepitar" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+  </object>
+  <object Name="Memory Eater" Load="Merge">
+    <part Name="Render" DisplayName="devorador de memórias" />
+    <part Name="Description" Short="Oito anéis de dentes pontudos raspam o tecido, e a boca de ventosa =pronouns.possessive= se agarra à coluna vertebral exposta e suga os nervos crus. As glândulas =pronouns.possessive= estão gordas de memórias roubadas." />
+  </object>
+  <object Name="Memory Eater Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de devorador de memórias" />
+    <part Name="Food" Message="Você não se lembra do gosto que tem." />
+  </object>
+  <object Name="Mirror Bug" Load="Merge">
+    <part Name="Render" DisplayName="inseto-espelho" />
+    <part Name="Description" Short="Ele reluz enquanto corre sob um exoesqueleto aceso de vidro angulado." />
+  </object>
+  <object Name="Quartziferous Mirror" Load="Merge">
+    <part Name="Render" DisplayName="espelho quartzífero" />
+    <part Name="Description" Short="A pressão aplainou uma face de um cristal de quartzo. O acaso o depositou com ternura no chão de pedra." />
+  </object>
+  <object Name="Quatravolt Glider" Load="Merge">
+    <part Name="Render" DisplayName="planador quatravolt" />
+    <part Name="Description" Short="O corpo =pronouns.possessive= é um cordão coagulado e alado que paira e dedilha o ar com força magnética. Barbilhões estalam para fora da boca =pronouns.possessive= e então chiam e fritam a saliva =pronouns.possessive=." />
+  </object>
+  <object Name="Plasma Jelly" Load="Merge">
+    <part Name="Render" DisplayName="água-viva de plasma" />
+    <part Name="Description" Short="Rosas de íons ardentes florescem dentro da membrana lisa e vítrea. Atrás do sino galáctico arrasta-se uma tétrade de tentáculos incandescentes, jade e marfim derretidos, que fazem o ar fumegar." />
+  </object>
+  <object Name="PlasmaJelly_Sting" Load="Merge">
+    <part Name="Render" DisplayName="tentáculo {{auroral|ionizado}}" />
+  </object>
+  <object Name="Red Jell" Load="Merge">
+    <part Name="Render" DisplayName="{{R|geleia vermelha}}" />
+    <part Name="Description" Short="Atrás da membrana de vidro, dentro de um globo microcósmico, o calor dá à luz lóbulos de rocha derretida que fluem rumo a sua própria ruína piroclástica." />
+  </object>
+  <object Name="Reef Hermit" Load="Merge">
+    <part Name="Render" DisplayName="eremita do recife" />
+    <part Name="Description" Short="Pólipos crescem sobre o tronco e os ombros =pronouns.possessive= como um talit; fulerita, cromo e vidro despontam como nadadeiras. O eremita é um pedaço de recife ambulante." />
+  </object>
+  <object Name="Shattered Mirror" Load="Merge">
+    <part Name="Render" DisplayName="espelho estilhaçado" />
+    <part Name="Description" Short="Mil mundos-eco estão espalhados pelo chão." />
+  </object>
+  <object Name="BaseStatSap" Load="Merge">
+    <part Name="Render" DisplayName="sugador de atributos" />
+    <part Name="Description" Short="Ele se envolve em asas membranosas e brande uma probóscide perfuradora de tecidos." />
+  </object>
+  <object Name="Strength Sap" Load="Merge">
+    <part Name="Render" DisplayName="sugador de força" />
+  </object>
+  <object Name="Toughness Sap" Load="Merge">
+    <part Name="Render" DisplayName="sugador de vigor" />
+  </object>
+  <object Name="Agility Sap" Load="Merge">
+    <part Name="Render" DisplayName="sugador de agilidade" />
+  </object>
+  <object Name="Intelligence Sap" Load="Merge">
+    <part Name="Render" DisplayName="sugador de miolos" />
+  </object>
+  <object Name="Ego Sap" Load="Merge">
+    <part Name="Render" DisplayName="sugador de ego" />
+  </object>
+  <object Name="Willpower Sap" Load="Merge">
+    <part Name="Render" DisplayName="sugador de vontade" />
+  </object>
+  <object Name="Tongue Tyrant" Load="Merge">
+    <part Name="Render" DisplayName="tirano de línguas" />
+    <part Name="Description" Short="Anéis de tronco de borracha escorregadios de limo bambeiam sob um buquê de línguas titânicas que se retorcem. Padrões como mapas decoram os órgãos vermelhos, manchados e inchados, e uma chuva de saliva molha a terra em volta." />
+  </object>
+  <object Name="Jumble of Tongues" Load="Merge">
+    <part Name="Render" DisplayName="emaranhado de línguas" />
+    <part Name="Description" Short="Emaranhados de tecido de língua flácido se espalham pelo espaço." />
+  </object>
+  <object Name="Trining Lamprey" Load="Merge">
+    <part Name="Render" DisplayName="lampreia trigemelar" />
+    <part Name="Description" Short="Uma fita gigante de tecido sem escamas treme em suspensão além de uma boca cercada de dentes triangulares repetidos, e uma nadadeira imaginada veste o comprimento reluzente =pronouns.possessive=. =pronouns.Subjective= =verb:extrudar:afterpronoun= um duplo pelos planos espelhados da realidade, e se inverte de volta por eles para extrudar um triplo." />
+  </object>
+  <object Name="TriningLamprey_Bite" Load="Merge">
+    <part Name="Render" DisplayName="{{B|mordida psíquica}}" />
+  </object>
+  <object Name="Sultan Croc" Load="Merge">
+    <part Name="Render" DisplayName="crocodilo-sultão" />
+    <part Name="Description" Short="Depósitos de matéria óssea foram vazados nos moldes de placas e cristas fraturadas ao longo da extensão quádrupla do eu gigantesco =pronouns.possessive=. =pronouns.Subjective= =verb:achatar-se:afterpronoun= sob o próprio peso titânico =pronouns.possessive=, e dentes do tamanho de picaretas de fulcreto enfileiram a boca pétrea =pronouns.possessive=." />
+  </object>
+  <object Name="Sultan Croc Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de {{g|crocodilo}}-sultão" />
+  </object>
+  <object Name="Svardym Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver de svardym" />
+  </object>
+  <object Name="Svardym Egg Sac" Load="Merge">
+    <part Name="Render" DisplayName="saco de ovos de svardym" />
+    <part Name="Description" Short="A membrana grumosa =pronouns.possessive= incha e pulsa enquanto =pronouns.subjective= =verb:lutar:afterpronoun= para conter a massa se contorcendo de vida embrionária de rã lá dentro." />
+  </object>
+  <object Name="Svardym Hatchling" Load="Merge">
+    <part Name="Render" DisplayName="filhote de svardym" />
+    <part Name="Description" Short="Pés verdes, enormes e reluzentes tamborilam como gotas de chuva: silenciosos sozinhos e ensurdecedores em escala. Atiçado por um metabolismo veloz como relâmpago e sacudido por pontadas trovejantes de fome, =pronouns.subjective= =verb:ansiar:afterpronoun= por agarrar a presa com as patas dianteiras pegajosas =pronouns.possessive= e roê-la até o osso." />
+  </object>
+  <object Name="Svardym_WebbedFoot" Load="Merge">
+    <part Name="Render" DisplayName="pé palmado" />
+  </object>
+  <object Name="Svardym Scrounge" Load="Merge">
+    <part Name="Render" DisplayName="svardym fuçador" />
+    <part Name="Description" Short="Embora ainda jovem, =pronouns.subjective= =verb:reunir:afterpronoun= juízo além do de um filhote e agora também =verb:juntar:afterpronoun= bugigangas de ouropel para entesourar. Esmagando pólipos de coral na boca =pronouns.possessive= e rolando os pedaços em cuspe pegajoso, =pronouns.subjective= =verb:fabricar:afterpronoun= bocados de estilhaços afiados como navalha para lançar em quem ameaça =pronouns.objective=." />
+  </object>
+  <object Name="Svardym_Spit" Load="Merge">
+    <part Name="Render" DisplayName="boca de pólipos esmagados" />
+  </object>
+  <object Name="ProjectileSvardymSpit" Load="Merge">
+    <part Name="Render" DisplayName="bolo de restos" />
+    <part Name="Projectile" PassByVerb="vomitar" />
+  </object>
+  <object Name="Svardym Jut" Load="Merge">
+    <part Name="Render" DisplayName="svardym jut" />
+    <part Name="Description" Short="Embora ainda jovem, =pronouns.subjective= =verb:reunir:afterpronoun= juízo além do de um filhote e agora também =verb:juntar:afterpronoun= armas para caçar melhor. Quebrando um naco de coral ao longo de suas linhas de fratura e mastigando-o, =pronouns.subjective= =verb:moldar:afterpronoun= os detritos num gume frágil, mas mortal." />
+  </object>
+  <object Name="Svardym Eld" Load="Merge">
+    <part Name="Render" DisplayName="svardym ancião" />
+    <part Name="Description" Short="Este svardym fez o que tão poucos outros fizeram: =pronouns.subjective= =verb:envelhecer:afterpronoun=. De cérebro verrugoso e mais pesado que os parentes =pronouns.possessive=, =pronouns.subjective= =verb:percorrer:afterpronoun= o campo com os subalternos =pronouns.possessive=, envolto em capa, em busca de presas vulneráveis aos desvios psíquicos =pronouns.possessive=." />
+  </object>
+  <object Name="Arch Dervish of the Sightless Way" Load="Merge">
+    <part Name="Render" DisplayName="arquidervixe do Caminho Cego" />
+    <part Name="Description" Short="A gordura foi aparada dos membros do Fuso =pronouns.possessive= no torno psíquico. As íris dos olhos =pronouns.possessive= seguem formas que não se podem desenhar nas geometrias do mundo natural, e =pronouns.subjective= =verb:usar:afterpronoun= uma venda para guardar seus segredos. A arma =pronouns.possessive= é imaterial, mas inseparável; foi fiada da mesma matéria-pensamento que o ego =pronouns.possessive=. Em volta do pescoço =pronouns.subjective= =verb:usar:afterpronoun= a gola ornamental; a maestria em combate deu =pronouns.objective= acesso a uma visão mais antiga que a visão." />
+  </object>
+  <object Name="Astral Tabby" Load="Merge">
+    <part Name="Render" DisplayName="gato malhado astral" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:tremeluzir:afterpronoun= atrás da pelagem marmórea =pronouns.possessive=, habitando em sincronia esta dimensão enquanto espreita pelos corredores oníricos do próprio mundo quimérico =pronouns.possessive=." />
+  </object>
+  <object Name="Astral_Tabby_Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra" />
+  </object>
+  <object Name="Chrome Pyramid" Load="Merge">
+    <part Name="Render" DisplayName="{{c|pirâmide de cromo}}" />
+    <part Name="Description" Short="O espaço e o tempo saltam das dobradiças e despedaçam sua percepção. Pelo novo hachurado da consciência, o som só chega em ondas, o brilho do cromo explode em supernova, e você aos poucos se dá conta do volume sulcado de ar em torno da forma de uma pirâmide monstruosa." />
+    <part Name="FabricateFromSelf" NameForStatus="MunitionsFab" />
+  </object>
+  <object Name="ChromePyramid_SpacetimeDistortion" Load="Merge">
+    <part Name="Render" DisplayName="campo de distorção" />
+  </object>
+  </objects>

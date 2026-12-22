@@ -1,0 +1,243 @@
+{
+  "history": {
+    "gospels=": {
+      "EarlySultanate": {
+        "adjective": [
+          "estelar",
+          "espacial",
+          "cronal",
+          "temporal",
+          "dimensional",
+          "cósmico",
+          "empíreo",
+          "etéreo",
+          "algébrico",
+          "astral",
+          "luminoso",
+          "sideral",
+          "elevado"
+        ],
+        "location": [
+          "=spice:3Dshapes.!random=",
+          "=spice:2Dshapes.!random=",
+          "=spice:instancesOf.specialPlace.!random="
+        ],
+        "vehicle": [
+          "dirigível estelar",
+          "=spice:3Dshapes.!random= estelar",
+          "=spice:commonPhrases.ship.!random= =spice:geometricPatterns.!random="
+        ],
+        "worshipObject": [
+          "=^:location.!random=",
+          "=spice:nouns.!random="
+        ],
+        "objectNoun": [
+          "=spice:objectNouns.!random=",
+          "=^:location.!random="
+        ]
+      },
+      "LateSultanate": {
+        "adjective": [
+          "arenoso",
+          "salgado",
+          "empoeirado",
+          "terreno",
+          "piscoso",
+          "vítreo",
+          "baixo",
+          "escoriado",
+          "marinho",
+          "cinzento"
+        ],
+        "location": [
+          "=spice:placeNouns.!random="
+        ],
+        "vehicle": [
+          "=spice:3Dshapes.!random= de =spice:instancesOf.sandOrSalt.!random=",
+          "=spice:commonPhrases.wagon.!random= =spice:geometricPatterns.!random="
+        ],
+        "worshipObject": [
+          "=spice:nouns.!random="
+        ],
+        "objectNoun": [
+          "=spice:objectNouns.!random="
+        ]
+      },
+      "VehicularSabotage": {
+        "EarlySultanate": [
+          "sabotou o(a) =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+          "colocou =spice:instancesOf.explosives.!random=",
+          "reconfigurou a fiação de o(a) =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random="
+        ],
+        "LateSultanate": [
+          "sabotou o(a) =spice:history.gospels.LateSultanate.location.!random= =spice:history.gospels.LateSultanate.adjective.!random=",
+          "colocou =spice:instancesOf.explosives.!random=",
+          "reconfigurou a fiação de o(a) =spice:history.gospels.LateSultanate.location.!random= =spice:history.gospels.LateSultanate.adjective.!random="
+        ]
+      },
+      "VehicularSabotageResult": {
+        "EarlySultanate": [
+          "implodir",
+          "explodir",
+          "desaparecer da existência",
+          "colidir com =spice:history.gospels.EarlySultanate.location.!random|article=",
+          "vaporizar",
+          "desintegrar"
+        ],
+        "LateSultanate": [
+          "implodir",
+          "explodir",
+          "desaparecer da existência",
+          "colidir com =spice:history.gospels.LateSultanate.location.!random|article=",
+          "vaporizar",
+          "desintegrar"
+        ]
+      },
+      "CrashedVehicle": {
+        "EarlySultanate": [
+          "o(a) lançou contra =spice:history.gospels.EarlySultanate.location.!random|article="
+        ],
+        "LateSultanate": [
+          "o(a) lançou contra =spice:history.gospels.LateSultanate.location.!random|article="
+        ]
+      },
+      "MarriageAllianceResult": {
+        "EarlySultanate": [
+          "permitiu que =group= =spice:instancesOf.build.!random= =hall= dentro de o(a) =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+          "desmantelou o(a) =spice:history.gospels.EnemyHostName.EarlySultanate.!random= e seu =spice:commonPhrases.despicable.!random= costume de =spice:history.gospels.ImmoralPractice.EarlySultanate.!random=",
+          "possibilitou que =group= iniciasse =spice:history.gospels.CivilizationActivity.EarlySultanate.!random="
+        ],
+        "LateSultanate": [
+          "permitiu que =group= =spice:instancesOf.build.!random= =hall= dentro de o(a) =spice:history.gospels.LateSultanate.location.!random= =spice:history.gospels.LateSultanate.adjective.!random=",
+          "desmantelou o(a) =spice:history.gospels.EnemyHostName.LateSultanate.!random= e seu =spice:commonPhrases.despicable.!random= costume de =spice:history.gospels.ImmoralPractice.LateSultanate.!random=",
+          "possibilitou que =group= iniciasse =spice:history.gospels.CivilizationActivity.LateSultanate.!random="
+        ]
+      },
+      "CommittedWrongAgainstSultan": {
+        "EarlySultanate": [
+          "=spice:commonPhrases.commandeered.!random= =spice:history.gospels.EarlySultanate.vehicle.!random= =spice.entity:possessivePronoun=",
+          "roubou =spice:elements.entity@elements[random].materials.!random= de o(a) =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random= =spice.entity:possessivePronoun=",
+          "=spice:instancesOf.seceded.!random= para formar o(a) =spice:placeNouns.!random|capitalize= =spice:history.gospels.EarlySultanate.location.!random|capitalize="
+        ],
+        "LateSultanate": [
+          "=spice:commonPhrases.commandeered.!random= =spice:history.gospels.LateSultanate.vehicle.!random= =spice.entity:possessivePronoun=",
+          "roubou =spice:elements.entity@elements[random].materials.!random= de o(a) =spice:history.gospels.LateSultanate.location.!random= =spice:history.gospels.LateSultanate.adjective.!random= =spice.entity:possessivePronoun=",
+          "=spice:instancesOf.seceded.!random= para formar o(a) =spice:history.regions.government.city-states.name.!random= de =spice:placeNouns.!random|capitalize="
+        ]
+      },
+      "EnemyHostName": {
+        "EarlySultanate": [
+          "=spice:commonPhrases.cult.!random|capitalize= =spice:history.gospels.EarlySultanate.adjective.!random|capitalize=",
+          "=spice:commonPhrases.cult.!random|capitalize= =spice:history.gospels.EarlySultanate.adjective.!random|capitalize=-=spice:history.gospels.EarlySultanate.worshipObject.!random|capitalize="
+        ],
+        "LateSultanate": [
+          "=spice:commonPhrases.cult.!random|capitalize= =spice:history.gospels.LateSultanate.adjective.!random|capitalize=",
+          "=spice:commonPhrases.cult.!random|capitalize= =spice:history.gospels.LateSultanate.adjective.!random|capitalize=-=spice:history.gospels.LateSultanate.worshipObject.!random|capitalize="
+        ]
+      },
+      "LostItem": {
+        "EarlySultanate": [
+          "viu ladrões de =spice:history.gospels.EnemyHostName.EarlySultanate.!random= roubarem o(a) =item= de grande valor =spice.entity:possessivePronoun=",
+          "perdeu o(a) =item= de grande valor =spice.entity:possessivePronoun= quando um ladrão =spice:history.gospels.CommittedWrongAgainstSultan.EarlySultanate.!random=",
+          "perdeu o(a) =item= de grande valor =spice.entity:possessivePronoun= durante o ritual de =spice:history.gospels.RitualName.EarlySultanate.!random=",
+          "perdeu o(a) =item= de grande valor =spice.entity:possessivePronoun= enquanto o povo da cidade estava ocupado =spice:history.gospels.CivilizationActivity.EarlySultanate.!random=",
+          "perdeu o(a) =item= de grande valor =spice.entity:possessivePronoun= depois que =spice.entity:subjectPronoun= =spice:history.gospels.Celebration.EarlySultanate.!random="
+        ],
+        "LateSultanate": [
+          "viu ladrões de =spice:history.gospels.EnemyHostName.LateSultanate.!random= roubarem o(a) =item= de grande valor =spice.entity:possessivePronoun=",
+          "perdeu o(a) =item= de grande valor =spice.entity:possessivePronoun= quando um ladrão =spice:history.gospels.CommittedWrongAgainstSultan.LateSultanate.!random=",
+          "perdeu o(a) =item= de grande valor =spice.entity:possessivePronoun= durante o ritual de =spice:history.gospels.RitualName.LateSultanate.!random=",
+          "perdeu o(a) =item= de grande valor =spice.entity:possessivePronoun= enquanto o povo da cidade estava ocupado =spice:history.gospels.CivilizationActivity.LateSultanate.!random=",
+          "perdeu o(a) =item= de grande valor =spice.entity:possessivePronoun= depois que =spice.entity:subjectPronoun= =spice:history.gospels.Celebration.LateSultanate.!random="
+        ]
+      },
+      "ImmoralPractice": {
+        "EarlySultanate": [
+          "=spice:commonPhrases.worship.!random= de =spice:history.gospels.EarlySultanate.worshipObject.!random="
+        ],
+        "LateSultanate": [
+          "=spice:commonPhrases.worship.!random= de =spice:history.gospels.LateSultanate.worshipObject.!random="
+        ]
+      },
+      "HumblePractice": {
+        "EarlySultanate": [
+          "=spice:instancesOf.careFor.!random= =spice:history.gospels.EarlySultanate.objectNoun.!random|pluralize="
+        ],
+        "LateSultanate": [
+          "=spice:instancesOf.careFor.!random= =spice:history.gospels.LateSultanate.objectNoun.!random|pluralize="
+        ]
+      },
+      "RitualName": {
+        "EarlySultanate": [
+          "=spice:history.gospels.EarlySultanate.worshipObject.!random|capitalize= =spice:history.gospels.EarlySultanate.adjective.!random|capitalize="
+        ],
+        "LateSultanate": [
+          "=spice:history.gospels.LateSultanate.worshipObject.!random|capitalize= =spice:history.gospels.LateSultanate.adjective.!random|capitalize="
+        ]
+      },
+      "ObjectFoundBy": {
+        "EarlySultanate": [
+          "=spice:commonPhrases.rescued.!random= de um alto-forno de cristaço",
+          "libertado por tenazes de esmeralda",
+          "=spice:commonPhrases.found.!random= dentro de o(a) =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+          "=spice:commonPhrases.found.!random= dentro de o(a) =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+          "pescado da corrente do espaço-tempo",
+          "esfriado nos picos do vazio do universo primitivo"
+        ],
+        "LateSultanate": [
+          "=spice:commonPhrases.rescued.!random= por pescadores de minério do mar de lixo",
+          "=spice:commonPhrases.wrapped.!random= em uuflax",
+          "arrancado dos andares liminares de uma torre derrubada por xisto",
+          "=spice:commonPhrases.rescued.!random= de um aquário de percas",
+          "polido em um torno municipal",
+          "=spice:commonPhrases.wrapped.!random= em ur-filamento",
+          "=spice:commonPhrases.rescued.!random= das fogueiras do campanário"
+        ]
+      },
+      "Celebration": {
+        "EarlySultanate": [
+          "escalou os altos-fornos de cristaço",
+          "tocou o(a) =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+          "escalou o(a) =spice:history.gospels.EarlySultanate.location.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+          "nadou na corrente do espaço-tempo"
+        ],
+        "LateSultanate": [
+          "escalou os campanários em chamas",
+          "lançou um(a) =spice:objectNouns.!random= no mar de lixo",
+          "arrancou dos andares liminares de uma torre derrubada por xisto",
+          "despedaçou os aquários de percas",
+          "enrolou-se em ur-filamento",
+          "acendeu as fogueiras do campanário"
+        ]
+      },
+      "CivilizationActivity": {
+        "EarlySultanate": [
+          "provando teoremas obscuros",
+          "=spice:randomGerund.!random= o(a) =spice:history.gospels.EarlySultanate.worshipObject.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+          "=spice:randomGerund.!random= o(a) =spice:history.gospels.EarlySultanate.worshipObject.!random= =spice:history.gospels.EarlySultanate.adjective.!random=",
+          "invertendo o curso da corrente do espaço-tempo"
+        ],
+        "LateSultanate": [
+          "pescando no mar de lixo",
+          "arrancando espólios de torres derrubadas por xisto",
+          "acendendo as fogueiras do campanário",
+          "=spice:randomGerund.!random= o(a) =spice:history.gospels.LateSultanate.worshipObject.!random= =spice:history.gospels.LateSultanate.adjective.!random=",
+          "=spice:randomGerund.!random= o(a) =spice:history.gospels.LateSultanate.worshipObject.!random= =spice:history.gospels.LateSultanate.adjective.!random=",
+          "=spice:randomGerund.!random= o(a) =spice:history.gospels.LateSultanate.worshipObject.!random= =spice:history.gospels.LateSultanate.adjective.!random="
+        ]
+      }
+    },
+    "relics=": {
+      "names": [
+        "O(A) =spice:itemTypes.$itemType.!random|title= do(a) =spice:elements.$element.nouns.!random|title= =spice:adjectives.!random|title=",
+        "O(A) =spice:itemTypes.$itemType.!random|title= do(a) =spice:nouns.!random|title= =spice:elements.$element.adjectives.!random|title=",
+        "O(A) =spice:itemTypes.$itemType.!random|title= do(a) =spice:elements.$element.@professions.!random|title= =spice:adjectives.!random|title=",
+        "=person|title|'s= =spice:itemTypes.$itemType.!random|title= =spice:elements.$element.adjectives.!random|title=",
+        "=spice:itemTypes.$itemType.!random|title= =spice:elements.$element.adjectives.!random|title= de =creature.a.name's|strip=",
+        "=spice:itemTypes.$itemType.!random|title= de =creature.a.name's|strip=",
+        "=spice:nouns.!random|title=-=spice:nouns.!random|title=",
+        "=spice:nouns.!random|title= =spice:adjectives.!random|title="
+      ]
+    }
+  }
+}

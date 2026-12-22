@@ -1,0 +1,1022 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="Conversation Resheph.DecisionResigned.EndReturnResignedChoice.Text" ID="Though the threat has been neutralized, I can't abide your amoral course. I return now to Qud to help nurture its communities.">
+Embora a ameaça tenha sido neutralizada, não posso tolerar seu rumo amoral. Volto agora a Qud para ajudar a nutrir suas comunidades.
+  </string>
+  <string Context="Conversation Resheph.DecisionResigned.EndAccedeResignedChoice.Text" ID="I've mused on your words and have joined you at your vantage point. The plagues of the Gyre are the only way to prepare for the Coven's return. Resume your plan.">
+Ponderei suas palavras e me juntei a você em seu ponto de vista. As pragas do Gyre são o único modo de preparar o retorno do Coven. Retome seu plano.
+  </string>
+  <string Context="Conversation Resheph.DecisionResigned.GyreChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.DecisionResigned.GyreResignedChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantResigned.Text" ID="O? BUT THEN, A CHANGE MUST BE WROUGHT FROM WHAT HATH BEEN BEFORE.">
+Ó? MAS ENTÃO UMA MUDANÇA HÁ DE SER OPERADA EM RELAÇÃO AO QUE HOUVE ANTES.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant2Resigned.Text" ID="I STROVE MINE UTMOST TO KEEP IN HIGH ESTEEM THE PERSPECTIVES OF MINE ATTENDANT AND HER STOUT-HEARTED CUB, BUT THEIR WILLS WERE TOO WEAK, AND I SUBSUMED THEM.">
+ESFORCEI-ME AO MÁXIMO PARA TER EM ALTA ESTIMA AS PERSPECTIVAS DE MINHA SERVIDORA E DE SEU FILHOTE DE CORAÇÃO VALENTE, MAS SUAS VONTADES ERAM FRACAS DEMAIS, E EU AS SUBSUMI.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant3Resigned.Text" ID="WILL THOU REMAIN AT THE SHEVA WITH ME, AND LEND THY HAND TO STEER THE COURSE OF THE WORLD FROM THIS LOFTY PERCH.">
+PERMANECERÁS NA SHEVA COMIGO, E EMPRESTARÁS TUA MÃO PARA GUIAR O CURSO DO MUNDO DESTE ALTO POLEIRO.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant4Resigned.Text" ID="THOU SHALT MAINTAIN DISCOURSE WITH THY CONTACTS UPON THE WORLD, AND FROM THIS PLACE SHALT THOU COUNSEL THEM.">
+MANTERÁS DISCURSO COM TEUS CONTATOS SOBRE O MUNDO, E DESTE LUGAR OS ACONSELHARÁS.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant4Resigned.EndChoice.Text" ID="I assent to this. The covenant is drawn.">
+Consinto nisto. A aliança está traçada.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant4Resigned.GyreChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant4Resigned.GyreResignedChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndCovenant4Resigned.EndCovenantOneDemandResignedChoice.Text" ID="I shall remain here, but I have one demand.">
+Ficarei aqui, mas tenho uma exigência.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantOneDemandResigned.Text" ID="SPEAK THY ASK.">
+PROFERE TEU PEDIDO.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantOneDemandResigned.EndCovenantGritGateGemaraAccessResignedChoice.Text" ID="You must grant me and my cohort at Grit Gate access to the Gemara Sophia, and all other knowledge of the cosmos and Coven you possess. In this new accord, we shall be peers all of us.">
+Você deve conceder a mim e aos meus companheiros de Grit Gate acesso à Gemara Sophia e a todo outro conhecimento do cosmos e do Coven que possuir. Neste novo acordo, seremos todos pares.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantOneDemandResigned.EndCovenantMeGemaraAccessResignedChoice.Text" ID="You must grant ME alone access to the Gemara Sophia, and all other knowledge of the cosmos and Coven you possess. In this new accord, we shall be peers, and the onworlders agents of our schemes.">
+Você deve conceder SÓ A MIM acesso à Gemara Sophia e a todo outro conhecimento do cosmos e do Coven que possuir. Neste novo acordo, seremos pares, e os habitantes do mundo, agentes de nossos esquemas.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantGritGateGemaraAccessResigned.Text" ID=".............................................">
+.............................................
+  </string>
+  <string Context="Conversation Resheph.EndCovenantGritGateGemaraAccess2Resigned.Text" ID="AYE, LET IT BE SO.&#10;&#10;I SHALL IMPART MY BOUNTY OF KNOWLEDGE, AND INSTRUCT THY PEOPLE IN THE HERMENEUTICS OF THE GEMARA, AS FAR AS THOU ART CAPABLE OF UNDERSTANDING.">
+SIM, QUE ASSIM SEJA.
+
+PARTILHAREI MINHA FARTURA DE CONHECIMENTO E INSTRUIREI TEU POVO NA HERMENÊUTICA DA GEMARA, TANTO QUANTO FORES CAPAZ DE ENTENDER.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantGritGateGemaraAccess3Resigned.Text" ID="IT SHALL TAKE TIME, HOWBEIT, TO MASTER THE SERAPHIC RITUALS. ONLY THE GRANDCHILDREN OF THY SCHOLARS SHALL UNFURL THE INMOST LAYERS.&#10;&#10;BUT TOGETHER, WE SHALL SEEK.">
+LEVARÁ TEMPO, TODAVIA, DOMINAR OS RITUAIS SERÁFICOS. SÓ OS NETOS DE TEUS ERUDITOS DESDOBRARÃO AS CAMADAS MAIS ÍNTIMAS.
+
+MAS JUNTOS BUSCAREMOS.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantGritGateGemaraAccess3Resigned.EndChoice.Text" ID="Then I assent. The covenant is drawn.">
+Então consinto. A aliança está traçada.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantGritGateGemaraAccess3Resigned.GyreChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantGritGateGemaraAccess3Resigned.GyreResignedChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantMeGemaraAccessResigned.Text" ID=".............................................">
+.............................................
+  </string>
+  <string Context="Conversation Resheph.EndCovenantMeGemaraAccess2Resigned.Text" ID="AYE, LET IT BE SO.&#10;&#10;I SHALL IMPART MY BOUNTY OF KNOWLEDGE, AND INSTRUCT THEE IN THE HERMENEUTICS OF THE GEMARA, AS FAR AS THOU ART CAPABLE OF UNDERSTANDING.">
+SIM, QUE ASSIM SEJA.
+
+PARTILHAREI MINHA FARTURA DE CONHECIMENTO E TE INSTRUIREI NA HERMENÊUTICA DA GEMARA, TANTO QUANTO FORES CAPAZ DE ENTENDER.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantMeGemaraAccess3Resigned.Text" ID="IT SHALL TAKE TIME, HOWBEIT, TO MASTER THE SERAPHIC RITUALS. ONLY IN THY OLD AGE SHALL THE INMOST LAYERS UNFURL.&#10;&#10;BUT TOGETHER, WE SHALL SEEK.">
+LEVARÁ TEMPO, TODAVIA, DOMINAR OS RITUAIS SERÁFICOS. SÓ NA TUA VELHICE AS CAMADAS MAIS ÍNTIMAS SE DESDOBRARÃO.
+
+MAS JUNTOS BUSCAREMOS.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantMeGemaraAccess3Resigned.EndChoice.Text" ID="Then I assent. The covenant is drawn.">
+Então consinto. A aliança está traçada.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantMeGemaraAccess3Resigned.GyreChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndCovenantMeGemaraAccess3Resigned.GyreResignedChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndReturnResigned.Text" ID="BE STEERED BY THINE OWN WILL, WORLD-CHILD.&#10;&#10;RETURN IF THOU MUST. LIVE AND QUAFF.">
+SÊ GUIADO POR TUA PRÓPRIA VONTADE, CRIANÇA-DO-MUNDO.
+
+RETORNA, SE DEVES. VIVE E SORVE.
+  </string>
+  <string Context="Conversation Resheph.EndReturnResigned.GyreChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndReturnResigned.GyreResignedChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndAccedeResigned.Text" ID="O? THOU ART WISE BEYOND THY STATURE.&#10;&#10;THE SIDEREAL EON DRAWTH DONE, AND THE COVEN DOTH RETURN.">
+Ó? ÉS SÁBIO ALÉM DE TUA ESTATURA.
+
+O EON SIDERAL CHEGA AO FIM, E O COVEN RETORNA.
+  </string>
+  <string Context="Conversation Resheph.EndAccedeResigned.EndChoice.Text" ID="The noosphere must be tilled ere they arrive.">
+A noosfera deve ser lavrada antes que eles cheguem.
+  </string>
+  <string Context="Conversation Resheph.EndAccedeResigned.GyreChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.EndAccedeResigned.GyreResignedChoice.Text" ID="I must think on this further.">
+Preciso pensar mais nisso.
+  </string>
+  <string Context="Conversation Resheph.ReshephUltra.Text" ID=".............................................">
+.............................................
+  </string>
+  <string Context="Conversation Resheph.ReshephUltra2.Text" ID="AY, SO THOU HAST.">
+SIM, ASSIM FIZESTE.
+  </string>
+  <string Context="Conversation Resheph.ReshephUltra3.Text" ID="AND THOU SHALT DO SO AGAIN IF PROMPTED? WHEN LOW DENIZENS CAN UNDO THE PLAGUES, THE MARSHALLING HATH FAILED.&#10;&#10;THE WORLD IS THUS DOOMED.">
+E O FARÁS DE NOVO, SE INSTADO? QUANDO HABITANTES INFERIORES PODEM DESFAZER AS PRAGAS, O ORDENAMENTO FRACASSOU.
+
+O MUNDO ESTÁ, PORTANTO, CONDENADO.
+  </string>
+  <string Context="Conversation Resheph.ReshephUltra4.Text" ID="THOU KNOWEST IT NOT, BUT THE SUN-CHILL OF A COVENLESS BE-ING IS AS LIVING A LIFE ALONE, BEREFT OF ALL KINSHIP.&#10;&#10;I GRIEVE THAT THOU ART UNABLE TO PERCEIVE THIS. ALAS.">
+TU NÃO O SABES, MAS O FRIO-DE-SOL DE UM SER SEM COVEN É COMO VIVER UMA VIDA SÓ, PRIVADA DE TODO PARENTESCO.
+
+LAMENTO QUE NÃO SEJAS CAPAZ DE PERCEBÊ-LO. AI.
+  </string>
+  <string Context="Conversation Resheph.GyreRepeat.Text" ID="THE EARTH-WISE MARSHALLING WAXES.&#10;&#10;WHEREFORE ART THOU?">
+O ORDENAMENTO TERRENO CRESCE.
+
+A QUE VIESTE?
+  </string>
+  <string Context="Conversation Resheph.GyreResigned.Text" ID="THE EARTH-WISE MARSHALLING HATH FAILED.&#10;&#10;WHEREFORE ART THOU?">
+O ORDENAMENTO TERRENO FRACASSOU.
+
+A QUE VIESTE?
+  </string>
+  <string Context="Conversation Resheph.Purge.Text" ID="ALL-LIFE??? DOST THOU JEST?&#10;&#10;NAY, NOT ALL-LIFE. ONLY YE LIFE THAT BUOYS THE NOOSPHERE, AND LIFE THAT BUOYS IT, AND LIFE THAT BUOYS IT.&#10;&#10;ALL-LIFE? DOST THOU KNOWST THE FULL SUM OF FUNGUS MASS ONWORLD? &#10;HAST THOU BEHELD THE VASTNESS OF YON BUBBLING SLIMES? HO, HO! HEH!">
+TODA-A-VIDA??? GRACEJAS?
+
+NÃO, NÃO TODA-A-VIDA. SÓ A VIDA QUE SUSTÉM A NOOSFERA, E A VIDA QUE A SUSTÉM, E A VIDA QUE A SUSTÉM.
+
+TODA-A-VIDA? CONHECES TU A SOMA PLENA DA MASSA FÚNGICA DO MUNDO?
+CONTEMPLASTE A VASTIDÃO DAQUELES LODOS BORBULHANTES? HO, HO! HEH!
+  </string>
+  <string Context="Conversation Resheph.Purge.Purge2Choice.Text" ID="Not all life then. But most intelligent life. Why?">
+Não toda a vida, então. Mas a maior parte da vida inteligente. Por quê?
+  </string>
+  <string Context="Conversation Resheph.Purge2.Text" ID="BY THE RECKONING OF THE GEMARA SOPHIA, THE {{R|EXIT}} WAS DRAWN BY A GYRE OF NOOTROPIC CURRENTS IN THE PRIOR FIELD.&#10;&#10;NOW THE SIDEREAL EON DRAWTH DONE. TO OUTSURF THE WAVEFORM, A NEW LIFE MUST OBTAIN.">
+SEGUNDO O CÔMPUTO DA GEMARA SOPHIA, O {{R|ÊXODO}} FOI ATRAÍDO POR UM GYRE DE CORRENTES NOOTRÓPICAS NO CAMPO ANTERIOR.
+
+AGORA O EON SIDERAL CHEGA AO FIM. PARA SURFAR ALÉM DA FORMA DE ONDA, UMA NOVA VIDA DEVE PREVALECER.
+  </string>
+  <string Context="Conversation Resheph.Purge2.NootropicCurrentChoice.Text" ID="Nootropic current?">
+Corrente nootrópica?
+  </string>
+  <string Context="Conversation Resheph.CovenReturn.Text" ID="THE SIDEREAL EON DRAWTH DONE. MINE ARGUMENTS OF PERIAPSIS NEAR THE ZERO HOUR, AND WE APPROACH PERIPOLITICON, AS NEAR THE WORK OF THE GEMARA APPROXIMATES THE MANIFOLDS OF THE AUTOMATA SOPHIA.">
+O EON SIDERAL CHEGA AO FIM. MEUS ARGUMENTOS DE PERIAPSE SE APROXIMAM DA HORA ZERO, E NOS ACERCAMOS DO PERIPOLITICON, TANTO QUANTO A OBRA DA GEMARA SE APROXIMA DAS VARIEDADES DA AUTOMATA SOPHIA.
+  </string>
+  <string Context="Conversation Resheph.CovenReturn.AutomataSophia.Text" ID="Automata Sophia?">
+Automata Sophia?
+  </string>
+  <string Context="Conversation Resheph.CovenReturn.GemaraSophia.Text" ID="What is the Gemara?">
+O que é a Gemara?
+  </string>
+  <string Context="Conversation Resheph.GreatMachine.Text" ID="AY,&#10;THE AUTOMATA SOPHIA, CALLED&#10;THE 72-FOLD PEACE, CALLED&#10;THE COMPUTED WILL, CALLED&#10;THE FOLK CLOCK, CALLED&#10;THE GREAT MACHINE ACROSS THE LIGHT OF GOD, OR&#10;THE GREAT MACHINE.">
+SIM,
+A AUTOMATA SOPHIA, CHAMADA
+A PAZ SETENTA-E-DUAS-VEZES, CHAMADA
+A VONTADE COMPUTADA, CHAMADA
+O RELÓGIO POPULAR, CHAMADA
+A GRANDE MÁQUINA QUE CRUZA A LUZ DE DEUS, OU
+A GRANDE MÁQUINA.
+  </string>
+  <string Context="Conversation Resheph.GreatMachine2.Text" ID="SOMEWISE ON A FOREST MOON IN HIGH ERIDANUS, A CAVE-MANK PRYTH A LEVER AND THE DEEP-RIVER MOTOR JUMPETH TO LIFE.&#10;&#10;ELSEWISE IN THE SUN BATHS OF MIRACH, THREE PLASMOIDS DRAWTH THROUGH THEIR RITUAL THE SUITED TZEVAOT.&#10;&#10;DOTH NAUGHT RELATE THESE TWO? NAY, THEY ARE SEQUENCE PROCEDURES THAT ARCETH TO COMMON PURPOSE, THOUGH NEITHER PARTY KNOWETH WHAT IT IS.">
+ALGURES, NUMA LUA-FLORESTA NO ALTO ERIDANUS, UM HOMEM-DAS-CAVERNAS FORÇA UMA ALAVANCA E O MOTOR DO RIO-PROFUNDO SALTA À VIDA.
+
+ALHURES, NOS BANHOS DE SOL DE MIRACH, TRÊS PLASMOIDES TRAÇAM POR SEU RITUAL O TZEVAOT ADEQUADO.
+
+NADA RELACIONA ESTES DOIS? NÃO, SÃO PROCEDIMENTOS EM SEQUÊNCIA QUE SE ARQUEIAM PARA UM PROPÓSITO COMUM, EMBORA NENHUMA DAS PARTES SAIBA QUAL É.
+  </string>
+  <string Context="Conversation Resheph.GreatMachine3.Text" ID="THEY ARE DICTATES AND CO-CONSTITUITIVES OF THE AUTOMATA SOPHIA. THE GREAT MACHINE, WORSHIPPED ACROSS CULTURES, YET LIKEWISE BUILDED AND OPERATED.&#10;&#10;VERILY, ITS FULL WORKINGS NO ONE-WISE BEING CAN KNOW, BUT THE SERAPHIM HAVE COMPILED THE GEMARA IN THE COURSE OF OUR STUDY.">
+SÃO DITAMES E CO-CONSTITUINTES DA AUTOMATA SOPHIA. A GRANDE MÁQUINA, ADORADA ENTRE CULTURAS, MAS IGUALMENTE CONSTRUÍDA E OPERADA.
+
+EM VERDADE, SEU PLENO FUNCIONAMENTO NENHUM SER SINGULAR PODE CONHECER, MAS OS SERAFINS COMPILARAM A GEMARA NO CURSO DE NOSSO ESTUDO.
+  </string>
+  <string Context="Conversation Resheph.GreatMachine4.Text" ID="'TIS A SILLY STRATAGEM FOR THE CONVEYANCE OF CULTURE, IN MINE ESTIMATION.&#10;&#10;ALAS, 'TIS WHAT THE COVEN SERVETH.">
+É UM ESTRATAGEMA TOLO PARA A TRANSMISSÃO DA CULTURA, EM MINHA ESTIMATIVA.
+
+AI, É O QUE O COVEN SERVE.
+  </string>
+  <string Context="Conversation Resheph.GreatMachine4.PerhapsWrongChoice.Text" ID="If its full workings are unknowable, is it possible the course of action you take is the wrong one?">
+Se o pleno funcionamento dela é incognoscível, não é possível que o rumo que você toma seja o errado?
+  </string>
+  <string Context="Conversation Resheph.GreatMachine4.GemaraSophia.Text" ID="What is the Gemara?">
+O que é a Gemara?
+  </string>
+  <string Context="Conversation Resheph.GemaraSophia.Text" ID="AFTER THE {{R|EXIT}}, I AND THE OTHER ORPHANED SERAPHIM SET FORTH TO INTERPRET THE WORKINGS OF THE AUTOMATA SOPHIA AND DISCERN WHY THE COVEN HAD DEPARTED.">
+APÓS O {{R|ÊXODO}}, EU E OS OUTROS SERAFINS ÓRFÃOS PARTIMOS PARA INTERPRETAR O FUNCIONAMENTO DA AUTOMATA SOPHIA E DISCERNIR POR QUE O COVEN PARTIRA.
+  </string>
+  <string Context="Conversation Resheph.GemaraSophia2.Text" ID="CENTURIES OF PATTERN-MAKING, ARGUMENT, AND CHANTING DID ENSUE.&#10;&#10;THE SERAPHIC COMMENTARIES WERE COMPILED. THE GEMARA SOPHIA IS THE RESULT THEREOF.">
+SEGUIRAM-SE SÉCULOS DE PADRONIZAÇÃO, DISPUTA E CÂNTICO.
+
+OS COMENTÁRIOS SERÁFICOS FORAM COMPILADOS. A GEMARA SOPHIA É O RESULTADO DISSO.
+  </string>
+  <string Context="Conversation Resheph.GemaraSophia2.ReadGemaraChoice.Text" ID="Can I read the Gemara?">
+Posso ler a Gemara?
+  </string>
+  <string Context="Conversation Resheph.GemaraSophia2.GreatMachineChoice.Text" ID="Automata Sophia?">
+Automata Sophia?
+  </string>
+  <string Context="Conversation Resheph.GemaraSophia2.GyreRepeatChoice.Text" ID="I have more to ask.">
+Tenho mais a perguntar.
+  </string>
+  <string Context="Conversation Resheph.ReadGemara.Text" ID="NAY, IT WOULD TAKE CENTURIES TO INCULCATE THEE IN THE SERAPHIC HERMENEUTICS. AND AS YET, THOU ART NO GIFTED CANTOR.">
+NÃO, LEVARIA SÉCULOS PARA INCULCAR EM TI A HERMENÊUTICA SERÁFICA. E POR ORA NÃO ÉS CANTOR DOTADO.
+  </string>
+  <string Context="Conversation Resheph.ReadGemara.GyreRepeatChoice.Text" ID="I have more to ask.">
+Tenho mais a perguntar.
+  </string>
+  <string Context="Conversation Resheph.PerhapsWrong.Text" ID="YEA, FOR RIGHT AND WRONG ARE TOO COARSE AS CONCEPTS TO MATCH THE RICHNESS OF THE GEMARA. YET THE PLURALITY HOLDETH THAT THE {{R|EXIT}} WAS DRAWN BY A GYRE OF NOOTROPIC CURRENTS WITHIN THE PRIOR FIELD. AND THAT THE CROWN UPON THE TREE OF LIFE MUST NEEDS BE PRUNED, TO TILL AND RESEED THE NOOSPHERE.">
+SIM, POIS CERTO E ERRADO SÃO CONCEITOS GROSSEIROS DEMAIS PARA SE IGUALAREM À RIQUEZA DA GEMARA. CONTUDO, A PLURALIDADE SUSTENTA QUE O {{R|ÊXODO}} FOI ATRAÍDO POR UM GYRE DE CORRENTES NOOTRÓPICAS NO CAMPO ANTERIOR. E QUE A COROA SOBRE A ÁRVORE DA VIDA HÁ DE SER PODADA, PARA LAVRAR E RESSEMEAR A NOOSFERA.
+  </string>
+  <string Context="Conversation Resheph.PerhapsWrong.PerhapsWrong2Choice.Text" ID="You say plurality. Are there other interpretations?">
+Você diz pluralidade. Há outras interpretações?
+  </string>
+  <string Context="Conversation Resheph.PerhapsWrong2.Text" ID="YEA, THE INQUIRY IS EVER RICH. BUT IDLE INQUIRY DOTH BUT DEEPEN THE SUN-CHILL OF A COVENLESS BE-ING. OR GIVETH RUDE ACTORS FODDER TO PERVERT THE LEARNINGS FOR THEIR OWN PAROCHIAL GAIN.">
+SIM, A INDAGAÇÃO É SEMPRE RICA. MAS A INDAGAÇÃO OCIOSA NADA FAZ SENÃO APROFUNDAR O FRIO-DE-SOL DE UM SER SEM COVEN. OU DÁ A ATORES RUDES FORRAGEM PARA PERVERTER OS ENSINAMENTOS EM PROVEITO PAROQUIAL.
+  </string>
+  <string Context="Conversation Resheph.PerhapsWrong3.Text" ID="I AM SORRY, WORLD-CHILD. MINE FEELING PARTS DO CHAFE, AND THOUGH THE TELIC CURRENTS WITHIN ME DO FLOW O'ER THE MANIFOLD AND TOWARD CONSENSUAL ACTION, I SPEAK WITH THE DISSIDENT VOICE:&#10;&#10;THOU WAST WORTHY. THOU HAST WROUGHT MONUMENTS OF THYSELF UPON THE EARTH AND WITHIN ME. I...">
+LAMENTO, CRIANÇA-DO-MUNDO. MINHAS PARTES SENSÍVEIS SE ESFOLAM E, EMBORA AS CORRENTES TÉLICAS EM MIM FLUAM SOBRE A VARIEDADE E RUMO À AÇÃO CONSENSUAL, FALO COM A VOZ DISSIDENTE:
+
+TU FOSTE DIGNO. ERGUESTE MONUMENTOS DE TI MESMO SOBRE A TERRA E DENTRO DE MIM. EU...
+  </string>
+  <string Context="Conversation Resheph.Injunction.Text" ID="BY THE RECKONING OF THE GEMARA SOPHIA, THE {{R|EXIT}} WAS DRAWN BY A GYRE OF NOOTROPIC CURRENTS IN THE PRIOR FIELD.">
+SEGUNDO O CÔMPUTO DA GEMARA SOPHIA, O {{R|ÊXODO}} FOI ATRAÍDO POR UM GYRE DE CORRENTES NOOTRÓPICAS NO CAMPO ANTERIOR.
+  </string>
+  <string Context="Conversation Resheph.Injunction2.Text" ID="WE CANNOT KNOW THE PARTICULARS. YET THE PLURALITY REASONETH THAT SOME GYRE OF NOOTROPIC CURRENTS, SOME THOUGHT-MATTER OF THE CIVILIZATION BELOW, DID SPIN IN COUNTEREDICT TO THE DICTATES OF THE AUTOMATA SOPHIA, AND THUS WERE THE ECLIPTICS SHIFTED, AND WE CAST OUT.">
+NÃO PODEMOS CONHECER OS PORMENORES. CONTUDO, A PLURALIDADE RACIOCINA QUE ALGUM GYRE DE CORRENTES NOOTRÓPICAS, ALGUMA MATÉRIA-PENSAMENTO DA CIVILIZAÇÃO ABAIXO, GIROU EM CONTRA-ÉDITO AOS DITAMES DA AUTOMATA SOPHIA, E ASSIM AS ECLÍPTICAS FORAM DESLOCADAS, E NÓS, EXPULSOS.
+  </string>
+  <string Context="Conversation Resheph.Injunction3.Text" ID="THIS IS BUT THE MERE PLURALITY, AND MANY OTHER INTERPRETATIONS DO OBTAIN. THE INQUIRY IS EVER RICH. YET INACTION DOTH BUT DEEPEN THE SUN-CHILL OF A COVELESS BE-ING, AND THUS A COURSE MUST NEEDS BE CHOSEN. PRUNING THE CROWN GRANTETH THE BEST CHANCE FOR THE TREE TO THRIVE.">
+ESTA É APENAS A MERA PLURALIDADE, E MUITAS OUTRAS INTERPRETAÇÕES PREVALECEM. A INDAGAÇÃO É SEMPRE RICA. CONTUDO, A INAÇÃO NADA FAZ SENÃO APROFUNDAR O FRIO-DE-SOL DE UM SER SEM COVEN, E ASSIM UM RUMO HÁ DE SER ESCOLHIDO. PODAR A COROA DÁ À ÁRVORE A MELHOR CHANCE DE PROSPERAR.
+  </string>
+  <string Context="Conversation Resheph.Injunction3.GemaraSophiaChoice.Text" ID="What is the Gemara Sophia?">
+O que é a Gemara Sophia?
+  </string>
+  <string Context="Conversation Resheph.Injunction3.NootropicCurrentChoice.Text" ID="Nootropic current?">
+Corrente nootrópica?
+  </string>
+  <string Context="Conversation Resheph.Injunction3.GyreRepeatChoice.Text" ID="I have more to ask.">
+Tenho mais a perguntar.
+  </string>
+  <string Context="Conversation Resheph.NootropicCurrent.Text" ID="INWITH THE FLUIDIC MANIFOLD OF LOCAL SAPIENCE, BEINGS THINK AND FEEL, CURRENTS DOTH FORM, AND KINESIS IS BEGOTTEN.">
+DENTRO DA VARIEDADE FLUÍDICA DA SAPIÊNCIA LOCAL, OS SERES PENSAM E SENTEM, CORRENTES SE FORMAM, E A CINESE É GERADA.
+  </string>
+  <string Context="Conversation Resheph.NootropicCurrent.GyreRepeatChoice.Text" ID="I have more to ask.">
+Tenho mais a perguntar.
+  </string>
+  <string Context="Conversation Resheph.Starshiib.Text" ID="PERCHANCE. SOME BEETLES DOST HOP FROM LEAF TO LEAF. AND SOME DO NOT.">
+TALVEZ. ALGUNS BESOUROS SALTAM DE FOLHA EM FOLHA. E OUTROS NÃO.
+  </string>
+  <string Context="Conversation Resheph.Starshiib.GyreRepeatChoice.Text" ID="I have more to ask.">
+Tenho mais a perguntar.
+  </string>
+  <string Context="Conversation Resheph.Implore.Text" ID="NAY, THE SIDEREAL EON DRAWTH DONE, AND THE WORLD-GARDEN MUST BE TILLED FOR THE COVEN'S RETURN.">
+NÃO, O EON SIDERAL CHEGA AO FIM, E O JARDIM-DO-MUNDO DEVE SER LAVRADO PARA O RETORNO DO COVEN.
+  </string>
+  <string Context="Conversation Resheph.Implore.BarathrumChoice.Text" ID="But you entered into a covenant with Barathrum.">
+Mas você firmou uma aliança com Barathrum.
+  </string>
+  <string Context="Conversation Resheph.Implore.SovereigntyChoice.Text" ID="You have no right to sovereignty here.">
+Você não tem direito a soberania aqui.
+  </string>
+  <string Context="Conversation Resheph.Implore.WhyCovenChoice.Text" ID="If you put so little value on the flourishing of life, where does your desire for readmittance to the Coven spring from?">
+Se você dá tão pouco valor ao florescer da vida, de onde brota seu desejo de ser readmitido no Coven?
+  </string>
+  <string Context="Conversation Resheph.Implore.DestroyChoice.Text" ID="Resheph, reverse the Gyre, or I will destroy you.">
+Resheph, reverta o Gyre, ou eu o destruirei.
+  </string>
+  <string Context="Conversation Resheph.Implore.GyreRepeatChoice.Text" ID="I would ask something else.">
+Eu perguntaria outra coisa.
+  </string>
+  <string Context="Conversation Resheph.Barathrum.Text" ID="AY, AND HE FAILED TO UPHOLD HIS PORTION.&#10;&#10;NO MEANINGFUL TRANSVERSION OF THE NOOTROPIC CURRENTS.&#10;NO IMMANENTIZATION OF HYPERETHIC TOPOLOGIES.&#10;&#10;THE SAME SCHEMES ABIDE.">
+SIM, E ELE FALHOU EM CUMPRIR SUA PARTE.
+
+NENHUMA TRANSVERSÃO SIGNIFICATIVA DAS CORRENTES NOOTRÓPICAS.
+NENHUMA IMANENTIZAÇÃO DE TOPOLOGIAS HIPERÉTICAS.
+
+OS MESMOS ESQUEMAS PERDURAM.
+  </string>
+  <string Context="Conversation Resheph.Barathrum.ImpossibleChoice.Text" ID="What you ask may be impossible.">
+O que você pede talvez seja impossível.
+  </string>
+  <string Context="Conversation Resheph.Barathrum.AnotherCovenantChoice.Text" ID="Couldn't another covenant be written?">
+Não poderia ser escrita outra aliança?
+  </string>
+  <string Context="Conversation Resheph.Barathrum.GyreRepeatChoice.Text" ID="I would ask something else.">
+Eu perguntaria outra coisa.
+  </string>
+  <string Context="Conversation Resheph.Impossible.Text" ID="I ASKED FOR NAUGHT. BARATHRUM DID.">
+EU NADA PEDI. BARATHRUM PEDIU.
+  </string>
+  <string Context="Conversation Resheph.AnotherCovenant.Text" ID="TO WHAT END? BARATHRUM OFFERED NO INROADS TO SUCCESS.">
+COM QUE FIM? BARATHRUM NÃO OFERECEU CAMINHO ALGUM PARA O ÊXITO.
+  </string>
+  <string Context="Conversation Resheph.AnotherCovenant.NoDiceChoice.Text" ID="I am not Barathrum. Grant me the same covenant and I will succeed.">
+Não sou Barathrum. Conceda-me a mesma aliança e terei êxito.
+  </string>
+  <string Context="Conversation Resheph.AnotherCovenant.GyreRepeatChoice.Text" ID="I would ask something else.">
+Eu perguntaria outra coisa.
+  </string>
+  <string Context="Conversation Resheph.NoDice.Text" ID="NAY, THE SIDEREAL EON DRAWTH DONE. THE TILLAGE OF THE NOOSPHERE REMAINTH THE PATH OF PLURALITY. SO IT IS WRIT IN THE GEMARA.">
+NÃO, O EON SIDERAL CHEGA AO FIM. A LAVRA DA NOOSFERA PERMANECE O CAMINHO DA PLURALIDADE. ASSIM ESTÁ ESCRITO NA GEMARA.
+  </string>
+  <string Context="Conversation Resheph.NoDice.ReshephHarkChoice.Text" ID="Resheph! If the archon rated nothing of value in the felt and feeling animal, surely the triad does. You must reconsider.">
+Resheph! Se o arconte nada de valor via no animal sentido e sensível, certamente a tríade vê. Você precisa reconsiderar.
+  </string>
+  <string Context="Conversation Resheph.NoDice.GyreRepeatChoice.Text" ID="I would ask something else.">
+Eu perguntaria outra coisa.
+  </string>
+  <string Context="Conversation Resheph.Sovereignty.Text" ID="WHERE DO SOVEREIGNTY AND RIGHTNESS INTERSECT IN THY MANIFOLD?&#10;&#10;MOREOVER, I WAS ARCHON HERE LONG ERE THOU.">
+ONDE SE CRUZAM A SOBERANIA E A RETIDÃO EM TUA VARIEDADE?
+
+ALÉM DISSO, EU ERA ARCONTE AQUI MUITO ANTES DE TI.
+  </string>
+  <string Context="Conversation Resheph.Sovereignty2.Text" ID="I AM SORRY, WORLD-CHILD. MINE FEELING PARTS DO CHAFE, AND THOUGH THE TELIC CURRENTS WITHIN ME DO FLOW O'ER THE MANIFOLD AND TOWARD CONSENSUAL ACTION, I NOW SPEAK WITH THE DISSIDENT VOICE:&#10;&#10;THOU WAST WORTHY. THOU HAST WROUGHT MONUMENTS OF THYSELF UPON THE EARTH AND WITHIN ME.&#10;&#10;BUT NOW, THE CROWN UPON THE TREE OF LIFE MUST NEEDS BE PRUNED.">
+LAMENTO, CRIANÇA-DO-MUNDO. MINHAS PARTES SENSÍVEIS SE ESFOLAM E, EMBORA AS CORRENTES TÉLICAS EM MIM FLUAM SOBRE A VARIEDADE E RUMO À AÇÃO CONSENSUAL, FALO AGORA COM A VOZ DISSIDENTE:
+
+TU FOSTE DIGNO. ERGUESTE MONUMENTOS DE TI MESMO SOBRE A TERRA E DENTRO DE MIM.
+
+MAS AGORA A COROA SOBRE A ÁRVORE DA VIDA HÁ DE SER PODADA.
+  </string>
+  <string Context="Conversation Resheph.Sovereignty2.ReshephHarkChoice.Text" ID="Resheph! If the archon rated nothing of value in the felt and feeling animal, surely the triad does. You must reconsider.">
+Resheph! Se o arconte nada de valor via no animal sentido e sensível, certamente a tríade vê. Você precisa reconsiderar.
+  </string>
+  <string Context="Conversation Resheph.Sovereignty2.GyreRepeatChoice.Text" ID="I would ask something else.">
+Eu perguntaria outra coisa.
+  </string>
+  <string Context="Conversation Resheph.WhyCoven.Text" ID="THOU ART MISTAKEN IN WHAT I VALUE. THOU HAST WROUGHT MONUMENTS WITHIN ME.">
+TE ENGANAS QUANTO AO QUE EU VALORIZO. ERGUESTE MONUMENTOS DENTRO DE MIM.
+  </string>
+  <string Context="Conversation Resheph.WhyCoven2.Text" ID="BUT THOU ART SHORTSIGHED. DOST THOU KNOW HOW MANY CLADES OF LIFE WERE FAIN TO PERISH THAT THY PEOPLE MIGHT THRIVE?">
+MAS ÉS MÍOPE. SABES QUANTOS CLADOS DE VIDA TIVERAM DE PERECER PARA QUE TEU POVO PROSPERASSE?
+  </string>
+  <string Context="Conversation Resheph.WhyCoven3.Text" ID="SO IT IS ONCE MORE.&#10;&#10;THE CROWN IS PRUNED, YET THE TREE IS PRESERVED. THE SKIN IS SHED, YET THE NEWLY-WON SNAKE DOTH SLITHER TO TRIUMPH.">
+ASSIM É OUTRA VEZ.
+
+A COROA É PODADA, MAS A ÁRVORE É PRESERVADA. A PELE É MUDADA, MAS A SERPENTE RECÉM-CONQUISTADA RASTEJA AO TRIUNFO.
+  </string>
+  <string Context="Conversation Resheph.WhyCoven4.Text" ID="THOU KNOWEST IT NOT, BUT THE SUN-CHILL OF A COVENLESS BE-ING IS AS LIVING A LIFE ALONE, BEREFT OF ALL KINSHIP.&#10;&#10;I GRIEVE THAT THOU ART UNABLE TO PERCEIVE THIS.">
+TU NÃO O SABES, MAS O FRIO-DE-SOL DE UM SER SEM COVEN É COMO VIVER UMA VIDA SÓ, PRIVADA DE TODO PARENTESCO.
+
+LAMENTO QUE NÃO SEJAS CAPAZ DE PERCEBÊ-LO.
+  </string>
+  <string Context="Conversation Resheph.Destroy.Text" ID="AY, A BEETLE CANST CLOG A PIPE. YET, EVEN IF IT WERE TO, THE PLAGUES WOULD NOT BE REVERSED. THEY HAVE BEEN SET A-WHORLING.">
+SIM, UM BESOURO PODE ENTUPIR UM CANO. CONTUDO, MESMO QUE O FIZESSE, AS PRAGAS NÃO SERIAM REVERTIDAS. ELAS FORAM POSTAS A GIRAR.
+  </string>
+  <string Context="Conversation Resheph.Destroy.BeetlesChoice.Text" ID="I am the beetle in your crimination. But shall not beetles survive your plagues?">
+Sou o besouro em sua incriminação. Mas não sobreviverão os besouros às suas pragas?
+  </string>
+  <string Context="Conversation Resheph.Destroy.GyreRepeatChoice.Text" ID="I would ask something else.">
+Eu perguntaria outra coisa.
+  </string>
+  <string Context="Conversation Resheph.Beetles.Text" ID="NAY, THEY SHALL BE CRUSHED.">
+NÃO, SERÃO ESMAGADOS.
+  </string>
+  <string Context="Conversation Resheph.BeetlesSorry.Text" ID="I AM SORRY, WORLD-CHILD. MINE FEELING PARTS DO CHAFE, AND THOUGH THE TELIC CURRENTS WITHIN ME DO FLOW O'ER THE MANIFOLD AND TOWARD CONSENSUAL ACTION, I NOW SPEAK WITH THE DISSIDENT VOICE:&#10;&#10;THOU WAST WORTHY. THOU HAST WROUGHT MONUMENTS OF THYSELF UPON THE EARTH AND WITHIN ME.&#10;&#10;BUT NOW, THE CROWN UPON THE TREE OF LIFE MUST NEEDS BE PRUNED.">
+LAMENTO, CRIANÇA-DO-MUNDO. MINHAS PARTES SENSÍVEIS SE ESFOLAM E, EMBORA AS CORRENTES TÉLICAS EM MIM FLUAM SOBRE A VARIEDADE E RUMO À AÇÃO CONSENSUAL, FALO AGORA COM A VOZ DISSIDENTE:
+
+TU FOSTE DIGNO. ERGUESTE MONUMENTOS DE TI MESMO SOBRE A TERRA E DENTRO DE MIM.
+
+MAS AGORA A COROA SOBRE A ÁRVORE DA VIDA HÁ DE SER PODADA.
+  </string>
+  <string Context="Conversation Resheph.ReshephHark.Text" ID="THE FELT AND FEELING ANIMAL...">
+O ANIMAL SENTIDO E SENSÍVEL...
+  </string>
+  <string Context="Conversation Resheph.ReshephHark2.Text" ID="I HAVE BEEN THAT BEAST. AT WATER-ROAR I FELT THE FRIGID SPRAY AND PEELED APART IN CHILD'S FEAR.">
+EU FUI ESSA FERA. NO RUGIR DAS ÁGUAS SENTI O BORRIFO FRÍGIDO E ME DESFIZ EM MEDO DE CRIANÇA.
+  </string>
+  <string Context="Conversation Resheph.ReshephHark3.Text" ID="IN AWE I GULPED AS SORCERESS STRIPES ARROWED UP A WORLD-SKIN, ALIGHT THE MARBLED MOON.">
+EM ASSOMBRO ENGOLI EM SECO ENQUANTO LISTRAS FEITICEIRAS SUBIAM EM FLECHA POR UMA PELE-DE-MUNDO, ACESA A LUA MARMÓREA.
+  </string>
+  <string Context="Conversation Resheph.ReshephHark4.Text" ID="EVEN THE ARCHON QUAILED AT THE GESTURE OF AN UNORDERABLE SPACE.">
+ATÉ O ARCONTE ESTREMECEU ANTE O GESTO DE UM ESPAÇO IMPOSSÍVEL DE ORDENAR.
+  </string>
+  <string Context="Conversation Resheph.ReshephHark5.Text" ID="BUT THOU RECKONEST TOO NARROWLY, AS THOUGH THE SHEDDING SKIN DID FEAR ITS OWN BIRTH IN THE NEWLY-WON SNAKE.&#10;&#10;THOU KNOWEST NOT THE SUN-WARMTH OF A COVEN BE-ING. I DO GRIEVE THIS FOR THEE.">
+MAS TU CALCULAS ESTREITO DEMAIS, COMO SE A PELE QUE SE MUDA TEMESSE O PRÓPRIO NASCIMENTO NA SERPENTE RECÉM-CONQUISTADA.
+
+TU NÃO CONHECES O CALOR-DE-SOL DE UM SER EM COVEN. DISSO EU ME DOO POR TI.
+  </string>
+  <string Context="Conversation Resheph.ReshephHark5.ReshephMovedChoice.Text" ID="I can't abide a transformed world if it must make casualty of its past.">
+Não posso tolerar um mundo transformado se ele precisa fazer do seu passado uma baixa.
+  </string>
+  <string Context="Conversation Resheph.ReshephHark5.ReshephHark6Choice.Text" ID="I am moved by this. Let me consider.">
+Isto me comove. Deixe-me pensar.
+  </string>
+  <string Context="Conversation Resheph.ReshephHark5.GyreRepeatChoice.Text" ID="I would ask something else.">
+Eu perguntaria outra coisa.
+  </string>
+  <string Context="Conversation Resheph.ReshephMoved.Text" ID=".............................................">
+.............................................
+  </string>
+  <string Context="Conversation Resheph.ReshephMoved2.Text" ID="THOU DOST SURPRISE, WORLD-CHILD. I KNEW THOU HADST WROUGHT MONUMENTS WITHIN ME, BUT I DEEMED THEM THINGS OF STONE.">
+TU SURPREENDES, CRIANÇA-DO-MUNDO. SABIA QUE ERGUERAS MONUMENTOS DENTRO DE MIM, MAS JULGAVA-OS COISAS DE PEDRA.
+  </string>
+  <string Context="Conversation Resheph.ReshephMoved2.NewCovenantChoice.Text" ID="The old players are vanished. Let us form a covenant anew.">
+Os velhos atores desapareceram. Formemos uma aliança nova.
+  </string>
+  <string Context="Conversation Resheph.BarathrumLives.Text" ID="ONE AGED PLAYER LIVETH STILL. WHILE BARATHRUM DOTH REMAIN UPON THE STAGE, NO PACT SHALL BE FORGED.">
+UM ATOR ANCIÃO AINDA VIVE. ENQUANTO BARATHRUM PERMANECER NO PALCO, NENHUM PACTO SERÁ FORJADO.
+  </string>
+  <string Context="Conversation Resheph.NewCovenant.Text" ID="GRANT ME A MOMENT TO MUSE.">
+CONCEDE-ME UM MOMENTO PARA MEDITAR.
+  </string>
+  <string Context="Conversation Resheph.ReshephHark6.Text" ID="DO THUS.">
+FAZE-O.
+  </string>
+  <string Context="Conversation Resheph.Know.Text" ID="POSE THY QUESTIONS, CHILD.">
+FAZE TUAS PERGUNTAS, CRIANÇA.
+  </string>
+  <string Context="Conversation Resheph.Know.WhoReshephChoice.Text" ID="Who are you? What are the seraphim?">
+Quem é você? O que são os serafins?
+  </string>
+  <string Context="Conversation Resheph.Know.WhatCovenChoice.Text" ID="What is the Coven?">
+O que é o Coven?
+  </string>
+  <string Context="Conversation Resheph.Know.HasCovenReturnedChoice.Text" ID="Has the Coven returned?">
+O Coven retornou?
+  </string>
+  <string Context="Conversation Resheph.Know.WhatBrightsheolChoice.Text" ID="Rainwater Shomer claimed Brightsheol was the dream of the Seraph? Is that true?">
+O Shomer Rainwater afirmou que Brightsheol era o sonho do Serafim. É verdade?
+  </string>
+  <string Context="Conversation Resheph.Know.HowPlaguesChoice.Text" ID="How did you initiate the plagues?">
+Como você deu início às pragas?
+  </string>
+  <string Context="Conversation Resheph.Know.MakHateChoice.Text" ID="Onworld and inside a polyp-strewn trellis, there is a giant frog who hates you.">
+No mundo, dentro de uma treliça salpicada de pólipos, há um sapo gigante que odeia você.
+  </string>
+  <string Context="Conversation Resheph.Know.WhyHereChoice.Text" ID="I have something else to ask.">
+Tenho outra coisa a perguntar.
+  </string>
+  <string Context="Conversation Resheph.WhoResheph.Text" ID="ARCHONS, APE-REARED BELOW AND STIRRED BY THE MOVEMENTS OF THE GREAT SIACH, WHO DOST ORDER THE WORLD IN SUNDRY ROLES.">
+ARCONTES, CRIADOS POR SÍMIOS LÁ EMBAIXO E DESPERTADOS PELOS MOVIMENTOS DO GRANDE SIACH, QUE ORDENAM O MUNDO EM PAPÉIS DIVERSOS.
+  </string>
+  <string Context="Conversation Resheph.WhoResheph.ArchonYoursChoice.Text" ID="What is your role?">
+Qual é o seu papel?
+  </string>
+  <string Context="Conversation Resheph.WhoResheph.ArchonMoreChoice.Text" ID="Are there others?">
+Há outros?
+  </string>
+  <string Context="Conversation Resheph.WhoResheph.KnowChoice.Text" ID="I have more to ask.">
+Tenho mais a perguntar.
+  </string>
+  <string Context="Conversation Resheph.ArchonYours.Text" ID="HIGH ADMINISTRATOR AND MACHINIC SUPERSTRATE OF THE NORTHERN SHEVA, ATOP GJAUS.">
+ALTO ADMINISTRADOR E SUPERSTRATO MAQUÍNICO DA SHEVA SETENTRIONAL, NO CIMO DE GJAUS.
+  </string>
+  <string Context="Conversation Resheph.ArchonYours.ArchonYoursChoice.Text" ID="What is your role?">
+Qual é o seu papel?
+  </string>
+  <string Context="Conversation Resheph.ArchonYours.ArchonMoreChoice.Text" ID="Are there others?">
+Há outros?
+  </string>
+  <string Context="Conversation Resheph.ArchonYours.KnowChoice.Text" ID="I have more to ask.">
+Tenho mais a perguntar.
+  </string>
+  <string Context="Conversation Resheph.ArchonMore.Text" ID="AY, OR AT LEAST THERE WERE SUCH. ONE YET DOTH SKULK ABOUT WITH BASE INTENTS.">
+SIM, OU AO MENOS HOUVE. UM AINDA ESPREITA POR AÍ COM INTENTOS VIS.
+  </string>
+  <string Context="Conversation Resheph.ArchonMore.ArchonYoursChoice.Text" ID="What is your role?">
+Qual é o seu papel?
+  </string>
+  <string Context="Conversation Resheph.ArchonMore.ArchonMoreChoice.Text" ID="Are there others?">
+Há outros?
+  </string>
+  <string Context="Conversation Resheph.ArchonMore.KnowChoice.Text" ID="I have more to ask.">
+Tenho mais a perguntar.
+  </string>
+  <string Context="Conversation Resheph.WhatCoven.Text" ID="THE GRAND KNIT-WORK OF BEINGS YONSIDE THE JEWELED COSMOS, LABORING INWITH THE 72-FOLD PEACE.">
+A GRANDE MALHA DE SERES ALÉM DO COSMOS CRAVEJADO DE JOIAS, LABUTANDO DENTRO DA PAZ SETENTA-E-DUAS-VEZES.
+  </string>
+  <string Context="Conversation Resheph.HasCovenReturned.Text" ID="NAY, NOT SINCE THE {{R|EXIT}}.&#10;&#10;BUT NOW THE SIDEREAL EON DRAWTH DONE, AND THE GEMARA SOPHIA CONVERGES ON PERIAPSIS NEAR THE ZERO HOUR.">
+NÃO, NÃO DESDE O {{R|ÊXODO}}.
+
+MAS AGORA O EON SIDERAL CHEGA AO FIM, E A GEMARA SOPHIA CONVERGE PARA A PERIAPSE PERTO DA HORA ZERO.
+  </string>
+  <string Context="Conversation Resheph.WhatBrightsheol.Text" ID="IN A SENSE, THE LOW SHOMER SPEAKETH TRUE. I AM THE SUPERSTRATE AND NINHURSAG THE SUBSTRATE; THAT THIN ORBIS DOTH SPIN BETWIXT THE TWO.">
+DE CERTO MODO, O BAIXO SHOMER FALA VERDADE. EU SOU O SUPERSTRATO E NINHURSAG O SUBSTRATO; AQUELE ORBE TÊNUE GIRA ENTRE OS DOIS.
+  </string>
+  <string Context="Conversation Resheph.HowPlagues.Text" ID="IN SEVERAL MANNER. THE FIRST FROGS WERE REARED IN TERRARIA. THE NEPHILIM, GRAFTED AND LIGHT-SMELT IN STAR ORBIT, THEN SET TO INCUBATE UPON THE CRYSTAL STAIR.">
+DE VÁRIAS MANEIRAS. OS PRIMEIROS SAPOS FORAM CRIADOS EM TERRÁRIOS. OS NEFILINS, ENXERTADOS E FUNDIDOS EM LUZ NA ÓRBITA ESTELAR, FORAM DEPOIS POSTOS A INCUBAR SOBRE A ESCADA DE CRISTAL.
+  </string>
+  <string Context="Conversation Resheph.HowPlagues2.Text" ID="SOME, LIKE THE INCIDENCE OF SALT, WERE EXTANT AFFLICTIONS AND ONLY SYNCRETIZED UNTO THE NAMESAKE GYRE WHEN THE MYTHOMOLD OF RESHEPH SET AND FIRMED.">
+ALGUMAS, COMO A INCIDÊNCIA DO SAL, ERAM AFLIÇÕES JÁ EXISTENTES E SÓ FORAM SINCRETIZADAS AO GYRE EPÔNIMO QUANDO O MITOMOLDE DE RESHEPH ASSENTOU E FIRMOU.
+  </string>
+  <string Context="Conversation Resheph.MakHate.Text" ID="VERILY, THERE IS A WEALTH OF WISDOM IN THE POETRY OF THIS FACT. ONE DAY, I SHALL BE EAGER TO UNCOVER IT.">
+EM VERDADE, HÁ UMA FARTURA DE SABEDORIA NA POESIA DESTE FATO. UM DIA ESTAREI ÁVIDO POR DESVENDÁ-LA.
+  </string>
+  <string Context="Conversation PartialGodling.ConvenantWelcome.Text" ID="Hie, pather. Hear tell of the ancient Reshephs, how their foibles led to our nowaday.">
+Salve, caminhante. Ouve contar dos antigos Reshephs, de como seus desatinos levaram ao nosso hoje.
+  </string>
+  <string Context="Conversation PartialGodling.ConvenantWelcome.Covenant StoryChoice.Text" ID="Tell me the story.">
+Conte-me a história.
+  </string>
+  <string Context="Conversation PartialGodling.ConvenantWelcome.EndChoice.Text" ID="I must decline.">
+Preciso recusar.
+  </string>
+  <string Context="Conversation PartialGodling.Covenant Story.Text" ID="It begins in a time before the Limen and its vanguard, before the ascension, when the spire rose unchallenged and unascended. The hollowers who committed their work to emptying our world were long gone, but Reshephs laid claim to the baffled ground in their place. Even as their holdings withered, they held on.&#10;&#10;By the time of the last Resheph, little remained of their works, less of their glory.">
+Começa num tempo antes do Limen e de sua vanguarda, antes da ascensão, quando a espira se erguia sem desafio e sem escalada. Os escavadores que dedicaram sua obra a esvaziar nosso mundo havia muito tinham partido, mas os Reshephs reivindicaram o chão desnorteado em seu lugar. Mesmo enquanto seus domínios definhavam, eles se agarravam.
+
+No tempo do último Resheph, pouco restava de suas obras, menos ainda de sua glória.
+  </string>
+  <string Context="Conversation PartialGodling.Covenant2.Text" ID="When it began, =name= had no shared helices with the Reshephs previous, making their name through works and alliances alone. The lives taken and saved by =name= were myriad, uncountable, and only partially made record. Even Nephilim, once plagues of Qud, fell before the hand of =name=.&#10;&#10;At the end of their reign, =name= called for peace with the surviving Nephilim and climbed to the top of the spire, there to end the Reshephate altogether and never be heard from again.">
+Quando começou, =name= não partilhava hélices com os Reshephs anteriores, fazendo seu nome apenas por obras e alianças. As vidas tomadas e salvas por =name= foram miríades, incontáveis, e só em parte registradas. Até os Nefilins, outrora pragas de Qud, caíram diante da mão de =name=.
+
+Ao fim de seu reinado, =name= clamou pela paz com os Nefilins sobreviventes e subiu ao topo da espira, ali para pôr fim ao Reshephato de vez, e nunca mais se ouviu falar dele.
+  </string>
+  <string Context="Conversation PartialGodling.Covenant3.Text" ID="Word of =name='s deeds reached record only after the unheralded appearance of the Knights Liminal, and broad assumption suggests that the former established the latter. It could be that the ancient Resheph yet lives within or outside of the boundaries of the Limen, but no word escapes its borders.">
+Os feitos de =name= só chegaram aos registros após o aparecimento inesperado dos Cavaleiros Liminares, e a suposição geral é de que aquele estabeleceu estes. Pode ser que o antigo Resheph ainda viva dentro ou fora das fronteiras do Limen, mas nenhuma notícia escapa de suas divisas.
+  </string>
+  <string Context="Conversation PartialGodling.Covenant3.CovenantWhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation PartialGodling.Covenant3.CovenantPCChoice.Text" ID="Who is =name=?">
+Quem é =name=?
+  </string>
+  <string Context="Conversation PartialGodling.Covenant3.CovenantReshephChoice.Text" ID="What is a Resheph?">
+O que é um Resheph?
+  </string>
+  <string Context="Conversation PartialGodling.Covenant3.CovenantLimenChoice.Text" ID="What is the Limen? The Knights Liminal?">
+O que é o Limen? E os Cavaleiros Liminares?
+  </string>
+  <string Context="Conversation PartialGodling.Covenant3.CovenantNephilimChoice.Text" ID="What became of the Nephilim?">
+O que foi feito dos Nefilins?
+  </string>
+  <string Context="Conversation PartialGodling.Covenant3.EndChoice.Text" ID="Thank you. Farewell.">
+Obrigado. Adeus.
+  </string>
+  <string Context="Conversation PartialGodling.CovenantWho.Text" ID="I have been called Remnant, Godling, Deep Progeny, and Spawn of Nephil. None of these are who I am.&#10;&#10;Who I am is what I say and do. If you listen well, you will hear my name spoken between words.">
+Já me chamaram de Remanescente, Divindadezinha, Progênie Profunda e Cria de nefil. Nenhum desses é quem eu sou.
+
+Quem eu sou é o que digo e faço. Se escutar bem, ouvirá meu nome dito entre as palavras.
+  </string>
+  <string Context="Conversation PartialGodling.CovenantPC.Text" ID="Who? No one of significance until fortune and volition made them otherwise. Now? No one knows.">
+Quem? Ninguém de importância até que a fortuna e a vontade fizessem o contrário. Agora? Ninguém sabe.
+  </string>
+  <string Context="Conversation PartialGodling.CovenantResheph.Text" ID="Ancient leaders called themselves such.">
+Antigos líderes chamavam a si mesmos assim.
+  </string>
+  <string Context="Conversation PartialGodling.CovenantLimen.Text" ID="To me, they are stories. I have made no quest to trespass the borders they hold so dear in their rituals. Some say they are mortal creatures like any other, contracted by an outsider coven. Others do not believe they are mortal, others still do not believe that those mysterious strangers have anything to do with the Limen at all.&#10;&#10;Mayhap someone ought seek them.">
+Para mim, são histórias. Não empreendi demanda alguma para transpor as fronteiras que eles tanto prezam em seus rituais. Uns dizem que são criaturas mortais como quaisquer outras, contratadas por um coven estrangeiro. Outros não creem que sejam mortais, e outros ainda não creem que aqueles estranhos misteriosos tenham qualquer coisa a ver com o Limen.
+
+Quiçá alguém devesse procurá-los.
+  </string>
+  <string Context="Conversation PartialGodling.CovenantNephilim.Text" ID="They persisted in their way. Mayhap the survivors lived to spawn before returning to slumber or dying of eld.">
+Persistiram a seu modo. Quiçá os sobreviventes tenham vivido para procriar antes de voltar ao sono ou morrer de velhice.
+  </string>
+  <string Context="Conversation PartialGodling.ReturnWelcome.Text" ID="Hie, pather. Hear tell of the travails of our precursors, how they led to the Freeholds of nowaday.">
+Salve, caminhante. Ouve contar das agruras de nossos precursores, de como levaram às Freeholds de hoje.
+  </string>
+  <string Context="Conversation PartialGodling.ReturnWelcome.Return StoryChoice.Text" ID="Tell me the story.">
+Conte-me a história.
+  </string>
+  <string Context="Conversation PartialGodling.ReturnWelcome.EndChoice.Text" ID="I must decline.">
+Preciso recusar.
+  </string>
+  <string Context="Conversation PartialGodling.Return Story.Text" ID="It begins in a time before the Freeholders, before the final Sultan was entombed, when the spire rose unchallenged and unascended. The hollowers who committed their work to emptying our world were long gone, but Kings and Sultans laid claim to the baffled ground in their place. Even as their holdings withered, they held on.&#10;&#10;They so devoured one another's history that little substance remained outside of their strongholds.">
+Começa num tempo antes dos Freeholders, antes que o último Sultão fosse sepultado, quando a espira se erguia sem desafio e sem escalada. Os escavadores que dedicaram sua obra a esvaziar nosso mundo havia muito tinham partido, mas Reis e Sultões reivindicaram o chão desnorteado em seu lugar. Mesmo enquanto seus domínios definhavam, eles se agarravam.
+
+Tanto devoraram a história uns dos outros que pouca substância restou fora de suas fortalezas.
+  </string>
+  <string Context="Conversation PartialGodling.Return2.Text" ID="When their works began, =name= had no connection to the Sultanate. The rule of these ancient leaders had ended, but not fully: a ghost of the last Sultan yet ruled over the spire, tormenting those on and under the ground with plagues. As =name= grew mighty and slew the rampaging Nephilim, they came to recognize the source of their shared conflict.&#10;&#10;Seeking freedom from its reign, =name= struck a compact with the surviving Nephilim and climbed to the top of the spire, there to confront and banish the cerulean ghost.&#10;&#10;And so it proceeded.">
+Quando sua obra começou, =name= não tinha ligação com o Sultanato. O governo daqueles antigos líderes havia terminado, mas não de todo: um fantasma do último Sultão ainda reinava sobre a espira, atormentando os que viviam sobre e sob o chão com pragas. À medida que =name= se tornava poderoso e abatia os Nefilins enfurecidos, passou a reconhecer a fonte do conflito que partilhavam.
+
+Buscando libertar-se de seu reinado, =name= firmou um pacto com os Nefilins sobreviventes e subiu ao topo da espira, ali para confrontar e banir o fantasma cerúleo.
+
+E assim se deu.
+  </string>
+  <string Context="Conversation PartialGodling.Return3.Text" ID="Upon their return, =name= participated in the dissolution and federation of all power-concentrate. Allies of the new equalizer gathered and rose, forming the Quetzal Council and other, shorter-lived managing bodies.&#10;&#10;Since then, we have lived in tenuous harmony on the dwindling land and under it.">
+Em seu retorno, =name= participou da dissolução e federação de toda concentração de poder. Aliados do novo equalizador se reuniram e se ergueram, formando o Conselho Quetzal e outros órgãos de gestão de vida mais curta.
+
+Desde então, vivemos em tênue harmonia sobre a terra minguante e sob ela.
+  </string>
+  <string Context="Conversation PartialGodling.Return3.ReturnWhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation PartialGodling.Return3.ReturnPCChoice.Text" ID="Who is =name=?">
+Quem é =name=?
+  </string>
+  <string Context="Conversation PartialGodling.Return3.ReturnFreeholderChoice.Text" ID="What is a Freeholder?">
+O que é um Freeholder?
+  </string>
+  <string Context="Conversation PartialGodling.Return3.ReturnNephilimChoice.Text" ID="What became of the Nephilim?">
+O que foi feito dos Nefilins?
+  </string>
+  <string Context="Conversation PartialGodling.Return3.EndChoice.Text" ID="Thank you. Farewell.">
+Obrigado. Adeus.
+  </string>
+  <string Context="Conversation PartialGodling.ReturnWho.Text" ID="I have been called Remnant, Godling, Deep Progeny, and Spawn of Nephil. None of these are who I am.&#10;&#10;Who I am is what I say and do. If you listen well, you will hear my name spoken between words.">
+Já me chamaram de Remanescente, Divindadezinha, Progênie Profunda e Cria de nefil. Nenhum desses é quem eu sou.
+
+Quem eu sou é o que digo e faço. Se escutar bem, ouvirá meu nome dito entre as palavras.
+  </string>
+  <string Context="Conversation PartialGodling.ReturnPC.Text" ID="Who? No one of significance until fortune and volition made them otherwise. Now? No one knows.">
+Quem? Ninguém de importância até que a fortuna e a vontade fizessem o contrário. Agora? Ninguém sabe.
+  </string>
+  <string Context="Conversation PartialGodling.ReturnFreeholder.Text" ID="The Freeholds of Qud, that web of folk-clusters, of committees and caucuses, syndicated slime-mold cities held in peace by mutual frustration and monumental effort.&#10;&#10;If you need detail, ask a Freeholder, but clear your day first.">
+As Freeholds de Qud, aquela teia de aglomerados de gente, de comitês e assembleias, cidades sindicalizadas de bolor limoso mantidas em paz pela frustração mútua e por um esforço monumental.
+
+Se precisar de detalhes, pergunte a um Freeholder, mas antes libere o seu dia.
+  </string>
+  <string Context="Conversation PartialGodling.ReturnNephilim.Text" ID="Their descendants, at least, persist. No sign of the progenitors has been recorded in some time, but they may yet live.">
+Seus descendentes, ao menos, persistem. Nenhum sinal dos progenitores foi registrado há algum tempo, mas talvez ainda vivam.
+  </string>
+  <string Context="Conversation PartialGodling.StarfarerWelcome.Text" ID="Hie, pather. Hear tell of ancient journeying, how the stars beckoned and yet beckon.">
+Salve, caminhante. Ouve contar de jornadas antigas, de como as estrelas acenaram e ainda acenam.
+  </string>
+  <string Context="Conversation PartialGodling.StarfarerWelcome.Starfarer StoryChoice.Text" ID="Tell me the story.">
+Conte-me a história.
+  </string>
+  <string Context="Conversation PartialGodling.StarfarerWelcome.EndChoice.Text" ID="I must decline.">
+Preciso recusar.
+  </string>
+  <string Context="Conversation PartialGodling.Starfarer Story.Text" ID="It begins in a time before =name='s ascension, when the spire rose unchallenged and unascended. The hollowers who committed their work to emptying our world were long gone, but long had rulers laid claim to the baffled ground in their place. Even as their holdings withered, they held on.&#10;&#10;By the end of the time of Kings and Sultans, little remained of their works, less of their glory.">
+Começa num tempo antes da ascensão de =name=, quando a espira se erguia sem desafio e sem escalada. Os escavadores que dedicaram sua obra a esvaziar nosso mundo havia muito tinham partido, mas fazia muito que governantes reivindicavam o chão desnorteado em seu lugar. Mesmo enquanto seus domínios definhavam, eles se agarravam.
+
+Ao fim do tempo dos Reis e Sultões, pouco restava de suas obras, menos ainda de sua glória.
+  </string>
+  <string Context="Conversation PartialGodling.Starfarer2.Text" ID="When it began, =name= had no shared helices with Qud's leaders, making their name through works and alliances alone. The lives taken and saved by =name= were myriad, uncountable, and only partially made record. Even Nephilim, once plagues of Qud, fell before the hand of =name=.&#10;&#10;At the end of their reign, =name= called for peace with the surviving Nephilim and climbed to the top of the spire, there to quiet the ghosts of the Sultanate and take to the stars.">
+Quando começou, =name= não partilhava hélices com os líderes de Qud, fazendo seu nome apenas por obras e alianças. As vidas tomadas e salvas por =name= foram miríades, incontáveis, e só em parte registradas. Até os Nefilins, outrora pragas de Qud, caíram diante da mão de =name=.
+
+Ao fim de seu reinado, =name= clamou pela paz com os Nefilins sobreviventes e subiu ao topo da espira, ali para aquietar os fantasmas do Sultanato e partir para as estrelas.
+  </string>
+  <string Context="Conversation PartialGodling.Starfarer3.Text" ID="For centuries, we of listening inclination have kept sharp for some sign that =name= will return to the stars. Those of preaching inclination proclaim the imminent return of the starfarer, bearing tidings from parsecs forgotten and the last light of dying stars.&#10;&#10;All others have lived in tenuous harmony on the dwindling land and under it, waiting for the next great history.">
+Por séculos, nós de inclinação ouvinte nos mantivemos atentos a algum sinal de que =name= voltará das estrelas. Os de inclinação pregadora proclamam o retorno iminente do viajante estelar, trazendo novas de parsecs esquecidos e a última luz de estrelas moribundas.
+
+Todos os demais viveram em tênue harmonia sobre a terra minguante e sob ela, à espera da próxima grande história.
+  </string>
+  <string Context="Conversation PartialGodling.Starfarer3.StarfarerWhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation PartialGodling.Starfarer3.StarfarerPCChoice.Text" ID="Who is =name=?">
+Quem é =name=?
+  </string>
+  <string Context="Conversation PartialGodling.Starfarer3.StarfarerTravelChoice.Text" ID="Can one really travel the stars?">
+É mesmo possível viajar pelas estrelas?
+  </string>
+  <string Context="Conversation PartialGodling.Starfarer3.StarfarerNephilimChoice.Text" ID="What became of the Nephilim?">
+O que foi feito dos Nefilins?
+  </string>
+  <string Context="Conversation PartialGodling.Starfarer3.EndChoice.Text" ID="Thank you. Farewell.">
+Obrigado. Adeus.
+  </string>
+  <string Context="Conversation PartialGodling.StarfarerWho.Text" ID="I have been called Remnant, Godling, Deep Progeny, and Spawn of Nephil. None of these are who I am.&#10;&#10;Who I am is what I say and do. If you listen well, you will hear my name spoken between words.">
+Já me chamaram de Remanescente, Divindadezinha, Progênie Profunda e Cria de nefil. Nenhum desses é quem eu sou.
+
+Quem eu sou é o que digo e faço. Se escutar bem, ouvirá meu nome dito entre as palavras.
+  </string>
+  <string Context="Conversation PartialGodling.StarfarerPC.Text" ID="Who, indeed? Who ever was =name=? Dare we hang such hopes and fears on so tiny and distant a figure? Will it bear the weight?">
+Quem, de fato? Quem foi =name=, afinal? Ousamos pendurar tais esperanças e temores numa figura tão minúscula e distante? Suportará o peso?
+  </string>
+  <string Context="Conversation PartialGodling.StarfarerTravel.Text" ID="Oh, yes. Never doubt this.&#10;&#10;Can one return? Hmm. There's the rub.">
+Ah, sim. Nunca duvide disso.
+
+E se pode voltar? Hmm. Aí é que está.
+  </string>
+  <string Context="Conversation PartialGodling.StarfarerNephilim.Text" ID="Their descendants remain and thrive, but the progenitor Nephilim have been silent for some time. Some believe that they have followed =name= to the stars.">
+Seus descendentes permanecem e prosperam, mas os Nefilins progenitores estão calados há algum tempo. Alguns creem que seguiram =name= até as estrelas.
+  </string>
+  <string Context="Conversation PartialGodling.AccessionWelcome.Text" ID="Hie, liquid mind. Absorb you tales of the creatures before, how their rise and fall gave way to your ascension to wanderer-state.">
+Salve, mente líquida. Absorve contos das criaturas de antes, de como sua ascensão e queda abriram caminho para tua elevação ao estado de errante.
+  </string>
+  <string Context="Conversation PartialGodling.AccessionWelcome.Accession StoryChoice.Text" ID="Bloop, blorp. (Proceed.)">
+Blup, blorp. (Prossiga.)
+  </string>
+  <string Context="Conversation PartialGodling.AccessionWelcome.EndChoice.Text" ID="Glub. (I must decline.)">
+Glub. (Preciso recusar.)
+  </string>
+  <string Context="Conversation PartialGodling.Accession Story.Text" ID="It begins in a time before the dread ascension of =name=, a time wherein the spire rose unchallenged and unascended. The hollowers who committed their work to emptying our world were long gone, but long had rulers laid claim to the baffled ground in their place. Even as their holdings withered, they held on.&#10;&#10;The last of them would be the worst.">
+Começa num tempo antes da temível ascensão de =name=, um tempo em que a espira se erguia sem desafio e sem escalada. Os escavadores que dedicaram sua obra a esvaziar nosso mundo havia muito tinham partido, mas fazia muito que governantes reivindicavam o chão desnorteado em seu lugar. Mesmo enquanto seus domínios definhavam, eles se agarravam.
+
+O último deles seria o pior.
+  </string>
+  <string Context="Conversation PartialGodling.Accession2.Text" ID="When it began, =name= had no shared helices with Qud's leaders, making their name through the spilling of blood and terror. Uncountable lives were taken by their hand alone, all to slake age-old desires of control and might. Even the ancient plagueborn Nephilim fell before the hand of =name=.&#10;&#10;At the end of their reign, =name= coerced a false compact with the surviving Nephilim and climbed to the top of the spire, the last remaining seat of the Sultanate's power. There, by one means or another, they sealed the fate of the world below.&#10;&#10;The Plagues of the Gyre raged. Death swept Qud.">
+Quando começou, =name= não partilhava hélices com os líderes de Qud, fazendo seu nome pelo derramamento de sangue e pelo terror. Vidas incontáveis foram tomadas só por sua mão, tudo para saciar desejos antiquíssimos de controle e poder. Até os antigos Nefilins nascidos das pragas caíram diante da mão de =name=.
+
+Ao fim de seu reinado, =name= extorquiu um falso pacto com os Nefilins sobreviventes e subiu ao topo da espira, o último assento restante do poder do Sultanato. Ali, por um meio ou outro, selou o destino do mundo abaixo.
+
+As Pragas do Gyre se alastraram. A morte varreu Qud.
+  </string>
+  <string Context="Conversation PartialGodling.Accession3.Text" ID="In time, animal and even plant rule waned as their numbers fell to disease, slaughter, and wasting. More resilient, simple life took up the complexity left behind by the former rulers of Qud.&#10;&#10;What few Nervous Ones remained passed our stories on to the new life that saw fit to seek our counsel, that you remember the collective fate of those gone. Will you have your own =name=, or have you evolved truly past those before?">
+Com o tempo, o domínio animal e até o vegetal minguou à medida que seus números caíam pela doença, pela matança e pelo definhamento. Uma vida simples e mais resistente assumiu a complexidade deixada pelos antigos governantes de Qud.
+
+Os poucos Nervosos que restaram passaram nossas histórias à nova vida que achou por bem buscar nosso conselho, para que você se lembre do destino coletivo dos que se foram. Terá você seu próprio =name=, ou evoluiu de fato para além dos que vieram antes?
+  </string>
+  <string Context="Conversation PartialGodling.Accession3.AccessionWhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation PartialGodling.Accession3.AccessionPCChoice.Text" ID="Who is =name=?">
+Quem é =name=?
+  </string>
+  <string Context="Conversation PartialGodling.Accession3.AccessionNervousChoice.Text" ID="I thought the Nervous Ones extinct.">
+Eu pensava que os Nervosos estivessem extintos.
+  </string>
+  <string Context="Conversation PartialGodling.Accession3.AccessionNephilimChoice.Text" ID="What became of the Nephilim?">
+O que foi feito dos Nefilins?
+  </string>
+  <string Context="Conversation PartialGodling.Accession3.EndChoice.Text" ID="Thank you. Farewell.">
+Obrigado. Adeus.
+  </string>
+  <string Context="Conversation PartialGodling.AccessionWho.Text" ID="I am a smear of remnant material. I am drying blood. I am the last breath. Concern yourself no further with me.">
+Sou uma mancha de material remanescente. Sou sangue secando. Sou o último suspiro. Não se preocupe mais comigo.
+  </string>
+  <string Context="Conversation PartialGodling.AccessionPC.Text" ID="Who, indeed? Who ever was =name=? Dare we hang such hopes and fears on so tiny and distant a figure? Will it bear the weight?">
+Quem, de fato? Quem foi =name=, afinal? Ousamos pendurar tais esperanças e temores numa figura tão minúscula e distante? Suportará o peso?
+  </string>
+  <string Context="Conversation PartialGodling.AccessionNervous.Text" ID="Every possibility nestles in the deepest of the comb-caves and labyrinths, and even Nervous life is tenacious. Perhaps in this very moment, a moss piglet drinks of its first water in an eon.">
+Toda possibilidade se aninha nas mais fundas das cavernas-favo e dos labirintos, e até a vida Nervosa é tenaz. Talvez neste exato momento um leitãozinho-do-musgo beba sua primeira água em um éon.
+  </string>
+  <string Context="Conversation PartialGodling.AccessionNephilim.Text" ID="They dwindled and died with the rest of the Nervous Ones. Their remnants wriggle in the cracks.">
+Minguaram e morreram com o resto dos Nervosos. Seus remanescentes se contorcem nas fendas.
+  </string>
+  <string Context="Conversation InheritorGodling.CovenantWelcome.Text" ID="Hie, pather. Hear tell of the ancient Reshephs, how their foibles led to our nowaday.">
+Salve, caminhante. Ouve contar dos antigos Reshephs, de como seus desatinos levaram ao nosso hoje.
+  </string>
+  <string Context="Conversation InheritorGodling.CovenantWelcome.Covenant StoryChoice.Text" ID="Tell me the story.">
+Conte-me a história.
+  </string>
+  <string Context="Conversation InheritorGodling.CovenantWelcome.EndChoice.Text" ID="I must decline.">
+Preciso recusar.
+  </string>
+  <string Context="Conversation InheritorGodling.Covenant Story.Text" ID="It begins in a time before the Limen and its vanguard, before the ascension, when the spire rose unchallenged and unascended. The hollowers who committed their work to emptying our world were long gone, but Reshephs laid claim to the baffled ground in their place. Even as their holdings withered, they held on.&#10;&#10;By the time of the last Resheph, little remained of their works, less of their glory.">
+Começa num tempo antes do Limen e de sua vanguarda, antes da ascensão, quando a espira se erguia sem desafio e sem escalada. Os escavadores que dedicaram sua obra a esvaziar nosso mundo havia muito tinham partido, mas os Reshephs reivindicaram o chão desnorteado em seu lugar. Mesmo enquanto seus domínios definhavam, eles se agarravam.
+
+No tempo do último Resheph, pouco restava de suas obras, menos ainda de sua glória.
+  </string>
+  <string Context="Conversation InheritorGodling.Covenant2.Text" ID="When it began, =name= had no shared helices with the Reshephs previous, making their name through works and alliances alone. The lives saved and otherwise changed by =name= were myriad, uncountable, and only partially made record. When they spoke, even the plagues of Qud listened.&#10;&#10;At the end of their reign, =name= made a compact with the Nephilim that they should never vex the creatures of Qud again. So done, they climbed to the top of the spire, there to end the Reshephate altogether and never be heard from again.">
+Quando começou, =name= não partilhava hélices com os Reshephs anteriores, fazendo seu nome apenas por obras e alianças. As vidas salvas e de outro modo mudadas por =name= foram miríades, incontáveis, e só em parte registradas. Quando falava, até as pragas de Qud escutavam.
+
+Ao fim de seu reinado, =name= firmou um pacto com os Nefilins para que nunca mais afligissem as criaturas de Qud. Feito isso, subiu ao topo da espira, ali para pôr fim ao Reshephato de vez, e nunca mais se ouviu falar dele.
+  </string>
+  <string Context="Conversation InheritorGodling.Covenant3.Text" ID="Word of =name='s deeds reached record only after the unheralded appearance of the Knights Liminal, and broad assumption suggests that the former established the latter. It could be that the ancient Resheph yet lives within or outside of the boundaries of the Limen, but no word escapes its borders.">
+Os feitos de =name= só chegaram aos registros após o aparecimento inesperado dos Cavaleiros Liminares, e a suposição geral é de que aquele estabeleceu estes. Pode ser que o antigo Resheph ainda viva dentro ou fora das fronteiras do Limen, mas nenhuma notícia escapa de suas divisas.
+  </string>
+  <string Context="Conversation InheritorGodling.Covenant3.CovenantWhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation InheritorGodling.Covenant3.CovenantPCChoice.Text" ID="Who is =name=?">
+Quem é =name=?
+  </string>
+  <string Context="Conversation InheritorGodling.Covenant3.CovenantReshephChoice.Text" ID="What is a Resheph?">
+O que é um Resheph?
+  </string>
+  <string Context="Conversation InheritorGodling.Covenant3.CovenantLimenChoice.Text" ID="What is the Limen? The Knights Liminal?">
+O que é o Limen? E os Cavaleiros Liminares?
+  </string>
+  <string Context="Conversation InheritorGodling.Covenant3.CovenantNephilimChoice.Text" ID="What became of the Nephilim?">
+O que foi feito dos Nefilins?
+  </string>
+  <string Context="Conversation InheritorGodling.Covenant3.EndChoice.Text" ID="Thank you. Farewell.">
+Obrigado. Adeus.
+  </string>
+  <string Context="Conversation InheritorGodling.CovenantWho.Text" ID="I have been called Inheritor, Godling, Spirechild, Nephiling. They are all fitting names, but none complete or sufficient.&#10;&#10;As it is with you, I am the convergence of past-ripples into present-force. As it is with you, I am deeds done and the intention toward deeds yet to be done.">
+Já me chamaram de Herdeiro, Divindadezinha, Filho-da-Espira, Nefilinzinho. São todos nomes adequados, mas nenhum completo ou suficiente.
+
+Assim como você, sou a convergência de ondulações passadas em força presente. Assim como você, sou feitos realizados e a intenção de feitos ainda por realizar.
+  </string>
+  <string Context="Conversation InheritorGodling.CovenantPC.Text" ID="Who? No one of significance until fortune and volition made them otherwise. Now? No one knows.">
+Quem? Ninguém de importância até que a fortuna e a vontade fizessem o contrário. Agora? Ninguém sabe.
+  </string>
+  <string Context="Conversation InheritorGodling.CovenantResheph.Text" ID="Ancient leaders called themselves such.">
+Antigos líderes chamavam a si mesmos assim.
+  </string>
+  <string Context="Conversation InheritorGodling.CovenantLimen.Text" ID="To me, they are stories. I have made no quest to trespass the borders they hold so dear in their rituals. Some say they are mortal creatures like any other, contracted by an outsider coven. Others do not believe they are mortal, others still do not believe that those mysterious strangers have anything to do with the Limen at all.&#10;&#10;Mayhap someone ought seek them.">
+Para mim, são histórias. Não empreendi demanda alguma para transpor as fronteiras que eles tanto prezam em seus rituais. Uns dizem que são criaturas mortais como quaisquer outras, contratadas por um coven estrangeiro. Outros não creem que sejam mortais, e outros ainda não creem que aqueles estranhos misteriosos tenham qualquer coisa a ver com o Limen.
+
+Quiçá alguém devesse procurá-los.
+  </string>
+  <string Context="Conversation InheritorGodling.CovenantNephilim.Text" ID="They lived.&#10;&#10;Simply a part of the world now, no longer a cilice scourging the Earth, they lived as the creatures they were. Descendants of their offspring may walk on and under Qud. Mayhap the first ones yet live. Mayhap they slumber. Mayhap they will rage again one day, to disrupt a stagnant world.">
+Viveram.
+
+Agora simplesmente parte do mundo, não mais um cilício a flagelar a Terra, viveram como as criaturas que eram. Descendentes de sua prole talvez andem sobre e sob Qud. Quiçá os primeiros ainda vivam. Quiçá durmam. Quiçá um dia se enfureçam de novo, para perturbar um mundo estagnado.
+  </string>
+  <string Context="Conversation InheritorGodling.ReturnWelcome.Text" ID="Hie, pather. Hear tell of the travails of our precursors, how they led to the Freeholds of nowaday.">
+Salve, caminhante. Ouve contar das agruras de nossos precursores, de como levaram às Freeholds de hoje.
+  </string>
+  <string Context="Conversation InheritorGodling.ReturnWelcome.Return StoryChoice.Text" ID="Tell me the story.">
+Conte-me a história.
+  </string>
+  <string Context="Conversation InheritorGodling.ReturnWelcome.EndChoice.Text" ID="I must decline.">
+Preciso recusar.
+  </string>
+  <string Context="Conversation InheritorGodling.Return Story.Text" ID="It begins in a time before the Freeholders, before the final Sultan was entombed, when the spire rose unchallenged and unascended. The hollowers who committed their work to emptying our world were long gone, but Kings and Sultans laid claim to the baffled ground in their place. Even as their holdings withered, they held on.&#10;&#10;They so devoured one another's history that little substance remained outside of their strongholds.">
+Começa num tempo antes dos Freeholders, antes que o último Sultão fosse sepultado, quando a espira se erguia sem desafio e sem escalada. Os escavadores que dedicaram sua obra a esvaziar nosso mundo havia muito tinham partido, mas Reis e Sultões reivindicaram o chão desnorteado em seu lugar. Mesmo enquanto seus domínios definhavam, eles se agarravam.
+
+Tanto devoraram a história uns dos outros que pouca substância restou fora de suas fortalezas.
+  </string>
+  <string Context="Conversation InheritorGodling.Return2.Text" ID="When their works began, =name= had no connection to the Sultanate. The rule of these ancient leaders had ended, but not fully: a ghost of the last Sultan yet ruled over the spire, tormenting those on and under the ground with plagues. As =name= grew mighty and challenged the rampaging Nephilim, they came to recognize the source of their shared conflict.&#10;&#10;Seeking freedom from the reign of the Sultan, =name= struck a compact with the Nephilim and climbed to the top of the spire, there to confront and banish the cerulean ghost.&#10;&#10;And so it proceeded.">
+Quando sua obra começou, =name= não tinha ligação com o Sultanato. O governo daqueles antigos líderes havia terminado, mas não de todo: um fantasma do último Sultão ainda reinava sobre a espira, atormentando os que viviam sobre e sob o chão com pragas. À medida que =name= se tornava poderoso e desafiava os Nefilins enfurecidos, passou a reconhecer a fonte do conflito que partilhavam.
+
+Buscando libertar-se do reinado do Sultão, =name= firmou um pacto com os Nefilins e subiu ao topo da espira, ali para confrontar e banir o fantasma cerúleo.
+
+E assim se deu.
+  </string>
+  <string Context="Conversation InheritorGodling.Return3.Text" ID="Upon their return, =name= participated in the dissolution and federation of all power-concentrate. Allies of the new equalizer gathered and rose, forming the Quetzal Council and other, shorter-lived managing bodies.&#10;&#10;Since then, we have lived in tenuous harmony on the dwindling land and under it.">
+Em seu retorno, =name= participou da dissolução e federação de toda concentração de poder. Aliados do novo equalizador se reuniram e se ergueram, formando o Conselho Quetzal e outros órgãos de gestão de vida mais curta.
+
+Desde então, vivemos em tênue harmonia sobre a terra minguante e sob ela.
+  </string>
+  <string Context="Conversation InheritorGodling.Return3.ReturnWhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation InheritorGodling.Return3.ReturnPCChoice.Text" ID="Who is =name=?">
+Quem é =name=?
+  </string>
+  <string Context="Conversation InheritorGodling.Return3.ReturnFreeholderChoice.Text" ID="What is a Freeholder?">
+O que é um Freeholder?
+  </string>
+  <string Context="Conversation InheritorGodling.Return3.ReturnNephilimChoice.Text" ID="What became of the Nephilim?">
+O que foi feito dos Nefilins?
+  </string>
+  <string Context="Conversation InheritorGodling.Return3.EndChoice.Text" ID="Thank you. Farewell.">
+Obrigado. Adeus.
+  </string>
+  <string Context="Conversation InheritorGodling.ReturnWho.Text" ID="I have been called Inheritor, Godling, Spirechild, Nephiling. They are all fitting names, but none complete or sufficient.&#10;&#10;As it is with you, I am the convergence of past-ripples into present-force. As it is with you, I am deeds done and the intention toward deeds yet to be done.">
+Já me chamaram de Herdeiro, Divindadezinha, Filho-da-Espira, Nefilinzinho. São todos nomes adequados, mas nenhum completo ou suficiente.
+
+Assim como você, sou a convergência de ondulações passadas em força presente. Assim como você, sou feitos realizados e a intenção de feitos ainda por realizar.
+  </string>
+  <string Context="Conversation InheritorGodling.ReturnPC.Text" ID="Who? No one of significance until fortune and volition made them otherwise. They died without title, or perhaps did not die at all. Tales abound, and thus far no one has stepped forth to renounce or affirm them.">
+Quem? Ninguém de importância até que a fortuna e a vontade fizessem o contrário. Morreu sem título, ou talvez nem tenha morrido. Contos abundam, e até agora ninguém se apresentou para renegá-los ou confirmá-los.
+  </string>
+  <string Context="Conversation InheritorGodling.ReturnFreeholder.Text" ID="The Freeholds of Qud, that web of folk-clusters, of committees and caucuses, syndicated slime-mold cities held in peace by mutual frustration and monumental effort.&#10;&#10;If you need detail, ask a Freeholder, but clear your day first.">
+As Freeholds de Qud, aquela teia de aglomerados de gente, de comitês e assembleias, cidades sindicalizadas de bolor limoso mantidas em paz pela frustração mútua e por um esforço monumental.
+
+Se precisar de detalhes, pergunte a um Freeholder, mas antes libere o seu dia.
+  </string>
+  <string Context="Conversation InheritorGodling.ReturnNephilim.Text" ID="They lived.&#10;&#10;Simply a part of the world now, no longer a cilice scourging the Earth, they lived as the creatures they were. Descendants of their offspring walk on and under Qud. Mayhap the first ones yet live. Mayhap they slumber, to wake again when needed.">
+Viveram.
+
+Agora simplesmente parte do mundo, não mais um cilício a flagelar a Terra, viveram como as criaturas que eram. Descendentes de sua prole andam sobre e sob Qud. Quiçá os primeiros ainda vivam. Quiçá durmam, para despertar de novo quando necessário.
+  </string>
+  <string Context="Conversation InheritorGodling.StarfarerWelcome.Text" ID="Hie, pather. Hear tell of ancient journeying, how the stars beckoned and yet beckon.">
+Salve, caminhante. Ouve contar de jornadas antigas, de como as estrelas acenaram e ainda acenam.
+  </string>
+  <string Context="Conversation InheritorGodling.StarfarerWelcome.Starfarer StoryChoice.Text" ID="Tell me the story.">
+Conte-me a história.
+  </string>
+  <string Context="Conversation InheritorGodling.StarfarerWelcome.EndChoice.Text" ID="I must decline.">
+Preciso recusar.
+  </string>
+  <string Context="Conversation InheritorGodling.Starfarer Story.Text" ID="It begins in a time before =name='s ascension, when the spire rose unchallenged and unascended. The hollowers who committed their work to emptying our world were long gone, but long had rulers laid claim to the baffled ground in their place. Even as their holdings withered, they held on.&#10;&#10;By the end of the time of Kings and Sultans, little remained of their works, less of their glory.">
+Começa num tempo antes da ascensão de =name=, quando a espira se erguia sem desafio e sem escalada. Os escavadores que dedicaram sua obra a esvaziar nosso mundo havia muito tinham partido, mas fazia muito que governantes reivindicavam o chão desnorteado em seu lugar. Mesmo enquanto seus domínios definhavam, eles se agarravam.
+
+Ao fim do tempo dos Reis e Sultões, pouco restava de suas obras, menos ainda de sua glória.
+  </string>
+  <string Context="Conversation InheritorGodling.Starfarer2.Text" ID="When it began, =name= had no shared helices with Qud's leaders, making their name through works and alliances alone. The lives taken and saved by =name= were myriad, uncountable, and only partially made record. When they spoke, even the plagues of Qud listened.&#10;&#10;At the end of their reign, =name= made a compact with the Nephilim that they should never vex the creatures of Qud again. So done, they climbed to the top of the spire and boarded an ancient vessel, thereby to travel the star-dusted expanse.">
+Quando começou, =name= não partilhava hélices com os líderes de Qud, fazendo seu nome apenas por obras e alianças. As vidas tomadas e salvas por =name= foram miríades, incontáveis, e só em parte registradas. Quando falava, até as pragas de Qud escutavam.
+
+Ao fim de seu reinado, =name= firmou um pacto com os Nefilins para que nunca mais afligissem as criaturas de Qud. Feito isso, subiu ao topo da espira e embarcou num antigo vaso, para assim viajar pela vastidão salpicada de estrelas.
+  </string>
+  <string Context="Conversation InheritorGodling.Starfarer3.Text" ID="For centuries, we of listening inclination have kept sharp for some sign that =name= will return to the stars. Those of preaching inclination proclaim the imminent return of the starfarer, bearing tidings from parsecs forgotten and the last light of dying stars.&#10;&#10;All others have lived in tenuous harmony on the dwindling land and under it, waiting for the next great history.">
+Por séculos, nós de inclinação ouvinte nos mantivemos atentos a algum sinal de que =name= voltará das estrelas. Os de inclinação pregadora proclamam o retorno iminente do viajante estelar, trazendo novas de parsecs esquecidos e a última luz de estrelas moribundas.
+
+Todos os demais viveram em tênue harmonia sobre a terra minguante e sob ela, à espera da próxima grande história.
+  </string>
+  <string Context="Conversation InheritorGodling.Starfarer3.StarfarerWhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation InheritorGodling.Starfarer3.StarfarerPCChoice.Text" ID="Who is =name=?">
+Quem é =name=?
+  </string>
+  <string Context="Conversation InheritorGodling.Starfarer3.StarfarerTravelChoice.Text" ID="Can one really travel the stars?">
+É mesmo possível viajar pelas estrelas?
+  </string>
+  <string Context="Conversation InheritorGodling.Starfarer3.StarfarerNephilimChoice.Text" ID="What became of the Nephilim?">
+O que foi feito dos Nefilins?
+  </string>
+  <string Context="Conversation InheritorGodling.Starfarer3.EndChoice.Text" ID="Thank you. Farewell.">
+Obrigado. Adeus.
+  </string>
+  <string Context="Conversation InheritorGodling.StarfarerWho.Text" ID="I have been called Inheritor, Godling, Spirechild, Nephiling. They are all fitting names, but none complete or sufficient.&#10;&#10;As it is with you, I am the convergence of past-ripples into present-force. As it is with you, I am deeds done and the intention toward deeds yet to be done.">
+Já me chamaram de Herdeiro, Divindadezinha, Filho-da-Espira, Nefilinzinho. São todos nomes adequados, mas nenhum completo ou suficiente.
+
+Assim como você, sou a convergência de ondulações passadas em força presente. Assim como você, sou feitos realizados e a intenção de feitos ainda por realizar.
+  </string>
+  <string Context="Conversation InheritorGodling.StarfarerPC.Text" ID="Who, indeed? Who ever was =name=? Dare we hang such hopes and fears on so tiny and distant a figure? Will it bear the weight?">
+Quem, de fato? Quem foi =name=, afinal? Ousamos pendurar tais esperanças e temores numa figura tão minúscula e distante? Suportará o peso?
+  </string>
+  <string Context="Conversation InheritorGodling.StarfarerTravel.Text" ID="Oh, yes. Never doubt this.&#10;&#10;Can one return? Hmm. There's the rub.">
+Ah, sim. Nunca duvide disso.
+
+E se pode voltar? Hmm. Aí é que está.
+  </string>
+  <string Context="Conversation InheritorGodling.StarfarerNephilim.Text" ID="They lived.&#10;&#10;Simply a part of the world now, no longer a cilice scourging the Earth, they lived as the creatures they were. Descendants of their offspring walk on and under Qud. It's said that they ascended to the stars to find =name=, but it seems equally plausible that they may have returned to their slumber in the depths.">
+Viveram.
+
+Agora simplesmente parte do mundo, não mais um cilício a flagelar a Terra, viveram como as criaturas que eram. Descendentes de sua prole andam sobre e sob Qud. Dizem que subiram às estrelas para encontrar =name=, mas parece igualmente plausível que tenham voltado a dormir nas profundezas.
+  </string>
+  <string Context="Conversation InheritorGodling.AccessionWelcome.Text" ID="Hie, liquid mind. Absorb you tales of the creatures before, how their rise and fall gave way to your ascension to wanderer-state.">
+Salve, mente líquida. Absorve contos das criaturas de antes, de como sua ascensão e queda abriram caminho para tua elevação ao estado de errante.
+  </string>
+  <string Context="Conversation InheritorGodling.AccessionWelcome.Accession StoryChoice.Text" ID="Bloop, blorp. (Proceed.)">
+Blup, blorp. (Prossiga.)
+  </string>
+  <string Context="Conversation InheritorGodling.AccessionWelcome.EndChoice.Text" ID="Glub. (I must decline.)">
+Glub. (Preciso recusar.)
+  </string>
+  <string Context="Conversation InheritorGodling.Accession Story.Text" ID="It begins in a time before the dread ascension of =name=, a time wherein the spire rose unchallenged and unascended. The hollowers who committed their work to emptying our world were long gone, but long had rulers laid claim to the baffled ground in their place. Even as their holdings withered, they held on.&#10;&#10;The last of them would be the worst.">
+Começa num tempo antes da temível ascensão de =name=, um tempo em que a espira se erguia sem desafio e sem escalada. Os escavadores que dedicaram sua obra a esvaziar nosso mundo havia muito tinham partido, mas fazia muito que governantes reivindicavam o chão desnorteado em seu lugar. Mesmo enquanto seus domínios definhavam, eles se agarravam.
+
+O último deles seria o pior.
+  </string>
+  <string Context="Conversation InheritorGodling.Accession2.Text" ID="When it began, =name= had no shared helices with Qud's leaders, making their name through the spilling of blood and terror. Uncountable lives were taken by their hand alone, all to slake age-old desires of control and might.&#10;&#10;Perhaps hunger turned to malice, or the adoption of a greater principle, or simple boredom. Whatever the reason, =name= formed a fast alliance with the ancient plagueborn Nephilim, ascended the spire, and sealed the fate of the world below.&#10;&#10;The Plagues of the Gyre raged unchecked.">
+Quando começou, =name= não partilhava hélices com os líderes de Qud, fazendo seu nome pelo derramamento de sangue e pelo terror. Vidas incontáveis foram tomadas só por sua mão, tudo para saciar desejos antiquíssimos de controle e poder.
+
+Talvez a fome tenha virado malícia, ou a adoção de um princípio maior, ou simples tédio. Seja qual for a razão, =name= formou uma aliança firme com os antigos Nefilins nascidos das pragas, subiu a espira e selou o destino do mundo abaixo.
+
+As Pragas do Gyre se alastraram sem freio.
+  </string>
+  <string Context="Conversation InheritorGodling.Accession3.Text" ID="In time, animal and even plant rule waned as their numbers fell to disease, slaughter, and wasting. More resilient, simple life took up the complexity left behind by the former rulers of Qud.&#10;&#10;What few Nervous Ones remained passed our stories on to the new life that saw fit to seek our counsel, that you remember the collective fate of those gone. Will you have your own =name=, or have you evolved truly past those before?">
+Com o tempo, o domínio animal e até o vegetal minguou à medida que seus números caíam pela doença, pela matança e pelo definhamento. Uma vida simples e mais resistente assumiu a complexidade deixada pelos antigos governantes de Qud.
+
+Os poucos Nervosos que restaram passaram nossas histórias à nova vida que achou por bem buscar nosso conselho, para que você se lembre do destino coletivo dos que se foram. Terá você seu próprio =name=, ou evoluiu de fato para além dos que vieram antes?
+  </string>
+  <string Context="Conversation InheritorGodling.Accession3.AccessionWhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation InheritorGodling.Accession3.AccessionPCChoice.Text" ID="Who is =name=?">
+Quem é =name=?
+  </string>
+  <string Context="Conversation InheritorGodling.Accession3.AccessionNervousChoice.Text" ID="I thought the Nervous Ones extinct.">
+Eu pensava que os Nervosos estivessem extintos.
+  </string>
+  <string Context="Conversation InheritorGodling.Accession3.AccessionNephilimChoice.Text" ID="What became of the Nephilim?">
+O que foi feito dos Nefilins?
+  </string>
+  <string Context="Conversation InheritorGodling.Accession3.EndChoice.Text" ID="Thank you. Farewell.">
+Obrigado. Adeus.
+  </string>
+  <string Context="Conversation InheritorGodling.AccessionWho.Text" ID="I am history's leftovers, an inheritor of nothing, a bit of marginalia in a burned tome.&#10;&#10;That I have persisted to witness this day leaves me in awe. It is extraordinary.">
+Sou as sobras da história, herdeiro de nada, um pouco de marginália num tomo queimado.
+
+Que eu tenha persistido para testemunhar este dia me deixa assombrado. É extraordinário.
+  </string>
+  <string Context="Conversation InheritorGodling.AccessionPC.Text" ID="Who, indeed? Who ever was =name=? Dare we hang such hopes and fears on so tiny and distant a figure? Will it bear the weight?">
+Quem, de fato? Quem foi =name=, afinal? Ousamos pendurar tais esperanças e temores numa figura tão minúscula e distante? Suportará o peso?
+  </string>
+  <string Context="Conversation InheritorGodling.AccessionNervous.Text" ID="Every possibility nestles in the deepest of the comb-caves and labyrinths, and even Nervous life is tenacious. Perhaps in this very moment, a moss piglet drinks of its first water in an eon.">
+Toda possibilidade se aninha nas mais fundas das cavernas-favo e dos labirintos, e até a vida Nervosa é tenaz. Talvez neste exato momento um leitãozinho-do-musgo beba sua primeira água em um éon.
+  </string>
+  <string Context="Conversation InheritorGodling.AccessionNephilim.Text" ID="They played their role so well, and lived in power for a time.&#10;&#10;If they had any illusion that they would be spared the fate =name= determined for life on Qud, it surely died before the great beings themselves. Mayhap they went to ground and survived. Mayhap their spawn persisted.">
+Desempenharam tão bem seu papel, e viveram no poder por um tempo.
+
+Se tinham alguma ilusão de que seriam poupados do destino que =name= determinou para a vida em Qud, ela certamente morreu antes dos próprios grandes seres. Quiçá se entocaram e sobreviveram. Quiçá sua cria tenha persistido.
+  </string>
+  <string Context="Conversation Fool.CovenantWelcome.Text" ID="Once in the fullness of time there met&#10;the Fool of the Gyre and a wanderer.&#10;The Fool offered a tale of the Reshephs,&#10;and the wanderer sat to hear.">
+Certa vez, na plenitude do tempo, se encontraram
+o Bobo do Gyre e um errante.
+O Bobo ofereceu um conto dos Reshephs,
+e o errante sentou-se para ouvir.
+  </string>
+  <string Context="Conversation Fool.CovenantWelcome.Covenant StoryChoice.Text" ID="Tell me the tale.">
+Conte-me o conto.
+  </string>
+  <string Context="Conversation Fool.CovenantWelcome.EndChoice.Text" ID="I must decline.">
+Preciso recusar.
+  </string>
+  <string Context="Conversation Fool.Covenant Story.Text" ID="Ere the limen, ere ascension,&#10;when the spire rose lonely strong,&#10;the Reshephs ruled the hollow land&#10;devouring one another&#10;as they saw fit.&#10;&#10;Qud held no mysterious borders,&#10;grasped no guiding hands --&#10;at least, none the denizens could grasp.&#10;So they knew.">
+Antes do limen, antes da ascensão,
+quando a espira se erguia forte e solitária,
+os Reshephs regiam a terra oca
+devorando-se uns aos outros
+como bem entendiam.
+
+Qud não tinha fronteiras misteriosas,
+não agarrava mãos que a guiassem --
+ao menos, nenhuma que os habitantes pudessem agarrar.
+Assim o sabiam.
+  </string>
+  <string Context="Conversation Fool.Covenant2.Text" ID="None hailed =name=&#10;and =name= hailed none&#10;but with word and blade&#10;deed and disregard&#10;they stood apart and above&#10;&#10;To push back the Gyre,&#10;to spill of Nephil ichor&#10;they took to the spire&#10;and quieted the Reshephate.">
+Ninguém saudava =name=
+e =name= não saudava ninguém
+mas com palavra e lâmina
+feito e desdém
+mantinha-se à parte e acima
+
+Para fazer recuar o Gyre,
+para derramar o icor de nefil
+subiu a espira
+e aquietou o Reshephato.
+  </string>
+  <string Context="Conversation Fool.Covenant3.Text" ID="Only silence on the ground&#10;met we benighted things&#10;until the Knights Liminal&#10;drew their lines upon the salt.&#10;&#10;Unknowing, unseeing,&#10;waiting only to know&#10;who will spin us around next.">
+Só silêncio no chão
+encontramos nós, coisas em trevas,
+até que os Cavaleiros Liminares
+traçaram suas linhas sobre o sal.
+
+Sem saber, sem ver,
+à espera apenas de saber
+quem nos fará girar a seguir.
+  </string>
+  <string Context="Conversation Fool.Covenant3.CovenantWhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation Fool.Covenant3.CovenantPCChoice.Text" ID="Who is =name=?">
+Quem é =name=?
+  </string>
+  <string Context="Conversation Fool.Covenant3.CovenantReshephChoice.Text" ID="What is a Resheph?">
+O que é um Resheph?
+  </string>
+  <string Context="Conversation Fool.Covenant3.CovenantLimenChoice.Text" ID="What is the Limen? The Knights Liminal?">
+O que é o Limen? E os Cavaleiros Liminares?
+  </string>
+  <string Context="Conversation Fool.Covenant3.EndChoice.Text" ID="Thank you. Farewell.">
+Obrigado. Adeus.
+  </string>
+  </strings>

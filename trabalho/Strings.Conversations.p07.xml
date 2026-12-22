@@ -1,0 +1,1366 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="Conversation Mafeo.TombQuest.Text" ID="Coming from anyone else, I would ask that further japery be left to me.&#10;&#10;But from you? I wouldn't startle to see you return wearing a Sultan's burial mask, having destroyed half a dozen invincible cherubim in the doing. Fates be with you.">
+Vindo de qualquer outro, eu pediria que as demais brincadeiras ficassem comigo.
+
+Mas de você? Não me assustaria vê-lo voltar usando uma máscara funerária de Sultão, tendo destruído meia dúzia de querubins invencíveis no processo. Que os Destinos o acompanhem.
+  </string>
+  <string Context="Conversation Mafeo.TombQuest.EndChoice.Text" ID="I thank you. Live and drink.">
+Agradeço. Viva e beba.
+  </string>
+  <string Context="Conversation Mafeo.Start2.Text" ID="Welcome to Grit Gate, =factionaddress:Barathrumites=. Care to enhance the quality of your stay with a wise purchase?">
+Bem-vindo a Grit Gate, =factionaddress:Barathrumites=. Quer melhorar a qualidade da sua estadia com uma compra sensata?
+  </string>
+  <string Context="Conversation Mafeo.Start2.MafeoGolgotha.Text" ID="I have been tasked to travel to Golgotha.">
+Fui incumbido de viajar até Golgotha.
+  </string>
+  <string Context="Conversation Mafeo.Start2.MafeoBethesda.Text" ID="Do you know anything about Bethesda Susa?">
+Sabe algo sobre Bethesda Susa?
+  </string>
+  <string Context="Conversation Mafeo.Start2.MafeoOmonporch.Text" ID="What do you know about Omonporch and the self-appointed Earl?">
+O que sabe sobre Omonporch e o Conde autonomeado?
+  </string>
+  <string Context="Conversation Mafeo.Start2.MafeoRumbling.Text" ID="Did you feel that rumbling, Mafeo?">
+Sentiu aquele estrondo, Mafeo?
+  </string>
+  <string Context="Conversation Mafeo.Start2.MafeoKlanq.Text" ID="Have you ever met Pax Klanq?">
+Já conheceu Pax Klanq?
+  </string>
+  <string Context="Conversation Mafeo.Start2.MafeoWhat.Text" ID="What wares do you sell?">
+Que mercadorias você vende?
+  </string>
+  <string Context="Conversation Mafeo.Start2.MafeoWhere.Text" ID="What is this place?">
+Que lugar é este?
+  </string>
+  <string Context="Conversation Mafeo.Start2.MafeoWho.Text" ID="What kind of creature are you?">
+Que tipo de criatura é você?
+  </string>
+  <string Context="Conversation Mafeo.Start2.EndChoice.Text" ID="Live and drink, =pronouns.formalAddressTerm=.">
+Viva e beba, =pronouns.formalAddressTerm=.
+  </string>
+  <string Context="Conversation Mafeo.Golgotha.Text" ID="My condolences to your sense of smell, =player.formalAddressTerm=.&#10;&#10;Golgotha is an execrable place in more ways than one, and I would advise you not to visit without a healthy stock of yuckwheat and honey. If you can cook, a meal with yuckwheat may banish a disease before it comes into its own. Bring salves or urberries, too, and mind your feet in the Cloaca.">
+Minhas condolências ao seu olfato, =player.formalAddressTerm=.
+
+Golgotha é um lugar execrável em mais de um sentido, e eu o aconselho a não visitar sem um bom estoque de trigo-eca e mel. Se sabe cozinhar, uma refeição com trigo-eca pode banir uma doença antes que ela se firme. Leve também unguentos ou urberries, e cuidado com os pés na Cloaca.
+  </string>
+  <string Context="Conversation Mafeo.Golgotha.EndChoice.Text" ID="Live and drink, Mafeo.">
+Viva e beba, Mafeo.
+  </string>
+  <string Context="Conversation Mafeo.Bethesda.Text" ID="Bethesda Susa? Lovely, but a bit dangerous for a holiday destination. You'll want to bring bandages and warm clothing. Why not take a look at my stock in case something suits you?">
+Bethesda Susa? Linda, mas um tanto perigosa para destino de férias. Convém levar ataduras e roupas quentes. Por que não dá uma olhada no meu estoque, caso algo lhe sirva?
+  </string>
+  <string Context="Conversation Mafeo.Bethesda.EndChoice.Text" ID="Live and drink, Mafeo.">
+Viva e beba, Mafeo.
+  </string>
+  <string Context="Conversation Mafeo.Omonporch.Text" ID="It's a lovely place, and the bananas are delicious.&#10;&#10;As for the so-called Earl, well. I'm loath to recognize nobility to begin with, and I cannot decide whether Asphodel claiming xyr own title is better or worse than if xe inherited it.">
+É um lugar encantador, e as bananas são deliciosas.
+
+Quanto ao tal Conde, bem. Já tenho má vontade em reconhecer nobreza, e não consigo decidir se Asphodel proclamar o próprio título é melhor ou pior que herdá-lo.
+  </string>
+  <string Context="Conversation Mafeo.Omonporch.EndChoice.Text" ID="Live and drink, Mafeo.">
+Viva e beba, Mafeo.
+  </string>
+  <string Context="Conversation Mafeo.Rumbling.Text" ID="Nothing short of explosives or heavy equipment could have made such a sound.&#10;&#10;Be ready for the worst, =player.formalAddressTerm=.">
+Nada menos que explosivos ou equipamento pesado poderia ter feito tal som.
+
+Esteja pronto para o pior, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation Mafeo.Rumbling.EndChoice.Text" ID="Live and drink, Mafeo.">
+Viva e beba, Mafeo.
+  </string>
+  <string Context="Conversation Mafeo.Klanq.Text" ID="The Rainbow Wood is a fair bit too dangerous for a casual promenade, but nothing compares to its beauty. Once, I viewed it from above by means of a gyrocopter, and I will never forget the sights that I saw.&#10;&#10;Nor will I forget crashing to the ground because the gyrocopter broke, but every adventure has its complications, wouldn't you say?">
+O Rainbow Wood é perigoso demais para um passeio casual, mas nada se compara à sua beleza. Uma vez o vi do alto num girocóptero, e jamais esquecerei as paisagens que vi.
+
+Nem esquecerei de cair no chão porque o girocóptero quebrou, mas toda aventura tem suas complicações, não acha?
+  </string>
+  <string Context="Conversation Mafeo.Klanq.EndChoice.Text" ID="Live and drink, Mafeo.">
+Viva e beba, Mafeo.
+  </string>
+  <string Context="Conversation Mafeo.WhatWares.Text" ID="Oh, I sell whatever sundries that meet my standards of quality, with some measure of curation. I try to ensure that my shelves carry a bit of many things, but you can count on finding more than enough ammunition and a few recoilers that can lead you back here in difficult times.&#10;&#10;If you have anything in need of identification or repair, I can take care of that for you for a few drams as well.">
+Ah, vendo quaisquer miudezas que atendam aos meus padrões de qualidade, com certa curadoria. Procuro garantir que minhas prateleiras tenham um pouco de muita coisa, mas você pode contar com munição de sobra e alguns retornadores que o levam de volta aqui em tempos difíceis.
+
+Se tiver algo que precise de identificação ou conserto, também posso cuidar disso por algumas dracmas.
+  </string>
+  <string Context="Conversation Mafeo.WhatWares.EndChoice.Text" ID="Live and drink, Mafeo.">
+Viva e beba, Mafeo.
+  </string>
+  <string Context="Conversation Mafeo.GritGate.Text" ID="Why, this place is Grit Gate! O the vaulted halls, the glint of chrome, the gentle hum of chain turret emplacements!&#10;&#10;There's nowhere like Grit Gate in the whole of Qud, =player.formalAddressTerm=. I've journeyed in my comparatively short time, but I always return here. The very air buzzes with knowledge, as well as quite a few other things.">
+Ora, este lugar é Grit Gate! Ó, os salões abobadados, o brilho do cromo, o suave zumbido das posições de torres em cadeia!
+
+Não há lugar como Grit Gate em todo Qud, =player.formalAddressTerm=. Já viajei no meu tempo comparativamente curto, mas sempre volto para cá. O próprio ar zumbe de conhecimento, e de várias outras coisas.
+  </string>
+  <string Context="Conversation Mafeo.GritGate.EndChoice.Text" ID="Live and drink, Mafeo.">
+Viva e beba, Mafeo.
+  </string>
+  <string Context="Conversation Mafeo.AboutTheQuillbear.Text" ID="We are called the Urshiib, =player.formalAddressTerm=.&#10;&#10;Our kind are smarter than the average bear. Sharper, too, and a bit more handy.">
+Somos chamados de Urshiib, =player.formalAddressTerm=.
+
+Nossa espécie é mais esperta que o urso comum. Mais afiada também, e um tanto mais habilidosa.
+  </string>
+  <string Context="Conversation Mafeo.AboutTheQuillbear.EndChoice.Text" ID="Live and drink, Mafeo.">
+Viva e beba, Mafeo.
+  </string>
+  <string Context="Conversation OmonporchBarathrumites.Start.Text.Text2" ID="What is it?">
+O que é?
+  </string>
+  <string Context="Conversation OmonporchBarathrumites.Start.Text.Text3" ID="Live and drink, =player.formalAddressTerm=.">
+Viva e beba, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation OmonporchBarathrumites.Start.SpindleChoice.Text" ID="Why did you come to Omonporch?">
+Por que vieram a Omonporch?
+  </string>
+  <string Context="Conversation OmonporchBarathrumites.Spindle.Text" ID="To make preparations, =player.formalAddressTerm=. Barathrum instructed us here after you secured the grounds.">
+Para fazer preparativos, =player.formalAddressTerm=. Barathrum nos instruiu a vir depois que você garantiu o terreno.
+  </string>
+  <string Context="Conversation OmonporchBarathrumites.Spindle.EndChoice.Text" ID="Live and drink, friend.">
+Viva e beba, amigo.
+  </string>
+  <string Context="Conversation BethesdaBaetyl.Start.Text" ID="[The Baetyl emits an almost subliminal glow.]">
+[O Betilo emite um brilho quase subliminar.]
+  </string>
+  <string Context="Conversation BethesdaBaetyl.Start.EndChoice.Text" ID="[Insert Disk]">
+[Inserir disco]
+  </string>
+  <string Context="Conversation BethesdaBaetyl.Start.EndChoice2.Text" ID="[Leave]">
+[Sair]
+  </string>
+  <string Context="Conversation DefaultTrader.Start.Text" ID="[Press tab or T to open trade]">
+[Pressione tab ou T para abrir o comércio]
+  </string>
+  <string Context="Conversation DefaultTrader.Start.EndChoice.Text" ID="[Leave]">
+[Sair]
+  </string>
+  <string Context="Conversation Euclid.Start.Text" ID="{{emote|*thip thip thip thip*}}&#10;&#10;&#10;=MARKOVPARAGRAPH=&#10;{{emote|*thip thip thip thip*}}">
+{{emote|*tip tip tip tip*}}
+
+
+=MARKOVPARAGRAPH=
+{{emote|*tip tip tip tip*}}
+  </string>
+  <string Context="Conversation Crowsong.Welcome.WhoChoice.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Crowsong.Welcome.HidingChoice.Text" ID="Why are you hiding in the bush?">
+Por que você está escondido no arbusto?
+  </string>
+  <string Context="Conversation Crowsong.Welcome.SwordsChoice.Text" ID="Your twinblades are works of art. Where did you get them?">
+Suas lâminas gêmeas são obras de arte. Onde as conseguiu?
+  </string>
+  <string Context="Conversation Crowsong.Dots.Text" ID="......">
+......
+  </string>
+  <string Context="Conversation Crowsong.Dots.WelcomeChoice.Text" ID="......">
+......
+  </string>
+  <string Context="Conversation Crowsong.Who.Text" ID="Crowsong, Deathwonder, a colony of ants eating me, the leaves, the light, and there on.">
+Crowsong, Maravilha-da-Morte, uma colônia de formigas me comendo, as folhas, a luz, e por aí vai.
+  </string>
+  <string Context="Conversation Crowsong.Hiding.Text" ID="Hiding, no. Being grass. The feeling of animate being. Radiate inward like a turned out star.">
+Esconder, não. Ser grama. A sensação de ser animado. Irradiar para dentro como uma estrela virada do avesso.
+  </string>
+  <string Context="Conversation Crowsong.Hiding.KyakukyaChoice.Text" ID="Why are you here, in Kyakukya?">
+Por que você está aqui, em Kyakukya?
+  </string>
+  <string Context="Conversation Crowsong.Kyakukya.Text" ID="Death is the color of everything but sometimes it waves in bright ribbons, like here. The whittlers weigh their passing goods, and the walls are corpse eaters.">
+A morte é a cor de tudo, mas às vezes acena em fitas brilhantes, como aqui. Os entalhadores pesam seus bens de passagem, e as paredes são comedoras de cadáveres.
+  </string>
+  <string Context="Conversation Crowsong.Swords.Text" ID="Tugged from the claws of one who had become a cord in time's silly carpet. I outrooted the hilts and sheathed the blades, and now I am he. I still have the nail dirt.">
+Arrancadas das garras de quem virou fio no tapete bobo do tempo. Desenraizei os punhos e embainhei as lâminas, e agora sou ele. Ainda tenho a sujeira das unhas.
+  </string>
+  <string Context="Conversation Yurl.Welcome.Text" ID="Friend! Guns? Knives? Hats? Cucumbers?">
+Amigo! Armas? Facas? Chapéus? Pepinos?
+  </string>
+  <string Context="Conversation Yurl.Welcome.AsphodelChoice.Text" ID="You're a member of the Consortium of Phyta, right? What do you know about the Earl of Omonporch?">
+Você é membro do Consórcio de Phyta, certo? O que sabe sobre o Conde de Omonporch?
+  </string>
+  <string Context="Conversation Yurl.Welcome.StoryChoice.Text" ID="What are you? What's your story?">
+O que você é? Qual é a sua história?
+  </string>
+  <string Context="Conversation Yurl.Story.Text" ID="I'm Yurl, chandler and Consortium notary. As for my story, I've been growing out of this pot for a while now. Before that, I was in another pot.">
+Sou Yurl, fabricante de velas e tabelião do Consórcio. Quanto à minha história, venho crescendo deste vaso há algum tempo. Antes disso, estava em outro vaso.
+  </string>
+  <string Context="Conversation Yurl.Story.ConsortiumChoice.Text" ID="Consortium?">
+Consórcio?
+  </string>
+  <string Context="Conversation Yurl.Consortium.Text" ID="Yes, the Consortium of Phyta. We're a merchant fellowship of trees, vines, shrubs, weeds, flowers, herbs, cacti, algae -- most sorts of plants, really.&#10;&#10;I can't say I trust any of them, but there is no doubting their usefulness. My shelves are full and the gossip flows.">
+Sim, o Consórcio de Phyta. Somos uma confraria mercantil de árvores, trepadeiras, arbustos, ervas daninhas, flores, ervas, cactos, algas -- a maioria dos tipos de planta, na verdade.
+
+Não posso dizer que confio em nenhum deles, mas não há dúvida de sua utilidade. Minhas prateleiras estão cheias e a fofoca corre solta.
+  </string>
+  <string Context="Conversation Yurl.Consortium.FungiChoice.Text" ID="What about fungi?">
+E os fungos?
+  </string>
+  <string Context="Conversation Yurl.Fungi.Text" ID="{{emote|*Yurl flicks a leaf in displeasure.*}}&#10;&#10;What about fungi?">
+{{emote|*Yurl sacode uma folha, desgostoso.*}}
+
+E os fungos?
+  </string>
+  <string Context="Conversation Yurl.Fungi.Fungi2Choice.Text" ID="Are there any fungi in the Consortium?">
+Há algum fungo no Consórcio?
+  </string>
+  <string Context="Conversation Yurl.Fungi.ResetChoice.Text" ID="Let's change the subject.">
+Mudemos de assunto.
+  </string>
+  <string Context="Conversation Yurl.Fungi2.Text" ID="{{emote|*Yurl flicks several of their leaves.*}}&#10;&#10;No.&#10;&#10;Shop's closed. Live and drink.">
+{{emote|*Yurl sacode várias de suas folhas.*}}
+
+Não.
+
+A loja está fechada. Viva e beba.
+  </string>
+  <string Context="Conversation Yurl.Fungi2.ButChoice.Text" ID="But...">
+Mas...
+  </string>
+  <string Context="Conversation Yurl.But.Text" ID="I am a gentleplant, -friend-. Uncross your roots and figure it out.&#10;&#10;Live and DRINK.">
+Sou uma gentilplanta, -amigo-. Descruze suas raízes e deduza.
+
+Viva e BEBA.
+  </string>
+  <string Context="Conversation Yurl.Asphodel.Text" ID="Asphodel the socialite? Asphodel the scoundrel? You can hate xym -- and I do -- but you have to admire xym (I don't).&#10;&#10;The truth of it is that Plysago had the idea first, to lay claim to the Spindle per some precedent of law established in Abram's time. Of course, Plysago isn't around to make their case, are they?">
+Asphodel, a socialite? Asphodel, a canalha? Pode odiar xem -- e eu odeio -- mas tem de admirar xem (eu não).
+
+A verdade é que Plysago teve a ideia primeiro, de reivindicar o Fuso por algum precedente de lei estabelecido no tempo de Abram. Claro, Plysago não está por aí para defender o caso, está?
+  </string>
+  <string Context="Conversation Yurl.Asphodel.LeaseChoice.Text" ID="How can I convince Asphodel to lease the Spindle to Barathrum?">
+Como posso convencer Asphodel a arrendar o Fuso a Barathrum?
+  </string>
+  <string Context="Conversation Yurl.Lease.Text" ID="Asphodel trades on reputation and favors. Xe is likely to want to leverage your connections, so be in good social standing with a few factions for xem to even consider it.&#10;&#10;Now, alternatively, if you're loved by the Consortium, xe will feel the pressure to acquiesce. Xe has enough enemies among phyta.&#10;&#10;Of course, where all else fails, you can always sharpen your shears, if you get my meaning.&#10;&#10;{{emote|*Yurl winks with one of their leaves.*}}">
+Asphodel negocia com reputação e favores. Xe provavelmente vai querer alavancar suas conexões, então esteja em boa situação social com algumas facções para xem sequer considerar.
+
+Agora, alternativamente, se você é amado pelo Consórcio, xe sentirá a pressão de ceder. Xe tem inimigos demais entre as phyta.
+
+Claro, quando tudo mais falha, você sempre pode afiar as tesouras, se me entende.
+
+{{emote|*Yurl pisca com uma de suas folhas.*}}
+  </string>
+  <string Context="Conversation Yurl.Lease.EndChoice.Text" ID="I see. Live and drink, Yurl.">
+Entendo. Viva e beba, Yurl.
+  </string>
+  <string Context="Conversation Nuntu.Welcome.Text" ID="Be ape-still and muse, wanderer, and welcome to my village, Kyakukya. Have some mulled mushroom cider!">
+Fique quieto feito símio e medite, andarilho, e bem-vindo à minha vila, Kyakukya. Tome um pouco de sidra quente de cogumelo!
+  </string>
+  <string Context="Conversation Nuntu.Welcome.ApeChoice.Text" ID="You are... an albino ape.">
+Você é... um símio albino.
+  </string>
+  <string Context="Conversation Nuntu.Welcome.VillageChoice.Text" ID="Why do you call it &quot;your&quot; village?">
+Por que a chama de "sua" vila?
+  </string>
+  <string Context="Conversation Nuntu.Welcome.KyakukyaChoice.Text" ID="What can you tell me about Kyakukya?">
+O que pode me contar sobre Kyakukya?
+  </string>
+  <string Context="Conversation Nuntu.Welcome.WorkChoice.Text" ID="Is there work to be found here?">
+Há trabalho por aqui?
+  </string>
+  <string Context="Conversation Nuntu.Welcome.JoppaChoice.Text" ID="Have you heard news of girshlings on Qud's surface? The watervine farmers of Joppa confirm it is true.">
+Ouviu notícias de girshinhos na superfície de Qud? Os lavradores de vinha-d'água de Joppa confirmam que é verdade.
+  </string>
+  <string Context="Conversation Nuntu.Service.Text" ID="I am at your service.">
+Estou ao seu dispor.
+  </string>
+  <string Context="Conversation Nuntu.Ape.Text" ID="Correct!">
+Correto!
+  </string>
+  <string Context="Conversation Nuntu.Village.Text" ID="Ah, bad habit. It's a possessive feeling I should work to scrub myself of, perhaps?&#10;&#10;But I am its mayor, and I have been for some time. You see, years ago I deserted my people. We were of two different minds -- they desired nothing but to bludgeon everything to death, while I asked, &quot;What is the nature of this thing we bludgeon? Or of the act itself?&quot;&#10;&#10;Recognizing that my answers lay elsewhere, I cast myself into the swell of the wilds, as a sailor from Perth with no windweird casts their ship to the whims of the Pale Sea!">
+Ah, mau hábito. É um sentimento possessivo do qual eu devia me livrar, talvez?
+
+Mas sou seu prefeito, e há algum tempo. Veja, anos atrás desertei do meu povo. Éramos de duas mentes diferentes -- eles não desejavam nada além de espancar tudo até a morte, enquanto eu perguntava: "Qual é a natureza disto que espancamos? Ou do próprio ato?"
+
+Reconhecendo que minhas respostas estavam em outro lugar, lancei-me à ondulação dos ermos, como um marinheiro de Perth sem vento-estranho lança seu navio aos caprichos do Pale Sea!
+  </string>
+  <string Context="Conversation Nuntu.Village.Village2Choice.Text" ID="*continue listening*">
+*continuar ouvindo*
+  </string>
+  <string Context="Conversation Nuntu.Village2.Text" ID="Some years later and twenty ago, I came upon these mushrooms huts and their goodly inhabitants. They are a people full of earthen poetry, and I was charmed by the warmth they welcomed me with. Surely, I owed my acceptance at first to the countenance I share with their mighty god, but they soon grew to love me, and I them. I've remained here ever since in contemplation of those questions that first stirred in me all those years ago.">
+Alguns anos depois, e há vinte, deparei com estas cabanas de cogumelo e seus bons habitantes. São um povo cheio de poesia terrena, e fiquei encantado com o calor com que me receberam. Sem dúvida devi a aceitação, no início, ao semblante que partilho com seu poderoso deus, mas logo passaram a me amar, e eu a eles. Fiquei aqui desde então, em contemplação das questões que primeiro se agitaram em mim há tantos anos.
+  </string>
+  <string Context="Conversation Nuntu.Kyakukya.Text" ID="We're watered by the river spray -- we pluck the fruit of the wood, and we hunt. The worshippers of Oboroqoru whittle and brood, too. They will pay you no mind unless you ask of them. Here you can be with friends, or muse alone. &#10;&#10;If it's trade goods that interest you, take a gander at Yurl's wares in the northwest corner. The odd one Crowsong's, too, if you can scry them in the bush.&#10;&#10;I must warn you, however; cast no villain's shadow on these grounds. Warden Indrix will be watching.">
+Somos regados pelo respingo do rio -- colhemos o fruto do bosque, e caçamos. Os adoradores de Oboroqoru também entalham e remoem. Não darão atenção a você, a menos que os procure. Aqui você pode estar com amigos, ou meditar sozinho.
+
+Se é de mercadorias que gosta, dê uma espiada nas de Yurl no canto noroeste. E nas de Crowsong, de vez em quando, se conseguir avistá-lo no mato.
+
+Devo avisá-lo, porém: não lance sombra de vilão neste chão. O Guardião Indrix estará vigiando.
+  </string>
+  <string Context="Conversation Nuntu.Kyakukya.YurlChoice.Text" ID="Who is Yurl?">
+Quem é Yurl?
+  </string>
+  <string Context="Conversation Nuntu.Kyakukya.CrowsongChoice.Text" ID="Who is Crowsong?">
+Quem é Crowsong?
+  </string>
+  <string Context="Conversation Nuntu.Kyakukya.IndrixChoice.Text" ID="Who is Indrix?">
+Quem é Indrix?
+  </string>
+  <string Context="Conversation Nuntu.Kyakukya.ServiceChoice.Text" ID="I have some other questions.">
+Tenho outras perguntas.
+  </string>
+  <string Context="Conversation Nuntu.Yurl.Text" ID="Yurl is a harmless cucumber vine. They came to Kyakukya a few years ago after the last Consortium chandler, a wicked little hyacinth named Plysago, suffered something of an... accident. In Tarotep's defense, Plysago shouldn't have berated someone with claws so close in resemblance to pruning shears. At any length, Yurl stocks a plethora of goods; you will be satisfied with your visit.">
+Yurl é uma trepadeira de pepino inofensiva. Chegou a Kyakukya há alguns anos depois que o último fabricante de velas do Consórcio, um jacinto malvado chamado Plysago, sofreu uma espécie de... acidente. Em defesa de Tarotep, Plysago não devia ter repreendido alguém com garras tão parecidas com tesouras de poda. De todo modo, Yurl tem uma infinidade de mercadorias; sua visita o satisfará.
+  </string>
+  <string Context="Conversation Nuntu.Crowsong.Text" ID="Oh, another of our dwellers. I won't speak to what Crowsong's deal is. Best you find them and ask yourself.">
+Ah, outro dos nossos moradores. Não vou falar do que Crowsong tem. Melhor procurá-lo e perguntar você mesmo.
+  </string>
+  <string Context="Conversation Nuntu.Indrix.Text" ID="Warden Indrix is one of the most ferocious warriors I've ever met. Once upon a time, he and his brothers gorged themselves on the flesh of beasts by starlight, but now I count myself lucky to call him my warden. Some believe he is of sour kind, though I assure you, he's but a victim of his goatish nature.">
+O Guardião Indrix é um dos guerreiros mais ferozes que já conheci. Outrora, ele e seus irmãos se fartavam da carne de feras à luz das estrelas, mas hoje me considero sortudo de chamá-lo meu guardião. Alguns creem que ele é de espécie azeda, embora eu garanta que é apenas vítima de sua natureza caprina.
+  </string>
+  <string Context="Conversation Nuntu.Work.Text" ID="A waterhand, you are? Speak to my friend and warden Indrix. You'll find him patrolling the village.">
+Aguadeiro, é? Fale com meu amigo e guardião Indrix. Você o encontrará patrulhando a vila.
+  </string>
+  <string Context="Conversation Nuntu.Joppa.Text" ID="As far west as Joppa, you say? Oh, grim! Yes, we found the remains of pale-things in the mouth of Svy. Does the Gyre widen again? Hrmmmm.">
+Tão a oeste quanto Joppa, você diz? Ah, sombrio! Sim, encontramos restos de coisas-pálidas na foz do Svy. O Gyre se alarga de novo? Hrmmmm.
+  </string>
+  <string Context="Conversation Nuntu.SlynthRequest.Text" ID="I don't imagine you brought me this information merely to observe. Are you suggesting that these slynth might take up residence here in my village?">
+Não imagino que tenha me trazido esta informação apenas para observar. Está sugerindo que esses slynth poderiam fixar residência aqui na minha vila?
+  </string>
+  <string Context="Conversation Nuntu.SlynthRequestAccept.Text" ID="Coming from anyone else, =name=, I might refuse outright. Housing recently-sentient refugees is no mean favor, I think you'll agree. My people are slow to trust, as well, so I fear that the slynth may feel unwelcome for some time. But then, grafted branches grow the best starapples, do they not? Yes, your lilypad friends are welcome here if they wish.">
+Vindo de qualquer outro, =name=, talvez eu recusasse de pronto. Abrigar refugiados recém-sencientes não é pouco favor, creio que concordará. Meu povo também demora a confiar, e temo que os slynth se sintam indesejados por algum tempo. Mas então, galhos enxertados dão as melhores maçãs-estrela, não é? Sim, seus amigos vitória-régia são bem-vindos aqui, se quiserem.
+  </string>
+  <string Context="Conversation Nuntu.SlynthRequestAccept.EndChoice.Text" ID="You have my thanks, mayor.">
+Você tem meus agradecimentos, prefeito.
+  </string>
+  <string Context="Conversation Nuntu.SlynthRequestReject.Text" ID="Had I no responsibility to represent my people, I might accept out of the goodness of my own heart alone. Sadly, I do not consider my heart, or even my mind, to be more important than my duty. Perhaps if you were a more renowned figure among my people, I would reconsider.">
+Se eu não tivesse a responsabilidade de representar meu povo, talvez aceitasse apenas pela bondade do meu coração. Infelizmente, não considero meu coração, nem mesmo minha mente, mais importante que meu dever. Talvez se você fosse uma figura mais renomada entre meu povo, eu reconsideraria.
+  </string>
+  <string Context="Conversation Nuntu.SlynthAbout.Text" ID="Have the slynth yet to choose a destination, =player.formalAddressTerm=?">
+Os slynth já escolheram um destino, =player.formalAddressTerm=?
+  </string>
+  <string Context="Conversation Nuntu.SlynthArrived.Text" ID="Never has Kyakukya seen such bustle. These slynth are seem to be as good citizens as any, but I am at my limit with the stress of keeping track of everything.&#10;&#10;Please check in again after some time, when I have my wits about me once again.">
+Kyakukya nunca viu tamanho alvoroço. Esses slynth parecem tão bons cidadãos quanto quaisquer outros, mas estou no limite com o estresse de acompanhar tudo.
+
+Por favor, volte daqui a algum tempo, quando eu tiver recobrado o juízo.
+  </string>
+  <string Context="Conversation Nuntu.SlynthArrived.StartChoice.Text" ID="My thanks, Mayor.">
+Meus agradecimentos, Prefeito.
+  </string>
+  <string Context="Conversation Nuntu.SlynthSettled.Text" ID="Greetings once again, =name=. I am pleased to report that the settling-in of the slynth has gone well, more or less. The villagers are yet wary, but as some slynth have joined in the rituals and worship of Oboroqoru that wariness has waned somewhat.&#10;&#10;They've settled in across the village over time. Crowsong has taught the basics of hunting to a select few, and I'll be teaching a cooking class once I can wrest aside the time.">
+Saudações mais uma vez, =name=. Tenho o prazer de informar que a acomodação dos slynth correu bem, mais ou menos. Os aldeões ainda estão cautelosos, mas, como alguns slynth se juntaram aos rituais e à adoração de Oboroqoru, essa cautela diminuiu um pouco.
+
+Com o tempo se acomodaram pela vila. Crowsong ensinou o básico da caça a alguns escolhidos, e darei uma aula de culinária assim que arrancar tempo para isso.
+  </string>
+  <string Context="Conversation Nuntu.SlynthSettled.StartChoice.Text" ID="My thanks again, Mayor.">
+Meus agradecimentos mais uma vez, Prefeito.
+  </string>
+  <string Context="Conversation Erah.Start.Text" ID="Be nimble, wayfarer. Take in a draught of cider before leaving.">
+Seja ágil, viajante. Tome um gole de sidra antes de partir.
+  </string>
+  <string Context="Conversation Erah.Start.IntroduceChoice.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Erah.Start.CiderChoice.Text" ID="Why is the cider chunky?">
+Por que a sidra é encorpada?
+  </string>
+  <string Context="Conversation Erah.Start.MaskChoice.Text" ID="Is that a Naphtaali mask over there?">
+Aquilo ali é uma máscara Naphtaali?
+  </string>
+  <string Context="Conversation Erah.Start.EndChoice.Text" ID="Live and drink, cider-friend.">
+Viva e beba, amigo da sidra.
+  </string>
+  <string Context="Conversation Erah.Introduce.Text" ID="I am called Erah. Branches part for you, =name=.">
+Chamo-me Erah. Os galhos se abrem para você, =name=.
+  </string>
+  <string Context="Conversation Erah.Cider.Text" ID="That'd be the mushrooms. Bit heartier, a-ye?">
+São os cogumelos. Mais substanciosa, né?
+  </string>
+  <string Context="Conversation Erah.Cider.MushroomsChoice.Text" ID="Why would you put mushrooms in cider?">
+Por que pôr cogumelos na sidra?
+  </string>
+  <string Context="Conversation Erah.Mushrooms.Text" ID="...&#10;&#10;Bit heartier, a-ye?">
+...
+
+Mais substanciosa, né?
+  </string>
+  <string Context="Conversation Erah.Mask.Text" ID="Is. Was naphtaali once.">
+É. Foi naphtaali um dia.
+  </string>
+  <string Context="Conversation Erah.Mask.NaphtaaliChoice.Text" ID="Was? Not any more?">
+Foi? Já não é?
+  </string>
+  <string Context="Conversation Erah.Mask.SubjectChoice.Text" ID="Let us speak of something else.">
+Falemos de outra coisa.
+  </string>
+  <string Context="Conversation Erah.Subject.Text" ID="Mmm. Have cider?">
+Hmm. Quer sidra?
+  </string>
+  <string Context="Conversation Erah.Naphtaali.Text" ID="A-ye, quit. Lost most my minyan to goatfolk. The sower's eye fell upon us and so we fell too.">
+É, acabou. Perdi a maior parte do meu minyan para os homens-bode. O olho do semeador pousou sobre nós e assim também caímos.
+  </string>
+  <string Context="Conversation Erah.Naphtaali.MinyanChoice.Text" ID="What is a minyan?">
+O que é um minyan?
+  </string>
+  <string Context="Conversation Erah.Naphtaali.GodhedChoice.Text" ID="What became of your Godhed?">
+O que aconteceu com o sua Deidade?
+  </string>
+  <string Context="Conversation Erah.Naphtaali.MemoriesChoice.Text" ID="May their memories bless you.">
+Que a memória deles o abençoe.
+  </string>
+  <string Context="Conversation Erah.Naphtaali.SubjectChoice.Text" ID="Let us speak of something else.">
+Falemos de outra coisa.
+  </string>
+  <string Context="Conversation Erah.Memories.Text" ID="As the very canopy, they will.&#10;&#10;Thank you.">
+Como o próprio dossel, abençoarão.
+
+Obrigada.
+  </string>
+  <string Context="Conversation Erah.Memories.SubjectChoice.Text" ID="Let us speak of something else.">
+Falemos de outra coisa.
+  </string>
+  <string Context="Conversation Erah.Memories.EndChoice.Text" ID="Live and drink, ciderer.">
+Viva e beba, sidreira.
+  </string>
+  <string Context="Conversation Erah.Minyan.Text" ID="Pilgrims, drawn together by need and awe and inspiration. Tinkers and sodders and guards and scouts, alloyed under the pressure of lifeswork.&#10;&#10;Family, like.">
+Peregrinos, reunidos por necessidade e assombro e inspiração. Funileiros e soldadores e guardas e batedores, ligados sob a pressão da obra de vida.
+
+Família, tipo.
+  </string>
+  <string Context="Conversation Erah.Godhed.Text" ID="Don't know. Wrecked? Fled?&#10;&#10;I crawled away, never looked back. That's the all of it.">
+Não sei. Arruinado? Fugiu?
+
+Rastejei para longe, nunca olhei para trás. É tudo.
+  </string>
+  <string Context="Conversation TextPax.Start.Text" ID="Klanq puff at you. =MARKOVSENTENCE=">
+Klanq sopra em você. =MARKOVSENTENCE=
+  </string>
+  <string Context="Conversation TextPax.Start.EndChoice.Text" ID="[begin pax quest]">
+[iniciar missão de pax]
+  </string>
+  <string Context="Conversation TextPax.Start.EndChoice2.Text" ID="[pick a limb to infect]">
+[escolher um membro para infectar]
+  </string>
+  <string Context="Conversation PaxKlanq.Welcome.Text" ID="Klanq puff at you?">
+Klanq sopra em você?
+  </string>
+  <string Context="Conversation PaxKlanq.Welcome.DieChoice.Text" ID="Didn't you die?">
+Você não morreu?
+  </string>
+  <string Context="Conversation PaxKlanq.Welcome.BarathrumStudyChoice.Text" ID="Aren't you supposed to be helping Barathrum in his study?">
+Você não devia estar ajudando Barathrum no escritório dele?
+  </string>
+  <string Context="Conversation PaxKlanq.Welcome.ChoiceWhat.Text" ID="Excuse me?">
+Como disse?
+  </string>
+  <string Context="Conversation PaxKlanq.Welcome.ChoicePlace.Text" ID="Why are you the color of coral? And why did the brick road outside only appear after I ate the Eater's fleshcap?">
+Por que você tem cor de coral? E por que a estrada de tijolos lá fora só apareceu depois que comi o chapéu-carnudo do Devorador?
+  </string>
+  <string Context="Conversation PaxKlanq.Welcome.ChoicePresume.Text" ID="I'm here to collect a debt for the Barathrumites.">
+Vim cobrar uma dívida para os Barathrumites.
+  </string>
+  <string Context="Conversation PaxKlanq.Welcome.EndChoice.Text" ID="Fine. Puff away.">
+Tudo bem. Sopre à vontade.
+  </string>
+  <string Context="Conversation PaxKlanq.Welcome.EndChoice2.Text" ID="No, thanks. Live and drink.">
+Não, obrigado. Viva e beba.
+  </string>
+  <string Context="Conversation PaxKlanq.Die.Text" ID="Klanq distribute! Cannot kill Klanq in a way that matters.">
+Klanq distribui! Não dá pra matar Klanq de jeito que importe.
+  </string>
+  <string Context="Conversation PaxKlanq.BarathrumStudy.Text" ID="Klanq distribute! Here, there.">
+Klanq distribui! Aqui, ali.
+  </string>
+  <string Context="Conversation PaxKlanq.What.Text" ID="Klanq puff at you.">
+Klanq sopra em você.
+  </string>
+  <string Context="Conversation PaxKlanq.What.EndChoice.Text" ID="Live and drink, mushroom.">
+Viva e beba, cogumelo.
+  </string>
+  <string Context="Conversation PaxKlanq.Place.Text" ID="Klanq want no visitors, so Klanq relocate workshop. Half dimension away. Tasties alter viewing plane.">
+Klanq não quer visitas, então Klanq muda oficina. Meia dimensão de distância. Gostosuras alteram plano de visão.
+  </string>
+  <string Context="Conversation PaxKlanq.Place.EndChoice.Text" ID="Live and drink, mushroom.">
+Viva e beba, cogumelo.
+  </string>
+  <string Context="Conversation PaxKlanq.Presume.Text" ID="Prickles? Klanq miss prickles.">
+Espinhos? Klanq sente falta de espinhos.
+  </string>
+  <string Context="Conversation PaxKlanq.Presume.ChoicePrickles.Text" ID="Why do you owe... &quot;prickles&quot;... a debt?">
+Por que você deve... "espinhos"... uma dívida?
+  </string>
+  <string Context="Conversation PaxKlanq.Presume.ChoiceQuest.Text" ID="Well, you can repay the debt now. Barathrum wants you to build something. A climber. He says only you can do it.">
+Bem, você pode pagar a dívida agora. Barathrum quer que você construa algo. Um escalador. Ele diz que só você consegue.
+  </string>
+  <string Context="Conversation PaxKlanq.Light.Text" ID="Klanq puff on prickles during lecture on light refraction. Prickles angry.">
+Klanq soprou em espinhos durante aula de refração da luz. Espinhos bravos.
+  </string>
+  <string Context="Conversation PaxKlanq.Quest.Text" ID="Klanq care little for debt.">
+Klanq liga pouco pra dívida.
+  </string>
+  <string Context="Conversation PaxKlanq.Quest.Quest2Choice.Text" ID="But you owe Barathrum. He needs your help.">
+Mas você deve a Barathrum. Ele precisa da sua ajuda.
+  </string>
+  <string Context="Conversation PaxKlanq.Quest2.Text" ID="Klanq puff on debt.">
+Klanq sopra na dívida.
+  </string>
+  <string Context="Conversation PaxKlanq.Quest2.Quest3Choice.Text" ID="Is there anything I can do change your mind?">
+Há algo que eu possa fazer para mudar sua ideia?
+  </string>
+  <string Context="Conversation PaxKlanq.Quest3.Text" ID="Klanq think...">
+Klanq pensa...
+  </string>
+  <string Context="Conversation PaxKlanq.Quest4.Text" ID="Klanq got it! Klanq puff on you.">
+Klanq já sabe! Klanq sopra em você.
+  </string>
+  <string Context="Conversation PaxKlanq.Quest4.Quest5Choice.Text" ID="Excuse me?">
+Como disse?
+  </string>
+  <string Context="Conversation PaxKlanq.Quest4.EndChoice.Text" ID="Puff on yourself, mushroom. I'm leaving.">
+Sopre em si mesmo, cogumelo. Estou indo embora.
+  </string>
+  <string Context="Conversation PaxKlanq.Quest5.Text" ID="Klanq puff on you. You host Klanq. You spread Klanq for Klanq. Then your Klanq shrivels away.&#10;&#10;Klanq puff on you, then Klanq build jalopy.">
+Klanq sopra em você. Você hospeda Klanq. Você espalha Klanq pra Klanq. Aí seu Klanq murcha.
+
+Klanq sopra em você, aí Klanq constrói calhambeque.
+  </string>
+  <string Context="Conversation PaxKlanq.Quest5.Quest6Choice.Text" ID="Fine. Puff away.">
+Tudo bem. Sopre à vontade.
+  </string>
+  <string Context="Conversation PaxKlanq.Quest5.EndChoice.Text" ID="Puff off. Bye.">
+Sopra fora. Tchau.
+  </string>
+  <string Context="Conversation PaxKlanq.Quest6.Text" ID="Klanq puff on you! Klanq build jalopy.">
+Klanq sopra em você! Klanq constrói calhambeque.
+  </string>
+  <string Context="Conversation PaxKlanq.Quest6.EndChoice.Text" ID="Ugh.">
+Argh.
+  </string>
+  <string Context="Conversation PaxKlanq2.Welcome.Text" ID="Klanq puff on you...&#10;&#10;&#10;..later. Now, Klanq pause puff for prickles favor.">
+Klanq sopra em você...
+
+
+..depois. Agora, Klanq pausa sopro por favor de espinhos.
+  </string>
+  <string Context="Conversation PaxKlanq2.Welcome.IsGolemReadyChoice.Text" ID="Is the Creature ready?">
+A Criatura está pronta?
+  </string>
+  <string Context="Conversation PaxKlanq2.Welcome.BuildGolemChoice.Text" ID="I am ready for the Creature to be moulded and catalyzed.">
+Estou pronto para que a Criatura seja moldada e catalisada.
+  </string>
+  <string Context="Conversation PaxKlanq2.Welcome.DieChoice.Text" ID="Didn't you die?">
+Você não morreu?
+  </string>
+  <string Context="Conversation PaxKlanq2.Welcome.GolemComponentQuestionsChoice.Text" ID="Can you tell me about the components I must gather?">
+Pode me falar dos componentes que preciso reunir?
+  </string>
+  <string Context="Conversation PaxKlanq2.Welcome.GolemOtherQuestionsChoice.Text" ID="What should I know about the Creature?">
+O que devo saber sobre a Criatura?
+  </string>
+  <string Context="Conversation PaxKlanq2.Welcome.BarathrumsStudyChoice.Text" ID="Do you live in Grit Gate now?">
+Você mora em Grit Gate agora?
+  </string>
+  <string Context="Conversation PaxKlanq2.Welcome.GolemOtherQuestionsChoice2.Text" ID="I would like to ask some questions about the large creature.">
+Gostaria de fazer algumas perguntas sobre a criatura grande.
+  </string>
+  <string Context="Conversation PaxKlanq2.Die.Text" ID="Klanq distribute! Cannot kill Klanq in a way that matters.">
+Klanq distribui! Não dá pra matar Klanq de jeito que importe.
+  </string>
+  <string Context="Conversation PaxKlanq2.BuildGolem.Text" ID="Materials ready? Circuits to solder. Klanq stir the soup?">
+Materiais prontos? Circuitos a soldar. Klanq mexe a sopa?
+  </string>
+  <string Context="Conversation PaxKlanq2.BuildGolem.GolemThreeDaysChoice.Text" ID="Yes.">
+Sim.
+  </string>
+  <string Context="Conversation PaxKlanq2.BuildGolem.GolemThreeDaysChoice.BuildGolem" ID="You haven't provided the mound with all the necessary materials.">
+Você não forneceu ao monte todos os materiais necessários.
+  </string>
+  <string Context="Conversation PaxKlanq2.BuildGolem.GolemThreeDaysChoice.TakeLiquid" ID="You don't have enough primordial soup.">
+Você não tem sopa primordial suficiente.
+  </string>
+  <string Context="Conversation PaxKlanq2.BuildGolem.WelcomeChoice.Text" ID="Not yet.">
+Ainda não.
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemThreeDays.Text" ID="Klanq stir! Come back three days and Creature arrive. Now, take operating manual.">
+Klanq mexe! Volte em três dias e Criatura chega. Agora, pegue manual de operação.
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemThreeDays.EndChoice.Text" ID="I'll return in three days.">
+Voltarei em três dias.
+  </string>
+  <string Context="Conversation PaxKlanq2.IsGolemReady.Text" ID="No! Be back =mound.complete.days=.">
+Não! Volte em =mound.complete.days=.
+  </string>
+  <string Context="Conversation PaxKlanq2.IsGolemReady.WelcomeChoice.Text" ID="OK.">
+Certo.
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemComponentQuestions.Text" ID="Soup, body, catalyst, atzmus, armament, incantation, hamsa, power source, soup. Ask component!">
+Sopa, corpo, catalisador, atzmus, armamento, encantação, hamsa, fonte de energia, sopa. Pergunte componente!
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemComponentQuestions.SoupChoice.Text" ID="Tell me about the soup.">
+Fale-me da sopa.
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemComponentQuestions.BodyChoice.Text" ID="Tell me about the body.">
+Fale-me do corpo.
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemComponentQuestions.CatalystChoice.Text" ID="Tell me about the catalyst.">
+Fale-me do catalisador.
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemComponentQuestions.AtzmusChoice.Text" ID="Tell me about the atzmus.">
+Fale-me do atzmus.
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemComponentQuestions.ArmamentChoice.Text" ID="Tell me about the armament.">
+Fale-me do armamento.
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemComponentQuestions.IncantationChoice.Text" ID="Tell me about the incantation.">
+Fale-me da encantação.
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemComponentQuestions.HamsaChoice.Text" ID="Tell me about the hamsa.">
+Fale-me da hamsa.
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemComponentQuestions.PowerChoice.Text" ID="Tell me about the power source.">
+Fale-me da fonte de energia.
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemComponentQuestions.MoundChoice.Text" ID="Where do I place components once they are gathered?">
+Onde coloco os componentes depois de reunidos?
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemComponentQuestions.WelcomeChoice.Text" ID="I have something else to ask.">
+Tenho outra coisa a perguntar.
+  </string>
+  <string Context="Conversation PaxKlanq2.Soup.Text" ID="Primordial soup 20 drams. Act as Creature circulatory liquid. Catalyzed and boom! Animating substance. Electromagnets induce sinusoidal flow.">
+Sopa primordial 20 dracmas. Age como líquido circulatório da Criatura. Catalisada e bum! Substância animadora. Eletroímãs induzem fluxo senoidal.
+  </string>
+  <string Context="Conversation PaxKlanq2.Body.Text" ID="Body of creature friend to form Creature after. Must follow you and be experience. No worry, friend not consumed in creation.">
+Corpo de amigo-criatura forma Criatura depois. Deve seguir você e ser experiência. Sem preocupação, amigo não consumido na criação.
+  </string>
+  <string Context="Conversation PaxKlanq2.Catalyst.Text" ID="Three dram of pure liquid to catalyze soup and circulate nutrient. Liquid choice alter sanguine mixture, change Creature.">
+Três dracmas de líquido puro para catalisar sopa e circular nutriente. Escolha do líquido altera mistura sanguínea, muda Criatura.
+  </string>
+  <string Context="Conversation PaxKlanq2.Atzmus.Text" ID="Atzmus transcendental imprint of being. Pattern trait after creature part, crossed with Body.">
+Atzmus é marca transcendental do ser. Padrão de traço segundo parte da criatura, cruzado com Corpo.
+  </string>
+  <string Context="Conversation PaxKlanq2.Armament.Text" ID="Zetachrome weapon. Attune Creature to the martial art and shape metachrome fist-types in the fashion after.">
+Arma de zetacromo. Sintoniza Criatura à arte marcial e molda punhos de metacromo nessa moda.
+  </string>
+  <string Context="Conversation PaxKlanq2.Incantation.Text" ID="Words spoken from your experience and inscribed to form being-bond. First sounds heard in Creature's early dreambrain.">
+Palavras ditas da sua experiência e inscritas para formar elo-de-ser. Primeiros sons ouvidos no sonho-cérebro inicial da Criatura.
+  </string>
+  <string Context="Conversation PaxKlanq2.Hamsa.Text" ID="Chosen token to palm-solder and orient with object-meaning, 5 lbs. or less. Like others, choice alters Creature trait and behavior.">
+Símbolo escolhido para soldar na palma e orientar com sentido-de-objeto, 5 libras ou menos. Como outros, escolha altera traço e comportamento da Criatura.
+  </string>
+  <string Context="Conversation PaxKlanq2.Power.Text" ID="Ascending Creature need mightful battery with rare electromagnet shielding. Purple prickles make neutron cell with 3 flux drams, or must find different source.">
+Criatura ascendente precisa de bateria poderosa com blindagem de eletroímã rara. Espinhos roxos fazem célula de nêutrons com 3 dracmas de fluxo, ou deve achar outra fonte.
+  </string>
+  <string Context="Conversation PaxKlanq2.Mound.Text" ID="Interact with scrap-clay mound. Then chat Klanq to solder circuits and stir the soup.">
+Interaja com monte de sucata-argila. Depois fale com Klanq pra soldar circuitos e mexer a sopa.
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemOtherQuestions.Text" ID="What ask! Klanq say.">
+Pergunte o quê! Klanq diz.
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemOtherQuestions.WorkChoice.Text" ID="I will bond with the Creature. How does this work?">
+Vou me unir à Criatura. Como isso funciona?
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemOtherQuestions.WorkChoice2.Text" ID="I am bonded with the Creature. How does this work?">
+Estou unido à Criatura. Como isso funciona?
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemOtherQuestions.SpindleChoice.Text" ID="Barathrum and I will ascend the Spindle inside the Creature?">
+Barathrum e eu subiremos o Fuso dentro da Criatura?
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemOtherQuestions.EquipChoice.Text" ID="Can the Creature wear equipment?">
+A Criatura pode vestir equipamento?
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemOtherQuestions.DamageChoice.Text" ID="What if it's damaged or destroyed?">
+E se ela for danificada ou destruída?
+  </string>
+  <string Context="Conversation PaxKlanq2.GolemOtherQuestions.WelcomeChoice.Text" ID="I have something else to ask.">
+Tenho outra coisa a perguntar.
+  </string>
+  <string Context="Conversation PaxKlanq2.Work.Text" ID="Creature follow you like friend. Also, can enter Creature and take control. One friend fit inside with you.">
+Criatura segue você como amigo. Também pode entrar na Criatura e tomar controle. Um amigo cabe dentro com você.
+  </string>
+  <string Context="Conversation PaxKlanq2.Equip.Text" ID="Creature is large creature, can only wear gigantic gear. Like kraken or saltback.">
+Criatura é criatura grande, só veste equipamento gigante. Tipo kraken ou lombo-de-sal.
+  </string>
+  <string Context="Conversation PaxKlanq2.Damage.Text" ID="Prickles install reshaping nook in Court of Sultans at Omonporch. There, respackle Creature with one dram of sunslag. Or recall creature if lost.">
+Espinhos instalam nicho de remodelagem na Corte dos Sultões em Omonporch. Lá, re-rebocar Criatura com um dracma de escória solar. Ou chamar criatura de volta se perdida.
+  </string>
+  <string Context="Conversation PaxKlanq2.Spindle.Text" ID="Yes! But before then, can walk around with creature. Talk, fight, sleep... the normal. Friend.">
+Sim! Mas antes disso, pode andar por aí com criatura. Conversar, lutar, dormir... o normal. Amigo.
+  </string>
+  <string Context="Conversation PaxKlanq2.BarathrumsStudy.Text" ID="Klanq live! Tragedy of jalopy invite Klanq to dimcandlespace. Klanq soften stone floor with plushes, dust shelves of boring jars with happy and spores. Prickles look at it.">
+Klanq vive! Tragédia do calhambeque convida Klanq ao espaço-de-vela-fraca. Klanq amolece piso de pedra com pelúcias, tira poeira de prateleiras de potes chatos com alegria e esporos. Espinhos olha pra isso.
+  </string>
+  <string Context="Conversation Indrix.Start.Text" ID="Impudent swine! You would bear that stygian charm in my presence?">
+Porco insolente! Ousaria portar esse amuleto estígio em minha presença?
+  </string>
+  <string Context="Conversation Indrix.Start.EndChoice.Text" ID="!">
+!
+  </string>
+  <string Context="Conversation Indrix.Start2.Text" ID="Make haste, traveller.">
+Apresse-se, viajante.
+  </string>
+  <string Context="Conversation Indrix.Start2.PariahAChoice.Text" ID="Why are you called &quot;pariah&quot;?">
+Por que o chamam de "pária"?
+  </string>
+  <string Context="Conversation Indrix.Start2.Raising1Choice.Text" ID="I am in search of work.">
+Estou em busca de trabalho.
+  </string>
+  <string Context="Conversation Indrix.Start2.EndChoice.Text" ID="Live and drink, warden.">
+Viva e beba, guardião.
+  </string>
+  <string Context="Conversation Indrix.Start3.Text" ID="Is Mamon dead? Have you recovered the talisman?">
+Mamon está morto? Recuperou o talismã?
+  </string>
+  <string Context="Conversation Indrix.Start3.HasPrismChoice.Text" ID="Yes. Mamon is dead and I possess the prism.">
+Sim. Mamon está morto e eu possuo o prisma.
+  </string>
+  <string Context="Conversation Indrix.Start3.RiverChoice.Text" ID="Where will I find him again?">
+Onde o encontro de novo?
+  </string>
+  <string Context="Conversation Indrix.Start3.EndChoice.Text" ID="Not yet.">
+Ainda não.
+  </string>
+  <string Context="Conversation Indrix.Start4.Text" ID="Live and drink, traveler.">
+Viva e beba, viajante.
+  </string>
+  <string Context="Conversation Indrix.Start4.EndChoice.Text" ID="Live and drink, warden.">
+Viva e beba, guardião.
+  </string>
+  <string Context="Conversation Indrix.PariahA.Text" ID="Speak nothing of that name to me. You are warned.">
+Não me diga nada sobre esse nome. Está avisado.
+  </string>
+  <string Context="Conversation Indrix.PariahA.Pariah2Choice.Text" ID="I must insist; why are you called &quot;pariah&quot;?">
+Devo insistir; por que o chamam de "pária"?
+  </string>
+  <string Context="Conversation Indrix.PariahA.Raising1Choice.Text" ID="I am in search of work.">
+Estou em busca de trabalho.
+  </string>
+  <string Context="Conversation Indrix.PariahA.EndChoice.Text" ID="Live and drink, warden.">
+Viva e beba, guardião.
+  </string>
+  <string Context="Conversation Indrix.PariahB.Text" ID="Speak nothing of that name to me. You are warned.">
+Não me diga nada sobre esse nome. Está avisado.
+  </string>
+  <string Context="Conversation Indrix.PariahB.Pariah2Choice.Text" ID="I must insist; why are you called &quot;pariah&quot;?">
+Devo insistir; por que o chamam de "pária"?
+  </string>
+  <string Context="Conversation Indrix.PariahB.EndChoice.Text" ID="Live and drink, warden.">
+Viva e beba, guardião.
+  </string>
+  <string Context="Conversation Indrix.Pariah2.Text" ID="I will ravage your nubile heart!">
+Devastarei seu coração núbil!
+  </string>
+  <string Context="Conversation Indrix.Pariah2.EndChoice.Text" ID="!">
+!
+  </string>
+  <string Context="Conversation Indrix.Raising1.Text" ID="Grrrraaaah! There is but one task I know to offer. It is most treacherous, and in all likelihood you will perish. Is your interest waned?">
+Grrrraaaah! Só conheço uma tarefa a oferecer. É das mais traiçoeiras, e muito provavelmente você perecerá. Seu interesse arrefeceu?
+  </string>
+  <string Context="Conversation Indrix.Raising1.Raising2Choice.Text" ID="No. Continue.">
+Não. Continue.
+  </string>
+  <string Context="Conversation Indrix.Raising1.EndChoice.Text" ID="Yes. Goodbye.">
+Sim. Adeus.
+  </string>
+  <string Context="Conversation Indrix.Raising2.Text" ID="There is a river just south of the village that runs an eastwardly course into the jungle. Along its bank lies a goatfolk village. There resides a mighty shaman, Mamon Souldrinker. He is in possession of a talisman of great power, an amaranthine prism that refracts the psyche of its handler in much the same way, as Mayor Nuntu has explained to me, a common prism refracts light. The thing is cursed, traveler. No man or goat may safely wield it for long. You must travel to the village and retrieve the prism from Mamon by any means necessary. Do you understand?">
+Há um rio logo ao sul da vila que corre para leste, rumo à selva. Em sua margem fica uma vila de homens-bode. Lá reside um poderoso xamã, Mamon Souldrinker. Ele possui um talismã de grande poder, um prisma amaranto que refrata a psique de quem o empunha do mesmo modo, como o Prefeito Nuntu me explicou, que um prisma comum refrata a luz. A coisa é amaldiçoada, viajante. Nenhum homem ou bode pode empunhá-la com segurança por muito tempo. Você deve viajar até a vila e tomar o prisma de Mamon por quaisquer meios necessários. Entende?
+  </string>
+  <string Context="Conversation Indrix.Raising2.Raising3aChoice.Text" ID="Why don't you retrieve it yourself?">
+Por que você mesmo não o recupera?
+  </string>
+  <string Context="Conversation Indrix.Raising2.Raising3bChoice.Text" ID="Yes. Is there anything else I should know?">
+Sim. Há mais alguma coisa que eu deva saber?
+  </string>
+  <string Context="Conversation Indrix.Raising3a.Text" ID="Because, traveler, Mamon is my elder brother. He would discern my presence before I could strike.">
+Porque, viajante, Mamon é meu irmão mais velho. Ele perceberia minha presença antes que eu pudesse golpear.
+  </string>
+  <string Context="Conversation Indrix.Raising3a.Raising3bChoice.Text" ID="Is there anything else I should know?">
+Há mais alguma coisa que eu deva saber?
+  </string>
+  <string Context="Conversation Indrix.Raising3b.Text" ID="There is. Firstly, Mamon will likely have several goatfolk under his enthrallment, and they will protect him at all costs.&#10;&#10;Secondly, take care to stay out of Mamon's reach, for his power is most potent when he may lay hands on you.&#10;&#10;Finally, once you recover the prism, do not under any circumstances wield it. I needn't warn you of the consequences should you return to me bearing that charm.&#10;&#10;That is all. Are you willing?">
+Há. Primeiro, Mamon provavelmente terá vários homens-bode sob seu enfeitiçamento, e eles o protegerão a qualquer custo.
+
+Segundo, cuide de ficar fora do alcance de Mamon, pois seu poder é mais potente quando ele pode lhe pôr as mãos.
+
+Por fim, uma vez recuperado o prisma, não o empunhe em hipótese alguma. Não preciso avisar das consequências caso volte a mim portando esse amuleto.
+
+É tudo. Está disposto?
+  </string>
+  <string Context="Conversation Indrix.Raising3b.EndChoice.Text" ID="I am willing.">
+Estou disposto.
+  </string>
+  <string Context="Conversation Indrix.Raising3b.EndChoice2.Text" ID="No, I would risk too much.">
+Não, arriscaria demais.
+  </string>
+  <string Context="Conversation Indrix.River.Text" ID="Just south of the village, there's a river that runs an eastwardly course into the jungle. Follow it to the goatfolk village. There you will find Mamon.">
+Logo ao sul da vila há um rio que corre para leste, rumo à selva. Siga-o até a vila dos homens-bode. Lá você encontrará Mamon.
+  </string>
+  <string Context="Conversation Indrix.River.EndChoice.Text" ID="My thanks, warden.">
+Meus agradecimentos, guardião.
+  </string>
+  <string Context="Conversation Indrix.HasPrism.Text" ID="Is it so? Only a ferocious warrior could have slain Mamon. You must be such a warrior. Now hand over the prism and choose your reward.">
+É mesmo? Só um guerreiro feroz poderia ter matado Mamon. Você deve ser tal guerreiro. Agora entregue o prisma e escolha sua recompensa.
+  </string>
+  <string Context="Conversation Indrix.HasPrism.EndChoice.Text" ID="[Give the amaranthine prism to Warden Indrix]">
+[Entregar o prisma amaranto ao Guardião Indrix]
+  </string>
+  <string Context="Conversation Indrix.HasPrism.EndChoice2.Text" ID="No, warden. It is mine.">
+Não, guardião. É meu.
+  </string>
+  <string Context="Conversation Wild Water Merchant.Start.Text" ID="You! Are you come to attend his waking dream? Nor do I have cloven hooves, but, yes, a cloven mind.">
+Você! Veio assistir ao sonho desperto dele? Também não tenho cascos fendidos, mas, sim, uma mente fendida.
+  </string>
+  <string Context="Conversation Wild Water Merchant.Start.WhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation Wild Water Merchant.Start.WhatChoice.Text" ID="What are you talking about?">
+Do que você está falando?
+  </string>
+  <string Context="Conversation Wild Water Merchant.Start.MamonChoice.Text" ID="I must talk with the shaman Mamon Souldrinker.">
+Preciso falar com o xamã Mamon Souldrinker.
+  </string>
+  <string Context="Conversation Wild Water Merchant.Start.EndChoice.Text" ID="I must go.">
+Preciso ir.
+  </string>
+  <string Context="Conversation Wild Water Merchant.Who.Text" ID="Who am I? Who are you? What does it matter? You and I are nothing, the most insignificant afterthoughts of an amaranthine shade.">
+Quem sou eu? Quem é você? Que importa? Você e eu não somos nada, os mais insignificantes pensamentos tardios de uma sombra amaranto.
+  </string>
+  <string Context="Conversation Wild Water Merchant.Who.WhatChoice.Text" ID="What are you talking about?">
+Do que você está falando?
+  </string>
+  <string Context="Conversation Wild Water Merchant.Who.MamonChoice.Text" ID="I must talk with the shaman Mamon Souldrinker.">
+Preciso falar com o xamã Mamon Souldrinker.
+  </string>
+  <string Context="Conversation Wild Water Merchant.Who.EndChoice.Text" ID="I must go.">
+Preciso ir.
+  </string>
+  <string Context="Conversation Wild Water Merchant.What.Text" ID="The amaranthine dream! The heights within ourselves we might yet reach with his guidance. There it is in all of us -- shades of our elder selves. Within each man, a goat. Within each goat, a man!">
+O sonho amaranto! As alturas dentro de nós que ainda podemos alcançar com a guia dele. Lá está em todos nós -- sombras de nossos eus mais velhos. Dentro de cada homem, um bode. Dentro de cada bode, um homem!
+  </string>
+  <string Context="Conversation Wild Water Merchant.What.WhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation Wild Water Merchant.What.MamonChoice.Text" ID="I must talk with the shaman Mamon Souldrinker.">
+Preciso falar com o xamã Mamon Souldrinker.
+  </string>
+  <string Context="Conversation Wild Water Merchant.What.EndChoice.Text" ID="I must go.">
+Preciso ir.
+  </string>
+  <string Context="Conversation Wild Water Merchant.Mamon.Text" ID="You don't talk with that mangoat -- you listen to him.">
+Você não fala com aquele homem-bode -- você o escuta.
+  </string>
+  <string Context="Conversation Wild Water Merchant.Mamon.WhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation Wild Water Merchant.Mamon.WhatChoice.Text" ID="What are you talking about?">
+Do que você está falando?
+  </string>
+  <string Context="Conversation Wild Water Merchant.Mamon.EndChoice.Text" ID="I must go.">
+Preciso ir.
+  </string>
+  <string Context="Conversation SusaAlchemist.Start.Text" ID="Liquids are better.&#10;&#10;I prefer liquids.">
+Líquidos são melhores.
+
+Prefiro líquidos.
+  </string>
+  <string Context="Conversation SusaAlchemist.Start.LiquidsChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation SusaAlchemist.Start.EndChoice.Text" ID="Live and drink, hermit.">
+Viva e beba, eremita.
+  </string>
+  <string Context="Conversation SusaAlchemist.Liquids.Text" ID="A connoisseur of liquids. Sure, I dabble in other states of matter.&#10;&#10;But I prefer the shifting and tumbling of angleless motion.&#10;&#10;Not too hot, not too cold, not too indeterminate.">
+Um conhecedor de líquidos. Claro, também mexo com outros estados da matéria.
+
+Mas prefiro o deslizar e rolar do movimento sem ângulos.
+
+Nem muito quente, nem muito frio, nem muito indeterminado.
+  </string>
+  <string Context="Conversation SusaAlchemist.Liquids.EndChoice.Text" ID="Live and drink, hermit.">
+Viva e beba, eremita.
+  </string>
+  <string Context="Conversation Asphodel.Start.Text" ID="Welcome to Omonporch, traveler. Enjoy your visit to my earldom. Feast your eyes upon my tall and glorious Spindle. Take in the scent of roasted musa.">
+Bem-vindo a Omonporch, viajante. Aproveite a visita ao meu condado. Regale os olhos com meu alto e glorioso Fuso. Sinta o aroma de musa assada.
+  </string>
+  <string Context="Conversation Asphodel.Start.WhyYours.Text" ID="Are you truly the Earl of Omonporch?">
+É mesmo o Conde de Omonporch?
+  </string>
+  <string Context="Conversation Asphodel.Start.NeedThisLand.Text" ID="Earl Asphodel, the Barathrumites request your permission to lease control of the Spindle. Their inquiries into the past have led them here.">
+Conde Asphodel, os Barathrumites pedem sua permissão para arrendar o controle do Fuso. Suas investigações sobre o passado os trouxeram até aqui.
+  </string>
+  <string Context="Conversation Asphodel.Start.ByeAsphodel.Text" ID="Live and drink, Earl.">
+Viva e beba, Conde.
+  </string>
+  <string Context="Conversation Asphodel.Yours.Text" ID="Indubitably, for I've proclaimed it so! There was no Earl to tell me otherwise.">
+Indubitavelmente, pois assim o proclamei! Não havia Conde para me dizer o contrário.
+  </string>
+  <string Context="Conversation Asphodel.Lease.Text" ID="Lease control of my Spindle, you say? Well, well... That's a colossal request. There's no simple price I can assign to such a thing. Were I to grant such a request, you would owe me a great debt. You and several of your allies.">
+Arrendar o controle do meu Fuso, você diz? Ora, ora... É um pedido colossal. Não há preço simples que eu possa atribuir a tal coisa. Se eu concedesse tal pedido, você me deveria uma grande dívida. Você e vários de seus aliados.
+  </string>
+  <string Context="Conversation Asphodel.Lease.CouncilChoice.Text" ID="So you say. How can I appease you?">
+É o que você diz. Como posso apaziguá-lo?
+  </string>
+  <string Context="Conversation Asphodel.Council.Text" ID="I will convene a council. The First Council of Omonporch. Send word to four of your allied factions. Have them send delegates. Together, perhaps, you can appease me.">
+Convocarei um conselho. O Primeiro Conselho de Omonporch. Mande recado a quatro de suas facções aliadas. Que enviem delegados. Juntos, quem sabe, vocês me apaziguem.
+  </string>
+  <string Context="Conversation Asphodel.Council.LovedChoice.Text" ID="Hear me, Asphodel. I am a dear friend to the Consortium. I ask that you reconsider.">
+Ouça-me, Asphodel. Sou um caro amigo do Consórcio. Peço que reconsidere.
+  </string>
+  <string Context="Conversation Asphodel.Council.EndChoice.Text" ID="Convene the council, then. I am willing.">
+Convoque o conselho, então. Estou disposto.
+  </string>
+  <string Context="Conversation Asphodel.Council.EndChoice2.Text" ID="Not today, Asphodel. Live and drink.">
+Hoje não, Asphodel. Viva e beba.
+  </string>
+  <string Context="Conversation Asphodel.Loved.Text" ID="Oh... oh! It's you! You are a dear friend, indeed. Of course, of course! You and your bear friends are most welcome to my Spindle.">
+Oh... oh! É você! É de fato um caro amigo. Claro, claro! Você e seus amigos ursos são muito bem-vindos ao meu Fuso.
+  </string>
+  <string Context="Conversation Asphodel.Loved.EndChoice.Text" ID="You are kind, Earl Asphodel. You have my thanks.">
+É gentil, Conde Asphodel. Tem meus agradecimentos.
+  </string>
+  <string Context="Conversation Asphodel.Start2.Text" ID="Greetings, my viceroy. Sit your rump on a cushion or lie your long back on a kline. Soak in the natural light.">
+Saudações, meu vice-rei. Assente seu traseiro numa almofada ou deite as longas costas num clino. Banhe-se na luz natural.
+  </string>
+  <string Context="Conversation Asphodel.Start2.ViceroyChoice.Text" ID="Viceroy?">
+Vice-rei?
+  </string>
+  <string Context="Conversation Asphodel.Start2.EndChoice.Text" ID="Live and drink, Earl.">
+Viva e beba, Conde.
+  </string>
+  <string Context="Conversation Asphodel.Viceroy.Text" ID="That's right. I've leased your friends the Spindlegrounds and appointed you viceroy to oversee their operation.&#10;&#10;Welcome to court, asphodelyte. You serve at my pleasure.">
+Isso mesmo. Arrendei a seus amigos os Spindlegrounds e nomeei você vice-rei para supervisionar a operação deles.
+
+Bem-vindo à corte, asphodelita. Você serve ao meu bel-prazer.
+  </string>
+  <string Context="Conversation Asphodel.Viceroy.EndChoice.Text" ID="Live and drink, Earl.">
+Viva e beba, Conde.
+  </string>
+  <string Context="Conversation AsphodelArrived.Start.Text" ID="Are you ready to begin negotiations?">
+Está pronto para começar as negociações?
+  </string>
+  <string Context="Conversation AsphodelArrived.Start.EndChoice.Text" ID="Yes.">
+Sim.
+  </string>
+  <string Context="Conversation AsphodelArrived.Start.EndChoice2.Text" ID="Not yet.">
+Ainda não.
+  </string>
+  <string Context="Conversation AsphodelChaos.Start.Text" ID="That was awful!">
+Foi horrível!
+  </string>
+  <string Context="Conversation AsphodelChaos.Start.EndChoice.Text" ID="I am a servant of chaos. Live and drink.">
+Sou um servo do caos. Viva e beba.
+  </string>
+  <string Context="Conversation AsphodelDone.Start.Text" ID="Your friends may lease the Spindle, as we agreed.">
+Seus amigos podem arrendar o Fuso, como combinamos.
+  </string>
+  <string Context="Conversation AsphodelDone.Start.EndChoice.Text" ID="Live and drink, Earl.">
+Viva e beba, Conde.
+  </string>
+  <string Context="Conversation AsphodelWaiting.Start.Text" ID="Delegates from your allied factions are on their way.">
+Delegados de suas facções aliadas estão a caminho.
+  </string>
+  <string Context="Conversation AsphodelWaiting.Start.EndChoice.Text" ID="Live and drink, Earl.">
+Viva e beba, Conde.
+  </string>
+  <string Context="Conversation PhinaeHoshaiah.Start.Text.Text" ID="Kneel before the Rock, =player.offspringTerm=.">
+Ajoelhe-se diante da Rocha, =player.offspringTerm=.
+  </string>
+  <string Context="Conversation PhinaeHoshaiah.Start.Text.Text2" ID="As the flaming sun warms the empty void, so the Rock warms us.">
+Como o sol flamejante aquece o vazio, assim a Rocha nos aquece.
+  </string>
+  <string Context="Conversation PhinaeHoshaiah.Start.Text.Text3" ID="Be here, and be granted.">
+Esteja aqui, e seja agraciado.
+  </string>
+  <string Context="Conversation Woodsprog.Start.Text.Text" ID="A-ye?">
+A-ye?
+  </string>
+  <string Context="Conversation Woodsprog.Start.Text.Text2" ID="Tallfolk.">
+Altofolk.
+  </string>
+  <string Context="Conversation Woodsprog.Start.Text.Text3" ID="You wandering? Be nimble.">
+Está vagando? Seja ágil.
+  </string>
+  <string Context="Conversation Woodsprog.Start.Text.Text4" ID="Branches part for you.">
+Os galhos se abrem para você.
+  </string>
+  <string Context="Conversation Woodsprog.Start.Text.Text5" ID="Be nimble, broadfinger.">
+Seja ágil, dedolargo.
+  </string>
+  <string Context="Conversation Woodsprog.Start.Text.Text6" ID="Need aught?">
+Precisa de algo?
+  </string>
+  <string Context="Conversation Woodsprog.Start.Text.Text7" ID="Hm hm hm.">
+Hm hm hm.
+  </string>
+  <string Context="Conversation Woodsprog.Start.Text.Text8" ID="Oeh?">
+Oeh?
+  </string>
+  <string Context="Conversation Woodsprog.Start.Text.Text9" ID="Trees shield you.">
+As árvores o protegem.
+  </string>
+  <string Context="Conversation Woodsprog.Start.Text.Text10" ID="Sower's eye pass over you.">
+Que o olho do semeador passe por você.
+  </string>
+  <string Context="Conversation Woodsprog.Start.Text.Text11" ID="Forage fruitfully.">
+Forrageie com fartura.
+  </string>
+  <string Context="Conversation Woodsprog.Start.Text.Text12" ID="Danger, a-ye?">
+Perigo, a-ye?
+  </string>
+  <string Context="Conversation Naphtaali.Start.Text.Text" ID="Be nimble.">
+Seja ágil.
+  </string>
+  <string Context="Conversation Naphtaali.Start.Text.Text2" ID="Be sodder-handed.">
+Seja mão-de-soldador.
+  </string>
+  <string Context="Conversation Naphtaali.Start.Text.Text3" ID="Where is your minyan?">
+Onde está seu minyan?
+  </string>
+  <string Context="Conversation Naphtaali.Start.Text.Text4" ID="Bow to the Godhed.">
+Curve-se à Deidade.
+  </string>
+  <string Context="Conversation Naphtaali.Start.Text.Text5" ID="No goatfolk?">
+Sem homens-bode?
+  </string>
+  <string Context="Conversation Naphtaali.Start.Text.Text6" ID="A-ye.">
+A-ye.
+  </string>
+  <string Context="Conversation Naphtaali.Start.Text.Text7" ID="Sower's eye pass over you.">
+Que o olho do semeador passe por você.
+  </string>
+  <string Context="Conversation Naphtaali.Start.Text.Text8" ID="Find Chrome, lonelyfolk.">
+Ache o Cromo, soltário.
+  </string>
+  <string Context="Conversation Naphtaali.Start.Text.Text9" ID="Ah, lonelyfolk.">
+Ah, soltário.
+  </string>
+  <string Context="Conversation Naphtaali.Start.Text.Text10" ID="Blessed be the Godhed, Whom we planish and uplift.">
+Bendito seja a Deidade, a quem aplainamos e elevamos.
+  </string>
+  <string Context="Conversation Naphtaali.Start.Text.Text11" ID="Trees shield you.">
+As árvores o protegem.
+  </string>
+  <string Context="Conversation Oboroqoru.Start.Text" ID="{{emote|*Oboroqoru, Ape God ignores you and muses.*}}">
+{{emote|*Oboroqoru, Deus Símio, ignora você e medita.*}}
+  </string>
+  <string Context="Conversation AppleFarmersDaughter.Start.Text" ID="{{emote|*The apple farmer's daughter shies away from you.*}}">
+{{emote|*A filha do fazendeiro de maçãs se esquiva de você.*}}
+  </string>
+  <string Context="Conversation Animals.Start.Text" ID="{{emote|*soft growling*}}">
+{{emote|*rosnado baixo*}}
+  </string>
+  <string Context="Conversation Humanoids.Start.Text.Text2" ID="What is it?">
+O que é?
+  </string>
+  <string Context="Conversation Humanoids.Start.Text.Text3" ID="Live and drink, =player.formalAddressTerm=.">
+Viva e beba, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation JoppaFarmer.Start.Text.Text" ID="Moon and sun.">
+Lua e sol.
+  </string>
+  <string Context="Conversation JoppaFarmer.Start.Text.Text2" ID="Hyeh?">
+Hyeh?
+  </string>
+  <string Context="Conversation JoppaFarmer.Start.Text.Text3" ID="How a'yeh.">
+Como vai, a'yeh.
+  </string>
+  <string Context="Conversation JoppaFarmer.Start.Text.Text4" ID="All well?">
+Tudo bem?
+  </string>
+  <string Context="Conversation JoppaFarmer.Start.Text.Text5" ID="Marshes be generous.">
+Que os brejos sejam generosos.
+  </string>
+  <string Context="Conversation JoppaFarmer.Start.Text.Text6" ID="Live and drink, waterhand.">
+Viva e beba, aguadeiro.
+  </string>
+  <string Context="Conversation JoppaFarmer.Start.Text.Text7" ID="Don't want trouble.">
+Não quero confusão.
+  </string>
+  <string Context="Conversation JoppaFarmer.Start.Text.Text8" ID="Watervine coming in good, see? Fat wafers.">
+Vinha-d'água vindo bem, vê? Wafers gordos.
+  </string>
+  <string Context="Conversation JoppaFarmer.Start.Text.Text9" ID="Need watervine?">
+Precisa de vinha-d'água?
+  </string>
+  <string Context="Conversation JoppaFarmer.Start.Text.Text10" ID="You harvest it, you keep it.">
+Você colhe, você fica.
+  </string>
+  <string Context="Conversation JoppaFarmer.Start.Text.Text11" ID="Good crop this year.">
+Boa colheita este ano.
+  </string>
+  <string Context="Conversation JoppaFarmer.Start.Text.Text12" ID="Goin' out? Mind the crocs.">
+Vai sair? Cuidado com os crocs.
+  </string>
+  <string Context="Conversation WatervineFarmers.Start.Text.Text" ID="Live and drink, wayfarer.">
+Viva e beba, viajante.
+  </string>
+  <string Context="Conversation WatervineFarmers.Start.Text.Text2" ID="Live and drink, =player.formalAddressTerm=.">
+Viva e beba, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation WatervineFarmers.Start.Text.Text3" ID="Moon and Sun; wisdom and will.">
+Lua e Sol; sabedoria e vontade.
+  </string>
+  <string Context="Conversation WatervineFarmers.Start.Text.Text4" ID="May the earth yield for us this season.">
+Que a terra nos dê frutos nesta estação.
+  </string>
+  <string Context="Conversation Apes.Start.Text" ID="{{emote|*pounds chest*}}">
+{{emote|*bate no peito*}}
+  </string>
+  <string Context="Conversation Robots.Start.Text.Text" ID="{{emote|*beep boop*}}">
+{{emote|*bip bop*}}
+  </string>
+  <string Context="Conversation Robots.Start.Text.Text2" ID="{{emote|*boop beep*}}">
+{{emote|*bop bip*}}
+  </string>
+  <string Context="Conversation Robots.Start.Text.Text3" ID="{{emote|*beep boop beep*}}">
+{{emote|*bip bop bip*}}
+  </string>
+  <string Context="Conversation Robots.Start.Text.Text4" ID="{{emote|*boop beep boop*}}">
+{{emote|*bop bip bop*}}
+  </string>
+  <string Context="Conversation Robots.Start.EndChoice.Text" ID="Live and... remain ever rustless.">
+Viva e... permaneça sempre sem ferrugem.
+  </string>
+  <string Context="Conversation Insects.Start.Text.Text" ID="{{emote|*sharp clicking*}}">
+{{emote|*estalidos agudos*}}
+  </string>
+  <string Context="Conversation Insects.Start.Text.Text2" ID="{{emote|*soft buzzing*}}">
+{{emote|*zumbido suave*}}
+  </string>
+  <string Context="Conversation InsectNest.Start.Text" ID="{{emote|*There's scratching and clicking coming from inside.*}}">
+{{emote|*Há arranhões e estalidos vindo de dentro.*}}
+  </string>
+  <string Context="Conversation Crabs.Start.Text" ID="{{emote|*raucous croaking*}}">
+{{emote|*coaxar rouco*}}
+  </string>
+  <string Context="Conversation Crabs.Start.EndChoice.Text" ID="Farewell, scuttlefriend.">
+Adeus, amigo-escuta.
+  </string>
+  <string Context="Conversation Oozes.Start.Text.Text" ID="{{emote|*exudes loudly*}}">
+{{emote|*exsuda alto*}}
+  </string>
+  <string Context="Conversation Oozes.Start.Text.Text2" ID="{{emote|*soft gushing*}}">
+{{emote|*jorro suave*}}
+  </string>
+  <string Context="Conversation Oozes.Start.EndChoice.Text" ID="Live and exude.">
+Viva e exsude.
+  </string>
+  <string Context="Conversation Reptiles.Start.Text" ID="{{emote|*soft hissing*}}">
+{{emote|*sibilo suave*}}
+  </string>
+  <string Context="Conversation Reptiles.Start.EndChoice.Text" ID="Stay warm, =pronouns.formalAddressTerm=.">
+Fique aquecido, =pronouns.formalAddressTerm=.
+  </string>
+  <string Context="Conversation Frogs.Start.Text" ID="{{emote|*ribbits*}}">
+{{emote|*coaxa*}}
+  </string>
+  <string Context="Conversation Tortoises.Start.Text" ID="{{emote|*sniffles and sneezes*}}">
+{{emote|*funga e espirra*}}
+  </string>
+  <string Context="Conversation Tortoises.Start.EndChoice.Text" ID="Your home is on your back, =pronouns.formalAddressTerm=.">
+Seu lar está nas suas costas, =pronouns.formalAddressTerm=.
+  </string>
+  <string Context="Conversation Fish.Start.Text" ID="{{emote|*stares at you unblinking*}}">
+{{emote|*encara você sem piscar*}}
+  </string>
+  <string Context="Conversation Fish.Start.EndChoice.Text" ID="Live and drink, aqua=pronouns.formalAddressTerm=.">
+Viva e beba, aqua=pronouns.formalAddressTerm=.
+  </string>
+  <string Context="Conversation Spiders.Start.Text" ID="{{emote|*idly weaving*}}">
+{{emote|*tecendo ociosamente*}}
+  </string>
+  <string Context="Conversation Spiders.Start.EndChoice.Text" ID="I must go.">
+Preciso ir.
+  </string>
+  <string Context="Conversation Birds.Start.Text" ID="{{emote|*CAAW*}} =MARKOVSENTENCE|corvid= {{emote|*CAAW*}}">
+{{emote|*CRAAA*}} =MARKOVSENTENCE|corvid= {{emote|*CRAAA*}}
+  </string>
+  <string Context="Conversation Birds.Start.EndChoice.Text" ID="Live and drink, nonsense bird.">
+Viva e beba, ave sem sentido.
+  </string>
+  <string Context="Conversation WaterBirds.Start.Text" ID="{{emote|*HONK*}} =MARKOVSENTENCE|waterbird= {{emote|*HONK*}}">
+{{emote|*HONK*}} =MARKOVSENTENCE|waterbird= {{emote|*HONK*}}
+  </string>
+  <string Context="Conversation WaterBirds.Start.EndChoice.Text" ID="Live and drink, nonsense bird.">
+Viva e beba, ave sem sentido.
+  </string>
+  <string Context="Conversation Clams.Start.Text" ID="{{emote|*sitting open invitingly*}}">
+{{emote|*aberta, convidativa*}}
+  </string>
+  <string Context="Conversation Worms.Start.Text" ID="{{emote|*idly undulating*}}">
+{{emote|*ondulando ociosamente*}}
+  </string>
+  <string Context="Conversation Star.Start.Text" ID="{{emote|*inscrutably being*}}">
+{{emote|*sendo inescrutavelmente*}}
+  </string>
+  <string Context="Conversation Plants.Start.Text" ID="{{emote|*the plant gives no indication of understanding*}}">
+{{emote|*a planta não dá sinal de entendimento*}}
+  </string>
+  <string Context="Conversation SapientPlants.Start.Text.Text2" ID="What is it?">
+O que é?
+  </string>
+  <string Context="Conversation SapientPlants.Start.Text.Text3" ID="Live and drink, heterotroph.">
+Viva e beba, heterótrofo.
+  </string>
+  <string Context="Conversation SapientPlants.Start.Text.Text4" ID="Live and drink, =player.formalAddressTerm=.">
+Viva e beba, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation Fungi.Start.Text" ID="{{emote|*the fungus gives no indication of understanding*}}">
+{{emote|*o fungo não dá sinal de entendimento*}}
+  </string>
+  <string Context="Conversation SapientFungi.Start.Text.Text2" ID="What is it?">
+O que é?
+  </string>
+  <string Context="Conversation SapientFungi.Start.Text.Text3" ID="Live and drink, metazoon.">
+Viva e beba, metazoário.
+  </string>
+  <string Context="Conversation SapientFungi.Start.Text.Text4" ID="Live and drink, =player.formalAddressTerm=.">
+Viva e beba, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation Antelopes.Start.Text" ID="{{emote|*idly grazes*}}">
+{{emote|*pasta ociosamente*}}
+  </string>
+  <string Context="Conversation Goats.Start.Text.Text" ID="{{emote|*baa*}}">
+{{emote|*mé*}}
+  </string>
+  <string Context="Conversation Goats.Start.Text.Text2" ID="{{emote|*baaa*}}">
+{{emote|*méé*}}
+  </string>
+  <string Context="Conversation Goats.Start.Text.Text3" ID="{{emote|*baaaa*}}">
+{{emote|*mééé*}}
+  </string>
+  <string Context="Conversation Goats.Start.Text.Text4" ID="{{emote|*baaaaa*}}">
+{{emote|*méééé*}}
+  </string>
+  <string Context="Conversation Goats.Start.Text.Text5" ID="{{emote|*baaaaaa*}}">
+{{emote|*mééééé*}}
+  </string>
+  <string Context="Conversation Goats.Start.Text.Text6" ID="{{emote|*baaaaaaa*}}">
+{{emote|*méééééé*}}
+  </string>
+  <string Context="Conversation Goats.Start.Text.Text7" ID="{{emote|*baaaaaaaa*}}">
+{{emote|*mééééééé*}}
+  </string>
+  <string Context="Conversation Goats.Start.Text.Text8" ID="{{emote|*bleat*}}">
+{{emote|*bale*}}
+  </string>
+  <string Context="Conversation Goats.Start.Text.Text9" ID="{{emote|*flthpppppp*}}">
+{{emote|*flthpppppp*}}
+  </string>
+  <string Context="Conversation Goatfolk.Start.Text.Text" ID="Graah! Live and drink.">
+Graah! Viva e beba.
+  </string>
+  <string Context="Conversation Goatfolk.Start.Text.Text2" ID="{{emote|*bleat*}}">
+{{emote|*bale*}}
+  </string>
+  <string Context="Conversation Goatfolk.Start.Text.Text3" ID="Graaah! What is it?">
+Graaah! O que é?
+  </string>
+  <string Context="Conversation Goatfolk.Start.Text.Text4" ID="Graaaah!">
+Graaaah!
+  </string>
+  <string Context="Conversation Goatfolk.Start.Text.Text6" ID="Grh.">
+Grh.
+  </string>
+  <string Context="Conversation Goatfolk.Start.Text.Text7" ID="Graaah! Well met!">
+Graaah! Bem encontrado!
+  </string>
+  <string Context="Conversation Goatfolk.Start.Text.Text8" ID="Hunt well, grrrah.">
+Cace bem, grrrah.
+  </string>
+  <string Context="Conversation Goatfolk.Start.Text.Text9" ID="May you gorge upon the flesh of beasts by starlight.">
+Que você se farte da carne de feras à luz das estrelas.
+  </string>
+  <string Context="Conversation NewlySentientBeings.Start.Text.Text" ID="What am I?">
+O que sou eu?
+  </string>
+  <string Context="Conversation NewlySentientBeings.Start.Text.Text2" ID="What is &quot;live&quot;? What is &quot;drink&quot;?">
+O que é "viver"? O que é "beber"?
+  </string>
+  <string Context="Conversation Crystals.Start.Text" ID="{{emote|*The crystal chimes in bright tones.*}}">
+{{emote|*O cristal tilinta em tons brilhantes.*}}
+  </string>
+  <string Context="Conversation Keh.SlynthRequest.Text" ID="Don't be coy, =name=. Emboldened by your incursions into our village, you wish to fill it with your indigent foundlings on the weight of your reputation alone. Am I correct?">
+Não seja tímido, =name=. Encorajado por suas incursões em nossa vila, deseja enchê-la de seus enjeitados indigentes só pelo peso da sua reputação. Estou certo?
+  </string>
+  <string Context="Conversation Keh.SlynthRequest.SlynthRequestRejectChoice.Text" ID="I... suppose so, yes.">
+Eu... suponho que sim.
+  </string>
+  <string Context="Conversation Keh.SlynthRequestReject.Text" ID="Then I overestimated your intellect further than I realized. Get out.">
+Então superestimei seu intelecto mais do que percebi. Fora.
+  </string>
+  <string Context="Conversation Keh.SlynthAbout.Text" ID="The slynth? What of them?">
+Os slynth? O que têm eles?
+  </string>
+  <string Context="Conversation Keh.Start.Text" ID="Live and drink, kendren. I am Hindriarch Keh; welcome to Bey Lah.&#10;&#10;It's nearly unprecedented for one such as you to pass by our scouts unaccosted, but these are unprecedented circumstances. I have a task for you. Are you interested?">
+Viva e beba, kendren. Sou a Hindriarca Keh; bem-vindo a Bey Lah.
+
+É quase sem precedentes que alguém como você passe por nossos batedores sem ser abordado, mas estas são circunstâncias sem precedentes. Tenho uma tarefa para você. Interessa-se?
+  </string>
+  <string Context="Conversation Keh.Start.Yes. Go on.Choice.Text" ID="Yes. Go on.">
+Sim. Continue.
+  </string>
+  <string Context="Conversation Keh.Start.No.Choice.Text" ID="No.">
+Não.
+  </string>
+  <string Context="Conversation Keh.Yes. Go on..Text" ID="Good.&#10;&#10;We hindren are a close-knit and staid people, and our safety depends on our solidarity. In order to preserve our safety and culture, we ask that any of our number who leave us never come back. Recently, one such exile took the treasure of our village, a bracelet named Kindrish, with her when she left. None of our number can leave to get it back, or it will be a violation of the values that I have guarded, and the Hindriarchs before me, for countless generations.&#10;&#10;Will you help us recover our treasure? We have a small cache of valuables we can offer as a reward.">
+Bom.
+
+Nós, os hindren, somos um povo unido e sóbrio, e nossa segurança depende da nossa solidariedade. Para preservar nossa segurança e cultura, pedimos que quem de nós partir nunca volte. Recentemente, uma dessas exiladas levou consigo o tesouro de nossa vila, uma pulseira chamada Kindrish, ao partir. Nenhum de nós pode sair para recuperá-la, ou violaria os valores que guardei, e os Hindriarcas antes de mim, por incontáveis gerações.
+
+Nos ajudará a recuperar nosso tesouro? Temos um pequeno acervo de valores que podemos oferecer como recompensa.
+  </string>
+  <string Context="Conversation Keh.Yes. Go on..AcceptChoice.Text" ID="All right. I'll find your treasure.">
+Está bem. Encontrarei seu tesouro.
+  </string>
+  <string Context="Conversation Keh.Yes. Go on..No.Choice.Text" ID="No thank you. I don't care for this job.">
+Não, obrigado. Não me interesso por este trabalho.
+  </string>
+  <string Context="Conversation Keh.Accept.Text" ID="Excellent. I will do my best to reward you to your satisfaction.&#10;&#10;Though her name is sand in my mouth now, the exile who stole Kindrish is called Eskhind. She left a few weeks ago, and took her sister and brother with her. I don't know where she's gone, but Warden Neelahind might, as they were close friends as children.&#10;&#10;Find the exile called Eskhind and retrieve Kindrish from her, even... even if the cost is the life of her and her siblings. Kindrish has been handed down over countless generations, and it belongs to my people, not any individual. Go, kendren. Speak to Warden Neelahind, and find out where Eskhind is hidden.">
+Excelente. Farei o possível para recompensá-lo a contento.
+
+Embora seu nome seja areia em minha boca agora, a exilada que roubou Kindrish chama-se Eskhind. Partiu há algumas semanas e levou consigo a irmã e o irmão. Não sei aonde foi, mas a Guardiã Neelahind talvez saiba, pois eram amigas íntimas na infância.
+
+Encontre a exilada chamada Eskhind e recupere Kindrish dela, mesmo... mesmo que o custo seja a vida dela e dos irmãos. Kindrish foi passada por incontáveis gerações e pertence ao meu povo, não a qualquer indivíduo. Vá, kendren. Fale com a Guardiã Neelahind e descubra onde Eskhind se esconde.
+  </string>
+  <string Context="Conversation Keh.Accept.EndChoice.Text" ID="As you say.">
+Como quiser.
+  </string>
+  <string Context="Conversation Keh.No..Text" ID="Then I will thank you to leave as quickly as possible. I don't want the faundren to become used to our borders being permeable.">
+Então agradecerei se partir o mais rápido possível. Não quero que os faundren se acostumem com nossas fronteiras permeáveis.
+  </string>
+  <string Context="Conversation Keh.No..EndChoice.Text" ID="As you say. Live and drink.">
+Como quiser. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.KindrishReturnBefore.Text" ID="You've found our treasure? I'll admit, kendren, I'm very impressed. Take this as thanks.&#10;&#10;That said, the exile must answer for her crimes. There is further reward for you if you see this case through to the end.">
+Encontrou nosso tesouro? Admito, kendren, estou muito impressionada. Aceite isto como agradecimento.
+
+Dito isso, a exilada deve responder por seus crimes. Há mais recompensa para você se levar este caso até o fim.
+  </string>
+  <string Context="Conversation Keh.KindrishReturnBefore.EndChoice.Text" ID="Live and drink, Hindriarch.">
+Viva e beba, Hindriarca.
+  </string>
+  <string Context="Conversation Keh.KindrishReturnAfter.Text" ID="You've found our treasure? I'll admit, kendren, I'm very impressed.&#10;&#10;Take this as thanks, and... well. I suppose you've earned your stay for a while. Just try not to give the faundren any ideas.">
+Encontrou nosso tesouro? Admito, kendren, estou muito impressionada.
+
+Aceite isto como agradecimento e... bem. Suponho que tenha merecido sua estadia por algum tempo. Só procure não dar ideias aos faundren.
+  </string>
+  <string Context="Conversation Keh.KindrishReturnAfter.EndChoice.Text" ID="Live and drink, Hindriarch.">
+Viva e beba, Hindriarca.
+  </string>
+  <string Context="Conversation Keh.Start2.Text" ID="You're back. Have you found the exile and retrieved our treasure?">
+Voltou. Encontrou a exilada e recuperou nosso tesouro?
+  </string>
+  <string Context="Conversation Keh.Start2.KindrishReturnBeforeChoice.Text" ID="I have found Kindrish, but not Eskhind.">
+Encontrei Kindrish, mas não Eskhind.
+  </string>
+  <string Context="Conversation Keh.Start2.DeadChoice.Text" ID="Eskhind is dead, but Kindrish was not on her body.">
+Eskhind está morta, mas Kindrish não estava com o corpo.
+  </string>
+  <string Context="Conversation Keh.Start2.I have not.Choice.Text" ID="I have not.">
+Não.
+  </string>
+  <string Context="Conversation Keh.I have not..Text" ID="Perhaps you should get back to it rather than hanging around my village. Warden Neelahind may be able to help you.">
+Talvez devesse voltar a isso em vez de ficar rondando minha vila. A Guardiã Neelahind talvez possa ajudá-lo.
+  </string>
+  <string Context="Conversation Keh.I have not..EndChoice.Text" ID="As you say. Live and drink.">
+Como quiser. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.Dead.Text" ID="Ayvah. She must have sold it. Tell no one about this. Please understand that I cannot reward you, as you did not complete the task I asked of you.">
+Ayvah. Ela deve tê-la vendido. Não conte a ninguém. Por favor, entenda que não posso recompensá-lo, pois não cumpriu a tarefa que lhe pedi.
+  </string>
+  <string Context="Conversation Keh.Dead.EndChoice.Text" ID="Understandable. Live and drink.">
+Compreensível. Viva e beba.
+  </string>
+  <string Context="Conversation Keh.Dead.EndChoice2.Text" ID="Unacceptable. Prepare to die.">
+Inaceitável. Prepare-se para morrer.
+  </string>
+  <string Context="Conversation Keh.Start3.Text" ID="Why is an exile standing in my village? Are you trying to play me for a fool?">
+Por que uma exilada está parada na minha vila? Está tentando me fazer de tola?
+  </string>
+  <string Context="Conversation Keh.Start3.KindrishReturnBeforeChoice.Text" ID="Hindriarch, I have found Kindrish, but Eskhind did not have it.">
+Hindriarca, encontrei Kindrish, mas Eskhind não a tinha.
+  </string>
+  </strings>

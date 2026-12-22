@@ -1,0 +1,1131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="BaseTierHead1_AV" Load="Merge">
+    <part Name="Description" Short="Arrancado dos andares liminares de uma torre derrubada pelo xisto, este crânio animal foi entregue a um gravador para ser decorado." />
+  </object>
+  <object Name="BaseTierHead1_DV" Load="Merge">
+    <part Name="Description" Short="Uma folha de uuflax imperecível foi rasgada dos carretéis elefantinos do mercado e costurada num toucado." />
+  </object>
+  <object Name="BaseTierFace1" Load="Merge">
+    <part Name="Description" Short="As máscaras mantiveram seu status sagrado na vida dos Devoradores, mesmo quando eles perderam a capacidade de costurá-las no próprio rosto. Esta não é diferente." />
+  </object>
+  <object Name="BaseTierBack1" Load="Merge">
+    <part Name="Description" Short="Uma folha de uuflax imperecível foi rasgada dos carretéis elefantinos do mercado e costurada numa talma." />
+  </object>
+  <object Name="BaseTierHands1_AV" Load="Merge">
+    <part Name="Description" Short="O couro de perca era usado pelos trabalhadores da pesca no sultanato antigo, mas no tempo de =spice.entity:name= era apreciado pela gente fina. Este par é feito com esmero requintado." />
+  </object>
+  <object Name="BaseTierArm1" Load="Merge">
+    <part Name="Description" Short="Enquanto os incêndios dos campanários rugiam lá embaixo, arconautas valentes desceram às profundezas incandescentes para resgatar objetos de valor. Quando seus cadáveres foram encontrados, a areia nos bolsos tinha sido soprada em contas de vidro. Algum tempo depois, essas contas foram enfiadas num bracelete." />
+  </object>
+  <object Name="BaseTierFeet1" Load="Merge">
+    <part Name="Description" Short="Botas de couro de perca, da melhor feitura. Ou foram roubadas da cripta de um Devorador mais antigo, ou feitas por um sapateiro para parecer que sim." />
+  </object>
+  <object Name="BaseTierFloating1" Load="Merge">
+    <part Name="Description" Short="Um naco lascado do Fuso, magnetizado pela queda à terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierShield1" Load="Merge">
+    <part Name="Render" DisplayName="broquel de ferro" />
+    <part Name="Description" Short="Longe das égides altaneiras de épocas anteriores, esta defesa côncava foi apenas curvada e polida num torno municipal." />
+  </object>
+  <object Name="BaseTierBody2_AV" Load="Merge">
+    <part Name="Description" Short="Flocos de cromo caíram como caspa de campanários quebrados no mar de lixo. Foram recolhidos por pescadores de minério e negociados ao longo da cadeia da seda. Esta camisa é feita dos flocos torcidos em anéis." />
+  </object>
+  <object Name="BaseTierBody2_DV" Load="Merge">
+    <part Name="Description" Short="Os Devoradores do período antigo modificaram seus genes para ter cabelos de ur-filamento. Mais tarde, perdida essa tecnologia, ladrões de túmulos os tosquiaram de seus escalpos cadavéricos. No tempo de =spice.entity:name=, isso se chamava requinte. Este colete foi tricotado com esse material." />
+  </object>
+  <object Name="BaseTierHead2_AV" Load="Merge">
+    <part Name="Description" Short="Os primeiros Devoradores aumentaram o crânio por razões cosméticas. No tempo de =spice.entity:name=, os moradores dos altos minaretes passaram a usá-los como elmos. Este é decorado com requinte." />
+  </object>
+  <object Name="BaseTierHead2_DV" Load="Merge">
+    <part Name="Description" Short="Os Devoradores do período antigo modificaram seus genes para ter cabelos de ur-filamento. Mais tarde, perdida essa tecnologia, ladrões de túmulos os tosquiaram de seus escalpos cadavéricos. No tempo de =spice.entity:name=, isso se chamava requinte. Este chapéu foi tricotado com esse material." />
+  </object>
+  <object Name="BaseTierFace2" Load="Merge">
+    <part Name="Description" Short="As máscaras mantiveram seu status sagrado na vida dos Devoradores, mesmo quando eles perderam a capacidade de costurá-las no próprio rosto. Esta não é diferente." />
+  </object>
+  <object Name="BaseTierBack2" Load="Merge">
+    <part Name="Description" Short="Esta capa foi tricotada com fios de cabelo de ur-filamento roubados dos túmulos dos primeiros Devoradores." />
+  </object>
+  <object Name="BaseTierHands2_AV" Load="Merge">
+    <part Name="Description" Short="O couro de perca era usado pelos trabalhadores da pesca no sultanato antigo, mas no tempo de =spice.entity:name= era apreciado pela gente fina. Este par é feito com esmero requintado." />
+  </object>
+  <object Name="BaseTierArm2" Load="Merge">
+    <part Name="Description" Short="Enquanto os incêndios dos campanários rugiam lá embaixo, arconautas valentes desceram às profundezas incandescentes para resgatar objetos de valor. Quando seus cadáveres foram encontrados, a areia nos bolsos tinha sido soprada em contas de vidro. Algum tempo depois, essas contas foram enfiadas num bracelete." />
+  </object>
+  <object Name="BaseTierFeet2" Load="Merge">
+    <part Name="Description" Short="Botas de couro de perca, da melhor feitura. Ou foram roubadas da cripta de um Devorador mais antigo, ou feitas por um sapateiro para parecer que sim." />
+  </object>
+  <object Name="BaseTierFloating2" Load="Merge">
+    <part Name="Description" Short="Um naco lascado do Fuso, magnetizado pela queda à terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierShield2" Load="Merge">
+    <part Name="Description" Short="Longe das égides altaneiras de épocas anteriores, esta defesa côncava foi apenas curvada e polida num torno municipal." />
+  </object>
+  <object Name="BaseTierBody3_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço arrotavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, a escória foi minerada e moldada numa réplica de vidro de uma cota de cristaço." />
+  </object>
+  <object Name="BaseTierBody3_DV" Load="Merge">
+    <part Name="Description" Short="O isolamento de borracha que revestia em losangos os altos dutos pneumáticos foi cortado à meia-noite e levado a um conciliábulo de alfaiates, que então costuraram um corpete." />
+  </object>
+  <object Name="BaseTierHead3_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço arrotavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, a escória foi minerada e moldada numa réplica de vidro de uma mitra de cristaço." />
+  </object>
+  <object Name="BaseTierHead3_DV" Load="Merge">
+    <part Name="Description" Short="O isolamento de borracha que revestia em losangos os altos dutos pneumáticos foi cortado à meia-noite e levado a um conciliábulo de alfaiates, que então costuraram uma boina." />
+  </object>
+  <object Name="BaseTierFace3" Load="Merge">
+    <part Name="Description" Short="As máscaras mantiveram seu status sagrado na vida dos Devoradores, mesmo quando eles perderam a capacidade de costurá-las no próprio rosto. Esta não é diferente." />
+  </object>
+  <object Name="BaseTierBack3" Load="Merge">
+    <part Name="Description" Short="Uma folha de uuflax imperecível foi rasgada dos carretéis elefantinos do mercado e costurada numa talma de padrões geométricos." />
+  </object>
+  <object Name="BaseTierHands3_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço arrotavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, a escória foi minerada e moldada numa réplica de vidro de um par de manoplas de cristaço." />
+  </object>
+  <object Name="BaseTierHands3_DV" Load="Merge">
+    <part Name="Description" Short="O isolamento de borracha que revestia em losangos os altos dutos pneumáticos foi cortado à meia-noite e levado a um conciliábulo de alfaiates, que então costuraram um par de mitenes." />
+  </object>
+  <object Name="BaseTierArm3" Load="Merge">
+    <part Name="Description" Short="Um fecho de folha lustrosa foi arrancado das entranhas de vidro da pólis e gravado como joia." />
+  </object>
+  <object Name="BaseTierFeet3_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço arrotavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, a escória foi minerada e moldada num par de réplicas de vidro de escarpes de cristaço." />
+  </object>
+  <object Name="BaseTierFeet3_DV" Load="Merge">
+    <part Name="Description" Short="O isolamento de borracha que revestia em losangos os altos dutos pneumáticos foi cortado à meia-noite e levado a um conciliábulo de alfaiates, que então costuraram um par de pantufas." />
+  </object>
+  <object Name="BaseTierFloating3" Load="Merge">
+    <part Name="Description" Short="Um naco lascado do Fuso luminoso, magnetizado pela queda à terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierShield3" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço arrotavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, a escória foi minerada e moldada numa réplica de aço das égides altaneiras." />
+  </object>
+  <object Name="BaseTierBody4_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço arrotavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, a escória foi minerada e moldada numa réplica de vidro de uma cota de cristaço, depois reforçada com tripa-de-pedra." />
+  </object>
+  <object Name="BaseTierBody4_DV" Load="Merge">
+    <part Name="Description" Short="Esponja morta foi empilhada em prismas hexagonais em Maqqom e levada por canais até a kurna sombreada de abóbadas. Ali foi lavada e trabalhada em esponja até virar uma blusa." />
+  </object>
+  <object Name="BaseTierHead4_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço arrotavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, a escória foi minerada e moldada numa réplica de vidro de uma mitra de cristaço, depois reforçada com tripa-de-pedra." />
+  </object>
+  <object Name="BaseTierHead4_DV" Load="Merge">
+    <part Name="Description" Short="Esponja morta foi empilhada em prismas hexagonais em Maqqom e levada por canais até a kurna sombreada de abóbadas. Ali foi lavada e trabalhada em esponja até virar uma touca." />
+  </object>
+  <object Name="BaseTierFace4" Load="Merge">
+    <part Name="Description" Short="As máscaras mantiveram seu status sagrado na vida dos Devoradores, mesmo quando eles perderam a capacidade de costurá-las no próprio rosto. Esta não é diferente." />
+  </object>
+  <object Name="BaseTierBack4" Load="Merge">
+    <part Name="Description" Short="Uma folha de uuflax imperecível foi rasgada dos carretéis elefantinos do mercado, dobrada duas vezes e costurada numa talma de padrões geométricos." />
+  </object>
+  <object Name="BaseTierHands4_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço arrotavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, a escória foi minerada e moldada numa réplica de vidro de uma mitra de cristaço, depois reforçada com tripa-de-pedra." />
+  </object>
+  <object Name="BaseTierHands4_DV" Load="Merge">
+    <part Name="Description" Short="Esponja morta foi empilhada em prismas hexagonais em Maqqom e levada por canais até a kurna sombreada de abóbadas. Ali foi lavada e trabalhada em esponja até virar um par de luvas." />
+  </object>
+  <object Name="BaseTierArm4" Load="Merge">
+    <part Name="Description" Short="Um fecho de folha lustrosa foi arrancado das entranhas de vidro da pólis e gravado como joia." />
+  </object>
+  <object Name="BaseTierFeet4_AV" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço arrotavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, a escória foi minerada e moldada num par de réplicas de vidro de escarpes de cristaço, depois reforçado com tripa-de-pedra." />
+  </object>
+  <object Name="BaseTierFeet4_DV" Load="Merge">
+    <part Name="Description" Short="Esponja morta foi empilhada em prismas hexagonais em Maqqom e levada por canais até a kurna sombreada de abóbadas. Ali foi lavada e trabalhada em esponja até virar um par de chinelos." />
+  </object>
+  <object Name="BaseTierFloating4" Load="Merge">
+    <part Name="Description" Short="Um naco lascado do Fuso luminoso, magnetizado pela queda à terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierShield4" Load="Merge">
+    <part Name="Description" Short="Quando estavam ativos, os altos-fornos de cristaço arrotavam escória num cinturão de colinas que cingia a velha arcologia. Na era de =spice.entity:name=, a escória foi minerada e moldada numa réplica de aço das égides altaneiras, depois reforçada com tripa-de-pedra." />
+  </object>
+  <object Name="BaseTierBody5_AV" Load="Merge">
+    <part Name="Description" Short="Em vastos salões abissais, prensas-máquina altas como torres esmagavam esferas negras até virar diamante assassino. Quando as luzes se apagaram, bandos de pegas soltaram nacos com ferramentas luz-de-gás e os levaram às ferrarias dos estratos baixos. Esta peça foi forjada numa couraça." />
+  </object>
+  <object Name="BaseTierBody5_DV" Load="Merge">
+    <part Name="Description" Short="Em vastos salões abissais, prensas-máquina altas como torres esmagavam esferas negras até virar diamante assassino. Quando as luzes se apagaram, bandos de pegas soltaram nacos com ferramentas luz-de-gás e os levaram às ferrarias dos estratos baixos. Esta peça foi cortada e ajustada a uma cota de plástico." />
+  </object>
+  <object Name="BaseTierHead5_AV" Load="Merge">
+    <part Name="Description" Short="Em vastos salões abissais, prensas-máquina altas como torres esmagavam esferas negras até virar diamante assassino. Quando as luzes se apagaram, bandos de pegas soltaram nacos com ferramentas luz-de-gás e os levaram às ferrarias dos estratos baixos. Esta peça foi forjada num armete." />
+  </object>
+  <object Name="BaseTierFace5" Load="Merge">
+    <part Name="Description" Short="As máscaras mantiveram seu status sagrado na vida dos Devoradores, mesmo quando eles perderam a capacidade de costurá-las no próprio rosto. Esta não é diferente." />
+  </object>
+  <object Name="BaseTierBack5" Load="Merge">
+    <part Name="Description" Short="Uma folha de uuflax imperecível foi rasgada dos carretéis elefantinos do mercado, dobrada duas vezes e costurada numa talma de padrões geométricos." />
+  </object>
+  <object Name="BaseTierHands5_AV" Load="Merge">
+    <part Name="Description" Short="Em vastos salões abissais, prensas-máquina altas como torres esmagavam esferas negras até virar diamante assassino. Quando as luzes se apagaram, bandos de pegas soltaram nacos com ferramentas luz-de-gás e os levaram às ferrarias dos estratos baixos. Esta peça foi forjada num par de manoplas." />
+  </object>
+  <object Name="BaseTierArm5" Load="Merge">
+    <part Name="Description" Short="Um fecho de cromo brilhante foi arrancado das entranhas de vidro da pólis e gravado como joia." />
+  </object>
+  <object Name="BaseTierFeet5_AV" Load="Merge">
+    <part Name="Description" Short="Em vastos salões abissais, prensas-máquina altas como torres esmagavam esferas negras até virar diamante assassino. Quando as luzes se apagaram, bandos de pegas soltaram nacos com ferramentas luz-de-gás e os levaram às ferrarias dos estratos baixos. Esta peça foi forjada num par de escarpes." />
+  </object>
+  <object Name="BaseTierFloating5" Load="Merge">
+    <part Name="Description" Short="Um naco lascado do Fuso luminoso, magnetizado pela queda à terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierShield5" Load="Merge">
+    <part Name="Description" Short="Em vastos salões abissais, prensas-máquina altas como torres esmagavam esferas negras até virar diamante assassino. Quando as luzes se apagaram, bandos de pegas soltaram nacos com ferramentas luz-de-gás e os levaram às ferrarias dos estratos baixos. Esta peça foi forjada numa égide." />
+  </object>
+  <object Name="BaseTierBody6_DV" Load="Merge">
+    <part Name="Description" Short="As fibras múltiplas são coloridas e têm um toque comovente como nenhum outro tecido. Uma trama molecular foi passada por urdiduras que encolhem num tear fractal." />
+  </object>
+  <object Name="BaseTierFace6" Load="Merge">
+    <part Name="Description" Short="Pele melificada é suturada a uuflax colorido, numa semelhança psicotomimética aos ídolos Devoradores da era de =spice.entity:name=." />
+  </object>
+  <object Name="BaseTierBack6" Load="Merge">
+    <part Name="Description" Short="Uma folha de uuflax imperecível foi rasgada dos carretéis elefantinos do mercado, dobrada três vezes e costurada numa talma de padrões geométricos." />
+  </object>
+  <object Name="BaseTierArm6" Load="Merge">
+    <part Name="Description" Short="Um fecho de cromo brilhante foi arrancado das entranhas de vidro da pólis e gravado como joia." />
+  </object>
+  <object Name="BaseTierFloating6" Load="Merge">
+    <part Name="Description" Short="Um naco lascado do Fuso luminoso, magnetizado pela queda à terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierFace7" Load="Merge">
+    <part Name="Description" Short="Pele melificada é suturada a uuflax colorido, numa semelhança psicotomimética aos ídolos Devoradores da era de =spice.entity:name=." />
+  </object>
+  <object Name="BaseTierBack7" Load="Merge">
+    <part Name="Description" Short="Uma folha de uuflax imperecível foi rasgada dos carretéis elefantinos do mercado, dobrada três vezes e costurada numa talma de padrões geométricos." />
+  </object>
+  <object Name="BaseTierArm7" Load="Merge">
+    <part Name="Description" Short="Folha de ouro de outro mundo espirala no caminho das estrelas." />
+  </object>
+  <object Name="BaseTierFloating7" Load="Merge">
+    <part Name="Description" Short="Um naco lascado do Fuso luminoso, magnetizado pela queda à terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="BaseTierFace8" Load="Merge">
+    <part Name="Description" Short="Pele melificada é suturada a uuflax colorido, numa semelhança psicotomimética aos ídolos Devoradores da era de =spice.entity:name=." />
+  </object>
+  <object Name="BaseTierBack8" Load="Merge">
+    <part Name="Description" Short="Uma folha de uuflax imperecível foi rasgada dos carretéis elefantinos do mercado, dobrada quatro vezes e costurada numa talma de padrões geométricos." />
+  </object>
+  <object Name="BaseTierArm8" Load="Merge">
+    <part Name="Description" Short="Folha de ouro de outro mundo espirala no caminho das estrelas." />
+  </object>
+  <object Name="BaseTierFloating8" Load="Merge">
+    <part Name="Description" Short="Um naco lascado do Fuso luminoso, magnetizado pela queda à terra, orbita seu guardião escolhido." />
+  </object>
+  <object Name="Albino Ape Pelt" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|pele de símio albino}}" />
+    <part Name="Description" Short="Um trapézio branco como a neve de fina pele de símio, apreciado por sua beleza e seu calor." />
+  </object>
+  <object Name="Ogre Ape Pelt" Load="Merge">
+    <part Name="Render" DisplayName="{{W|pele de símio-ogro}}" />
+    <part Name="Description" Short="Um tapete de pelo grosso e dourado, salpicado de sangue em dois tons." />
+  </object>
+  <object Name="EyelessCrabShell" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|carapaça de caranguejo cego}}" />
+    <part Name="Description" Short="A carapaça perolada se arredonda em torno de uma espora de mão e pode ser usada para desviar golpes corpo a corpo." />
+  </object>
+  <object Name="SalthopperMandible" Load="Merge">
+    <part Name="Render" DisplayName="{{G|mandíbula de gafanhoto-de-sal}}" />
+    <part Name="Description" Short="Uma lâmina-bastão serrilhada de quitina desbotada, ainda com restos sangrentos da última refeição de um gafanhoto-de-sal morto grudados." />
+  </object>
+  <object Name="Corpse" Load="Merge">
+    <part Name="Description" Short="Um cadáver." />
+  </object>
+  <object Name="Animal Corpse" Load="Merge">
+    <part Name="Description" Short="Um monte de pelo molhado e carne podre dá alguma elevação ao chão." />
+    <part Name="Food" Message="A carne é dura." />
+  </object>
+  <object Name="Small Animal Corpse" Load="Merge">
+    <part Name="Description" Short="Um pequeno monte de pelo molhado e carne podre faz um calombo no chão." />
+    <part Name="Food" Message="A carne é dura." />
+  </object>
+  <object Name="Humanoid Corpse" Load="Merge">
+    <part Name="Description" Short="Um monte de pelo molhado e carne podre dá alguma elevação ao chão." />
+    <part Name="Food" Message="A carne é dura." />
+  </object>
+  <object Name="Arthropod Corpse" Load="Merge">
+    <part Name="Description" Short="O tronco está de barriga para cima e brota um buquê de pernas amassadas." />
+    <part Name="Food" Message="Mastigar o exoesqueleto crocante revela uma carne macia que se dissolve na língua." />
+  </object>
+  <object Name="Crab Corpse" Load="Merge">
+    <part Name="Description" Short="O tronco encouraçado está de barriga para cima e brota um buquê de pernas amassadas." />
+  </object>
+  <object Name="Winged Arthropod Corpse" Load="Merge">
+    <part Name="Description" Short="O tronco está de barriga para cima e brota um buquê de pernas amassadas. Tudo está envolto numa mortalha diáfana de asas." />
+  </object>
+  <object Name="Scaled Reptile Corpse" Load="Merge">
+    <part Name="Description" Short="Escamas quebradas jazem numa tesselação plana." />
+    <part Name="Food" Message="Mastigar as escamas é como morder pedra. A carne é magra, mas sustenta." />
+  </object>
+  <object Name="Fish Corpse" Load="Merge">
+    <part Name="Description" Short="Escamas molhadas jazem numa tesselação plana." />
+    <part Name="Food" Message="A carne macia se solta das espinhas." />
+  </object>
+  <object Name="Frog Corpse" Load="Merge">
+    <part Name="Description" Short="Pés abertos e pernas rachadas dobrados sob um corpo achatado." />
+    <part Name="Food" Message="A carne é macia." />
+  </object>
+  <object Name="Worm Corpse" Load="Merge">
+    <part Name="Description" Short="Anéis esponjosos de corpo de verme jazem murchos e imóveis. Pequenas cerdas raspam a terra." />
+    <part Name="Food" Message="Mastiga-se e mastiga-se." />
+  </object>
+  <object Name="Snail Corpse" Load="Merge">
+    <part Name="Description" Short="Uma concha vazia jaz rachada ao longo da espiral, tingida de muco seco." />
+    <part Name="Food" Message="Você tritura a concha em pedaços e sua boca se enche de gosma quente." />
+  </object>
+  <object Name="Robot Corpse" Load="Merge">
+    <part Name="Description" Short="Um cadáver." />
+  </object>
+  <object Name="GenericFace" Load="Merge">
+    <part Name="EatenAccomplishment" Text="Você comeu =this.an=." Hagiograph="Ai dos vencidos! =name= se banqueteou com =this.an= sob a luz da Lua-Besouro." Gospel="No dia =day= de =month=, numa taverna perto de =landmark.nearest=, =name= encontrou um grupo de kippers e, divinamente inspirado por =spice:elements.entity@elements[random].practices.!random=, cozinhou e se banqueteou com =this.refname=." />
+  </object>
+  <object Name="PlantFace" Load="Merge">
+    <part Name="EatenAccomplishment" Text="Você comeu =this.an=." Hagiograph="Ai dos vencidos! =name= se banqueteou com =this.an= sob a luz da Lua-Besouro." Gospel="No dia =day= de =month=, numa taverna perto de =landmark.nearest=, =name= encontrou um grupo de kippers e, divinamente inspirado por =spice:elements.entity@elements[random].practices.!random=, cozinhou e se banqueteou com =this.refname=." />
+  </object>
+  <object Name="FungusFace" Load="Merge">
+    <part Name="EatenAccomplishment" Text="Você comeu =this.an=." Hagiograph="Ai dos vencidos! =name= se banqueteou com =this.an= sob a luz da Lua-Besouro." Gospel="No dia =day= de =month=, numa taverna perto de =landmark.nearest=, =name= encontrou um grupo de kippers e, divinamente inspirado por =spice:elements.entity@elements[random].practices.!random=, cozinhou e se banqueteou com =this.refname=." />
+  </object>
+  <object Name="RobotLimb" Load="Merge">
+    <part Name="Description" Short="Um pedaço de destroço metálico." />
+  </object>
+  <object Name="Human Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver humano" />
+    <part Name="Description" Short="As forças da matança rearranjaram partes do corpo. Você pondera como rearranjar significa algo diferente em cada contexto: peças num tabuleiro, cortesãos favoritos no salão de um rei e partes de um corpo." />
+    <part Name="Food" Message="Uma refeição nojenta de tendões." />
+  </object>
+  <object Name="Charred Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver carbonizado" />
+    <part Name="Food" Message="Está carbonizado." />
+    <part Name="Description" Short="O fogo roubou a luz deste corpo. Sua imobilidade se contorce contra o solo mutável." />
+  </object>
+  <object Name="Mangled Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver mutilado" />
+    <part Name="Food" Message="Está pútrido." />
+    <part Name="Description" Short="As forças da matança rearranjaram partes do corpo. Você pondera como rearranjar significa algo diferente em cada contexto: peças num tabuleiro, cortesãos favoritos no salão de um rei e partes de um corpo." />
+  </object>
+  <object Name="Ancient Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver mumificado" />
+    <part Name="Food" Message="Tem gosto de vazio." />
+    <part Name="Description" Short="Quem preservou a pele e as entranhas deste imóvel? Terá sido o ar seco de Moghra'yi? Ou a persistência devotada do ritual humano? Importa?" />
+  </object>
+  <object Name="Fresh Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver fresco" />
+    <part Name="Food" Message="Está pútrido." />
+    <part Name="Description" Short="O sangue ainda está molhado. Você nunca tinha visto a umidade como uma espécie de relógio, até agora." />
+  </object>
+  <object Name="Moldering Corpse" Load="Merge">
+    <part Name="Render" DisplayName="cadáver em decomposição" />
+    <part Name="Food" Message="Tem gosto de mofo." />
+    <part Name="Description" Short="Aqui jaz um humanoide que jamais imaginaria que seu tronco abrigaria o pó das lamelas de cogumelos minúsculos, mas deveria ter imaginado." />
+  </object>
+  <object Name="TarBones" Load="Merge">
+    <part Name="Render" DisplayName="{{K|ossos incrustados de piche}}" />
+    <part Name="Description" Short="O tecido foi mineralizado enquanto crescia e depois se partiu da árvore dos seres vivos para virar um artefato da vida. Foi então cozido em turfa queimada e virou uma gosma dura." />
+    <part Name="Food" Message="Gosmento demais para o seu gosto." />
+  </object>
+  <object Name="Ashes" Load="Merge">
+    <part Name="Render" DisplayName="cinzas" />
+    <part Name="Description" Short="A matéria foi esmagada, queimada e granulada num pó macio." />
+    <xtagGrammar adjunctNoun="monte" massNoun="true" />
+  </object>
+  <object Name="Bones" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|ossos}}" />
+    <part Name="Description" Short="O tecido foi mineralizado enquanto crescia e depois se partiu da árvore dos seres vivos para virar um artefato da vida." />
+  </object>
+  <object Name="ExileCorpse" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|restos humanos}}" />
+    <part Name="Food" Message="Tem gosto encharcado e soturno." />
+    <part Name="Description" Short="De uma poça de resina de coral despontam os ossos não desbotados de um ser humano adulto. Seus restos semearam um bosque de cogumelos de outro mundo." />
+  </object>
+  <object Name="JoppaCorpse" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|restos humanos}}" />
+    <part Name="Description" Short="De uma moita de canossalgue despontam os ossos não desbotados de um ser humano adulto." />
+  </object>
+  <object Name="CaverCorpse" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|ossos antigos}}" />
+    <part Name="Food" Message="As delicadas lâminas de osso se esfarelam." />
+  </object>
+  <object Name="SkrefCorpse" Load="Merge">
+    <part Name="Render" DisplayName="restos achatados" />
+    <part Name="Food" Message="A panqueca de carne é macia." />
+    <part Name="Description" Short="Parecem ser os restos achatados de algum humanoide vaidoso." />
+  </object>
+  <object Name="BaseCyberneticsEquipment" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|implante cibernético}}" />
+    <xtagGrammar adjunctNoun="implante" adjunctNounPost="true" />
+  </object>
+  <object Name="BiologicalIndexer" Load="Merge">
+    <part Name="Description" Short="Uma matriz minúscula de grafeno que confronta dados ópticos com um repositório de formas de vida orgânicas." />
+    <part Name="Render" DisplayName="{{Y|bioescâner óptico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você tem acesso aos valores exatos de pontos de vida, armadura e esquiva de criaturas biológicas." />
+  </object>
+  <object Name="TechnologicalIndexer" Load="Merge">
+    <part Name="Description" Short="Uma matriz minúscula de grafeno que confronta dados ópticos com um repositório de formas de vida robóticas e artefatos." />
+    <part Name="Render" DisplayName="{{Y|tecnoescâner óptico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você tem acesso aos valores exatos de pontos de vida, armadura e esquiva de criaturas robóticas e identifica artefatos automaticamente." />
+  </object>
+  <object Name="ForceModulator" Load="Merge">
+    <part Name="Description" Short="As frequências emitidas por suas menores partículas são sincronizadas com a banda padronizada de emissão de força." />
+    <part Name="Render" DisplayName="{{Y|modulador de força}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você pode atravessar campos de força." />
+  </object>
+  <object Name="CherubicVisage" Load="Merge">
+    <part Name="Description" Short="Instruções carnais ditam a reforma da estrutura óssea do rosto e da massa de tecido roliço num semblante suave e angelical. Por tal taumaturgia, o povo da vetusta Ibul, aninhada no seio de uma plataforma de gelo desabada, vagueia por suas ruas iluminadas a lampião num desinteresse de faces rosadas." />
+    <part Name="Render" DisplayName="{{Y|semblante querúbico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+1 de Ego" />
+  </object>
+  <object Name="ElectromagneticSensor" Load="Merge">
+    <part Name="Description" Short="Pequenas distorções no campo eletromagnético causadas pelo povo-máquina são visíveis a este sensor." />
+    <part Name="Render" DisplayName="{{Y|sensor eletromagnético}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você detecta robôs próximos sem precisar vê-los." />
+  </object>
+  <object Name="NavigationSystem" Load="Merge">
+    <part Name="Description" Short="Dados de localização geossocial são pintados na lúnula de vidro, sobre representações do solo vivo que se deslocou sobre a terra para tomar seu lugar." />
+    <part Name="Render" DisplayName="{{Y|sistema de navegação}}" />
+    <part Name="MultiNavigationBonus" NameForStatus="NavigationModule" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Sua chance de se perder em ruínas diminui 30%.&#10;Sua chance de se perder em outros terrenos diminui 10%.&#10;Estes efeitos não se acumulam com os bônus de um bracelete-bússola." />
+  </object>
+  <object Name="TibularHydrojets" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|hidrojatos tibiais}}" />
+    <part Name="Description" Short="Calhas aplanadas conduzem a força mioelétrica e empurram o corpo pela água." />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+200 de velocidade de movimento ao nadar" />
+  </object>
+  <object Name="SkinGlitter1" Load="Merge">
+    <part Name="Description" Short="Uma treliça fractal de aplique dérmico conduz o brilho interior ao mundo exterior." />
+    <part Name="Render" DisplayName="{{Y|purpurina dérmica}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+8% de chance de refratar ataques baseados em luz" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="SingleSkillsoft1" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os padrões neurais de uma técnica específica." />
+    <part Name="Render" DisplayName="{{Y|skillsoft}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você ganha uma técnica cujo custo fica entre 0 e 50 SP." />
+  </object>
+  <object Name="DermalInsulation" Load="Merge">
+    <part Name="Description" Short="Escamas fofas de fibra de vidro se retesam em torno de um eixo de sustentação. Uma vez instaladas, se desenrolam e inflam sob a pele." />
+    <part Name="Render" DisplayName="{{Y|isolamento dérmico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+6 de resistência ao calor&#10;+6 de resistência ao frio&#10;+6 de resistência elétrica&#10;+6 de resistência ao ácido" />
+  </object>
+  <object Name="NightVision" Load="Merge">
+    <part Name="Description" Short="Uma retina abarrotada de nervos dispersa a radiação recebida e curva a luz, de modo que as íris ficam cor de jade." />
+    <part Name="Render" DisplayName="{{Y|visão noturna}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você ganha a capacidade de enxergar no escuro." />
+  </object>
+  <object Name="HyperElasticAnkleTendons" Load="Merge">
+    <part Name="Description" Short="Cordas de hidrogel em faixas são amarradas numa só." />
+    <part Name="Render" DisplayName="{{Y|tendões de tornozelo hiperelásticos}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+6 de velocidade de movimento" />
+  </object>
+  <object Name="ParabolicMuscularSubroutine" Load="Merge">
+    <part Name="Description" Short="Feixes de nervos dispostos de modo a estimular os músculos do braço ao longo de uma régua de cálculo parabólica." />
+    <part Name="Render" DisplayName="{{Y|sub-rotina muscular parabólica}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Seu alcance de arremesso aumenta em 2.&#10;Quando você arremessa algo num alvo dentro do seu alcance de arremesso, sua precisão de arremesso é de 100%." />
+  </object>
+  <object Name="TranslucentSkin" Load="Merge">
+    <part Name="Description" Short="A derme diáfana põe em relevo de silhueta as redes circulatória, muscular e nervosa." />
+    <part Name="Render" DisplayName="{{Y|pele translúcida}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 DV" />
+  </object>
+  <object Name="StabilizerArmLocks" Load="Merge">
+    <part Name="Description" Short="Presilhas de cromo prendem as articulações do braço para imitar a imobilidade da não-vida." />
+    <part Name="Render" DisplayName="{{Y|travas estabilizadoras de braço}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Para determinar sua precisão com ataques à distância, sua Agilidade conta como se fosse 6 pontos maior." />
+  </object>
+  <object Name="RapidReleaseFingerFlexors" Load="Merge">
+    <part Name="Description" Short="Bainhas de tecido carregadas neuronalmente transmitem a vontade mais depressa do que a biologia celular jamais conseguiu." />
+    <part Name="Render" DisplayName="{{Y|flexores de dedo de liberação rápida}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você dispara pistolas 25% mais rápido." />
+  </object>
+  <object Name="CarbideHandBones" Load="Merge">
+    <part Name="Description" Short="Carbeto azul apenas amassa onde o frágil colágeno se despedaçaria." />
+    <part Name="Render" DisplayName="{{Y|ossos da mão de carbeto}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Seus punhos causam 2d3 de dano." />
+  </object>
+  <object Name="CarbideFist" Load="Merge">
+    <part Name="Render" DisplayName="{{K|punho de carbeto}}" />
+    <part Name="Description" Short="Mão esquelética de metal azul-cobalto, suspensa numa ausência de vida temporária." />
+  </object>
+  <object Name="Pentaceps" Load="Merge">
+    <part Name="Description" Short="O quarteto de extensores da articulação do joelho ganha a ajuda de um quinto, sintético." />
+    <part Name="Render" DisplayName="{{Y|pentaceps}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="O alcance da sua Investida aumenta em 4 casas." />
+  </object>
+  <object Name="CommunicationsInterlock" Load="Merge">
+    <part Name="Description" Short="Entre a ferramenta-vareta de várias pontas e a caixa de cifras, é possível se conectar a todas as portas robóticas disponíveis." />
+    <part Name="Render" DisplayName="{{Y|intertravamento de comunicações}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você repreende robôs como se tivesse 5 níveis a mais." />
+  </object>
+  <object Name="InflatableAxons" Load="Merge">
+    <part Name="Description" Short="Stents nanoscópicos inflam os fios cerebrais finíssimos que restringem a condução da vontade." />
+    <part Name="Render" DisplayName="{{Y|axônios infláveis}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Ativado. Recarga 100.&#10;Você ganha +40 de Rapidez por 10 rodadas, depois fica lerdo por 10 rodadas (-10 de Rapidez)." />
+  </object>
+  <object Name="NocturnalApex" Load="Merge">
+    <part Name="Description" Short="Os ritmos metabólicos dos habitantes da Cidade Santa estão sincronizados com seus rituais diários: de dia, repousar em oração à sombra de um zigurate canelado; de noite, rondar os arboretos tóxicos em busca de sacrifícios." />
+    <part Name="Render" DisplayName="{{Y|ápice noturno}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+10% na taxa de cura natural durante o dia.&#10;Uma vez por noite, você pode Rondar, ganhando +6 de Agilidade e +10 de velocidade de movimento por 100 rodadas." />
+  </object>
+  <object Name="AirCurrentMicrosensor" Load="Merge">
+    <part Name="Description" Short="Perto do Mar do Deus Fumegante, onde a água do mar se choca contra a pedra-do-sol e irrompe em vapor mefítico, um labirinto de grutas vulcânicas forma um espaço sem dimensão onde a utilidade da visão míngua. Para os filhos das profundezas, novos sentidos crescem em seu lugar." />
+    <part Name="Render" DisplayName="{{Y|microssensor de correntes de ar}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Escadas e outras passagens de subida/descida do mapa sempre são reveladas a você." />
+  </object>
+  <object Name="PneumaticPistons" Load="Merge">
+    <part Name="Description" Short="Gás comprimido impele hastes de pistão numa musculatura polvilhada de pó de grafite e faz o saltador voar alto." />
+    <part Name="Render" DisplayName="{{Y|pistões pneumáticos}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="O alcance do seu Saltar aumenta em 4 casas." />
+  </object>
+  <object Name="ReactiveCranialPlating" Load="Merge">
+    <part Name="Description" Short="Placas de carbeto são moldadas na forma do crânio e ligadas a uma espuma que infla com o impacto." />
+    <part Name="Render" DisplayName="{{Y|blindagem craniana reativa}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você não pode ficar tonto nem atordoado por efeitos cinéticos." />
+  </object>
+  <object Name="PhaseHarmonicModulator" Load="Merge">
+    <part Name="Description" Short="Piões invertidos equilibram a microestrutura de uma unidade de controle alojada num disco biônico. Dentro, as fases da realidade se sobrepõem e são projetadas para fora." />
+    <part Name="Render" DisplayName="{{Y|modulador harmônico de fase}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você pode interagir com objetos e criaturas tanto em fase quanto fora de fase." />
+  </object>
+  <object Name="FireSuppressionSystem" Load="Merge">
+    <part Name="Description" Short="Um gel ativado por calor é guardado numa cápsula biônica e liberado por mangueiras de borracha subcutâneas." />
+    <part Name="Render" DisplayName="{{Y|sistema de supressão de incêndio}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Libera automaticamente gel retardante de chamas a cada turno em que você estiver pegando fogo." />
+  </object>
+  <object Name="AnchorSpikes" Load="Merge">
+    <part Name="Description" Short="Espigões com ponta de cristaço são suturados ao esqueleto e atravessam a pele e o chão quando retesados." />
+    <part Name="Render" DisplayName="{{Y|espigões de ancoragem}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você não pode ser forçado a se mover por meios físicos." />
+  </object>
+  <object Name="SkinGlitter2" Load="Merge">
+    <part Name="Description" Short="Uma treliça fractal de aplique dérmico conduz o brilho interior ao mundo exterior." />
+    <part Name="Render" DisplayName="{{Y|purpurina dérmica}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+16% de chance de refratar ataques baseados em luz" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="SingleSkillsoft2" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os padrões neurais de uma técnica específica." />
+    <part Name="Render" DisplayName="{{Y|skillsoft}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você ganha uma técnica cujo custo fica entre 51 e 150 SP." />
+  </object>
+  <object Name="Schemasoft2" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os esquemas de toda uma classe de artefatos de nível baixo." />
+    <part Name="Render" DisplayName="{{Y|Schemasoft}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você tem acesso a todos os esquemas de uma única classe de artefatos." />
+  </object>
+  <object Name="GroundingShunts" Load="Merge">
+    <part Name="Description" Short="Fibra de carbono brota de duas almofadas de contato eletrodérmicas." />
+    <part Name="Render" DisplayName="{{Y|derivações de aterramento}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+50 de resistência elétrica" />
+  </object>
+  <object Name="DermalPlating" Load="Merge">
+    <part Name="Description" Short="Placas entrelaçadas de carbeto fino como hóstia se tesselam numa folha subcutânea." />
+    <part Name="Render" DisplayName="{{Y|blindagem dérmica}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+1 AV" />
+  </object>
+  <object Name="TransparentSkin" Load="Merge">
+    <part Name="Description" Short="A nova carne é como uma película fantasma, que não esconde nada da maquinaria da vida." />
+    <part Name="Render" DisplayName="{{Y|pele transparente}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+3 DV" />
+  </object>
+  <object Name="BionicHands" Load="Merge">
+    <part Name="Description" Short="Um par de mãos totalmente novo, fabricado de grafeno e neutraespuma. Seus pilares aguardam engate." />
+    <part Name="Render" DisplayName="{{Y|mãos biônicas}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 de Agilidade" />
+  </object>
+  <object Name="BionicArm" Load="Merge">
+    <part Name="Description" Short="Um braço totalmente novo, fabricado de grafeno e neutraespuma. Seu pilar aguarda engate." />
+    <part Name="Render" DisplayName="{{Y|braço biônico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 de Força" />
+  </object>
+  <object Name="UltraElasticAnkleTendons" Load="Merge">
+    <part Name="Description" Short="Cordas de neutraespuma são cintadas e amarradas numa coluna canelada." />
+    <part Name="Render" DisplayName="{{Y|tendões de tornozelo ultraelásticos}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+10 de velocidade de movimento" />
+  </object>
+  <object Name="BeautifulVisage" Load="Merge">
+    <part Name="Description" Short="Instruções ditam a reforma do rosto num semblante que desperta desejos latentes em quem o contempla." />
+    <part Name="Render" DisplayName="{{Y|semblante belo}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 de Ego" />
+  </object>
+  <object Name="DopamineSynth" Load="Merge">
+    <part Name="Description" Short="O cartucho microscópico sintetiza dopamina em ritmo acelerado e inunda as vias neurais num êxtase motivacional." />
+    <part Name="Render" DisplayName="{{Y|sintetizador de dopamina}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 de Vontade" />
+  </object>
+  <object Name="BionicHeart" Load="Merge">
+    <part Name="Description" Short="Um aparelho-em-cromo que bombeia sangue em ondas suaves, em vez da batida frenética do tecido muscular crescido em carcaça." />
+    <part Name="Render" DisplayName="{{Y|coração biônico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+2 de Vigor" />
+  </object>
+  <object Name="GiantHands" Load="Merge">
+    <part Name="Description" Short="Por eras sonharam: 'as mãos precisam crescer'. No brilho suave de um laboratório, o sonho se realizou." />
+    <part Name="Render" DisplayName="{{Y|mãos gigantes}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você pode empunhar armas de duas mãos com uma só mão." />
+  </object>
+  <object Name="MedassistModule" Load="Merge">
+    <part Name="Description" Short="Stents e aplicadores pneumáticos estão ligados direto a uma unidade de controle inteligente que dita a injeção de corantes proteicos nas veias." />
+    <part Name="Render" DisplayName="{{Y|módulo de assistência médica}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Reduz em 80% o custo de ação de aplicar injetores.&#10;Pode ser carregado com até 8 injetores, que a IA do módulo de assistência médica aplicará automaticamente quando apropriado (a seu próprio critério), sem custo de ação." />
+    <part Name="ReduceEnergyCosts" NameForStatus="ManualStentSystem" />
+  </object>
+  <object Name="PalladiumElectrodeposits" Load="Merge">
+    <part Name="Description" Short="Pó iônico dissolvido do paládio facilita a transferência de corrente computacional." />
+    <part Name="Render" DisplayName="{{Y|eletrodepósitos de paládio}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Fornece 20 unidades de poder de computação na treliça local.&#10;+2 de Inteligência se implantado numa cabeça." />
+  </object>
+  <object Name="SecurityInterlock" Load="Merge">
+    <part Name="Description" Short="Chaves caneladas para cada comprimento de onda de cada espectro permitem a entrada por todos os portais." />
+    <part Name="Render" DisplayName="{{Y|intertravamento de segurança}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você pode destrancar qualquer porta." />
+  </object>
+  <object Name="IntravenousPort" Load="Merge">
+    <part Name="Description" Short="Três cateteres marcam a pele por baixo." />
+    <part Name="Render" DisplayName="{{Y|porta intravenosa}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Os efeitos dos tônicos duram o dobro do tempo." />
+  </object>
+  <object Name="HighGradeDermalInsulation" Load="Merge">
+    <part Name="Description" Short="Escamas fofas de neutroespuma se retesam em torno de um eixo de sustentação. Uma vez instaladas, se desenrolam e inflam sob a pele." />
+    <part Name="Render" DisplayName="{{Y|isolamento dérmico de alto grau}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+9 de resistência ao calor&#10;+9 de resistência ao frio&#10;+9 de resistência elétrica&#10;+9 de resistência ao ácido" />
+  </object>
+  <object Name="MatterRecompositer" Load="Merge">
+    <part Name="Description" Short="O fluxo dentro deste barril miliscópico pode dobrar o espaço numa escala apenas grande o bastante para desviar um chassi humano para perto." />
+    <part Name="Render" DisplayName="{{Y|recompositor de matéria}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Ativado. Recarga 100.&#10;Você se teleporta para uma casa aleatória e explorada do mapa." />
+  </object>
+  <object Name="CustomVisage" Load="Merge">
+    <part Name="Description" Short="Um software de modelagem meticulosamente detalhado e instruções de reforma facial permitem ao hospedeiro assumir o semblante que quiser, tornando as máscaras obsoletas para sempre." />
+    <part Name="Render" DisplayName="{{Y|semblante personalizado}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+300 de reputação com uma facção que você escolhe na instalação" />
+  </object>
+  <object Name="EquipmentRack" Load="Merge">
+    <part Name="Description" Short="Hastes de montagem de carbeto sustentam uma prateleira giroscópica feita para bagagem extra." />
+    <part Name="Render" DisplayName="{{Y|suporte de equipamento}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você ganha um espaço adicional de equipamento nas Costas." />
+  </object>
+  <object Name="BionicLiver" Load="Merge">
+    <part Name="Description" Short="Bile digestiva e álcali se agitam em câmaras de vidro, enquanto tecido sintético peneira as biotoxinas." />
+    <part Name="Render" DisplayName="{{Y|fígado biônico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você é imune a veneno e doença." />
+  </object>
+  <object Name="AnomalyFumigator" Load="Merge">
+    <part Name="Description" Short="Circuitos paracausais excitam a estrutura do espaço-tempo num particulado normotrópico." />
+    <part Name="Render" DisplayName="{{Y|fumigador de anomalias}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você emite nuvens de gás de normalidade a cada turno." />
+  </object>
+  <object Name="SingleSkillsoft3" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os padrões neurais de uma técnica específica." />
+    <part Name="Render" DisplayName="{{Y|skillsoft}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você ganha uma técnica cujo custo é maior que 151 SP." />
+  </object>
+  <object Name="Schemasoft3" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os esquemas de toda uma classe de artefatos de nível médio." />
+    <part Name="Render" DisplayName="{{Y|Schemasoft}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você tem acesso a todos os esquemas de uma única classe de artefatos." />
+  </object>
+  <object Name="FulleriteHandBones" Load="Merge">
+    <part Name="Description" Short="Fulerita negra apenas amassa onde o frágil colágeno se despedaçaria." />
+    <part Name="Render" DisplayName="{{Y|ossos da mão de fulerita}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Seus punhos causam 2d4+1 de dano." />
+  </object>
+  <object Name="FulleriteFist" Load="Merge">
+    <part Name="Render" DisplayName="{{K|punho de fulerita}}" />
+    <part Name="Description" Short="Mão esquelética de metal negro-azeviche, suspensa numa ausência de vida temporária." />
+  </object>
+  <object Name="MotorizedTreads" Load="Merge">
+    <part Name="Description" Short="Esteiras triangulares envolvem os dentes de engrenagens gigantes que giram para locomover. Seu humano escapou dos limites do movimento bípede." />
+    <part Name="Render" DisplayName="{{Y|esteiras motorizadas}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+150 de velocidade de movimento&#10;+4 nos testes contra movimento forçado, derrubada e imobilização&#10;Você não pode usar calçados.&#10;Este implante não pode ser desinstalado." />
+    <part Name="SaveModifier" NameForStatus="DriveTrain" />
+  </object>
+  <object Name="ReactiveTraumaPlate" Load="Merge">
+    <part Name="Description" Short="Uma placa corporal contornada de plasteel absorve o choque do impacto e se desintegra na corrente sanguínea." />
+    <part Name="Render" DisplayName="{{Y|placa reativa antitrauma}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Neutraliza uma fonte de dano que causaria dano letal ou pelo menos 50% do seu HP máximo. Este implante é destruído no processo." />
+    <part Name="LifeSaver" LethalMessage="=object.name= =subject.name's= =object.verb:explodir= para fora, destruindo-se para evitar um dano potencialmente letal." MaxHitpointsThresholdMessage="=object.name= =subject.name's= =object.verb:explodir= para fora, destruindo-se para evitar um dano catastrófico." NameForStatus="TraumaInterventionSystem" />
+  </object>
+  <object Name="GunRack" Load="Merge">
+    <part Name="Description" Short="O porta-armas de cromo polido montado nas costas tem dois encaixes para pistolas, uma sobre cada ombro, ou para um único rifle sobre o ombro que preferir." />
+    <part Name="Render" DisplayName="{{Y|porta-armas}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você ganha um espaço adicional de arma de projéteis à esquerda e à direita.&#10;Você não pode usar equipamento nas costas." />
+  </object>
+  <object Name="OnboardRecoiler" Load="Merge">
+    <part Name="Description" Short="Um núcleo geoespacial é equipado com uma amarra biônica." />
+    <part Name="Render" DisplayName="{{Y|recuador embutido}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você pode gravar um local neste implante (recarga 100) e recuar de volta até ele (recarga 50)." />
+  </object>
+  <object Name="MagneticCore" Load="Merge">
+    <part Name="Description" Short="Metal laminado é unido em esferas concêntricas, suavizando redemoinhos magnéticos e alimentando órbitas de campo próximo." />
+    <part Name="Render" DisplayName="{{Y|núcleo magnético}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você ganha um espaço adicional de equipamento Flutuando por Perto." />
+  </object>
+  <object Name="Phase-Adaptive Scope" Load="Merge">
+    <part Name="Description" Short="Uma pequena lúnula de tetraxenonovidro é curvada no raio Q para compensar a paralaxe interdimensional." />
+    <part Name="Render" DisplayName="{{Y|mira adaptável à fase}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Quando você dispara uma arma de projéteis ou arremessa algo, seu projétil muda de fase para atravessar obstáculos e alcançar o alvo." />
+  </object>
+  <object Name="Schemasoft4" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os esquemas de toda uma classe de artefatos de nível alto." />
+    <part Name="Render" DisplayName="{{Y|Schemasoft}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você tem acesso a todos os esquemas de uma única classe de artefatos." />
+  </object>
+  <object Name="PrecisionForceLathe" Load="Merge">
+    <part Name="Description" Short="Um cabeçote blindado magneticamente mantém o espaço em suspensão cinética enquanto um fuso de força o gira e o afia até virar ponta." />
+    <part Name="Render" DisplayName="{{Y|torno de força de precisão}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você fabrica facas de força em mãos desocupadas ou espaços de arma de arremesso vazios.&#10;Se você arremessar uma faca de força, outra se materializa na hora no seu espaço de arma de arremesso.&#10;Facas de força causam 1d8 de dano, têm penetração igual ao valor de armadura do alvo e +6 de alcance de arremesso.&#10;Facas de força desaparecem quando perdem o contato com você ou são desequipadas.&#10;Se você tiver um implante modulador de força instalado, facas de força podem ser arremessadas através de campos de força.&#10;" />
+  </object>
+  <object Name="ForceKnife" Load="Merge">
+    <part Name="Render" DisplayName="faca {{C|de força}}" />
+    <part Name="Description" Short="Um pedaço de espaço cru foi cinetizado e afiado em ponta." />
+    <part Name="VibroWeapon" NameForStatus="PlanckEdge" />
+  </object>
+  <object Name="GraftedMirrorArm" Load="Merge">
+    <part Name="Description" Short="Um braço de plastiferro se bifurca da escápula e copia as instruções enviadas do nervo ao músculo em seu gêmeo crescido." />
+    <part Name="Render" DisplayName="{{Y|braço-espelho enxertado}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você ganha um espaço extra de arma de arremesso.&#10;Quando você arremessa, arremessa de todos os seus espaços de arma de arremesso ao mesmo tempo." />
+  </object>
+  <object Name="MicromanipulatorArray" Load="Merge">
+    <part Name="Description" Short="Uma dúzia de armaduras e manipuladores se abre de uma braçadeira de metal que se funde aos metacarpos." />
+    <part Name="Render" DisplayName="{{Y|conjunto de micromanipuladores}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você pode fazer funilaria e consertar em combate ao custo de ação de um turno.&#10;Reduz em 40% o custo de ação das outras técnicas de funilaria.&#10;Dá um bônus para identificar artefatos como se sua Inteligência fosse 8 pontos maior.&#10;+10% de chance de recuperar bits ao desmontar artefatos." />
+    <part Name="Toolbox" NameForStatus="DiagnosticSensors" />
+  </object>
+  <object Name="PenetratingRadar" Load="Merge">
+    <part Name="Description" Short="Matrizes de transceptores picofásicos montam um modelo requintadamente detalhado dos arredores." />
+    <part Name="Render" DisplayName="{{Y|radar penetrante}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você ganha visibilidade total num raio de 10 casas ao seu redor, bloqueada só por campos de força e anomalias do espaço-tempo." />
+  </object>
+  <object Name="BiodynamicPowerPlant" Load="Merge">
+    <part Name="Description" Short="Uma microturbina extrai hemoenergia da circulação do sangue e das reações químicas que nela ocorrem." />
+    <part Name="Render" DisplayName="{{Y|usina biodinâmica}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Fornece continuamente 5000 unidades de carga por turno a itens equipados que possam acessar sistemas de energia embutidos, como itens com a modificação Conectado." />
+  </object>
+  <object Name="StasisProjector" Load="Merge">
+    <part Name="Description" Short="Cristais se enrolam para dentro ao longo de ângulos de imobilidade." />
+    <part Name="Render" DisplayName="{{Y|projetor de estase}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Ativado. Recarga 100.&#10;Cria até 6 casas contíguas de campo de estase que duram cerca de 5 rodadas." />
+  </object>
+  <object Name="HolographicVisage" Load="Merge">
+    <part Name="Description" Short="Uma emulsão escorre na face, e a luz laser evoca um calor pareidólico." />
+    <part Name="Render" DisplayName="{{Y|semblante holográfico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+200 de reputação com uma facção que você escolhe ao instalar este implante&#10;Você pode ativar este implante para mudar a facção escolhida." />
+  </object>
+  <object Name="OpticalMultiscanner" Load="Merge">
+    <part Name="Description" Short="Uma matriz minúscula de grafeno que confronta dados ópticos com o registro ontológico e fenomenológico final." />
+    <part Name="Render" DisplayName="{{Y|multiescâner óptico}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você tem acesso aos valores exatos de pontos de vida, armadura e esquiva de criaturas robóticas, criaturas biológicas e estruturas.&#10;Você identifica artefatos automaticamente.&#10;Escadas e outras passagens de subida/descida do mapa sempre são reveladas a você." />
+  </object>
+  <object Name="SocialCoprocessor" Load="Merge">
+    <part Name="Description" Short="Em volta de um processador central, enxertos neurais se prendem aos lobos cerebrais responsáveis pela sensação de calor social." />
+    <part Name="Render" DisplayName="{{Y|coprocessador social}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Sempre que você realiza o ritual da água com uma criatura nova, ganha 25 de reputação extra. Se instalar este implante depois de negociar com uma criatura pela primeira vez, ganha 25 de reputação na próxima vez que negociar com ela.&#10;Os custos de reputação no ritual da água diminuem 20%.&#10;Você pode Proselitizar uma criatura adicional.&#10;Poder de computação na treliça local aumenta a eficácia deste implante." />
+  </object>
+  <object Name="StasisEntangler" Load="Merge">
+    <part Name="Description" Short="Faces de cristal desbastadas são matriciadas e anguladas para canalizar a imobilidade por um grafo de vértices vivos." />
+    <part Name="Render" DisplayName="{{Y|emaranhador de estase}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Ativado. Recarga 200.&#10;Você escolhe uma criatura na linha de visão. Todas as outras criaturas são postas em campos de estase por 15 rodadas." />
+  </object>
+  <object Name="CrysteelHandBones" Load="Merge">
+    <part Name="Description" Short="Cristaço mosqueado apenas amassa onde o frágil colágeno se despedaçaria." />
+    <part Name="Render" DisplayName="{{Y|ossos da mão de cristaço}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Seus punhos causam 3d4 de dano." />
+  </object>
+  <object Name="CrysteelFist" Load="Merge">
+    <part Name="Render" DisplayName="{{G|punho de cristaço}}" />
+    <part Name="Description" Short="Mão esquelética de metal esmeralda mosqueado, suspensa numa ausência de vida temporária." />
+  </object>
+  <object Name="HighFidelityMatterRecompositer" Load="Merge">
+    <part Name="Description" Short="O fluxo dentro deste barril miliscópico pode dobrar o espaço numa escala apenas grande o bastante para desviar um chassi humano para perto. Circuitos não lineares calculam todos os resultados possíveis e descartam os que deixam o hospedeiro fora da área-alvo." />
+    <part Name="Render" DisplayName="{{Y|recompositor de matéria de alta fidelidade}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Ativado. Recarga 50.&#10;Você se teleporta para qualquer casa explorada do mapa." />
+  </object>
+  <object Name="TreeSkillsoft" Load="Merge">
+    <part Name="Description" Short="Neste chip estão codificados os padrões neurais de uma árvore de perícia específica." />
+    <part Name="Render" DisplayName="{{Y|skillsoft}}" />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="Você tem acesso a uma árvore de perícia inteira." />
+  </object>
+  <object Name="BaseCathedra" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|cátedra}}" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="CathedraSapphire" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|cátedra com rendilhado de safira}}" />
+    <part Name="Description" Short="Reticulados em torno do quadrifólio de um encosto elefantino estão os glifos limados da cegueira, mensagens do mysterion irmanado do outro lado do Golfo. Asas e balaústres se ordenam nas dimensões perfeitas de algum tipo de estranha hierarquia." />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 de velocidade de movimento&#10;+50 de pontos de vida&#10;+100 de capacidade de carga&#10;+3 de Ego&#10;Você ganha a capacidade de voar.&#10;&#10;Ativado. Recarga 100.&#10;Você invoca uma força concussiva na área ao redor, arremessando os inimigos para trás e atordoando-os.&#10;&#10;Você não pode usar equipamento nas costas.&#10;Este implante não pode ser desinstalado." />
+  </object>
+  <object Name="CathedraRuby" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|cátedra com rendilhado de rubi}}" />
+    <part Name="Description" Short="Cristas de onda de escória interrompem a geometria plana do assento gigantesco, cicatrizes que apontam o momento em que os mystai rolaram para fora da terra porcina a rocha de rubi da qual ele foi talhado. Os encostos e os pés de garra estão queimados e desarranjados; o ritual da transformação nunca acaba." />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 de velocidade de movimento&#10;+50 de pontos de vida&#10;+100 de capacidade de carga&#10;+3 de Ego&#10;Você ganha a capacidade de voar.&#10;&#10;Ativado. Recarga 100.&#10;Você gera um campo de pirocinese em volta de si.&#10;&#10;Você não pode usar equipamento nas costas.&#10;Este implante não pode ser desinstalado." />
+  </object>
+  <object Name="CathedraWhiteOpal" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|cátedra com rendilhado de opala branca}}" />
+    <part Name="Description" Short="Milênios de brilho estão grudados à gente nua entalhada em relevo no assento áureo. Eles povoam aquela colina dourada, seus corpos conjugados uns aos outros de todas as formas que a geometria permite, transbordando da crista e descendo pelos braços em voluta que um dia sustentaram os membros trêmulos de um sumo sacerdote da luxúria." />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 de velocidade de movimento&#10;+50 de pontos de vida&#10;+100 de capacidade de carga&#10;+3 de Ego&#10;Você ganha a capacidade de voar.&#10;&#10;Ativado. Recarga 100.&#10;Você solta uma rajada de pó de purpurina ao seu redor.&#10;&#10;Você não pode usar equipamento nas costas.&#10;Este implante não pode ser desinstalado." />
+  </object>
+  <object Name="CathedraBlackOpal" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|cátedra com rendilhado de opala negra}}" />
+    <part Name="Description" Short="Por todo o largo encosto e os braços planos, linhas finas dividem a cadeira e suas pedras vibrantes em aglomerados de galáxias. Seus padrões fractais em microescala os põem além da perícia de carpinteiros hoje fossilizados; devem ser as cicatrizes das linhas de ley." />
+    <part Name="CyberneticsBaseItem" BehaviorDescription="+100 de velocidade de movimento&#10;+50 de pontos de vida&#10;+100 de capacidade de carga&#10;+3 de Ego&#10;Você ganha a capacidade de voar.&#10;&#10;Ativado. Recarga 100.&#10;Você rasga o espaço-tempo, teleportando-se para um local aleatório em Qud.&#10;&#10;Você não pode usar equipamento nas costas.&#10;Este implante não pode ser desinstalado." />
+  </object>
+  <object Name="BaseCyberneticsCreditWedge" Load="Merge">
+    <part Name="Render" DisplayName="{{C|cunha de crédito de cibernética}}" />
+    <part Name="Description" Short="Uma cunha minúscula de plástico." />
+  </object>
+  <object Name="Book" Load="Merge">
+    <xtagGrammar Proper="true" adjunctNoun="exemplar" />
+    <part Name="Description" Short="Páginas firmes de velino de pele de bode encadernadas num códice." />
+  </object>
+  <object Name="FocalCookbook" Load="Merge">
+    <part Name="Render" DisplayName="livro de receitas" />
+  </object>
+  <object Name="StandaloneMarkovBook" Load="Merge">
+    <part Name="Render" DisplayName="livro" />
+  </object>
+  <object Name="BloodstainedSheaf" Load="Merge">
+    <part Name="Render" DisplayName="{{W|maço de pergaminhos de pele de bode manchados de sangue}}" />
+    <part Name="Description" Short="Folhas de pele de bode esfolada e esticada, unidas com seiva e rabiscadas com sangue de cabrito." />
+    <xtagGrammar Proper="false" adjunctNoun="" />
+  </object>
+  <object Name="Corpus" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Corpus Choliys}}" />
+  </object>
+  <object Name="TornGraphPaper" Load="Merge">
+    <part Name="Render" DisplayName="{{W|folha de papel quadriculado rasgada}}" />
+    <part Name="Description" Short="Uma folha avulsa dividida por linhas de coordenadas em ciano. Parece ter sido arrancada de um fichário." />
+    <xtagGrammar Proper="false" adjunctNoun="" />
+  </object>
+  <object Name="Sonnet" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|folha de papel amassada}}" />
+    <part Name="Description" Short="Papel de polpa de canossalgue coberto por um rabisco trêmulo de tinta. Parece ter sido amassado e desamassado muitas vezes." />
+    <xtagGrammar Proper="false" adjunctNoun="" />
+  </object>
+  <object Name="HeirloomsCatalog" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Relíquias de Família de Qud}}" />
+  </object>
+  <object Name="Sheaf1" Load="Merge">
+    <part Name="Render" DisplayName="{{W|maço de pergaminhos esfarrapados}}" />
+    <part Name="Description" Short="Várias folhas de pergaminho esfarrapado e manchado pelo tempo, unidas pelas margens com algum tipo de cola." />
+    <xtagGrammar Proper="false" adjunctNoun="" />
+  </object>
+  <object Name="Scroll Bound by Kelp" Load="Merge">
+    <part Name="Render" DisplayName="{{W|pergaminho atado por um fio de alga}}" />
+    <part Name="Description" Short="Várias folhas de pergaminho esfarrapado e manchado pelo tempo, atadas por um fio de alga de um recife distante." />
+    <xtagGrammar Proper="false" adjunctNoun="" />
+  </object>
+  <object Name="Lives1" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Vidas Frívolas, Vol. I}}" />
+    <part Name="Description" Short="Um tomo volumoso cujas páginas estão presas entre duas tábuas de madeira encerada." />
+  </object>
+  <object Name="Across1" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Além de Moghra'yi, Vol. I: As Fendilhas}}" />
+    <part Name="Description" Short="Um tomo volumoso cujas páginas estão presas entre duas tábuas de madeira encerada." />
+  </object>
+  <object Name="Across2" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Além de Moghra'yi, Vol. II: Athenreach}}" />
+    <part Name="Description" Short="Um tomo volumoso cujas páginas estão presas entre duas tábuas de madeira encerada." />
+  </object>
+  <object Name="Across3" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Além de Moghra'yi, Vol. III: Oth, a Cidade Livre}}" />
+    <part Name="Description" Short="Um tomo volumoso cujas páginas estão presas entre duas tábuas de madeira encerada." />
+  </object>
+  <object Name="DarkCalculus" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Sobre as Origens e a Natureza do Cálculo Sombrio}}" />
+    <part Name="Description" Short="Finas páginas de pergaminho pautado encadernadas num códice algébrico." />
+  </object>
+  <object Name="Canticles3" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Os Cânticos Cromaicos, Versículos XVII-XXIV}}" />
+    <part Name="Description" Short="Uma máquina de trens de engrenagens em espiral e canais de cobre foi meticulosamente lavrada na capa da torá Mecanimista." />
+  </object>
+  <object Name="MimicandMadpole" Load="Merge">
+    <part Name="Render" DisplayName="{{W|O Mímico e o Girino-louco}}" />
+  </object>
+  <object Name="OnHumanMimicry" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Sobre o Mimetismo Humanoide de Animais e Plantas}}" />
+  </object>
+  <object Name="FromEntropytoHierarchy" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Da Entropia à Hierarquia}}" />
+  </object>
+  <object Name="FromEntropytoHierarchy2" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Da Entropia à Hierarquia, 2ª Edição}}" />
+  </object>
+  <object Name="DisquisitionOnTheMaladyOfTheMimic" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Disquisição sobre a Moléstia do Mímico}}" />
+  </object>
+  <object Name="Crime and Punishment" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Crime e Castigo}}" />
+    <part Name="Description" Short="A capa deste tomo antigo e pesado está desbotada no matiz médio de dez mil famílias de poeira e oleosidade da pele." />
+  </object>
+  <object Name="AphorismsAboutBirds" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Aforismos sobre Pássaros}}" />
+  </object>
+  <object Name="BloodandFear" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Sangue e Medo: Sobre o Ciclo de Vida do Lah}}" />
+  </object>
+  <object Name="ArtlessBeauty" Load="Merge">
+    <part Name="Render" DisplayName="{{W|A Beleza Ingênua}}" />
+  </object>
+  <object Name="FaunsoftheMeadow" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Faunos do Prado}}" />
+    <part Name="Description" Short="Este volume em letras grandes é feito de papel de canossalgue despolpado e prensado à mão. Sua capa é preservada com resina." />
+  </object>
+  <object Name="MurmursPrayer" Load="Merge">
+    <part Name="Render" DisplayName="{{W|A Prece dos Murmúrios}}" />
+    <part Name="Description" Short="Este volume em letras grandes é feito de papel de canossalgue despolpado e prensado à mão. Sua capa é preservada com resina." />
+  </object>
+  <object Name="InMaqqomYd" Load="Merge">
+    <part Name="Render" DisplayName="{{W|In Maqqom Yd}}" />
+    <part Name="Description" Short="Este volume em letras grandes é feito de papel de canossalgue despolpado e prensado à mão. Sua capa é preservada com resina." />
+  </object>
+  <object Name="EtaandtheEarthling1" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Eta e o Terráqueo, Canto I}}" />
+  </object>
+  <object Name="CouncilAtGammaRock" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Concílio em Gamma Rock}}" />
+    <part Name="Description" Short="Um livro-razão solto de velino foi enrolado, preso a umbilici e selado com a marca de cera dos Mecanimistas." />
+  </object>
+  <object Name="ModuloMoonStair" Load="Merge">
+    <part Name="Render" DisplayName="{{W|Módulo Moon Stair e a Árvore da Vida}}" />
+  </object>
+  <object Name="GolemOperatingManual" Load="Merge">
+    <part Name="Render" DisplayName="{{W|MANUAL DE OPERAÇÃO PARA CRIATURA GRANDE}}" />
+    <part Name="Description" Short="Finas páginas de pergaminho pautado encadernadas num códice algébrico." />
+  </object>
+  <object Name="MerchantAdvertisement" Load="Merge">
+    <part Name="Render" DisplayName="{{W|*anúncio*}}" />
+    <part Name="Description" Short="Um livro-razão solto de velino foi enrolado, preso a umbilici e selado com a marca de cera do mestre artífice." />
+    <xtagGrammar Proper="false" />
+  </object>
+  <object Name="HistoryofJoppaVol1" Load="Merge">
+    <part Name="Render" DisplayName="{{W|História de Joppa, Vol. 1}}" />
+    <part Name="Description" Short="Um livro-razão solto de polpa de canossalgue foi preso a varetas de madeira encerada e enrolado." />
+  </object>
+  <object Name="HistoryofJoppaVol2" Load="Merge">
+    <part Name="Render" DisplayName="{{W|História de Joppa, Vol. 2}}" />
+    <part Name="Description" Short="Um livro-razão solto de polpa de canossalgue foi preso a varetas de madeira encerada e enrolado." />
+  </object>
+  <object Name="DataDisk" Load="Merge">
+    <part Name="Render" DisplayName="disco de dados" />
+    <part Name="Description" Short="Sob a portinhola de metal, um disco cristalino é sulcado de cavidades microscópicas que codificam dados." />
+  </object>
+  <object Name="Chem Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula química}}" />
+    <part Name="Description" Short="Dentro do pequeno barril, sal líquido transfere íons ao cátodo e produz faísca." />
+  </object>
+  <object Name="Fidget Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} {{w|inquieta}}" />
+    <part Name="Description" Short="Girar o cuboide estânico em qualquer de seus eixos de rotação gera uma pitada de resistência. Uma alça de pulso e uma armação giroscópica permitem à célula absorver e armazenar a energia cinética de quem a usa." />
+    <part Name="EquipCharge" NameForStatus="KineticConvertor" />
+  </object>
+  <object Name="Solar Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} {{W|solar}}" />
+    <part Name="Description" Short="O cubo fotovoltaico assa com o calor do Alto Sol de Sal e o armazena como suco avivado." />
+  </object>
+  <object Name="Nuclear Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} {{m|nuclear}}" />
+    <part Name="Description" Short="Rocha terrestre de um milhão de anos decai dentro da caixa da bateria, onde as partículas gama emitidas são encaminhadas por um diodo de junção e armazenadas para uso explosivo de energia." />
+  </object>
+  <object Name="Antimatter Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} {{K|de antimatéria}}" />
+    <part Name="Description" Short="Um cofre de ur-aço encerra o campo magnético que mantém pósitrons em suspensão. Quando se forma uma corrente, as partículas emparelhadas se aniquilam e enviam toda a força da ruptura universal por um canal até um dispositivo." />
+  </object>
+  <object Name="Lead-Acid Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} {{G|de chumbo-ácido}}" />
+    <part Name="Description" Short="Dentro do barril isolado da bateria, o aparelho eletromotor arranca a energia do ácido e a converte em carga elétrica." />
+  </object>
+  <object Name="Combustion Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} {{K|de combustão}}" />
+    <part Name="Description" Short="Dentro do barril isolado da bateria, o aparelho eletromotor arranca a energia do óleo e a converte em carga elétrica." />
+  </object>
+  <object Name="Thermoelectric Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} {{R|termoelétrica}}" />
+    <part Name="Description" Short="Dentro do barril isolado da bateria, o aparelho eletromotor arranca a energia da lava e a converte em carga elétrica." />
+  </object>
+  <object Name="Biodynamic Cell" Load="Merge">
+    <part Name="Render" DisplayName="{{c|célula}} {{r|biodinâmica}}" />
+    <part Name="Description" Short="Dentro do barril isolado da bateria, o aparelho eletromotor arranca a energia do sangue e a converte em carga elétrica." />
+  </object>
+  <object Name="Torch" Load="Merge">
+    <part Name="Render" DisplayName="tocha" />
+    <part Name="Description" Short="Um pedaço de canossalgue envolto em pano encharcado de óleo." />
+  </object>
+  <object Name="Glowsphere" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|esfera-lume}}" />
+    <part Name="Description" Short="Algo fosforescente, parecido com uma opala, cabe na palma da mão e brilha com a luz de auroras absorvidas há milênios." />
+  </object>
+  <object Name="Bandage" Load="Merge">
+    <part Name="Render" DisplayName="atadura" />
+    <part Name="Description" Short="É gaze de seda de verme enrolada numa vareta de madeira, própria para estancar sangramentos." />
+  </object>
+  <object Name="Empty Booster" Load="Merge">
+    <part Name="Render" DisplayName="injetor {{K|vazio}}" />
+    <part Name="Description" Short="Um tubo de vidro e uma agulha hipodérmica levam um tônico direto à corrente sanguínea. Este está vazio." />
+  </object>
+  <object Name="Witchwood Bark" Load="Merge">
+    <part Name="Render" DisplayName="{{W|casca de pau-bruxo}}" />
+    <part Name="Food" Message="Um formigamento morno toma conta de você." />
+    <part Name="Description" Short="Líquen gruda nos sulcos sinuosos da madeira descascada, cintilando e cheirando a especiaria." />
+    <part Name="RulesDescription" Text="Cura e confunde quando comida." />
+    <xtagGrammar adjunctNoun="porção" massNoun="true" />
+  </object>
+  <object Name="Scrap" Load="Merge">
+    <part Name="Description" Short="Um pedaço de sucata que se soltou ou foi descascado de um fóssil de máquina." />
+  </object>
+  <object Name="Scrap Metal" Load="Merge">
+    <part Name="Render" DisplayName="chapa de metal entortada" />
+  </object>
+  <object Name="Scrap Crystal" Load="Merge">
+    <part Name="Render" DisplayName="lente rachada" />
+  </object>
+  <object Name="Scrap Electronics" Load="Merge">
+    <part Name="Render" DisplayName="microchip fraturado" />
+  </object>
+  <object Name="Scrap Energy" Load="Merge">
+    <part Name="Render" DisplayName="capacitor queimado" />
+  </object>
+  <object Name="Scrap 00" Load="Merge">
+    <part Name="Render" DisplayName="placa de circuito corroída" />
+  </object>
+  <object Name="Scrap 1" Load="Merge">
+    <part Name="Render" DisplayName="relé de energia avariado" />
+  </object>
+  <object Name="Scrap 2" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de processamento frito" />
+  </object>
+  <object Name="Scrap 3" Load="Merge">
+    <part Name="Render" DisplayName="carcaça robótica rachada" />
+  </object>
+  <object Name="Scrap 4" Load="Merge">
+    <part Name="Render" DisplayName="matriz de microcontroladores quebrada" />
+  </object>
+  <object Name="Scrap 5" Load="Merge">
+    <part Name="Render" DisplayName="montagem parcial de monomatéria" />
+  </object>
+  <object Name="Scrap 6" Load="Merge">
+    <part Name="Render" DisplayName="microrreator de antimatéria desregulado" />
+  </object>
+  <object Name="Scrap 7" Load="Merge">
+    <part Name="Render" DisplayName="unidade mestra de IA disfuncional" />
+  </object>
+  <object Name="Scrap 8" Load="Merge">
+    <part Name="Render" DisplayName="núcleo metamórfico" />
+  </object>
+  <object Name="Med Scrap Metal" Load="Merge">
+    <part Name="Render" DisplayName="bisturi cego" />
+  </object>
+  <object Name="Med Scrap Crystal" Load="Merge">
+    <part Name="Render" DisplayName="lupa estilhaçada" />
+  </object>
+  <object Name="Med Scrap Electronics" Load="Merge">
+    <part Name="Render" DisplayName="stent cirúrgico entortado" />
+  </object>
+  <object Name="Med Scrap Energy" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de implante frito" />
+  </object>
+  <object Name="Med Scrap 00" Load="Merge">
+    <part Name="Render" DisplayName="metamúsculo torcido" />
+  </object>
+  <object Name="Med Scrap 1" Load="Merge">
+    <part Name="Render" DisplayName="válvula de reposição gasta" />
+  </object>
+  <object Name="Med Scrap 2" Load="Merge">
+    <part Name="Render" DisplayName="controlador cibernético destruído" />
+  </object>
+  <object Name="Med Scrap 3" Load="Merge">
+    <part Name="Render" DisplayName="crysbone fraturado" />
+  </object>
+  <object Name="Med Scrap 4" Load="Merge">
+    <part Name="Render" DisplayName="nanocascos em pó" />
+  </object>
+  <object Name="Med Scrap 5" Load="Merge">
+    <part Name="Render" DisplayName="gerador de células-tronco esgotado" />
+  </object>
+  <object Name="Med Scrap 6" Load="Merge">
+    <part Name="Render" DisplayName="regenerador cortical desregulado" />
+  </object>
+  <object Name="Med Scrap 7" Load="Merge">
+    <part Name="Render" DisplayName="detelomerador celular defeituoso" />
+  </object>
+  <object Name="Med Scrap 8" Load="Merge">
+    <part Name="Render" DisplayName="cabeça de reposição de baixa qualidade" />
+  </object>
+  <object Name="Tonic" Load="Merge">
+    <part Name="Description" Short="Um tubo de vidro e uma agulha hipodérmica levam um tônico direto à corrente sanguínea." />
+  </object>
+  <object Name="LoveTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{love|amor}}" />
+    <part Name="RulesDescription" Text="Você se sente incomumente amoroso por cerca de meio dia, e nesse tempo se apaixona pela primeira coisa que olhar.&#10;Se injetar em outra pessoa, ela se apaixona por você e o segue por 3000-3600 rodadas. Há 1% de chance de falha para cada nível que ela tiver acima do seu." />
+  </object>
+  <object Name="BlazeTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor {{blaze|labareda}}" />
+    <part Name="RulesDescription" Text="Duração: 41-50 rodadas&#10;+100 de resistência ao calor&#10;Você não pode ser congelado.&#10;O dano de calor que você causa aumenta 25%.&#10;-50 de resistência ao frio&#10;+10 de Rapidez&#10;Sua temperatura não pode ser aumentada por fontes de calor externas.&#10;Você precisa se mover para não entrar em combustão e perder os efeitos deste tônico." GenotypeAlt="Duração: 41-50 rodadas&#10;+100 de resistência ao calor&#10;Você não pode ser congelado.&#10;O dano de calor que você causa aumenta 25%.&#10;-50 de resistência ao frio&#10;+20 de Rapidez&#10;Sua temperatura não pode ser aumentada por fontes de calor externas.&#10;Você precisa se mover para não entrar em combustão e perder os efeitos deste tônico." />
+  </object>
+  <object Name="HulkHoneyTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{w|mel}} {{G|hulk}}" />
+    <part Name="RulesDescription" Text="Duração: 41-50 rodadas&#10;+6 de Força&#10;+2 pontos de vida temporários por nível&#10;-25 de velocidade de movimento&#10;Você não sente dor.&#10;Você é imune ao medo.&#10;Você sofre a cada rodada dano igual a 1% dos seus pontos de vida máximos (esse dano não pode deixá-lo abaixo de um ponto de vida)" GenotypeAlt="Duração: 41-50 rodadas&#10;+9 de Força&#10;+3 pontos de vida temporários por nível&#10;-25 de velocidade de movimento&#10;Você não sente dor.&#10;Você é imune ao medo.&#10;Você sofre a cada rodada dano igual a 1% dos seus pontos de vida máximos (esse dano não pode deixá-lo abaixo de um ponto de vida)" />
+  </object>
+  <object Name="SalveTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{Y|unguento}}" />
+    <part Name="RulesDescription" Text="Duração: 5 rodadas&#10;Você recupera 0,6 ponto de vida por nível (mínimo 3) a cada rodada." GenotypeAlt="Duração: 5 rodadas&#10;Você recupera 0,9 ponto de vida por nível (mínimo 5) a cada rodada." />
+  </object>
+  <object Name="SkulkTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor {{skulk|espreita}}" />
+    <part Name="RulesDescription" Text="Duração: 1001-1200 rodadas&#10;Sua velocidade de movimento aumenta 25% à noite e no subsolo, mas diminui 20% à luz do dia.&#10;+3 de Agilidade à noite e no subsolo, -3 de Agilidade à luz do dia&#10;Você enxerga no escuro (raio 8).&#10;Crescem-lhe garras escavadoras.&#10;Você sofre o dobro de dano de ataques baseados em luz." GenotypeAlt="Duração: 1001-1200 rodadas&#10;Sua velocidade de movimento aumenta 40% à noite e no subsolo, mas diminui 20% à luz do dia.&#10;+4 de Agilidade à noite e no subsolo, -3 de Agilidade à luz do dia&#10;Você enxerga no escuro (raio 8).&#10;Você sofre o dobro de dano de ataques baseados em luz." />
+  </object>
+  <object Name="SphynxSaltTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{Y|sal}} {{sphynx|sphynx}}" />
+    <part Name="RulesDescription" Text="Duração: 18-22 rodadas&#10;Você é imune a ataques que confundem.&#10;Suas mutações mentais ativadas recarregam duas vezes mais rápido." GenotypeAlt="Duração: 18-22 rodadas&#10;Você é imune a ataques que confundem.&#10;Você espia seu futuro próximo (ao fim da duração, pode voltar ao momento em que usou esta droga pela primeira vez)." />
+  </object>
+  <object Name="ShadeOilTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{shade|óleo de sombra}}" />
+    <part Name="RulesDescription" Text="Duração: 41-50 rodadas&#10;+8 DV&#10;Há 25% de chance por rodada de você sair de fase da dimensão espacial por 1-3 rodadas." GenotypeAlt="Duração: 41-50 rodadas&#10;+8 DV&#10;Você ganha a capacidade de sair de fase da dimensão espacial por 7-9 rodadas." />
+  </object>
+  <object Name="UbernostrumTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{ubernostrum|uberpanaceia}}" />
+    <part Name="RulesDescription" Text="Duração: 10 rodadas&#10;Você recupera 0,6 ponto de vida por nível (mínimo 3) a cada rodada.&#10;Ao fim da décima rodada, você é purgado de todas as penalidades biológicas de curto prazo e regenera até um apêndice decepado." GenotypeAlt="Duração: 10 rodadas&#10;Você recupera 0,9 ponto de vida por nível (mínimo 5) a cada rodada.&#10;Ao fim da décima rodada, você é purgado de todas as penalidades biológicas de curto prazo e regenera até um apêndice decepado." />
+  </object>
+  <object Name="RubbergumTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{rubbergum|gomaborracha}}" />
+    <part Name="RulesDescription" Text="Duração: 41-50 rodadas&#10;+100 de resistência elétrica&#10;+25 de resistência ao frio&#10;-1 AV&#10;+5 nos testes contra imobilização.&#10;-5 nos testes contra sangramento.&#10;Você sofre só metade do dano de ataques contundentes.&#10;Você sofre só metade do dano de quedas.&#10;Você não pode ser agarrado." GenotypeAlt="Duração: 41-50 rodadas&#10;+100 de resistência elétrica&#10;+50 de resistência ao frio&#10;-1 AV&#10;+5 nos testes contra imobilização.&#10;-5 nos testes contra sangramento.&#10;Você sofre só 25% do dano de ataques contundentes.&#10;Você sofre só 25% do dano de quedas.&#10;Você não pode ser agarrado.&#10;Estes efeitos se acumulam se várias doses de gomaborracha forem ingeridas." />
+  </object>
+  <object Name="NectarTonic" Load="Merge">
+    <part Name="Render" DisplayName="injetor de {{nectar|néctar}} {{eater|dos Devoradores}}" />
+    <part Name="RulesDescription" Text="Você ganha ou um bônus permanente de +1 num atributo aleatório ou um ponto de mutação." GenotypeAlt="Você ganha um ponto de atributo." />
+  </object>
+  <object Name="Tool" Load="Merge">
+    <part Name="Render" DisplayName="{{c|[Ferramenta]}}" />
+  </object>
+  <object Name="Basic Toolkit" Load="Merge">
+    <part Name="Render" DisplayName="{{c|kit de ferramentas básico}}" />
+    <part Name="Description" Short="Uma série de utensílios de funilaria tilinta contra o estanho: pinças, um martelinho, alicates, alicates invertidos, bolinhas de gude e três chaves inglesas." />
+    <part Name="Toolbox" BehaviorDescription="Este item aumenta a chance de recuperar bits adicionais quando você desmonta um artefato." />
+  </object>
+  <object Name="Advanced Toolkit" Load="Merge">
+    <part Name="Render" DisplayName="{{C|kit de ferramentas avançado}}" />
+    <part Name="Description" Short="Uma série de utensílios de funilaria tilinta contra o carbeto: voltímetro, polijaque, faca de solda, escudo iônico, placa de circuito e três válvulas termiônicas sobressalentes." />
+    <part Name="Toolbox" BehaviorDescription="Energizado, este item aumenta muito a chance de identificar artefatos e de recuperar bits adicionais ao desmontar artefatos. Sem energia, funciona como um kit de ferramentas básico, aumentando um pouco a chance de recuperar bits adicionais." />
+  </object>
+  <object Name="Pickaxe" Load="Merge">
+    <part Name="Render" DisplayName="{{c|picareta}}" />
+    <part Name="Description" Short="Sua cabeça é um caco de metal esmerilhado, pontudo numa ponta e chato na outra. A poeira grudada em seus entalhes finos brilha por todo o espectro opalescente das possibilidades da rocha." />
+  </object>
+  <object Name="Nanopneumatic Jackhammer" Load="Merge">
+    <part Name="Render" DisplayName="britadeira nanopneumática" />
+    <part Name="Description" Short="Um tubo pneumático passa sob uma catraca e atravessa uma cabeça de broca gigante. Bolsões de ar crenulados permitem absorver a vibração para criar uma cascata de pressão, enquanto alças estabilizadoras nas costas protegem os pontos de contato de quem a empunha de solavancos perigosos." />
+  </object>
+  <object Name="Hoversled" Load="Merge">
+    <part Name="Render" DisplayName="trenó-flutuante" />
+    <part Name="Description" Short="Um tobogã se repele acima do chão e balança suave numa onda etérea. É cercado por uma coroa de poeira flutuante." />
+  </object>
+  <object Name="Portable Wall" Load="Merge">
+    <part Name="Render" DisplayName="muro portátil" />
+    <part Name="Description" Short="Glifos minúsculos estão inscritos em cada face externa da caixa de mão. Embora os do contra ainda quebrem a cabeça com seu sentido, a maioria dos cultos linguistas proeminentes de Qud convergiu para uma só interpretação: 'Para Quando a Natureza e os Arquitetos Tiverem Falhado com Você'. Uma argola de latão separa você da promessa dessas palavras." />
+  </object>
+  <object Name="Spiral Borer" Load="Merge">
+    <part Name="Render" DisplayName="perfuradora espiral" />
+    <part Name="Description" Short="Uma bolsa de costas com fendas, pesada de metal de núcleo, puxa os ombros para baixo. Pintado com estêncil na lateral há um pictograma de uma broca apontando para dentro da terra." />
+  </object>
+  <object Name="Tattoo Gun" Load="Merge">
+    <part Name="Render" DisplayName="máquina de {{b-B-C-c-y-Y sequence|tatuagem}}" />
+    <part Name="Description" Short="A tinta é injetada na tela da pele, e por baixo dela, por uma agulha e um motor rotativo." />
+  </object>
+  <object Name="TemplarPhylactery" Load="Merge">
+    <part Name="Render" DisplayName="filactério Templar" />
+    <part Name="Description" Short="Um porta-joias entalhado em madeira se abre para uma chapa fotográfica e um projetor de luz. Fendido no cristal ao redor da borda há um versículo escolhido da torá rômbica." />
+  </object>
+  </objects>

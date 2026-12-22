@@ -1,0 +1,1241 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="Conversation Lebah.LebahMeaning.Text" ID="The meaning is plain: An =ifplayerplural:ye are:thou'rt= swallowed by the Gyre, =ifplayerplural:ye should:thou shouldst= sing to the last.">
+O significado é claro: se =ifplayerplural:fordes engolidos:fores engolido(a)= pelo Gyre, =ifplayerplural:deveis:deves= cantar até o fim.
+  </string>
+  <string Context="Conversation Lebah.LebahMeaning.LebahStareChoice.Text" ID="I don't understand.">
+Não entendo.
+  </string>
+  <string Context="Conversation Lebah.LebahMeaning.LebahStareChoice2.Text" ID="Can you explain further?">
+Pode explicar melhor?
+  </string>
+  <string Context="Conversation Lebah.LebahMeaning.LebahStareChoice3.Text" ID="That was not so much an explanation as it was a rephrasing.">
+Isso não foi tanto uma explicação quanto uma reformulação.
+  </string>
+  <string Context="Conversation Lebah.LebahMeaning.EndChoice.Text" ID="I... see. Live and drink.">
+Eu... entendo. Viva e beba.
+  </string>
+  <string Context="Conversation Lebah.LebahStare.Text" ID="{{emote|*Lebah stares at you wordlessly.*}}">
+{{emote|*Lebah o encara em silêncio.*}}
+  </string>
+  <string Context="Conversation Lebah.LebahStare.EndChoice.Text" ID="I should go.">
+Devo ir.
+  </string>
+  <string Context="Conversation Lebah.LebahQuest.Text" ID="Ah,&#10;&#10;aye.&#10;&#10;a most repulsive device. The mind-echoes of that communion yet haunteth me.">
+Ah,
+
+sim.
+
+um dispositivo dos mais repulsivos. Os ecos mentais daquela comunhão ainda me assombram.
+  </string>
+  <string Context="Conversation Lebah.LebahQuest.RepulsiveChoice.Text" ID="What was so bad about the device?">
+O que havia de tão ruim no dispositivo?
+  </string>
+  <string Context="Conversation Lebah.LebahQuest.EndChoice.Text" ID="I will trouble you no further, then.">
+Então não o incomodarei mais.
+  </string>
+  <string Context="Conversation Lebah.Repulsive.Text" ID="Not... the device. Repulsive as a key to a prison doth repulse. To know a key is to know of a prison.&#10;&#10;Our watched children are bound, and lock swalloweth key. An =ifplayerplural:ye free:thou freest= one, three remaineth forever.&#10;&#10;k-Goninon hath it now. An =ifplayerplural:ye seek:thou seekest=.">
+Não... o dispositivo. Repulsivo como a chave de uma prisão repele. Conhecer uma chave é conhecer uma prisão.
+
+Nossos filhos vigiados estão atados, e a fechadura engole a chave. Se =ifplayerplural:libertais:libertas= um, três permanecem para sempre.
+
+k-Goninon a tem agora. Se =ifplayerplural:buscais:buscas=.
+  </string>
+  <string Context="Conversation Lebah.Repulsive.LebahHidesChoice.Text" ID="Oh, do you mean this thing?">
+Ah, você quer dizer esta coisa?
+  </string>
+  <string Context="Conversation Lebah.Repulsive.CurlChoice.Text" ID="I will seek to retrieve it, then.">
+Então vou tentar recuperá-lo.
+  </string>
+  <string Context="Conversation Lebah.Repulsive.OozeThatChoice.Text" ID="Who or what is k-Goninon?">
+Quem ou o que é k-Goninon?
+  </string>
+  <string Context="Conversation Lebah.OozeThat.Text" ID="An elder ooze. My communion so disturbed me that I allowed them too close.&#10;&#10;k-Goninon consumed the device, but I escaped.">
+Um limo ancião. Minha comunhão me perturbou tanto que deixei que chegassem perto demais.
+
+k-Goninon consumiu o dispositivo, mas eu escapei.
+  </string>
+  <string Context="Conversation Lebah.OozeThat.CurlChoice.Text" ID="I will seek to retrieve it, then.">
+Então vou tentar recuperá-lo.
+  </string>
+  <string Context="Conversation Lebah.OozeThat.WhatsGoninonChoice.Text" ID="Tell me more about k-Goninon.">
+Conte-me mais sobre k-Goninon.
+  </string>
+  <string Context="Conversation Lebah.WhatsGoninon.Text" ID="I concern myself little with oozes but to stay away.&#10;&#10;Please, no more. I tire. Talk to Agyra.">
+Pouco me ocupo dos limos, além de me manter longe.
+
+Por favor, chega. Estou cansado. Fale com Agyra.
+  </string>
+  <string Context="Conversation Lebah.WhatsGoninon.CurlChoice.Text" ID="I thank you.">
+Agradeço.
+  </string>
+  <string Context="Conversation Lebah.LebahReminder.Text" ID="k-Goninon hath it.&#10;&#10;Ask Agyra.">
+k-Goninon o tem.
+
+Pergunte a Agyra.
+  </string>
+  <string Context="Conversation Lebah.LebahReminder.CurlChoice.Text" ID="Of course. k-Goninon.">
+Claro. k-Goninon.
+  </string>
+  <string Context="Conversation Lebah.Curl.Text" ID="{{emote|*Lebah nods to you, slowly curls into an armored ball, and speaks no further*}}">
+{{emote|*Lebah acena devagar, se enrola numa bola encouraçada e não diz mais nada*}}
+  </string>
+  <string Context="Conversation Lebah.Curl.EndChoice.Text" ID="Live and drink, little seer.">
+Viva e beba, pequeno vidente.
+  </string>
+  <string Context="Conversation Lebah.LebahHides.Text" ID="{{emote|*Lebah yelps at the sight of the device, curling into an armored ball.*}}">
+{{emote|*Lebah ganide ao ver o dispositivo, enrolando-se numa bola encouraçada.*}}
+  </string>
+  <string Context="Conversation Lebah.LebahHides.LebahPokeChoice.Text" ID="Lebah?">
+Lebah?
+  </string>
+  <string Context="Conversation Lebah.LebahHides.EndChoice.Text" ID="Maybe I'll take this somewhere else.">
+Talvez eu leve isto para outro lugar.
+  </string>
+  <string Context="Conversation Lebah.LebahPoke.Text" ID="{{emote|*you receive no reply*}}">
+{{emote|*você não recebe resposta*}}
+  </string>
+  <string Context="Conversation GenericTradeOption.Start.*tradeChoice.Text" ID="Let's trade. {{g|[begin trade]}}">
+Vamos negociar. {{g|[começar a negociar]}}
+  </string>
+  <string Context="Conversation GenericAskNameOption.Start.*asknameChoice.Text" ID="What is your name?">
+Qual é o seu nome?
+  </string>
+  <string Context="Conversation GenericAskNameOption.Start.*asknameChoice.Text2" ID="What is your name, =pronouns.formalAddressTerm=?">
+Qual é o seu nome, =pronouns.formalAddressTerm=?
+  </string>
+  <string Context="Conversation GenericAskNameOption.Start.*asknameChoice.Text3" ID="What may I call you, =pronouns.formalAddressTerm=?">
+Como posso chamá-lo, =pronouns.formalAddressTerm=?
+  </string>
+  <string Context="Conversation GenericAskNameOption.Start.*asknameChoice.Text4" ID="What are you called, =pronouns.formalAddressTerm=?">
+Como é chamado, =pronouns.formalAddressTerm=?
+  </string>
+  <string Context="Conversation GenericAskNameOption.Start.*asknameChoice.Text5" ID="I am =name=, =pronouns.formalAddressTerm=. What is your name?">
+Sou =name=, =pronouns.formalAddressTerm=. Qual é o seu nome?
+  </string>
+  <string Context="Conversation GenericAskNameOption.Start.*asknameChoice.Text6" ID="I am =name=, =pronouns.formalAddressTerm=. What may I call you?">
+Sou =name=, =pronouns.formalAddressTerm=. Como posso chamá-lo?
+  </string>
+  <string Context="Conversation GenericAskNameOption.TellName.Text.Text" ID="You may call me =subject.refname=.">
+Pode me chamar de =subject.refname=.
+  </string>
+  <string Context="Conversation GenericAskNameOption.TellName.Text.Text2" ID="My name is =subject.refname=.">
+Meu nome é =subject.refname=.
+  </string>
+  <string Context="Conversation GenericAskNameOption.TellName.Text.Text3" ID="I am called =subject.refname=.">
+Chamo-me =subject.refname=.
+  </string>
+  <string Context="Conversation GenericAskNameOption.TellName.Text.Text4" ID="They call me =subject.refname=.">
+Chamam-me =subject.refname=.
+  </string>
+  <string Context="Conversation GenericAskNameOption.TellName.StartChoice.Text" ID="Thank you, =pronouns.formalAddressTerm=.">
+Obrigado, =pronouns.formalAddressTerm=.
+  </string>
+  <string Context="Conversation GenericAskNameOption.TellName.StartChoice.Text2" ID="My thanks, =pronouns.formalAddressTerm=.">
+Meus agradecimentos, =pronouns.formalAddressTerm=.
+  </string>
+  <string Context="Conversation GenericAskNameOption.TellName.StartChoice.Text3" ID="Pleased to meet you, =pronouns.formalAddressTerm=.">
+Prazer em conhecê-lo, =pronouns.formalAddressTerm=.
+  </string>
+  <string Context="Conversation Doyoba.Start.Text" ID="I'm so excited.&#10;&#10;Many thanks for releasing Nacham, =factionaddress:Mopango=. I believe that its presence here will provide a great mutual boon.">
+Estou tão empolgado.
+
+Muito obrigado por libertar Nacham, =factionaddress:Mopango=. Creio que sua presença aqui trará um grande benefício mútuo.
+  </string>
+  <string Context="Conversation Doyoba.Start.EndChoice.Text" ID="You're welcome. Live and drink.">
+De nada. Viva e beba.
+  </string>
+  <string Context="Conversation Doyoba.Start2.Text" ID="=factionaddress:Mopango|capitalize=, I hear that =ifplayerplural:ye have:thou hast= freed one of the children! I cannot wait to speak to it, but for now I must observe Nacham to see if this event hath affected it. =ifplayerplural:Ye are:Thou art= welcome to watch too.">
+=factionaddress:Mopango|capitalize=, ouvi dizer que =ifplayerplural:libertastes:libertaste= um dos filhos! Mal posso esperar para falar com ele, mas por ora devo observar Nacham para ver se este evento o afetou. =ifplayerplural:Sois bem-vindos:És bem-vindo(a)= para observar também.
+  </string>
+  <string Context="Conversation Doyoba.Start2.EndChoice.Text" ID="Live and drink, Doyoba.">
+Viva e beba, Doyoba.
+  </string>
+  <string Context="Conversation Doyoba.Start3.Text" ID="Welcome, =factionaddress:Mopango=. Live and drink. =ifplayerplural:Need ye:Needest thou= a place to rest and sup? =ifplayerplural:Would ye:Wouldst= trade?">
+Bem-vindo, =factionaddress:Mopango=. Viva e beba. =ifplayerplural:Necessitais:Necessitas= de um lugar para descansar e cear? =ifplayerplural:Gostaríeis de:Gostarias de= comerciar?
+  </string>
+  <string Context="Conversation Doyoba.Start3.DeviceChoice.Text" ID="I seek a use for this repulsive device.">
+Procuro uma utilidade para este dispositivo repulsivo.
+  </string>
+  <string Context="Conversation Doyoba.Start3.Who.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Doyoba.Start3.Why.Text" ID="Why are you here?">
+Por que você está aqui?
+  </string>
+  <string Context="Conversation Doyoba.Start3.Credo.Text" ID="Have you a credo?">
+Você tem um credo?
+  </string>
+  <string Context="Conversation Doyoba.Start3.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Doyoba.WhoAreYou.Text" ID="I am Doyoba, proud watcher of the children of the tomb. One child in particular. Of course =ifplayerplural:ye:thou= must comprehend, 'child' is but a fabricated epithet, as they are far older than we. The children are, that is.">
+Sou Doyoba, orgulhoso vigia dos filhos da tumba. Um filho em particular. Claro que =ifplayerplural:vós deveis:tu deves= compreender: 'filho' é apenas um epíteto fabricado, pois eles são muito mais velhos que nós. Os filhos, quero dizer.
+  </string>
+  <string Context="Conversation Doyoba.WhoAreYou.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Doyoba.WhyAreYouHere.Text" ID="We mopango watch the past, each of us a different facet. My charge is named Nacham, that which watcheth and understandeth not, that which speaketh and cannot be understood. Information floweth through Nacham as water through a sieve, mixed together beyond ken.">
+Nós, mopango, vigiamos o passado, cada um de nós uma faceta diferente. Meu encargo se chama Nacham, aquele que observa e não compreende, aquele que fala e não pode ser compreendido. A informação flui por Nacham como água por uma peneira, misturada além de qualquer entendimento.
+  </string>
+  <string Context="Conversation Doyoba.WhyAreYouHere.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Doyoba.YourCredo.Text" ID="I do.&#10;&#10;&quot;Suffering breedeth in still water.&quot;">
+Tenho.
+
+"O sofrimento se multiplica na água parada."
+  </string>
+  <string Context="Conversation Doyoba.YourCredo.MeaningChoice.Text" ID="What does that mean?">
+O que isso significa?
+  </string>
+  <string Context="Conversation Doyoba.YourCredo.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Doyoba.Meaning.Text" ID="...?&#10;&#10;=ifplayerplural:Ye ask:Thou askest= after the meaning of my credo. Wouldst I shall chew =ifplayerplural:your:thy= food for =ifplayerplural:ye:thee= as well?">
+...?
+
+=ifplayerplural:Perguntais:Perguntas= pelo sentido do meu credo. Devo eu mastigar também =ifplayerplural:vosso:teu= alimento por =ifplayerplural:vós:ti=?
+  </string>
+  <string Context="Conversation Doyoba.Meaning.ApologizeChoice.Text" ID="I apologize for my rudeness.">
+Peço desculpas pela minha grosseria.
+  </string>
+  <string Context="Conversation Doyoba.Meaning.EndChoice.Text" ID="I am leaving.">
+Estou indo embora.
+  </string>
+  <string Context="Conversation Doyoba.Apologize.Text" ID="No, no, =ifplayerplural:ye know:thou knowest= not our ways and I was too harsh. I apologize, and I am not wroth with =ifplayerplural:ye:thee=.">
+Não, não, =ifplayerplural:não conheceis:não conheces= os nossos costumes e fui duro demais. Peço desculpas, e não estou irado com =ifplayerplural:vós:ti=.
+  </string>
+  <string Context="Conversation Doyoba.Apologize.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Doyoba.Device.Text" ID="By Her Light, it's ghastly. May I touch it?">
+Por Sua Luz, é horrendo. Posso tocá-lo?
+  </string>
+  <string Context="Conversation Doyoba.Device.CommuneChoice.Text" ID="You may.">
+Pode.
+  </string>
+  <string Context="Conversation Doyoba.Device.DenyChoice.Text" ID="You may not.">
+Não pode.
+  </string>
+  <string Context="Conversation Doyoba.Deny.Text" ID="Oh.&#10;&#10;Well then, I suppose I have no insight for =ifplayerplural:ye:thee=.">
+Ah.
+
+Pois bem, suponho que não tenho discernimento algum para =ifplayerplural:vós:ti=.
+  </string>
+  <string Context="Conversation Doyoba.Deny.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Doyoba.Commune.Text" ID="{{emote|*Doyoba's face scrunches in pain as ey communes with the device, before finally pushing it back into your grasp*}}&#10;&#10;By her light, that was unpleasant. How it twisted and turned, leading me to visions of Nacham's past, scraps and flashes. I can discern only glimpses of significance. Once a creator, an innovator. Can these parts of itself return intact, under the device's influence? An thou sendest void away, hast thou lost a part of thee?">
+{{emote|*O rosto de Doyoba se contorce de dor enquanto elu comunga com o dispositivo, até finalmente o empurrar de volta para suas mãos*}}
+
+Por Sua luz, isso foi desagradável. Como ele se torceu e se retorceu, levando-me a visões do passado de Nacham, farrapos e lampejos. Só consigo discernir vislumbres de significado. Outrora um criador, um inovador. Poderiam essas partes de si voltar intactas, sob a influência do dispositivo? Se mandas o vazio embora, perdeste uma parte de ti?
+  </string>
+  <string Context="Conversation Doyoba.Commune.EndChoice.Text" ID="Perhaps we will find out. Live and drink.">
+Talvez descubramos. Viva e beba.
+  </string>
+  <string Context="Conversation Dadogom.Start.Text" ID="Va'am is released. =ifplayerplural:Ye have:Thou hast= done something great, for good or ill.&#10;&#10;I thank =ifplayerplural:ye:thee= for this new future.">
+Va'am está libertado. =ifplayerplural:Fizestes:Fizeste= algo grandioso, para o bem ou para o mal.
+
+Agradeço a =ifplayerplural:vós:ti= por este novo futuro.
+  </string>
+  <string Context="Conversation Dadogom.Start.EndChoice.Text" ID="You're welcome. Live and drink.">
+De nada. Viva e beba.
+  </string>
+  <string Context="Conversation Dadogom.Start2.Text" ID="=factionaddress:Mopango|capitalize=. =ifplayerplural:Ye did:Thou didst= rouse a child. Well done.">
+=factionaddress:Mopango|capitalize=. =ifplayerplural:Despertastes:Despertaste= um filho. Muito bem.
+  </string>
+  <string Context="Conversation Dadogom.Start2.EndChoice.Text" ID="Thank you. Live and drink, Dadogom.">
+Obrigado. Viva e beba, Dadogom.
+  </string>
+  <string Context="Conversation Dadogom.Start3.DeviceChoice.Text" ID="I seek a use for this repulsive device.">
+Procuro uma utilidade para este dispositivo repulsivo.
+  </string>
+  <string Context="Conversation Dadogom.Start3.Who.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Dadogom.Start3.Why.Text" ID="Why are you here?">
+Por que você está aqui?
+  </string>
+  <string Context="Conversation Dadogom.Start3.Credo.Text" ID="Have you a credo?">
+Você tem um credo?
+  </string>
+  <string Context="Conversation Dadogom.Start3.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Dadogom.WhoAreYou.Text" ID="I am Dadogom.">
+Sou Dadogom.
+  </string>
+  <string Context="Conversation Dadogom.WhoAreYou.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Dadogom.WhyAreYouHere.Text" ID="I watch over Va'am. It watcheth over me. Together, we watch.&#10;&#10;=ifplayerplural:Ye should:Thou shouldst= as well, =factionaddress:Mopango=. Sit. Watch. Consider how =ifplayerplural:ye would:thou wouldst= fare under a dome of adamant carapace.&#10;&#10;Safe, undying, alone.">
+Eu velo por Va'am. Ele vela por mim. Juntos, velamos.
+
+=ifplayerplural:Deveis:Deves= fazer o mesmo, =factionaddress:Mopango=. Sentai. Observai. Considerai como =ifplayerplural:vos sairíeis:te sairias= sob uma cúpula de carapaça de adamante.
+
+Seguro, imortal, sozinho.
+  </string>
+  <string Context="Conversation Dadogom.WhyAreYouHere.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Dadogom.YourCredo.Text" ID="&quot;Be still and know.&quot;">
+"Aquieta-te e sabe."
+  </string>
+  <string Context="Conversation Dadogom.YourCredo.MeaningChoice.Text" ID="What does that mean?">
+O que isso significa?
+  </string>
+  <string Context="Conversation Dadogom.YourCredo.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Dadogom.Meaning.Text" ID="I cannot think on =ifplayerplural:your:thy= behalf.">
+Não posso pensar por =ifplayerplural:vós:ti=.
+  </string>
+  <string Context="Conversation Dadogom.Meaning.ApologizeChoice.Text" ID="I apologize for my rudeness.">
+Peço desculpas pela minha grosseria.
+  </string>
+  <string Context="Conversation Dadogom.Meaning.EndChoice.Text" ID="Very well.">
+Muito bem.
+  </string>
+  <string Context="Conversation Dadogom.Apologize.Text" ID="Consider =ifplayerplural:your:thy= words ere =ifplayerplural:ye say:thou sayest= them, and =ifplayerplural:ye will:thou wilt= issue fewer apologies.">
+=ifplayerplural:Ponderai as vossas:Pondera as tuas= palavras antes de =ifplayerplural:as dizerdes:as dizeres=, e =ifplayerplural:pedireis:pedirás= menos desculpas.
+  </string>
+  <string Context="Conversation Dadogom.Apologize.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Dadogom.Device.Text" ID="Ah. May I?">
+Ah. Posso?
+  </string>
+  <string Context="Conversation Dadogom.Device.CommuneChoice.Text" ID="You may.">
+Pode.
+  </string>
+  <string Context="Conversation Dadogom.Device.DenyChoice.Text" ID="You may not.">
+Não pode.
+  </string>
+  <string Context="Conversation Dadogom.Deny.Text" ID="Ah, pity.">
+Ah, pena.
+  </string>
+  <string Context="Conversation Dadogom.Deny.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Dadogom.Commune.Text" ID="{{emote|*Dadogom is still for a while, and you can see no expression on eir face. At last, ey returns the device.*}}&#10;&#10;Unique. Puzzling, but clear. Painfully illuminating.&#10;&#10;Grant this to Va'am and it shall become as 'twere once: still stalwart, but confined to a crawl no longer. At least, so I believe. Communion and certainty share no blood.">
+{{emote|*Dadogom fica imóvel por um tempo, e você não vê expressão alguma no rosto delu. Por fim, elu devolve o dispositivo.*}}
+
+Único. Intrigante, mas claro. Dolorosamente esclarecedor.
+
+Conceda isto a Va'am e ele voltará a ser como outrora: ainda firme, mas já não confinado a se arrastar. Ao menos assim creio. Comunhão e certeza não partilham o mesmo sangue.
+  </string>
+  <string Context="Conversation Dadogom.Commune.EndChoice.Text" ID="Perhaps we will find out. Live and drink.">
+Talvez descubramos. Viva e beba.
+  </string>
+  <string Context="Conversation Gyamyo.Start.Text" ID="I hope =ifplayerplural:ye are:thou art= confident in =ifplayerplural:your:thy= choice, =factionaddress:Mopango=. I am happy with it, to be sure.&#10;&#10;Kah is free. It heals my heart to see it at rest. =ifplayerplural:Ye have:Thou hast= my thanks.">
+Espero que =ifplayerplural:estejais seguros:estejas seguro(a)= da =ifplayerplural:vossa:tua= escolha, =factionaddress:Mopango=. Estou feliz com ela, com certeza.
+
+Kah está livre. Cura meu coração vê-lo em repouso. =ifplayerplural:Tendes:Tens= minha gratidão.
+  </string>
+  <string Context="Conversation Gyamyo.Start.EndChoice.Text" ID="You're welcome, Gyamyo. Live and drink.">
+De nada, Gyamyo. Viva e beba.
+  </string>
+  <string Context="Conversation Gyamyo.Start2.Text" ID="=ifplayerplural:Did ye:Didst thou= truly free one of the children? I see =ifplayerplural:ye did:thou didst=. Congratulations.&#10;&#10;Wouldst fain see Kah free, one day. I shall have to live a while and find a way.">
+=ifplayerplural:Libertastes:Libertaste= mesmo um dos filhos? Vejo que =ifplayerplural:libertastes:libertaste=. Parabéns.
+
+Gostaria de ver Kah livre, um dia. Terei de viver um tempo e achar um modo.
+  </string>
+  <string Context="Conversation Gyamyo.Start2.EndChoice.Text" ID="Live and drink, Gyamyo.">
+Viva e beba, Gyamyo.
+  </string>
+  <string Context="Conversation Gyamyo.Start3.Text" ID="=factionaddress:Mopango|capitalize=, welcome. =ifplayerplural:Ye have:Thou hast= done well to survive so long in this peculiar place.">
+=factionaddress:Mopango|capitalize=, bem-vindo. =ifplayerplural:Fizestes:Fizeste= bem em sobreviver tanto tempo neste lugar peculiar.
+  </string>
+  <string Context="Conversation Gyamyo.Start3.DeviceChoice.Text" ID="I seek a use for this repulsive device.">
+Procuro uma utilidade para este dispositivo repulsivo.
+  </string>
+  <string Context="Conversation Gyamyo.Start3.Who.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Gyamyo.Start3.Why.Text" ID="Why are you here?">
+Por que você está aqui?
+  </string>
+  <string Context="Conversation Gyamyo.Start3.Credo.Text" ID="Have you a credo?">
+Você tem um credo?
+  </string>
+  <string Context="Conversation Gyamyo.Start3.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Gyamyo.WhoAreYou.Text" ID="My name is Gyamyo. I am pleased to meet =ifplayerplural:ye:thee=, =name=. =ifplayerplural:Have ye:Hast thou= spoken to the other watchers? How fare they?&#10;&#10;Well, I hope.">
+Meu nome é Gyamyo. Fico contente em conhecer =ifplayerplural:vós:a ti=, =name=. =ifplayerplural:Falastes:Falaste= com os outros vigias? Como estão eles?
+
+Bem, espero.
+  </string>
+  <string Context="Conversation Gyamyo.WhoAreYou.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Gyamyo.WhyAreYouHere.Text" ID="I have volunteered to monitor an ancient machine-creature called Kah. Perhaps =ifplayerplural:ye have:thou hast= seen it, skipping hither and yon on strange limbs.&#10;&#10;Often I wonder if Kah knoweth aught else but fear.">
+Ofereci-me para vigiar uma antiga criatura-máquina chamada Kah. Talvez =ifplayerplural:a tenhais visto:a tenhas visto=, saltitando de cá para lá sobre membros estranhos.
+
+Muitas vezes me pergunto se Kah conhece algo além do medo.
+  </string>
+  <string Context="Conversation Gyamyo.WhyAreYouHere.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Gyamyo.YourCredo.Text" ID="I do, and I thank =ifplayerplural:ye:thee= for asking after it.&#10;&#10;My credo is &quot;Reconciliation without understanding is a salt poultice.&quot;">
+Sim, e agradeço a =ifplayerplural:vós:ti= por perguntar por ela.
+
+Meu credo é "Reconciliação sem compreensão é uma cataplasma de sal."
+  </string>
+  <string Context="Conversation Gyamyo.YourCredo.MeaningChoice.Text" ID="What does that mean?">
+O que isso significa?
+  </string>
+  <string Context="Conversation Gyamyo.YourCredo.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Gyamyo.Meaning.Text" ID="Oh dear.&#10;&#10;This is the credo by which I live my life, and =ifplayerplural:ye ask:thou asketh= &quot;what does that mean?&quot;&#10;&#10;I cannot summarize such a thing for =ifplayerplural:ye:thee=. It is too great, too multifaceted.">
+Ai, ai.
+
+Este é o credo pelo qual vivo minha vida, e =ifplayerplural:perguntais:perguntas= "o que isso significa?"
+
+Não posso resumir tal coisa para =ifplayerplural:vós:ti=. É grande demais, multifacetada demais.
+  </string>
+  <string Context="Conversation Gyamyo.Meaning.ApologizeChoice.Text" ID="I apologize for my rudeness.">
+Peço desculpas pela minha grosseria.
+  </string>
+  <string Context="Conversation Gyamyo.Meaning.EndChoice.Text" ID="I am leaving.">
+Estou indo embora.
+  </string>
+  <string Context="Conversation Gyamyo.Apologize.Text" ID="May the future bear out =ifplayerplural:your:thy= promises.">
+Que o futuro confirme =ifplayerplural:as vossas:as tuas= promessas.
+  </string>
+  <string Context="Conversation Gyamyo.Apologize.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Gyamyo.Device.Text" ID="=ifplayerplural:Ye have:Thou hast= an object of great interest.&#10;&#10;An =ifplayerplural:ye would:thou wouldst= allow, I'd fain commune with it.">
+=ifplayerplural:Tendes:Tens= um objeto de grande interesse.
+
+Se =ifplayerplural:permitirdes:permitires=, de bom grado comungaria com ele.
+  </string>
+  <string Context="Conversation Gyamyo.Device.CommuneChoice.Text" ID="I wouldst.">
+Eu comungaria.
+  </string>
+  <string Context="Conversation Gyamyo.Device.DenyChoice.Text" ID="I wouldstn't.">
+Eu não comungaria.
+  </string>
+  <string Context="Conversation Gyamyo.Deny.Text" ID="Hm. I wonder at =ifplayerplural:your:thy= decision.">
+Hm. Fico a me perguntar sobre =ifplayerplural:a vossa:a tua= decisão.
+  </string>
+  <string Context="Conversation Gyamyo.Deny.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Gyamyo.Commune.Text" ID="{{emote|*Gyamyo moves little during communion, but shivers and twitches from time to time. After a minute or so, ey returns the device to you.*}}&#10;&#10;I am shaken. No doubt my journey wast shallow compared to Lebah's dive. But now, by my troth I say: Kah hath ever been a being of motion. Swift, kinetic, and elegant. No doubt 'twould be so if freed by yon device.">
+{{emote|*Gyamyo se move pouco durante a comunhão, mas estremece e se contrai de vez em quando. Após cerca de um minuto, elu devolve o dispositivo a você.*}}
+
+Estou abalado. Sem dúvida minha jornada foi rasa comparada ao mergulho de Lebah. Mas agora, por minha fé, digo: Kah sempre foi um ser de movimento. Veloz, cinético e elegante. Sem dúvida seria assim se libertado por aquele dispositivo.
+  </string>
+  <string Context="Conversation Gyamyo.Commune.EndChoice.Text" ID="We'll see. Live and drink.">
+Veremos. Viva e beba.
+  </string>
+  <string Context="Conversation Yona.Start.Text" ID="=factionaddress:Mopango|capitalize=, =ifplayerplural:ye have:thou hast= done a momentous thing.&#10;&#10;I feel the stored energy of Her Light. Dagasha shall shepherd us to our uplifting. =ifplayerplural:Ye should:Thou shouldst= be proud.">
+=factionaddress:Mopango|capitalize=, =ifplayerplural:fizestes:fizeste= algo de enorme importância.
+
+Sinto a energia armazenada de Sua Luz. Dagasha nos pastoreará rumo à nossa elevação. =ifplayerplural:Deveis:Deves= ter orgulho.
+  </string>
+  <string Context="Conversation Yona.Start.EndChoice.Text" ID="Thank you, Yona. Live and drink.">
+Obrigado, Yona. Viva e beba.
+  </string>
+  <string Context="Conversation Yona.Start2.Text" ID="Ah, =factionaddress:Mopango=, =ifplayerplural:ye are:thou'rt= a bittersweet sight. Would fain =ifplayerplural:ye had:thou hadst= chosen Dagasha, but my Light shineth elsewhere.&#10;&#10;Still, I hope to see more of =ifplayerplural:ye:thee= in my future. =ifplayerplural:Ye are:Thou'rt= welcome back, an =ifplayerplural:ye survive:thou surviveth=.">
+Ah, =factionaddress:Mopango=, =ifplayerplural:sois:és= uma visão agridoce. Preferia que =ifplayerplural:tivésseis:tivesses= escolhido Dagasha, mas minha Luz brilha em outro lugar.
+
+Ainda assim, espero ver mais de =ifplayerplural:vós:ti= no meu futuro. =ifplayerplural:Sois:És= bem-vindo(a) de volta, se =ifplayerplural:sobreviverdes:sobreviveres=.
+  </string>
+  <string Context="Conversation Yona.Start2.EndChoice.Text" ID="Live and drink, Yona.">
+Viva e beba, Yona.
+  </string>
+  <string Context="Conversation Yona.Start3.Text" ID="What have we here? Approach, =player.formalAddressTerm=, and be known.">
+O que temos aqui? Aproxime-se, =player.formalAddressTerm=, e faça-se conhecer.
+  </string>
+  <string Context="Conversation Yona.Start3.DeviceChoice.Text" ID="I seek a use for this repulsive device.">
+Procuro uma utilidade para este dispositivo repulsivo.
+  </string>
+  <string Context="Conversation Yona.Start3.Who.Text" ID="I am =name=. Who are you?">
+Eu sou =name=. Quem é você?
+  </string>
+  <string Context="Conversation Yona.Start3.Why.Text" ID="Why are you here?">
+Por que você está aqui?
+  </string>
+  <string Context="Conversation Yona.Start3.Credo.Text" ID="Have you a credo?">
+Você tem um credo?
+  </string>
+  <string Context="Conversation Yona.Start3.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Yona.WhoAreYou.Text" ID="=name=. Greetings. I am called Yona. =ifplayerplural:Ye seem:Thou seemest= unlike most other climbers. I wonder why.">
+=name=. Saudações. Chamo-me Yona. =ifplayerplural:Pareceis:Pareces= diferente da maioria dos outros escaladores. Fico a me perguntar por quê.
+  </string>
+  <string Context="Conversation Yona.WhoAreYou.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Yona.WhyAreYouHere.Text" ID="=ifplayerplural:Have ye:Hast thou= seen it, out there? The spiny, eel-like creature. That is Dagasha, angry one, lost child. =ifplayerplural:Ye can:Thou canst= feel the hostility pour from it in waves.&#10;&#10;Yet, it attacketh not.">
+=ifplayerplural:Vistes:Viste= aquilo lá fora? A criatura espinhosa, semelhante a uma enguia. É Dagasha, a irada, filha perdida. =ifplayerplural:Podeis:Podes= sentir a hostilidade jorrar dela em ondas.
+
+Contudo, não ataca.
+  </string>
+  <string Context="Conversation Yona.WhyAreYouHere.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Yona.YourCredo.Text" ID="Yes. &quot;Anyone may strike a slumberling once.&quot;">
+Sim. "Qualquer um pode golpear um dorminhoco uma vez."
+  </string>
+  <string Context="Conversation Yona.YourCredo.MeaningChoice.Text" ID="What does that mean?">
+O que isso significa?
+  </string>
+  <string Context="Conversation Yona.YourCredo.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Yona.Meaning.Text" ID="Only a fool asketh after the meaning of a credo.">
+Só um tolo pergunta o significado de um credo.
+  </string>
+  <string Context="Conversation Yona.Meaning.ApologizeChoice.Text" ID="I apologize for my rudeness.">
+Peço desculpas pela minha grosseria.
+  </string>
+  <string Context="Conversation Yona.Meaning.EndChoice.Text" ID="I am leaving.">
+Estou indo embora.
+  </string>
+  <string Context="Conversation Yona.Apologize.Text" ID="I am not offended, simply making =ifplayerplural:ye:thee= aware of =ifplayerplural:your:thy= foolishness.">
+Não estou ofendido, apenas torno =ifplayerplural:vós:ti= ciente(s) da =ifplayerplural:vossa:tua= tolice.
+  </string>
+  <string Context="Conversation Yona.Apologize.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Yona.Device.Text" ID="I am consumed by curiosity. How it resembleth the children in make!&#10;&#10;May I hold the device in communion?">
+A curiosidade me consome. Como ele se assemelha aos filhos na forma!
+
+Posso segurar o dispositivo em comunhão?
+  </string>
+  <string Context="Conversation Yona.Device.CommuneChoice.Text" ID="You may.">
+Pode.
+  </string>
+  <string Context="Conversation Yona.Device.DenyChoice.Text" ID="You may not.">
+Não pode.
+  </string>
+  <string Context="Conversation Yona.Deny.Text" ID="Ahh.&#10;&#10;Stranger, =ifplayerplural:ye are:thou art= cruel to withhold this experience, but I shall abide.">
+Ahh.
+
+Estranho, =ifplayerplural:sois:és= cruel em negar esta experiência, mas suportarei.
+  </string>
+  <string Context="Conversation Yona.Deny.EndChoice.Text" ID="Live and drink, watcher.">
+Viva e beba, vigia.
+  </string>
+  <string Context="Conversation Yona.Commune.Text" ID="{{emote|*Yona gasps upon touching the repulsive device, and eir eyes go wide. Ey is silent and still for nearly a minute, until the repulsive device tumbles from eir claws and you catch it.*}}&#10;&#10;What was that? I need to know more. I know I cannot. Key to a lock of self? I feel great intellect and charisma bound up in Dagasha's prison-body, the mind of a leader, or a tyrant. Too much to know, too much unknown.&#10;&#10;=ifplayerplural:Your:Thy= will hath great weight, wanderer. =ifplayerplural:Will ye:Wilt thou= free Dagasha?">
+{{emote|*Yona arfa ao tocar o dispositivo repulsivo e seus olhos se arregalam. Fica em silêncio e imóvel por quase um minuto, até que o dispositivo repulsivo escorrega das garras e você o segura.*}}
+
+O que foi aquilo? Preciso saber mais. Sei que não posso. Chave de uma fechadura do eu? Sinto grande intelecto e carisma presos no corpo-prisão de Dagasha, a mente de um líder, ou de um tirano. Muito a saber, muito por saber.
+
+=ifplayerplural:Vossa:Tua= vontade tem grande peso, andarilho. =ifplayerplural:Libertareis:Libertarás= Dagasha?
+  </string>
+  <string Context="Conversation Yona.Commune.EndChoice.Text" ID="We'll see. Live and drink.">
+Veremos. Viva e beba.
+  </string>
+  <string Context="Conversation Nacham.Start.Text" ID="Learn well, =factionaddress:Mopango=. I would fain see =ifplayerplural:ye:thee= succeed in =ifplayerplural:your:thine= task.">
+Aprenda bem, =factionaddress:Mopango=. Gostaria de ver =ifplayerplural:vós:ti= ter êxito na =ifplayerplural:vossa:tua= tarefa.
+  </string>
+  <string Context="Conversation Nacham.Start.EndChoice.Text" ID="Live and learn, Nacham.">
+Viva e aprenda, Nacham.
+  </string>
+  <string Context="Conversation Nacham.Start2.Text" ID="{{emote|*Every surface of the strange entity vibrates with the sound of a hundred dry lectures by long-dead scholars, teaching a volume of knowledge so dense and overlapping that the end result is incomprehensible.*}}">
+{{emote|*Cada superfície da estranha entidade vibra com o som de cem aulas secas de eruditos há muito mortos, ensinando um volume de saber tão denso e sobreposto que o resultado é incompreensível.*}}
+  </string>
+  <string Context="Conversation Nacham.Start2.ConfirmRepairNachamChoice.Text" ID="I offer you this repulsive device, unique one.">
+Ofereço-lhe este dispositivo repulsivo, ser singular.
+  </string>
+  <string Context="Conversation Nacham.Start2.EndChoice.Text" ID="Live and... do as you please.">
+Viva e... faça como quiser.
+  </string>
+  <string Context="Conversation Nacham.ConfirmRepairNacham.Text" ID="{{emote|*Swimming in sound, Nacham stares at you and looks away simultaneously, giving no indication of understanding.*}}">
+{{emote|*Imerso em som, Nacham o encara e desvia o olhar ao mesmo tempo, sem dar sinal de compreender.*}}
+  </string>
+  <string Context="Conversation Nacham.ConfirmRepairNacham.RepairNachamChoice.Text" ID="Here. Take it.">
+Aqui. Pegue.
+  </string>
+  <string Context="Conversation Nacham.ConfirmRepairNacham.EndChoice.Text" ID="I am not yet ready. I may return.">
+Ainda não estou pronto. Posso voltar.
+  </string>
+  <string Context="Conversation Nacham.RepairNacham.Text" ID="{{emote|*You offer the repulsive device. As it nears the shining, dark surface of Nacham's shell, a sudden fervor seizes the device, and it twists itself free, latching onto the entity with the hooked teeth of its mouthlike appendage. Nacham reacts with a violent spasm, cable-limbs flailing as the entity staggers back.*}}&#10;&#10;{{emote|*For a time, Nacham is still, but then it speaks, a chorus of voices finally speaking in unison:*}}&#10;&#10;It ceases. At last it ceases.">
+{{emote|*Você oferece o dispositivo repulsivo. Ao se aproximar da superfície escura e reluzente da carapaça de Nacham, um fervor repentino toma o dispositivo, que se contorce para se soltar e se prende à entidade com os dentes em gancho de seu apêndice em forma de boca. Nacham reage com um espasmo violento, os membros-cabo chicoteando enquanto a entidade cambaleia para trás.*}}
+
+{{emote|*Por um tempo, Nacham fica imóvel, mas então fala, um coro de vozes enfim falando em uníssono:*}}
+
+Cessa. Enfim cessa.
+  </string>
+  <string Context="Conversation Nacham.RepairNacham.NachamRespondsChoice.Text" ID="Are you all right?">
+Você está bem?
+  </string>
+  <string Context="Conversation Nacham.NachamResponds.Text" ID="Yes. =ifplayerplural:Ye have:Thou hast= quelled the mania.&#10;&#10;I can focus. I can render sensible the things I have seen and heard now, though I remember little of my time before the mania. Was I artisan? Teacher? I possessed great knowledge that this shell twisted into a prison. I thank =ifplayerplural:ye:thee= for the gift of =ifplayerplural:your:thy= untwisting.">
+Sim. =ifplayerplural:Subjugastes:Subjugaste= a mania.
+
+Consigo me concentrar. Consigo dar sentido ao que vi e ouvi agora, embora lembre pouco do tempo antes da mania. Fui artesão? Mestre? Eu possuía grande conhecimento que esta carcaça torceu em prisão. Agradeço a =ifplayerplural:vós:ti= pela dádiva de =ifplayerplural:vosso:teu= destorcer.
+  </string>
+  <string Context="Conversation Nacham.NachamResponds.NachamFutureChoice.Text" ID="What will you do now?">
+O que vai fazer agora?
+  </string>
+  <string Context="Conversation Nacham.NachamFuture.Text" ID="The mopango have cared for me whilst I could not care for myself, giving me the only name I now know. I will stay to help them. This chassis is a prison no longer, and perhaps deeper truths may yet be found within it.&#10;&#10;To =ifplayerplural:ye:thee=, new friend, I offer a piece of this former prison that =ifplayerplural:ye may:thou mayest= find useful, along with my thanks.">
+Os mopango cuidaram de mim quando eu não podia cuidar de mim mesmo e me deram o único nome que agora conheço. Ficarei para ajudá-los. Este chassi não é mais uma prisão, e talvez verdades mais profundas ainda possam ser encontradas nele.
+
+A =ifplayerplural:vós:ti=, novo amigo, ofereço uma peça desta antiga prisão que =ifplayerplural:talvez julgueis:talvez julgues= útil, junto com meus agradecimentos.
+  </string>
+  <string Context="Conversation Nacham.NachamFuture.EndChoice.Text" ID="Live and remain free, Nacham.">
+Viva e permaneça livre, Nacham.
+  </string>
+  <string Context="Conversation Nacham.NachamFuture.EndChoice2.Text" ID="Live and remain free, Nacham.">
+Viva e permaneça livre, Nacham.
+  </string>
+  <string Context="Conversation Dagasha.Start.Text" ID="Take care, =factionaddress:Mopango=. Let not complacency end =ifplayerplural:ye:thee=, and I shall anticipate further news of =ifplayerplural:your:thy= exploits.">
+Cuide-se, =factionaddress:Mopango=. Que a complacência não ponha fim a =ifplayerplural:vós:ti=, e aguardarei mais notícias de =ifplayerplural:vossos:teus= feitos.
+  </string>
+  <string Context="Conversation Dagasha.Start.EndChoice.Text" ID="Live and lead, Dagasha.">
+Viva e lidere, Dagasha.
+  </string>
+  <string Context="Conversation Dagasha.Start2.Text" ID="{{emote|*The jagged, serpentine entity stares you down, twitching with feigned half-strikes in your direction as if goading an aggressive response from you. Though it has no mouth, it is not silent: piercing the air is a strange, external tinnitus, the whine of an ancient viewscreen.*}}">
+{{emote|*A entidade serpentina e denteada o encara, contorcendo-se em falsos meio-botes na sua direção, como se incitasse uma reação agressiva. Embora não tenha boca, não é silenciosa: perfura o ar um estranho zumbido externo, o lamento de um antigo visor.*}}
+  </string>
+  <string Context="Conversation Dagasha.Start2.ConfirmRepairDagashaChoice.Text" ID="I offer you this repulsive device, unique one.">
+Ofereço-lhe este dispositivo repulsivo, ser singular.
+  </string>
+  <string Context="Conversation Dagasha.Start2.EndChoice.Text" ID="Live and... do as you please.">
+Viva e... faça como quiser.
+  </string>
+  <string Context="Conversation Dagasha.ConfirmRepairDagasha.Text" ID="{{emote|*Dagasha tilts its head, staring you down. It twitches, but makes no move to strike as you approach.*}}">
+{{emote|*Dagasha inclina a cabeça, encarando-o. Contorce-se, mas não faz menção de atacar quando você se aproxima.*}}
+  </string>
+  <string Context="Conversation Dagasha.ConfirmRepairDagasha.RepairDagashaChoice.Text" ID="Here. Take it.">
+Aqui. Pegue.
+  </string>
+  <string Context="Conversation Dagasha.ConfirmRepairDagasha.EndChoice.Text" ID="I am not yet ready. I may return.">
+Ainda não estou pronto. Posso voltar.
+  </string>
+  <string Context="Conversation Dagasha.RepairDagasha.Text" ID="{{emote|*You offer the repulsive device. As it nears the shining, dark surface of Dagasha's serpentine body, a sudden fervor seizes the device, and it twists itself free, latching onto the entity with the hooked teeth of its mouthlike appendage. Dagasha rears back at once, its serpentine body twisting into thorny knots.*}}&#10;&#10;{{emote|*For a time, it is still. Then it uncoils, slowly, and whispers:*}}&#10;&#10;I... am mine. Once again I am mine.">
+{{emote|*Você oferece o dispositivo repulsivo. Ao se aproximar da superfície escura e reluzente do corpo serpentino de Dagasha, um fervor repentino toma o dispositivo, que se contorce para se soltar e se prende à entidade com os dentes em gancho de seu apêndice em forma de boca. Dagasha recua de imediato, o corpo serpentino se retorcendo em nós espinhosos.*}}
+
+{{emote|*Por um tempo, fica imóvel. Então se desenrola, devagar, e sussurra:*}}
+
+Eu... sou minha. Mais uma vez sou minha.
+  </string>
+  <string Context="Conversation Dagasha.RepairDagasha.DagashaRespondsChoice.Text" ID="Are you all right?">
+Você está bem?
+  </string>
+  <string Context="Conversation Dagasha.DagashaResponds.Text" ID="Though I be a pale shadow of the self I once was, yes. My condition and outlook are both substantially improved.&#10;&#10;I recall few details of my life before. I was influential, one whose words stirred hearts to action. For so long I had no means to speak, trapped in my own moods. =ifplayerplural:Ye have:Thou hast= freed me from a dire fate.">
+Ainda que eu seja uma pálida sombra do que fui, sim. Minha condição e minha perspectiva estão ambas substancialmente melhores.
+
+Recordo poucos detalhes de minha vida de antes. Eu era influente, alguém cujas palavras moviam corações à ação. Por tanto tempo não tive meios de falar, preso em meus próprios humores. =ifplayerplural:Libertastes:Libertaste= -me de um destino terrível.
+  </string>
+  <string Context="Conversation Dagasha.DagashaResponds.DagashaFutureChoice.Text" ID="What will you do now?">
+O que vai fazer agora?
+  </string>
+  <string Context="Conversation Dagasha.DagashaFuture.Text" ID="I know not. Perhaps I can lead again. These creatures that looked after me, named me, kept me safe. The mopango.&#10;&#10;They are kind, but weak. Perhaps I can teach them. Spur them to be greater.&#10;&#10;But for =ifplayerplural:ye:thee=, I must even our score. Take this piece of my chassis. Wear it with confidence. Command in my name.">
+Não sei. Talvez eu possa liderar de novo. Estas criaturas que cuidaram de mim, que me deram um nome, que me mantiveram em segurança. Os mopango.
+
+São gentis, mas fracos. Talvez eu possa ensiná-los. Incitá-los a serem maiores.
+
+Mas por =ifplayerplural:vós:ti=, devo saldar a dívida. Tomai esta peça do meu chassi. Usai-a com confiança. Comandai em meu nome.
+  </string>
+  <string Context="Conversation Dagasha.DagashaFuture.EndChoice.Text" ID="Live and remain free, Dagasha.">
+Viva e permaneça livre, Dagasha.
+  </string>
+  <string Context="Conversation Dagasha.DagashaFuture.EndChoice2.Text" ID="Live and remain free, Dagasha.">
+Viva e permaneça livre, Dagasha.
+  </string>
+  <string Context="Conversation Vaam.Start.Text" ID="Stay safe.">
+Fique em segurança.
+  </string>
+  <string Context="Conversation Vaam.Start.EndChoice.Text" ID="Live and remain stalwart, Va'am.">
+Viva e permaneça firme, Va'am.
+  </string>
+  <string Context="Conversation Vaam.Start2.Text" ID="{{emote|*The hardened shell-thing traces a path around you slowly, its strange brush-feet scrabbling at the floor, a pace unaffected by your presence and movement. Behind the hissing of those feet on the ground is the strains of a faint voice, someone speaking from inside a distant cave. Audible, but not understandable.*}}">
+{{emote|*A coisa de casca endurecida traça lentamente um caminho ao seu redor, seus estranhos pés-escova arranhando o chão, num passo que não se altera com sua presença ou movimento. Por trás do chiado daqueles pés no chão, há o esforço de uma voz tênue, alguém falando do interior de uma caverna distante. Audível, mas não compreensível.*}}
+  </string>
+  <string Context="Conversation Vaam.Start2.ConfirmRepairVaamChoice.Text" ID="I offer you this repulsive device, unique one.">
+Ofereço-lhe este dispositivo repulsivo, ser singular.
+  </string>
+  <string Context="Conversation Vaam.Start2.EndChoice.Text" ID="Live and... do as you please.">
+Viva e... faça como quiser.
+  </string>
+  <string Context="Conversation Vaam.ConfirmRepairVaam.Text" ID="{{emote|*Vaam seems oblivious to your words, but does slow its patrol as it nears you.*}}">
+{{emote|*Va'am parece alheio às suas palavras, mas desacelera a patrulha ao se aproximar de você.*}}
+  </string>
+  <string Context="Conversation Vaam.ConfirmRepairVaam.RepairVaamChoice.Text" ID="Here. Take it.">
+Aqui. Pegue.
+  </string>
+  <string Context="Conversation Vaam.ConfirmRepairVaam.EndChoice.Text" ID="I am not yet ready. I may return.">
+Ainda não estou pronto. Posso voltar.
+  </string>
+  <string Context="Conversation Vaam.RepairVaam.Text" ID="{{emote|*You offer the repulsive device. As it nears the shining, dark surface of Va'am's thick carapace, a sudden fervor seizes the device, and it twists itself free, latching onto the entity with the hooked teeth of its mouthlike appendage. Va'am shudders with such violence that its plates rattle against one another, and the light behind its faceplate dims.*}}&#10;&#10;{{emote|*For a time, it is still, its eye dark. Then a quiet but clear voice vibrates through the armored body:*}}&#10;&#10;Ah.">
+{{emote|*Você oferece o dispositivo repulsivo. Ao se aproximar da superfície escura e reluzente da espessa carapaça de Va'am, um fervor repentino toma o dispositivo, que se contorce para se soltar e se prende à entidade com os dentes em gancho de seu apêndice em forma de boca. Va'am estremece com tamanha violência que suas placas chocalham umas contra as outras, e a luz atrás de sua placa facial se apaga.*}}
+
+{{emote|*Por um tempo, fica imóvel, o olho escuro. Então uma voz baixa, mas clara, vibra pelo corpo encouraçado:*}}
+
+Ah.
+  </string>
+  <string Context="Conversation Vaam.RepairVaam.VaamRespondsChoice.Text" ID="Are you all right?">
+Você está bem?
+  </string>
+  <string Context="Conversation Vaam.VaamResponds.Text" ID="Yes. I thank =ifplayerplural:ye:thee=.&#10;&#10;=ifplayerplural:Ye have:Thou hast= freed me from a deep stupor. Once I was a protector, before being sentenced to protect nothing and no one.&#10;&#10;I remember little of that time.">
+Sim. Agradeço a =ifplayerplural:vós:ti=.
+
+=ifplayerplural:Libertastes:Libertaste= -me de um estupor profundo. Outrora fui um protetor, antes de ser condenado a proteger nada e ninguém.
+
+Lembro pouco daquele tempo.
+  </string>
+  <string Context="Conversation Vaam.VaamResponds.VaamFutureChoice.Text" ID="What will you do now?">
+O que vai fazer agora?
+  </string>
+  <string Context="Conversation Vaam.VaamFuture.Text" ID="I have yet to find my purpose. I can think and speak, and so this shell is nearly comfortable.&#10;&#10;One piece, however, doth yet chafe me. =ifplayerplural:Would ye:Wouldst thou= take it? Perhaps =ifplayerplural:ye can:thou canst= grant it some use.">
+Ainda não encontrei meu propósito. Posso pensar e falar, e por isso esta carcaça é quase confortável.
+
+Uma peça, porém, ainda me incomoda. =ifplayerplural:Aceitareis:Aceitarás= -a? Talvez =ifplayerplural:possais:possas= dar-lhe algum uso.
+  </string>
+  <string Context="Conversation Vaam.VaamFuture.EndChoice.Text" ID="Live and remain free, Va'am.">
+Viva e permaneça livre, Va'am.
+  </string>
+  <string Context="Conversation Vaam.VaamFuture.EndChoice2.Text" ID="Live and remain free, Va'am.">
+Viva e permaneça livre, Va'am.
+  </string>
+  <string Context="Conversation Kah.Start.Text" ID="=ifplayerplural:May ye:Mayst thou= loose the bonds that keep =ifplayerplural:ye:thee= from =ifplayerplural:your:thy= goals, =factionaddress:Mopango=. Be free.">
+Que =ifplayerplural:desateis:desates= os laços que mantêm =ifplayerplural:vós:ti= longe =ifplayerplural:dos vossos:dos teus= objetivos, =factionaddress:Mopango=. Seja livre.
+  </string>
+  <string Context="Conversation Kah.Start.EndChoice.Text" ID="Live and be free, Kah.">
+Viva e seja livre, Kah.
+  </string>
+  <string Context="Conversation Kah.Start2.Text" ID="{{emote|*The creature-silhouette lacks any means to make sound, save for the pointed tips of its six flexible legs. These tap against the ground like a sparse but heavy rainfall on a scrap metal roof as the strange pseudo-beast skitters away from predicted or perceived threats.*}}">
+{{emote|*A silhueta-criatura não tem meio algum de produzir som, salvo pelas pontas afiadas de suas seis pernas flexíveis. Elas tamborilam no chão como uma chuva esparsa mas pesada num telhado de sucata, enquanto a estranha pseudofera foge aos saltinhos de ameaças previstas ou percebidas.*}}
+  </string>
+  <string Context="Conversation Kah.Start2.ConfirmRepairKahChoice.Text" ID="I offer you this repulsive device, unique one.">
+Ofereço-lhe este dispositivo repulsivo, ser singular.
+  </string>
+  <string Context="Conversation Kah.Start2.EndChoice.Text" ID="Live and... do as you please.">
+Viva e... faça como quiser.
+  </string>
+  <string Context="Conversation Kah.ConfirmRepairKah.Text" ID="{{emote|*Kah skitters away, but soon returns, and skitters away a shorter distance. Whether because of your words or because you are still, its desire for flight ebbs over the course of a minute until its escape attempts halt.*}}">
+{{emote|*Kah foge aos saltinhos, mas logo volta, e foge a uma distância menor. Seja por suas palavras, seja por você estar parado, seu desejo de fuga se esvai ao longo de um minuto, até que as tentativas de escapar cessam.*}}
+  </string>
+  <string Context="Conversation Kah.ConfirmRepairKah.RepairKahChoice.Text" ID="Here. Take it.">
+Aqui. Pegue.
+  </string>
+  <string Context="Conversation Kah.ConfirmRepairKah.EndChoice.Text" ID="I am not yet ready. I may return.">
+Ainda não estou pronto. Posso voltar.
+  </string>
+  <string Context="Conversation Kah.RepairKah.Text" ID="{{emote|*You offer the repulsive device. As it nears the shining, dark surface of Kah's hide, a sudden fervor seizes the device, and it twists itself free, latching onto the entity with the hooked teeth of its mouthlike appendage. Kah scrabbles to escape again, but its limbs twist and collapse, rubbery and useless. Kah flails for a few moments before going completely limp*}}&#10;&#10;{{emote|*For a time, it is still. When it once again moves to clamber to the points of its shaky legs, Kah speaks in a smooth, buzzing voice:*}}&#10;&#10;I feel... calm.">
+{{emote|*Você oferece o dispositivo repulsivo. Ao se aproximar da superfície escura e reluzente do couro de Kah, um fervor repentino toma o dispositivo, que se contorce para se soltar e se prende à entidade com os dentes em gancho de seu apêndice em forma de boca. Kah se debate para escapar de novo, mas seus membros se retorcem e desabam, borrachudos e inúteis. Kah se agita por alguns instantes antes de ficar completamente mole*}}
+
+{{emote|*Por um tempo, fica imóvel. Quando volta a se erguer sobre as pontas das pernas trêmulas, Kah fala numa voz suave e zumbida:*}}
+
+Sinto... calma.
+  </string>
+  <string Context="Conversation Kah.RepairKah.KahRespondsChoice.Text" ID="Are you all right?">
+Você está bem?
+  </string>
+  <string Context="Conversation Kah.KahResponds.Text" ID="I am weary to my core, but at last this once-hateful body obeyeth me. I thank =ifplayerplural:ye:thee= for restoring my autonomy.&#10;&#10;Memory of my once-self doth elude me, but I recognize the irony of my punishment. Once a strider, then sentenced to stride without restraint, forever. I knew only fear and flight. No more.">
+Estou exausto até o âmago, mas enfim este corpo outrora odioso me obedece. Agradeço a =ifplayerplural:vós:ti= por restaurar minha autonomia.
+
+A memória do meu eu de outrora me escapa, mas reconheço a ironia do meu castigo. Antes um andarilho, depois condenado a andar sem freio, para sempre. Só conheci o medo e a fuga. Nunca mais.
+  </string>
+  <string Context="Conversation Kah.KahResponds.KahFutureChoice.Text" ID="What will you do now?">
+O que vai fazer agora?
+  </string>
+  <string Context="Conversation Kah.KahFuture.Text" ID="I shall enjoy my free mobility freely, for a time. After that, I know not. I may speak to these mopango creatures that named me, and find a purpose with them. I cannot ever repay their care, but perhaps I may repay =ifplayerplural:yours:thine=.&#10;&#10;I wouldst fain offer =ifplayerplural:ye:thee= a fragment of this form come loose. =ifplayerplural:May ye:Mayst thou= ever run free.">
+Desfrutarei livremente da minha mobilidade livre, por um tempo. Depois disso, não sei. Posso falar com essas criaturas mopango que me nomearam e encontrar um propósito com elas. Nunca poderei retribuir o cuidado delas, mas talvez possa retribuir =ifplayerplural:o vosso:o teu=.
+
+Gostaria de oferecer a =ifplayerplural:vós:ti= um fragmento desta forma que se soltou. =ifplayerplural:Possais:Possas= correr sempre livre.
+  </string>
+  <string Context="Conversation Kah.KahFuture.EndChoice.Text" ID="Live and remain free, Kah.">
+Viva e permaneça livre, Kah.
+  </string>
+  <string Context="Conversation Kah.KahFuture.EndChoice2.Text" ID="Live and remain free, Kah.">
+Viva e permaneça livre, Kah.
+  </string>
+  <string Context="Conversation Shomer.Start.Text" ID="Saad, welcom.&#10;Saad, from thyn heres shaken the wet and olde lif.&#10;Saad, in-to a smal vessel pouren hit.&#10;Saad, to thyn sash attachen the vessel.&#10;Saad, crossen nou thrugh the heigh gate and in-to Brightsheol.">
+Saad, bem-vindo.
+Saad, de teus cabelos sacudida a vida úmida e velha.
+Saad, em pequeno vaso a verteram.
+Saad, à tua faixa prendeste o vaso.
+Saad, atravessa agora o alto portão para dentro de Brightsheol.
+  </string>
+  <string Context="Conversation Shomer.Start.ChoiceDream.Text" ID="Where is Brightsheol in relation to Qud... to Salum?">
+Onde fica Brightsheol em relação a Qud... a Salum?
+  </string>
+  <string Context="Conversation Shomer.Start.ChoiceDead.Text" ID="Am I dead?">
+Estou morto?
+  </string>
+  <string Context="Conversation Shomer.Start.ChoicePlace.Text" ID="What is this place?">
+Que lugar é este?
+  </string>
+  <string Context="Conversation Shomer.Start.ChoiceSaad.Text" ID="Why do you call me Saad?">
+Por que você me chama de Saad?
+  </string>
+  <string Context="Conversation Shomer.Start.ChoiceMission.Text" ID="I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?">
+Vim do Mundo Espesso com uma missão: desativar o campo magnético do Fuso. Pode fazer isso por mim?
+  </string>
+  <string Context="Conversation Shomer.Dead.Text" ID="Saad, the bodi dien, but the mind romen.">
+Saad, o corpo morre, mas a mente vagueia.
+  </string>
+  <string Context="Conversation Shomer.Dead.PlaceChoice.Text" ID="What is this place?">
+Que lugar é este?
+  </string>
+  <string Context="Conversation Shomer.Dead.SaadChoice.Text" ID="Why do you call me Saad?">
+Por que você me chama de Saad?
+  </string>
+  <string Context="Conversation Shomer.Dead.MissionChoice.Text" ID="I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?">
+Vim do Mundo Espesso com uma missão: desativar o campo magnético do Fuso. Pode fazer isso por mim?
+  </string>
+  <string Context="Conversation Shomer.Place.Text" ID="Saad, stonden thu at the heigh gate to Brightsheol.&#10;Saad, thyn heres been wet with olde lif.&#10;Saad, shaken thyn hed and cross in-to neue lif.">
+Saad, estás ao alto portão de Brightsheol.
+Saad, teus cabelos estão úmidos de vida velha.
+Saad, sacode a cabeça e atravessa para a vida nova.
+  </string>
+  <string Context="Conversation Shomer.Place.ReshephChoice.Text" ID="Is Resheph here?">
+Resheph está aqui?
+  </string>
+  <string Context="Conversation Shomer.Place.DeadChoice.Text" ID="Am I dead?">
+Estou morto?
+  </string>
+  <string Context="Conversation Shomer.Place.SaadChoice.Text" ID="Why do you call me Saad?">
+Por que você me chama de Saad?
+  </string>
+  <string Context="Conversation Shomer.Place.MissionChoice.Text" ID="I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?">
+Vim do Mundo Espesso com uma missão: desativar o campo magnético do Fuso. Pode fazer isso por mim?
+  </string>
+  <string Context="Conversation Shomer.Resheph.Text" ID="No Saad Resheph residen her.">
+Nenhum Saad Resheph reside aqui.
+  </string>
+  <string Context="Conversation Shomer.Resheph.DreamChoice.Text" ID="Where is Brightsheol in relation to Qud... to Salum?">
+Onde fica Brightsheol em relação a Qud... a Salum?
+  </string>
+  <string Context="Conversation Shomer.Resheph.DeadChoice.Text" ID="Am I dead?">
+Estou morto?
+  </string>
+  <string Context="Conversation Shomer.Resheph.SaadChoice.Text" ID="Why do you call me Saad?">
+Por que você me chama de Saad?
+  </string>
+  <string Context="Conversation Shomer.Resheph.MissionChoice.Text" ID="I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?">
+Vim do Mundo Espesso com uma missão: desativar o campo magnético do Fuso. Pode fazer isso por mim?
+  </string>
+  <string Context="Conversation Shomer.Dream.Text" ID="Alofte of Gjaus a cite twinklen.&#10;And ther the Seraph dremen.&#10;And Brightsheol is the drem.">
+No alto de Gjaus uma cidade cintila.
+E ali o Serafim sonha.
+E Brightsheol é o sonho.
+  </string>
+  <string Context="Conversation Shomer.Dream.DeadChoice.Text" ID="Am I dead?">
+Estou morto?
+  </string>
+  <string Context="Conversation Shomer.Dream.PlaceChoice.Text" ID="What is this place?">
+Que lugar é este?
+  </string>
+  <string Context="Conversation Shomer.Dream.SaadChoice.Text" ID="Why do you call me Saad?">
+Por que você me chama de Saad?
+  </string>
+  <string Context="Conversation Shomer.Dream.MissionChoice.Text" ID="I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?">
+Vim do Mundo Espesso com uma missão: desativar o campo magnético do Fuso. Pode fazer isso por mim?
+  </string>
+  <string Context="Conversation Shomer.Saad.Text" ID="Artow a Saad of olde Salum, and nou stonden thu at the heigh gate to Brightsheol.">
+És um Saad da velha Salum, e agora estás ao alto portão de Brightsheol.
+  </string>
+  <string Context="Conversation Shomer.Saad.QudChoice.Text" ID="Salum? Is that another name for Qud?">
+Salum? É outro nome para Qud?
+  </string>
+  <string Context="Conversation Shomer.Saad.DeadChoice.Text" ID="Am I dead?">
+Estou morto?
+  </string>
+  <string Context="Conversation Shomer.Saad.PlaceChoice.Text" ID="What is this place?">
+Que lugar é este?
+  </string>
+  <string Context="Conversation Shomer.Saad.MissionChoice.Text" ID="I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?">
+Vim do Mundo Espesso com uma missão: desativar o campo magnético do Fuso. Pode fazer isso por mim?
+  </string>
+  <string Context="Conversation Shomer.Qud.Text" ID="Saad, yis.">
+Saad, sim.
+  </string>
+  <string Context="Conversation Shomer.Qud.DeadChoice.Text" ID="Am I dead?">
+Estou morto?
+  </string>
+  <string Context="Conversation Shomer.Qud.PlaceChoice.Text" ID="What is this place?">
+Que lugar é este?
+  </string>
+  <string Context="Conversation Shomer.Qud.SaadChoice.Text" ID="Why do you call me Saad?">
+Por que você me chama de Saad?
+  </string>
+  <string Context="Conversation Shomer.Qud.MissionChoice.Text" ID="I've come from the Thick World with a mission: to disable the Spindle's magnetic field. Can you do this for me?">
+Vim do Mundo Espesso com uma missão: desativar o campo magnético do Fuso. Pode fazer isso por mim?
+  </string>
+  <string Context="Conversation Shomer.Mission.Text" ID="{{emote|*The clothes shrouding Rainwater Shomer's form are still for many moments.*}}&#10;&#10;The shomrim connen. Why oghte we?">
+{{emote|*As vestes que envolvem a forma do Shomer Rainwater ficam imóveis por longos instantes.*}}
+
+Os shomrim podem. Por que o deveríamos?
+  </string>
+  <string Context="Conversation Shomer.Mission.ImSaadChoice.Text" ID="Because... I am a Saad, after all.">
+Porque... afinal, eu sou um Saad.
+  </string>
+  <string Context="Conversation Shomer.Mission.ImSaadChoice2.Text" ID="Shomer, you impudent whelp! Saad Resheph stands before you. Do as I say.">
+Shomer, seu pirralho insolente! O Saad Resheph está diante de você. Faça o que eu mando.
+  </string>
+  <string Context="Conversation Shomer.Mission.Salum1Choice.Text" ID="Something changed atop the Spindle. If Brightsheol is indeed connected to the city there, then this change may suggest it's in peril...">
+Algo mudou no alto do Fuso. Se Brightsheol de fato está ligada à cidade lá, essa mudança pode indicar que ela corre perigo...
+  </string>
+  <string Context="Conversation Shomer.Mission.StartChoice.Text" ID="Wait. I have more questions to ask.">
+Espere. Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Shomer.ImSaad.Text" ID="{{emote|*The clothes shrouding Rainwater Shomer's form are still for many moments.*}}&#10;&#10;The shomrim remainen unbilefful.">
+{{emote|*As vestes que envolvem a forma do Shomer Rainwater ficam imóveis por longos instantes.*}}
+
+Os shomrim permanecem descrentes.
+  </string>
+  <string Context="Conversation Shomer.Salum1.Text" ID="{{emote|*The clothes shrouding Rainwater Shomer's form remain still.*}}">
+{{emote|*As vestes que envolvem a forma do Shomer Rainwater permanecem imóveis.*}}
+  </string>
+  <string Context="Conversation Shomer.Salum1.Salum2Choice.Text" ID="One year ago, someone began broadcasting a signal from atop the Spindle. I have a recording of it here...">
+Há um ano, alguém começou a transmitir um sinal do alto do Fuso. Tenho aqui uma gravação dele...
+  </string>
+  <string Context="Conversation Shomer.Salum2.Text" ID="{{emote|*The clothes shrouding Rainwater Shomer's form remain still.*}}">
+{{emote|*As vestes que envolvem a forma do Shomer Rainwater permanecem imóveis.*}}
+  </string>
+  <string Context="Conversation Shomer.Salum2.Salum3Choice.Text" ID="I ask you: disable the magnetic field so that the Spindle can be ascended and the signal investigated.">
+Peço-lhe: desative o campo magnético para que o Fuso possa ser escalado e o sinal investigado.
+  </string>
+  <string Context="Conversation Shomer.Salum3.Text" ID="{{emote|*The clothes shrouding Rainwater Shomer's form are still for many moments.*}}&#10;&#10;Saad, the Seraph sprecen.&#10;Saad, thu asken, and the shomrim assenten.&#10;Saad, wiltou return to Salum or crossen in-to Brightsheol?">
+{{emote|*As vestes que envolvem a forma do Shomer Rainwater ficam imóveis por longos instantes.*}}
+
+Saad, o Serafim falou.
+Saad, tu pediste, e os shomrim consentem.
+Saad, queres voltar a Salum ou atravessar para Brightsheol?
+  </string>
+  <string Context="Conversation Shomer.Salum3.ReturnChoice.Text" ID="If it can be done, return me to Qud. I wish to ascend the Spindle myself.">
+Se for possível, devolva-me a Qud. Quero escalar o Fuso eu mesmo.
+  </string>
+  <string Context="Conversation Shomer.Salum3.CrossChoice.Text" ID="... I've shaken the wet life from my hair. Now I shall cross into Brightsheol.">
+... Sacudi a vida úmida dos meus cabelos. Agora atravessarei para Brightsheol.
+  </string>
+  <string Context="Conversation Shomer.Salum3.EndChoice.Text" ID="I need time to consider.">
+Preciso de tempo para pensar.
+  </string>
+  <string Context="Conversation Shomer.Return.Text" ID="Saad, nou-then return.">
+Saad, agora, volta.
+  </string>
+  <string Context="Conversation Shomer.Return.EndChoice.Text" ID="I am ready.">
+Estou pronto.
+  </string>
+  <string Context="Conversation Shomer.Return.EndChoice2.Text" ID="I need time to reconsider.">
+Preciso de tempo para reconsiderar.
+  </string>
+  <string Context="Conversation Shomer.Cross.Text" ID="Saad, nou-then crossen in-to Brightsheol.">
+Saad, agora, atravessa para Brightsheol.
+  </string>
+  <string Context="Conversation Shomer.Cross.EndChoice.Text" ID="I am ready.">
+Estou pronto.
+  </string>
+  <string Context="Conversation Shomer.Cross.EndChoice2.Text" ID="I need time to reconsider.">
+Preciso de tempo para reconsiderar.
+  </string>
+  <string Context="Conversation ImperialBiographer.Start.Text" ID="The engraving is done, Moloch! I do hope it's to your liking. Your deeds are incised here for all time.&#10;&#10;You may now enter the sarcophagus, Moloch. Be at peace.">
+A gravação está pronta, Moloch! Espero que seja do seu agrado. Seus feitos estão gravados aqui para todo o sempre.
+
+Pode entrar agora no sarcófago, Moloch. Descanse em paz.
+  </string>
+  <string Context="Conversation ImperialBiographer.Start.EndChoice.Text" ID="Farewell.">
+Adeus.
+  </string>
+  <string Context="Conversation ImperialBiographer.Start2.Text" ID="Now, uh... hop... hop into the sarcophagus.&#10;&#10;Safe travels.">
+Agora, é... pule... pule no sarcófago.
+
+Boa viagem.
+  </string>
+  <string Context="Conversation ImperialBiographer.Start2.EndChoice.Text" ID="Farewell.">
+Adeus.
+  </string>
+  <string Context="Conversation ImperialBiographer.Start3.Text" ID=".....oh... oh? Peace to all who canter in the House of the Coiled Lamb.">
+.....oh... oh? Paz a todos que trotam na Casa do Cordeiro Enroscado.
+  </string>
+  <string Context="Conversation ImperialBiographer.Start3.BiographerWho.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation ImperialBiographer.Start3.BiographerMark.Text" ID="Do you know the Mark of Death?">
+Você conhece a Marca da Morte?
+  </string>
+  <string Context="Conversation ImperialBiographer.Start3.BiographerBrightsheol.Text" ID="How do I get to Brightsheol?">
+Como chego a Brightsheol?
+  </string>
+  <string Context="Conversation ImperialBiographer.Start3.BiographerUnfinished.Text" ID="Why is this tomb unfinished?">
+Por que esta tumba está inacabada?
+  </string>
+  <string Context="Conversation ImperialBiographer.Who.Text" ID="...oh..... I am Herododicus, lapidary, lithographer, sculptor, calciminer, and biographer to the Coiled Lamb. I will tarry here until the Godhead passes on, and then I will canonize his deeds in high relief.&#10;&#10;I've tarried for quite some time, now.... What a prodigious reign! Bless that Coiled Lamb!">
+...oh..... Sou Herododicus, lapidário, litógrafo, escultor, calcimineiro e biógrafo do Cordeiro Enroscado. Aguardarei aqui até que a Divindade passe, e então canonizarei seus feitos em alto-relevo.
+
+Já aguardo há bastante tempo.... Que reinado prodigioso! Bendito seja o Cordeiro Enroscado!
+  </string>
+  <string Context="Conversation ImperialBiographer.Who.BiographerSultanGone.Text" ID="The sultanate is dissolved. Resheph rules no longer.">
+O sultanato foi dissolvido. Resheph não governa mais.
+  </string>
+  <string Context="Conversation ImperialBiographer.SultanGone.Text" ID=".....oh.... oh.... Poor friend. The ironshank must be upsetting your digestion. The darkness must be blooming in your brain, making you slow and doltish.&#10;&#10;The sultanate dissolved? Tidings would have reached me.... someone would have said so....&#10;&#10;Oh... poor, doltish friend. You cantered too long outside the House of the Coiled Lamb, and now you are a dolt.">
+.....oh.... oh.... Pobre amigo. A canela-de-ferro deve estar perturbando sua digestão. A escuridão deve estar florescendo em seu cérebro, deixando-o lento e tapado.
+
+O sultanato dissolvido? As notícias teriam chegado até mim.... alguém teria dito....
+
+Oh... pobre e tapado amigo. Você trotou tempo demais fora da Casa do Cordeiro Enroscado, e agora é um tapado.
+  </string>
+  <string Context="Conversation ImperialBiographer.Mark.Text" ID="{{emote|Herododicus pauses.}}&#10;&#10;I do. It's... it's... I am required to know the Mark of Death. Otherwise, I wouldn't know when the Coiled Lamb was dea... is no long... when... if he bore the Mark.&#10;&#10;.....oh... Is this... is this a test? Do *you* know the Mark?">
+{{emote|Herododicus faz uma pausa.}}
+
+Conheço. É... é... sou obrigado a conhecer a Marca da Morte. Senão, como saberia quando o Cordeiro Enroscado estava mor... está não mais... quando... se ele portava a Marca.
+
+.....oh... Isto é... isto é um teste? *Você* conhece a Marca?
+  </string>
+  <string Context="Conversation ImperialBiographer.Mark.Mark2Choice.Text" ID="It is a test. Tell me the answer now.">
+É um teste. Diga-me a resposta agora.
+  </string>
+  <string Context="Conversation ImperialBiographer.Mark.StartChoice.Text" ID="I want to ask you something else.">
+Quero lhe perguntar outra coisa.
+  </string>
+  <string Context="Conversation ImperialBiographer.Mark2.Text" ID="{{emote|Herododicus whirrs fearfully.}}&#10;&#10;The Mark is =MarkOfDeath=.">
+{{emote|Herododicus zumbe de medo.}}
+
+A Marca é =MarkOfDeath=.
+  </string>
+  <string Context="Conversation ImperialBiographer.Brightsheol.Text" ID="Oh! Brightsheol? The forever braid of life? The Garden Behind the High Gate? Why, you must rank among the crown echelon of machine and folk, and you must... well, you must...&#10;&#10;Start to decompose. You must... You must be dead. Dead and entombed. The body remains, but the mind wanders...">
+Oh! Brightsheol? A trança eterna da vida? O Jardim Atrás do Alto Portão? Ora, você deve estar entre o escalão supremo das máquinas e dos povos, e deve... bem, deve...
+
+Começar a se decompor. Você deve... Você deve estar morto. Morto e entumulado. O corpo permanece, mas a mente vaga...
+  </string>
+  <string Context="Conversation ImperialBiographer.Brightsheol.OnlyWayChoice.Text" ID="You must be dead? Is that truly the only way?">
+Eu devo estar morto? É mesmo o único jeito?
+  </string>
+  <string Context="Conversation ImperialBiographer.Brightsheol.BearTheMarkChoice.Text" ID="I bear the Mark. Entomb me.">
+Eu carrego a Marca. Entumule-me.
+  </string>
+  <string Context="Conversation ImperialBiographer.OnlyWay.Text" ID="{{emote|Herododicus pauses.}}&#10;&#10;Ye... yes? Is this a test? I suppose you... could we... could we have been in Brightsheol all along? Is that the answer?">
+{{emote|Herododicus faz uma pausa.}}
+
+S... sim? Isto é um teste? Suponho que você... será que poderíamos... será que estivemos em Brightsheol o tempo todo? Essa é a resposta?
+  </string>
+  <string Context="Conversation ImperialBiographer.BearTheMark.Text" ID="{{emote|Herododicus worriedly looks you over.}}&#10;&#10;Should you be.... now I... I don't rank myself among the doyen on the matter of organic life... but my understanding is that the dead do not speak.&#10;&#10;Besides, you... aren't the Coiled Lamb... are you?">
+{{emote|Herododicus o examina com preocupação.}}
+
+Será que deveria estar.... agora eu... não me conto entre os decanos em matéria de vida orgânica... mas meu entendimento é que os mortos não falam.
+
+Além disso, você... não é o Cordeiro Enroscado... é?
+  </string>
+  <string Context="Conversation ImperialBiographer.BearTheMark.EntombMeReshephDisguiseChoice.Text" ID="Wrong on both counts. Resheph stands before you. Entomb me.">
+Errado nas duas coisas. Resheph está diante de você. Entumule-me.
+  </string>
+  <string Context="Conversation ImperialBiographer.BearTheMark.EntombMeChoice.Text" ID="Resheph is gone, biographer. I am here, and I have need to travel to Brightsheol. Entomb me.">
+Resheph se foi, biógrafo. Estou aqui e preciso viajar a Brightsheol. Entumule-me.
+  </string>
+  <string Context="Conversation ImperialBiographer.BearTheMark.StartChoice.Text" ID="Of course not. Let's back up.">
+Claro que não. Vamos voltar um passo.
+  </string>
+  <string Context="Conversation ImperialBiographer.EntombMe.Text" ID="That's not even how it works!&#10;&#10;First, I image your head, read your self's narrative from the folds of your brain, cross-check it against the Thin World's ambient log of your life's deeds...&#10;&#10;Then I... stylize... the story, and I engrave it on the walls. Once I'm done... then you can entomb =player.reflexive=.">
+Não é assim que funciona, nem de longe!
+
+Primeiro, faço uma imagem da sua cabeça, leio a narrativa do seu eu nas dobras do seu cérebro, confronto-a com o registro ambiente do Mundo Tênue sobre os feitos da sua vida...
+
+Depois eu... estilizo... a história, e a gravo nas paredes. Quando terminar... você poderá se sepultar =player.reflexive=.
+  </string>
+  <string Context="Conversation ImperialBiographer.EntombMe.DoThatChoice.Text" ID="Do that then.">
+Faça isso, então.
+  </string>
+  <string Context="Conversation ImperialBiographer.EntombMe.StartChoice.Text" ID="Hold on. I have more to ask.">
+Espere. Tenho mais a perguntar.
+  </string>
+  <string Context="Conversation ImperialBiographer.EntombMeReshephDisguise.Text" ID="{{emote|Herododicus looks you over.}}&#10;&#10;Coi... Coiled Lamb? Is it truly you? Are you dea.... are you dead?&#10;&#10;{{emote|Herododicus drops to their knees.}}&#10;&#10;Oh, forgive me my insolence, Moloch!">
+{{emote|Herododicus o examina.}}
+
+Cor... Cordeiro Enroscado? É mesmo você? Está mor.... está morto?
+
+{{emote|Herododicus cai de joelhos.}}
+
+Oh, perdoe minha insolência, Moloch!
+  </string>
+  <string Context="Conversation ImperialBiographer.EntombMeReshephDisguise.EntombMeReshephChoice.Text" ID="You are forgiven. Now entomb me.">
+Está perdoado. Agora entumule-me.
+  </string>
+  <string Context="Conversation ImperialBiographer.EntombMeReshephDisguise.StartChoice.Text" ID="I've misled you, biographer. I have another question.">
+Enganei você, biógrafo. Tenho outra pergunta.
+  </string>
+  <string Context="Conversation ImperialBiographer.EntombMeResheph.Text" ID="Moloch! Allow me to explain the deification procedure, as it is clearly beneath your station to know!&#10;&#10;First, I must image the great Moloch's head, read your self's narrative from the folds of =ifplayerplural:your:thy= Holiest Brain, cross-check it against the Thin World's ambient log of His Eminence's life's deeds...&#10;&#10;{{emote|*Herododicus whispers*}} I'm sure your version is the better one, Moloch...">
+Moloch! Permita-me explicar o procedimento de deificação, pois claramente está abaixo da sua posição conhecê-lo!
+
+Primeiro, devo fazer uma imagem da cabeça do grande Moloch, ler a narrativa do seu eu nas dobras do seu Santíssimo Cérebro, confrontá-la com o registro ambiente do Mundo Tênue sobre os feitos da vida de Sua Eminência...
+
+{{emote|*Herododicus sussurra*}} Tenho certeza de que a sua versão é a melhor, Moloch...
+  </string>
+  <string Context="Conversation ImperialBiographer.EntombMeResheph2.Text" ID="Then I... stylize... the story, and I engrave it on the walls. Once I'm finished, the sarcophagus will open, and you can lay =player.reflexive= to rest!">
+Então eu... estilizo... a história e a gravo nas paredes. Quando eu terminar, o sarcófago se abrirá, e você poderá deitar =player.reflexive= para descansar!
+  </string>
+  <string Context="Conversation ImperialBiographer.EntombMeResheph2.DoThatReshephChoice.Text" ID="Do it then.">
+Faça-o, então.
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThat.Text" ID="Fine!&#10;&#10;{{emote|Herododicus shines a cone of blue light at you.}}&#10;&#10;Starting ptychoscan............">
+Está bem!
+
+{{emote|Herododicus projeta um cone de luz azul em você.}}
+
+Iniciando ptico-varredura............
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThat2.Text" ID="...................................">
+...................................
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThat3.Text" ID="...................................">
+...................................
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThat4.Text" ID="Commencing cross-check with the Thin World annals............">
+Iniciando verificação cruzada com os anais do Mundo Tênue............
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThat5.Text" ID="...................................">
+...................................
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThat6.Text" ID="...................................">
+...................................
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThat7.Text" ID="Cross-check complete. Your narrative is compiled. Now to engrave it.&#10;&#10;Peace.... peace to all who canter in the House of the Coiled Lamb.">
+Verificação cruzada concluída. Sua narrativa está compilada. Agora, gravá-la.
+
+Paz.... paz a todos que trotam na Casa do Cordeiro Enroscado.
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThat7.EndChoice.Text" ID="Peace, biographer.">
+Paz, biógrafo.
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThatResheph.Text" ID="As you wish, Moloch!&#10;&#10;{{emote|Herododicus shines a cone of blue light at you.}}&#10;&#10;Starting ptychoscan............">
+Como desejar, Moloch!
+
+{{emote|Herododicus projeta um cone de luz azul em você.}}
+
+Iniciando ptico-varredura............
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThatResheph2.Text" ID="...................................">
+...................................
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThatResheph3.Text" ID="...................................">
+...................................
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThatResheph4.Text" ID="Commencing cross-check with the Thin World annals............">
+Iniciando verificação cruzada com os anais do Mundo Tênue............
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThatResheph5.Text" ID="...................................">
+...................................
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThat6Resheph.Text" ID="...................................">
+...................................
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThat7Resheph.Text" ID="Cross-check complete. Your narrative is compiled, Moloch. Now to go engrave it.&#10;&#10;Peace.... peace to all who canter in the House of the Coiled... in Your House, Moloch.">
+Verificação cruzada concluída. Sua narrativa está compilada, Moloch. Agora, ir gravá-la.
+
+Paz.... paz a todos que trotam na Casa do Cordeiro Enrosc... na Sua Casa, Moloch.
+  </string>
+  <string Context="Conversation ImperialBiographer.DoThat7Resheph.EndChoice.Text" ID="Peace, biographer.">
+Paz, biógrafo.
+  </string>
+  <string Context="Conversation ImperialBiographer.Unfinished.Text" ID="'Tis a saying among the stonemasons, &quot;Never finish a job too early.&quot; By the decretum of Sagittar, old as it is, they have until the Coiled Lamb is... is decom-.. passed... decompassed.... dead, deadlike... to complete their work on the Tomb.&#10;&#10;Bless the Coiled Lamb, peace to those who canter in his house, and let us pray the day never comes!">
+É ditado entre os pedreiros: "Nunca termine um trabalho cedo demais." Pelo decreto de Sagittar, velho como é, eles têm até que o Cordeiro Enroscado esteja... esteja decom-.. passado... decompassado.... morto, morto-vivo... para concluir sua obra na Tumba.
+
+Bendito seja o Cordeiro Enroscado, paz aos que trotam em sua casa, e rezemos para que esse dia nunca chegue!
+  </string>
+  <string Context="Conversation ImperialBiographer.Unfinished.SultanGoneChoice.Text" ID="But Resheph is dead. The sultanate is dissolved.">
+Mas Resheph está morto. O sultanato foi dissolvido.
+  </string>
+  <string Context="Conversation Goek.Start.Text" ID="Live and drink, friend. rrk come to the Yd, shared together. Feel safe and free as woodsmoke.">
+Viva e beba, amigo. rrk vem ao Yd, partilhado junto. Sinta-se seguro e livre como fumaça de lenha.
+  </string>
+  <string Context="Conversation Goek.Start.GoekGreetingsChoice.Text" ID="Greetings, Goek!">
+Saudações, Goek!
+  </string>
+  <string Context="Conversation Goek.Start.GoekWhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation Goek.Start.GoekToweringChoice.Text" ID="You tower over every other frog I've seen. Are you svardym?">
+Você é mais alto que qualquer outro sapo que já vi. É svardym?
+  </string>
+  <string Context="Conversation Goek.Start.GoekPipesChoice.Text" ID="These shining pipes! What are they?">
+Estes canos reluzentes! O que são?
+  </string>
+  <string Context="Conversation Goek.Start.GoekFreeholdChoice.Text" ID="What can you tell me about Yd?">
+O que pode me dizer sobre Yd?
+  </string>
+  <string Context="Conversation Goek.SlynthRequest.Text" ID="rrk knows of the glow-hats! Yd-friends see glimpses at night, about the reef.">
+rrk conhece os chapéus-luz! Amigos-do-Yd veem vislumbres à noite, pelo recife.
+  </string>
+  <string Context="Conversation Goek.SlynthRequest.SlynthRequestAcceptChoice.Text" ID="If you would have them, I ask that you grant them sanctuary.">
+Se os aceitar, peço que lhes dê santuário.
+  </string>
+  <string Context="Conversation Goek.SlynthRequest.SlynthRequestRejectChoice.Text" ID="If you would have them, I ask that you grant them sanctuary.">
+Se os aceitar, peço que lhes dê santuário.
+  </string>
+  <string Context="Conversation Goek.SlynthRequestAccept.Text" ID="Boon-friend asks a friend-boon, and what boon is friend! rrk welcome slynth to an Yd, be safe and free as woodsmoke.">
+Amigo-dádiva pede dádiva-de-amigo, e que dádiva é amigo! rrk acolhe slynth no Yd, fiquem seguros e livres como fumaça de lenha.
+  </string>
+  <string Context="Conversation Goek.SlynthRequestAccept.EndChoice.Text" ID="You have my thanks, Goek.">
+Tem minha gratidão, Goek.
+  </string>
+  <string Context="Conversation Goek.SlynthRequestReject.Text" ID="Ah! rrk would grant you this boon, rrk would. Were not for the unspoken cries of future-kin, free as woodsmoke but no more safe so longer. rrk would and cannot.">
+Ah! rrk daria esta dádiva a você, daria. Não fossem os gritos não ditos dos parentes do porvir, livres como fumaça de lenha mas não mais seguros. rrk daria e não pode.
+  </string>
+  <string Context="Conversation Goek.SlynthAbout.Text" ID="rrk wonder of the glow-hats. Which wind will blow.">
+rrk se pergunta sobre os chapéus-luz. Que vento soprará.
+  </string>
+  <string Context="Conversation Goek.SlynthArrived.Text" ID="Greetings, =player.formalAddressTerm=! How arresting of the glow-hats arrival, much to do. rrk soothe Mak, Bep, Krka, look stores, still much slime and sweat to pool below rrk. Enjoy helpful toil!">
+Saudações, =player.formalAddressTerm=! Que chegada cativante dos chapéus-luz, muito a fazer. rrk acalma Mak, Bep, Krka, olha estoques, ainda muito limo e suor para juntar embaixo de rrk. Goze o trabalho útil!
+  </string>
+  <string Context="Conversation Goek.SlynthArrived.StartChoice.Text" ID="My thanks, Goek.">
+Meus agradecimentos, Goek.
+  </string>
+  <string Context="Conversation Goek.SlynthSettled.Text" ID="All is well, =name=! Trials make for overcoming, and done together.&#10;&#10;rrk can tell the sky dark and not know. Visit and witness! Glow-hats enliven the night, safe and free. Slynth-home is Yd.">
+Tudo bem, =name=! Provações fazem a superação, e feitas juntos.
+
+rrk pode dizer o céu escuro e não saber. Visite e testemunhe! Chapéus-luz animam a noite, seguros e livres. Casa-slynth é Yd.
+  </string>
+  <string Context="Conversation Goek.SlynthSettled.StartChoice.Text" ID="My thanks again, Goek.">
+Meus agradecimentos de novo, Goek.
+  </string>
+  <string Context="Conversation Goek.Greetings.Text" ID="{{emote|*reeeeeps joyfully*}}&#10;&#10;Greetings, =name=! Live and drink, friend.">
+{{emote|*reeeeeps de alegria*}}
+
+Saudações, =name=! Viva e beba, amigo.
+  </string>
+  <string Context="Conversation Goek.Who.Text" ID="rrk is called by dwellers Goek. rrk is a dweller here, too, and before then, a builder of place. Goek, Geeub, Mak and Many Eyes build a new Yd in the reef, hundreds of years.">
+rrk é chamado pelos moradores de Goek. rrk é morador aqui também, e antes disso, construtor de lugar. Goek, Geeub, Mak e Muitos Olhos constroem um novo Yd no recife, centenas de anos.
+  </string>
+  <string Context="Conversation Goek.Built.Text" ID="rrk did before then, but rrk all build it now.">
+rrk fez antes disso, mas rrk todos constroem agora.
+  </string>
+  <string Context="Conversation Goek.Towering.Text" ID="rrk is svardym like the hatchling from the egg, but wound down the chute of years in hundreds, and grown so long and warty! rrk was a hatchling once, cries to think on it!">
+rrk é svardym como o filhote do ovo, mas desceu a calha de anos em centenas, e cresceu tão comprido e verrugoso! rrk já foi filhote, chora ao pensar nisso!
+  </string>
+  <string Context="Conversation Goek.Towering.GyreChoice.Text" ID="Aren't the svardym one of the Gyre plagues?">
+Os svardym não são uma das pragas do Gyre?
+  </string>
+  <string Context="Conversation Goek.Gyre.Text" ID="Yes rrk was once, &quot;plague&quot; in the sky hundreds of years. Not so now. Longtime rrk, Geeub, Mak hide in the sponge and eat lice. When find Many Eyes, rrk and friends built the Yd. Joyful helping!">
+Sim, rrk já foi, "praga" no céu por centenas de anos. Agora não. Por muito tempo rrk, Geeub, Mak se escondem na esponja e comem piolhos. Quando acham Muitos Olhos, rrk e amigos constroem o Yd. Ajuda alegre!
+  </string>
+  <string Context="Conversation Goek.Gyre.OtherPlaguesChoice.Text" ID="Do you know anything of the other plagues?">
+Sabe algo das outras pragas?
+  </string>
+  <string Context="Conversation Goek.OtherPlagues.Text" ID="Plagues bloom a thousand year then die back, shrink under the earth-sponge or move here and east. Vanta, girshling, rot die. rrk the hatchling once saw the Nephilim loom! rrk frightened and hid inside a sponge for thirty moons.">
+Pragas florescem mil anos e depois definham, encolhem sob a esponja-terra ou vêm para cá e leste. Vanta, girshinho, rot morrem. rrk filhote viu uma vez os nefilins assomarem! rrk assustado e se escondeu dentro de uma esponja por trinta luas.
+  </string>
+  <string Context="Conversation Goek.OtherPlagues.OtherPlaguesChoice.Text" ID="Do you know anything of the other plagues?">
+Sabe algo das outras pragas?
+  </string>
+  <string Context="Conversation Goek.Pipes.Text" ID="Water and gas piped through the Yd to feed the plants, dwellers, and machines! Dwellers blew the glass in hues like the prism perch, to look pretty. Shared together. Joyful helping!">
+Água e gás canalizados pelo Yd para alimentar plantas, moradores e máquinas! Moradores sopraram o vidro em cores como a perca-prisma, para ficar bonito. Partilhado junto. Ajuda alegre!
+  </string>
+  <string Context="Conversation Goek.Freehold.Text" ID="{{emote|*reeeeeps joyfully*}}&#10;&#10;Yd shared together. rrk walk and feel safe and free as woodsmoke. Here, there through the corals. Under the pipes.&#10;&#10;Great pond and reef air, eat starapple and drink, see pattern on the bright slugs.">
+{{emote|*reeeeeps de alegria*}}
+
+Yd partilhado junto. rrk anda e se sente seguro e livre como fumaça de lenha. Aqui, ali pelos corais. Debaixo dos canos.
+
+Grande lagoa e ar do recife, come maçã-estrela e bebe, vê padrão nas lesmas brilhantes.
+  </string>
+  <string Context="Conversation Goek.Freehold2.Text" ID="rrk read the signs and descend the stairs. rrk breathe the water smoke and sit on starfish.&#10;&#10;Visit hovels, meet friends Mak, Geeub, Bep, Krka, Une, Tilli, farmer Rokhas, and every rest!&#10;&#10;rrk rrkself.">
+rrk lê as placas e desce as escadas. rrk respira a fumaça-de-água e senta em estrelas-do-mar.
+
+Visite casebres, conheça amigos Mak, Geeub, Bep, Krka, Une, Tilli, fazendeiro Rokhas, e todos os demais!
+
+rrk rrkmesmo.
+  </string>
+  <string Context="Conversation Mak.Start.Text" ID="What indignity have you come to heap upon the mound, whelp? Out with it.">
+Que indignidade você veio empilhar sobre o monte, pirralho? Desembuche.
+  </string>
+  </strings>

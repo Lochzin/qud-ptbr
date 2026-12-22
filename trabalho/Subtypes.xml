@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<subtypes Lang="pt-BR" Encoding="utf-8">
+  <class ID="Castes" ChargenTitle="escolha a casta" SingularTitle="casta">
+    <category Name="Ekuemekiyye" DisplayName="{{G|Os Arboretos Tóxicos de Ekuemekiyye, a Cidade Santa}}">
+      <subtype Name="Horticulturist" DisplayName="Horticultor" />
+      <subtype Name="Priest of All Suns" DisplayName="Sacerdote de Todos os Sóis" />
+      <subtype Name="Priest of All Moons" DisplayName="Sacerdote de Todas as Luas" />
+      <subtype Name="Syzygyrior" DisplayName="Siziguerreiro" />
+    </category>
+    <category Name="Ibul" DisplayName="{{C|A Arcologia Revestida de Gelo de Ibul}}">
+      <subtype Name="Artifex" DisplayName="Artifex" />
+      <subtype Name="Consul" DisplayName="Cônsul" />
+      <subtype Name="Praetorian" DisplayName="Pretoriano" />
+      <subtype Name="Eunuch" DisplayName="Eunuco" />
+    </category>
+    <category Name="Yawningmoon" DisplayName="{{R|Os Morteiros Crustais de Yawningmoon}}">
+      <subtype Name="Child of the Hearth" DisplayName="Cria da Lareira" />
+      <subtype Name="Child of the Wheel" DisplayName="Cria da Roda" />
+      <subtype Name="Child of the Deep" DisplayName="Cria das Profundezas" />
+      <subtype Name="Fuming God-Child" DisplayName="Cria-Deus Fumegante" />
+    </category>
+  </class>
+  <class ID="Callings" ChargenTitle="escolha a vocação" SingularTitle="vocação">
+    <subtype Name="Apostle" DisplayName="Apóstolo" />
+    <subtype Name="Arconaut" DisplayName="Arconauta">
+      <!--(Strings.appendix)
+string Context="subtype.Arconaut.extrainfo" ID="Starts with random junk and artifacts"
+-->
+    </subtype>
+    <subtype Name="Greybeard" DisplayName="Barba-Grisalha" />
+    <subtype Name="Gunslinger" DisplayName="Pistoleiro" />
+    <subtype Name="Marauder" DisplayName="Saqueador" />
+    <subtype Name="Pilgrim" DisplayName="Peregrino" />
+    <subtype Name="Nomad" DisplayName="Nômade">
+      <!--(Strings.appendix)
+string Context="subtype.Nomad.extrainfo" ID="Starts with a {{B|recycling suit}}"
+-->
+    </subtype>
+    <subtype Name="Scholar" DisplayName="Erudito" />
+    <subtype Name="Tinker" DisplayName="Funileiro">
+      <!--(Strings.appendix)
+string Context="subtype.Tinker.extrainfo" ID="Begins with a number of random artifacts and scrap"
+-->
+    </subtype>
+    <subtype Name="Warden" DisplayName="Guardião" />
+    <subtype Name="Water Merchant" DisplayName="Mercador de Água">
+      <!--(Strings.appendix)
+string Context="subtype.Water Merchant.extrainfo" ID="Allowed entrance to many settlements for purposes of trade"
+-->
+      <!--(Strings.appendix)
+string Context="subtype.Water Merchant.extrainfo" ID="Starts with trade goods"
+-->
+    </subtype>
+    <subtype Name="Watervine Farmer" DisplayName="Agricultor de Vinha-d'água">
+      <!--(Strings.appendix)
+string Context="subtype.Watervine Farmer.extrainfo" ID="Starts with random cooking ingredients"
+-->
+    </subtype>
+  </class>
+</subtypes>

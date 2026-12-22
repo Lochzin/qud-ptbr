@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<genotypes Lang="pt-BR" Encoding="utf-8">
+  <genotype Name="Mutated Human" DisplayName="Humano Mutante">
+    <stat Name="Strength" ChargenDescription="Sua {{W|Força}} determina a eficácia com que você penetra a armadura dos oponentes com ataques corpo a corpo, quanto dano seus ataques corpo a corpo causam, sua capacidade de resistir a movimento forçado e quanto peso você carrega." />
+    <stat Name="Agility" ChargenDescription="Sua {{W|Agilidade}} determina sua precisão com armas corpo a corpo e à distância e sua capacidade de se esquivar de ataques." />
+    <stat Name="Toughness" ChargenDescription="Seu {{W|Vigor}} determina seu número de pontos de vida, seu ritmo de cura natural e sua capacidade de resistir a venenos e doenças." />
+    <stat Name="Intelligence" ChargenDescription="Sua {{W|Inteligência}} determina seu número de pontos de perícia e sua capacidade de examinar artefatos." />
+    <stat Name="Willpower" ChargenDescription="Sua {{W|Vontade}} modifica a recarga das suas habilidades ativadas, determina sua capacidade de resistir a ataques mentais e modifica seu ritmo de cura natural." />
+    <stat Name="Ego" ChargenDescription="Seu {{W|Ego}} determina a potência das suas mutações mentais, sua capacidade de pechinchar com mercadores e sua capacidade de dominar a vontade de outras criaturas vivas." />
+  <!--(Strings.appendix)
+string Context="genotype.Mutated Human.extrainfo" ID="Mutations"
+--><!--(Strings.appendix)
+string Context="genotype.Mutated Human.extrainfo" ID="Moderate starting attributes"
+--><!--(Strings.appendix)
+string Context="genotype.Mutated Human.extrainfo" ID="-600 reputation with {{C|the Putus Templar}}"
+--></genotype>
+  <genotype Name="True Kin" DisplayName="Verdadeira Parentela">
+    <stat Name="Strength" ChargenDescription="Sua {{W|Força}} determina a eficácia com que você penetra a armadura dos oponentes com ataques corpo a corpo, quanto dano seus ataques corpo a corpo causam, sua capacidade de resistir a movimento forçado e quanto peso você carrega." />
+    <stat Name="Agility" ChargenDescription="Sua {{W|Agilidade}} determina sua precisão com armas corpo a corpo e à distância e sua capacidade de se esquivar de ataques." />
+    <stat Name="Toughness" ChargenDescription="Seu {{W|Vigor}} determina seu número de pontos de vida, seu ritmo de cura natural e sua capacidade de resistir a venenos e doenças." />
+    <stat Name="Intelligence" ChargenDescription="Sua {{W|Inteligência}} determina seu número de pontos de perícia e sua capacidade de examinar artefatos." />
+    <stat Name="Willpower" ChargenDescription="Sua {{W|Vontade}} modifica a recarga das suas habilidades ativadas, determina sua capacidade de resistir a ataques mentais e modifica seu ritmo de cura natural." />
+    <stat Name="Ego" ChargenDescription="Seu {{W|Ego}} determina a potência da sua capacidade de pechinchar com mercadores e de dominar a vontade de outras criaturas vivas." />
+  <!--(Strings.appendix)
+string Context="genotype.True Kin.extrainfo" ID="High starting attributes"
+--><!--(Strings.appendix)
+string Context="genotype.True Kin.extrainfo" ID="Access to cybernetics"
+--><!--(Strings.appendix)
+string Context="genotype.True Kin.extrainfo" ID="{{C|20}} bonus skill points each level"
+--><!--(Strings.appendix)
+string Context="genotype.True Kin.extrainfo" ID="Bonus resistances based on arcology of origin"
+--><!--(Strings.appendix)
+string Context="genotype.True Kin.extrainfo" ID="May rebuke robots"
+--></genotype>
+</genotypes>

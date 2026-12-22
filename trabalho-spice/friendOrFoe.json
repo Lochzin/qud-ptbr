@@ -1,0 +1,78 @@
+{
+  "friendOrFoe=": {
+    "default": {
+      "hateReasons": [
+        "insultar =spice:nouns.!random|pluralize= deles",
+        "roubar uma relíquia de família estimada",
+        "matar um de seus líderes",
+        "comer um de seus filhotes",
+        "lançar dúvida sobre suas crenças",
+        "enganá-los para que dividissem sua água doce",
+        "algum motivo de que ninguém se lembra",
+        "semear seus campos com sal",
+        "refutar um famoso teorema",
+        "desenterrar os restos de seus ancestrais",
+        "incendiar uma de suas vilas",
+        "vencê-los repetidas vezes nos dados",
+        "soltar cobras num de seus acampamentos",
+        "desdenhar de um célebre poeta",
+        "envenenar sua água doce",
+        "se passar por um de seus líderes",
+        "liderar um bando de saqueadores contra um de seus acampamentos",
+        "cozinhar-lhes uma refeição rançosa",
+        "contar piadas obscenas",
+        "acender uma fogueira-sinal para avisar seus inimigos",
+        "negar-lhes a entrada numa biblioteca local",
+        "vender a aventureiros um mapa de seus cofres",
+        "comer todas as suas frutas",
+        "bisbilhotar suas cerimônias secretas",
+        "reprogramar seu robô favorito",
+        "arruinar o festival de Ut yara Ux",
+        "queimar em efígie um de seus líderes",
+        "dar a um dos seus uma leitura de horóscopo desfavorável",
+        "questionar a origem da lua",
+        "adorar um ser altamente entrópico"
+      ],
+      "likeReasons": [
+        "elogiar =spice:nouns.!random|pluralize= deles",
+        "dividir água doce com eles",
+        "fazê-los sentir-se bem-vindos num banquete de ceia",
+        "salvar um de seus filhotes de afogamento",
+        "lembrar um de seus ídolos",
+        "respeitar a santidade de um local de sepultamento",
+        "adorar as mesmas divindades",
+        "comparecer ao funeral de seu líder",
+        "descobrir uma conspiração contra eles",
+        "escrever um poema comovente",
+        "contar piadas obscenas",
+        "cozinhar-lhes uma refeição esplêndida",
+        "dar a um dos seus uma leitura de horóscopo favorável",
+        "adaptar fielmente uma de suas peças",
+        "despejar asfalto sobre um de seus inimigos",
+        "explicar o significado dos Cânticos Cromáticos",
+        "reprogramar o robô de que menos gostam",
+        "celebrar com fervor o solstício",
+        "dar abrigo durante uma tempestade de vidro"
+      ]
+    },
+    "HEB": {
+      "hateReasons": [
+        "inventar os números irracionais",
+        "destruir os números =spice:adjectives.!random=",
+        "sonhar =dimension= para a existência",
+        "inventar o conceito de =spice:nouns.!random=",
+        "trocar a forma como =spice:objectNouns.!random= e =spice:objectNouns.!random= são percebidos",
+        "deformar um bolsão do espaço-tempo, transformando-o em =spice:history.gospels.EarlySultanate.location.!random="
+      ],
+      "likeReasons": [
+        "inventar os números irracionais",
+        "destruir os números =spice:adjectives.!random=",
+        "sonhar =dimension= para a existência",
+        "inventar o conceito de =spice:nouns.!random=",
+        "trocar a forma como =spice:objectNouns.!random= e =spice:objectNouns.!random= são percebidos",
+        "deformar um bolsão do espaço-tempo, transformando-o em =spice:history.gospels.EarlySultanate.location.!random="
+      ]
+    },
+    "_failureredirect": "spice.friendOrFoe.default"
+  }
+}

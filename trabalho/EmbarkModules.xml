@@ -1,0 +1,250 @@
+<?xml version='1.0' encoding='utf-8'?>
+<embarkmodules Lang="pt-BR" Encoding="utf-8">
+  <module Class="XRL.CharacterBuilds.Qud.QudGamemodeModule">
+    <window ID="Chargen/Modes">
+      <title>:escolha o modo de jogo:</title>
+      <name>Modos de Jogo</name>
+    </window>
+    <modes>
+      <mode ID="Tutorial" Title="Tutorial">
+        <description>
+          Aprenda o básico de Caves of Qud.
+              </description>
+      </mode>
+      <mode ID="Classic" Title="Clássico">
+        <description>
+          Morte permanente: você perde o personagem quando morre.
+              </description>
+      </mode>
+      <mode ID="Roleplay" Title="Interpretação">
+        <description>
+          Pontos de controle nos assentamentos.
+              </description>
+      </mode>
+      <mode ID="Wander" Title="Andança">
+        <description>
+          {{c|∙}} A maioria das criaturas começa neutra com você.
+          {{c|∙}} Nada de XP por matar.
+          {{c|∙}} Mais XP por descobertas e por realizar o ritual da água.
+          {{c|∙}} Pontos de controle nos assentamentos.
+              </description>
+      </mode>
+      <mode ID="Daily" Title="Diário">
+        <description>
+          {{c|∙}} Uma chance com personagem e semente de mundo fixos.
+          {{c|∙}} Hoje é o dia {{W|=now.dayOfYear=}} de {{W|=now.year=}}.
+              </description>
+      </mode>
+    </modes>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudChartypeModule">
+    <window ID="Chargen/CharType">
+      <name>Tipos de Personagem</name>
+      <title>:escolha o tipo de personagem:</title>
+    </window>
+    <types>
+      <type ID="Pregen" Title="Predefinidos">
+        <description>
+          Escolha entre vários personagens predefinidos. Quando estiver à vontade, pode personalizá-los.
+               </description>
+      </type>
+      <type ID="New" Title="Novo">
+        <description>
+          Crie um personagem novo.
+              </description>
+      </type>
+      <type ID="Random" Title="Aleatório">
+        <description>
+          Sorteie um personagem aleatório.
+              </description>
+      </type>
+      <type ID="Library" Title="Biblioteca">
+        <description>
+          Escolha um personagem da sua biblioteca.
+              </description>
+      </type>
+      <type ID="Last" Title="Último">
+        <description>
+          Jogue de novo com o último personagem.
+              </description>
+      </type>
+    </types>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudBuildLibraryModule">
+    <window ID="Chargen/BuildLibrary">
+      <name>Biblioteca de Personagens</name>
+      <title>:biblioteca de personagens:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudGenotypeModule">
+    <window ID="Chargen/ChooseGenotypes">
+      <name>Genótipos</name>
+      <title>:escolha o genótipo:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudPregenModule">
+    <window ID="Chargen/Pregens">
+      <name>Pré-gerados</name>
+      <title>:escolha um predefinido:</title>
+    </window>
+    <pregens>
+      <pregen ID="Praetorian Prime" Name="Pretoriano Primo">
+        <description>
+{{c|∙}} Lutador corpo a corpo baseado em investidas
+{{c|∙}} Começa com visão noturna
+{{c|∙}} Personagem inicial {{W|mais resistente}}
+              </description>
+      </pregen>
+      <pregen ID="First Gardener" Name="Primeiro Jardineiro">
+        <description>
+{{c|∙}} Lutador híbrido corpo a corpo e à distância
+{{c|∙}} Começa com culinária e coleta
+{{c|∙}} Personagem inicial {{W|muito resistente}}
+              </description>
+      </pregen>
+      <pregen ID="First Child of the Hearth" Name="Primeira Cria da Lareira">
+        <description>
+{{c|∙}} Lutador corpo a corpo e brutamontes extremo
+{{c|∙}} Começa com ossos da mão de carbeto
+{{c|∙}} Personagem inicial {{W|muito resistente}}
+              </description>
+      </pregen>
+      <pregen ID="Marsh Taur" Name="Taur do Pântano">
+        <description>
+{{c|∙}} Lutador corpo a corpo baseado em investidas
+{{c|∙}} Capaz de congelar inimigos
+{{c|∙}} Muito manobrável
+{{c|∙}} Personagem inicial {{W|mais resistente}}
+              </description>
+      </pregen>
+      <pregen ID="Dream Tortoise" Name="Tartaruga Onírica">
+        <description>
+{{c|∙}} Lutador corpo a corpo
+{{c|∙}} Muito blindado
+{{c|∙}} Emite gás sonífero para incapacitar inimigos
+{{c|∙}} Personagem inicial {{W|muito resistente}}
+              </description>
+      </pregen>
+      <pregen ID="Gunwing" Name="Asa-Pistola">
+        <description>
+{{c|∙}} Lutador principalmente à distância
+{{c|∙}} Rápido e manobrável
+{{c|∙}} Voa
+{{c|∙}} Personagem inicial {{W|muito resistente}}
+              </description>
+      </pregen>
+      <pregen ID="Star-Eye Esper" Name="Esper Olho-Estelar">
+        <description>
+{{c|∙}} Lutador à distância baseado no mental
+{{c|∙}} Bom controle de multidões e visão do mapa
+{{c|∙}} Personagem inicial {{W|medianamente resistente}}
+              </description>
+      </pregen>
+      <pregen ID="Firefrond" Name="Fronde-de-Fogo">
+        <description>
+{{c|∙}} Híbrido de lutador corpo a corpo e conjurador mental
+{{c|∙}} Capaz de incendiar inimigos
+{{c|∙}} Faz brotar por perto plantas que podem ser colhidas
+{{c|∙}} Personagem inicial {{W|desafiador}}
+              </description>
+      </pregen>
+      <pregen ID="bzzzt" Name="bzzzt">
+        <description>
+{{c|∙}} Híbrido de lutador corpo a corpo e atacante elétrico
+{{c|∙}} Escavador e armador de armadilhas
+{{c|∙}} Começa com visão noturna
+{{c|∙}} Personagem inicial {{W|desafiador}}
+              </description>
+      </pregen>
+    </pregens>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudSubtypeModule">
+    <window ID="Chargen/ChooseSubtypes">
+      <name>Subtipos</name>
+      <title>:escolha o subtipo:</title>
+    </window>
+    <window ID="Chargen/ChooseSubtypesCategory">
+      <name>Subtipos com Categoria</name>
+      <title>:escolha o subtipo:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudMutationsModule">
+    <window ID="Chargen/Mutations">
+      <name>Mutações</name>
+      <title>:escolha as mutações:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudAttributesModule">
+    <window ID="Chargen/PickAttributes">
+      <title>:escolha os atributos:</title>
+      <name>Atributos</name>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudCyberneticsModule">
+    <window ID="Chargen/Cybernetic">
+      <name>Cibernética</name>
+      <title>:escolha o implante cibernético:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudBuildSummaryModule">
+    <window ID="Chargen/BuildSummary">
+      <name>Resumo</name>
+      <title>:resumo do personagem:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudCustomizeCharacterModule">
+    <window ID="Chargen/Customize">
+      <name>Personalizar</name>
+      <title>:personalize o personagem:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudChooseStartingLocationModule">
+    <window ID="Chargen/ChooseStartingLocation">
+      <name>Local de Partida</name>
+      <title>:escolha o local de partida:</title>
+    </window>
+    <locations>
+      <location ID="Joppa" Name="{{Y|Joppa}}">
+        <description>
+          Recomendado para jogadores novos.
+              </description>
+      </location>
+      <location ID="SaltMarshVillage" Name="vila do&#10;{{G|pântano salgado}}">
+        <description>
+          {{c|∙}} Vila aleatória nos pântanos salgados.
+          {{c|∙}} A vila ensina Colheita.
+          {{c|∙}} +50 de reputação com insetos e peixes.
+          {{c|∙}} Começa com um par de {{g|crocc{{G|a}}sins}}.
+              </description>
+      </location>
+      <location ID="SaltDuneVillage" Name="vila das&#10;{{Y|dunas de sal}}">
+        <description>
+          {{c|∙}} Vila aleatória nas dunas de sal.
+          {{c|∙}} A vila ensina Caminho do Jejum.
+          {{c|∙}} +100 de reputação com répteis.
+          {{c|∙}} Começa com um estandarte {{Y|Issach{{r|a}}ri}}.
+              </description>
+      </location>
+      <location ID="DesertCanyonsVillage" Name="vila do&#10;{{W|cânion do deserto}}">
+        <description>
+          {{c|∙}} Vila aleatória nos cânions do deserto.
+          {{c|∙}} A vila ensina Andança.
+          {{c|∙}} +50 de reputação com equinos, tartarugas e trepadeiras.
+              </description>
+      </location>
+      <location ID="HillsVillage" Name="vila da&#10;{{Y|colina}}">
+        <description>
+          {{c|∙}} Vila aleatória nas colinas.
+          {{c|∙}} A vila ensina Carneação.
+          {{c|∙}} +100 de reputação com eremitas.
+          {{c|∙}} Começa com uma argola de pescoço {{r|manchada de sangue}}
+              </description>
+      </location>
+      <location ID="JoppaTutorial" Name="um caravançará afundado">
+        <description>
+          Você chega aos arredores de Qud.
+              </description>
+      </location>
+    </locations>
+  </module>
+</embarkmodules>

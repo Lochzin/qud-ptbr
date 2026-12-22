@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<propertyDescriptions Lang="pt-BR" Encoding="utf-8">
+  <propertyDescription Name="Analgesia">
+    <displayName>analgesia</displayName>
+  </propertyDescription>
+  <propertyDescription Name="BioScannerEquipped">
+    <displayName>bioescaneamento</displayName>
+  </propertyDescription>
+  <propertyDescription Name="ButcheryToolEquipped">
+    <displayName>carneação</displayName>
+  </propertyDescription>
+  <propertyDescription Name="CarryBonus">
+    <displayName>capacidade de carga</displayName>
+  </propertyDescription>
+  <propertyDescription Name="CyberneticsLicenses">
+    <displayName>nível de licença cibernética</displayName>
+  </propertyDescription>
+  <propertyDescription Name="DisassembleBonus">
+    <displayName>desmontagem de artefatos</displayName>
+  </propertyDescription>
+  <propertyDescription Name="ForcefieldNullifier">
+    <displayName>anulação de campos de força</displayName>
+  </propertyDescription>
+  <propertyDescription Name="Horrifying">
+    <displayName>presença horripilante</displayName>
+  </propertyDescription>
+  <propertyDescription Name="InspectorEquipped">
+    <displayName>inspeção de artefatos</displayName>
+  </propertyDescription>
+  <propertyDescription Name="MentalMutationForceShift">
+    <displayName>mutações mentais independentemente do nível</displayName>
+  </propertyDescription>
+  <propertyDescription Name="MentalMutationShift">
+    <displayName>mutações mentais</displayName>
+  </propertyDescription>
+  <propertyDescription Name="PhysicalMutationForceShift">
+    <displayName>mutações físicas independentemente do nível</displayName>
+  </propertyDescription>
+  <propertyDescription Name="PhysicalMutationShift">
+    <displayName>mutações físicas</displayName>
+  </propertyDescription>
+  <propertyDescription Name="Serene">
+    <displayName>serenidade meditativa</displayName>
+  </propertyDescription>
+  <propertyDescription Name="StructureScannerEquipped">
+    <displayName>escaneamento estrutural</displayName>
+  </propertyDescription>
+  <propertyDescription Name="TechScannerEquipped">
+    <displayName>tecnoescaneamento</displayName>
+  </propertyDescription>
+</propertyDescriptions>

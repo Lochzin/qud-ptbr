@@ -1,0 +1,328 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quests Lang="pt-BR" Encoding="utf-8">
+  <quest ID="What's Eating the Watervine?" Name="O que Está Comendo a Vinha-d'água?" Accomplishment="Você resolveu o mistério da vinha-d'água mastigada e alertou os aldeões de Joppa sobre os Girsh." Hagiograph="No mês de =month= do ano de =year=, =name= caminhou sob os arcos de cromo, repeliu a turba de girshinhos e curou as lavouras murchas." Gospel="Na sangrenta Batalha de Pedra Vermelha, =name= enfrentou as forças combinadas de girshinhos e babuínos para libertar os aldeões de Joppa. Em honra =player.t's=, eles =spice:history.gospels.Celebration.LateSultanate.!random=.">
+    <step ID="Travel to Red Rock" Name="Viajar até Pedra Vermelha">
+      <text>Siga duas parasangas ao norte de Joppa até Pedra Vermelha.</text>
+    </step>
+    <step ID="Find the Vermin" Name="Encontrar a Praga">
+      <text>Encontre as criaturas que estão comendo a vinha-d'água de Joppa.</text>
+    </step>
+    <step ID="Get a Corpse" Name="Obter um Cadáver">
+      <text>Recolha o cadáver de uma das criaturas.</text>
+    </step>
+    <step ID="Return with the Corpse" Name="Voltar com o Cadáver">
+      <text>Volte a Joppa com o cadáver da praga da vinha-d'água.</text>
+    </step>
+  </quest>
+  <quest ID="Raising Indrix" Name="Erguendo Indrix" Hagiograph="Ó graça! =name= recuperou um caco de vidro negro de uma selva fervilhante e o devolveu ao bode mecânico cujos circuitos ele alimenta." Gospel="Vagando pela selva perto de Kyakukya, =name= sonhou orbitar uma estrela sombria e empilhar, em seu vasto disco de acreção, os blocos de construção do eu. Desde então, =name= guardou consigo um prisma triangular sem estrelas.">
+    <step ID="Find Mamon Souldrinker" Name="Encontrar Mamon Souldrinker">
+      <text>Viaje até a vila dos homens-bode e encontre Mamon Souldrinker.</text>
+    </step>
+    <step ID="Recover the Amaranthine Prism" Name="Recuperar o Prisma Amarantino">
+      <text>Devolva o prisma amarantino ao Guardião Indrix.</text>
+    </step>
+  </quest>
+  <quest ID="Fetch Argyve a Knickknack" Name="Buscar uma Bugiganga para Argyve" Accomplishment="Você buscou uma quinquilharia para um velho." Hagiograph="Dentro de um templo de água e vinha, =name= ensinou a um velho o valor do cromo." Gospel="=spice:elements.entity@elements[random].weddingConditions.!random|capitalize=, =name= selou a amizade com a Guilda dos Funileiros casando-se com Argyve.">
+    <step ID="Find a Knickknack" Name="Encontrar uma Bugiganga">
+      <text>Procure um artefato nas regiões ao redor de Joppa.</text>
+    </step>
+    <step ID="Return to Argyve" Name="Voltar a Argyve">
+      <text>Leve o artefato a Argyve.</text>
+    </step>
+  </quest>
+  <quest ID="Fetch Argyve Another Knickknack" Name="Buscar Outra Bugiganga para Argyve" Accomplishment="Você buscou outra quinquilharia para um velho." Hagiograph="À sombra do aço sob o Alto Sol de Sal, =name= ensinou a um velho o valor do cromo." Gospel="=spice:elements.entity@elements[random].weddingConditions.!random|capitalize=, =name= selou a amizade com a Guilda dos Funileiros casando-se com Argyve pela segunda vez.">
+    <step ID="Find Another Knickknack" Name="Encontrar Outra Bugiganga">
+      <text>Procure outro artefato nas regiões ao redor de Joppa.</text>
+    </step>
+    <step ID="Return to Argyve" Name="Voltar a Argyve">
+      <text>Volte a Argyve com o artefato.</text>
+    </step>
+  </quest>
+  <quest ID="Weirdwire Conduit... Eureka!" Name="Conduíte Weirdwire... Eureca!" Accomplishment="Com a sua ajuda, Argyve detectou um sinal estranho." Hagiograph="Sob os auspícios do pântano, =name= inventou o Conduíte Weirdwire e detectou um sinal oculto." Gospel="Numa oficina remota perto do oásis-povoado de Joppa, =name= e o aprendiz Argyve inventaram um aparelho que evocava a presença de tambores martelantes e fios escaldantes. Batizaram-no de Conduíte Weirdwire.">
+    <step ID="Find 200 Feet of Wire" Name="Encontrar 200 Pés de Fio">
+      <text>Procure 200 pés de fio nos rust wells, a leste de Joppa.</text>
+    </step>
+    <step ID="Return to Argyve" Name="Voltar a Argyve">
+      <text>Entregue o fio a Argyve.</text>
+    </step>
+  </quest>
+  <quest ID="A Canticle for Barathrum" Name="Um Cântico para Barathrum" Accomplishment="Você falou com os Barathrumites em seu enclave em Grit Gate." Hagiograph="=name= compôs e cantou um cântico para os ursos-espinho irênicos que vivem sob a terra." Gospel="Vagando pela selva a oeste, =name= encontrou um clã de urshiib realizando um ritual secreto. Por causa dos olhos em forma de disco =player.t's=, eles acolheram =name= em seu meio e lhe ensinaram seus segredos.">
+    <step ID="Travel to Grit Gate" Name="Viajar até Grit Gate">
+      <text>Viaje até o portão subterrâneo em ruínas a nordeste de Joppa.</text>
+    </step>
+    <step ID="Locate the Barathrumite Enclave" Name="Localizar o Enclave Barathrumite">
+      <text>Localize o enclave barathrumite dentro de Grit Gate</text>
+    </step>
+    <step ID="Speak with the Barathrumites" Name="Falar com os Barathrumites">
+      <text>Pergunte aos Barathrumites sobre o sinal estranho de Argyve.</text>
+    </step>
+  </quest>
+  <quest ID="A Signal in the Noise" Name="Um Sinal no Ruído" Accomplishment="Você falou com os Barathrumites em seu enclave em Grit Gate." Hagiograph="=name= compôs e cantou um cântico para os ursos-espinho irênicos que vivem sob a terra." Gospel="Vagando pela selva a oeste, =name= encontrou um clã de urshiib realizando um ritual secreto. Por causa dos olhos em forma de disco =player.t's=, eles acolheram =name= em seu meio e lhe ensinaram seus segredos.">
+    <step ID="Travel to Grit Gate" Name="Viajar até Grit Gate">
+      <text>Viaje até o portão subterrâneo em ruínas na selva ocidental.</text>
+    </step>
+    <step ID="Locate the Barathrumite Enclave" Name="Localizar o Enclave Barathrumite">
+      <text>Localize o enclave barathrumite dentro de Grit Gate</text>
+    </step>
+    <step ID="Speak with the Barathrumites" Name="Falar com os Barathrumites">
+      <text>Pergunte aos Barathrumites sobre o sinal estranho.</text>
+    </step>
+  </quest>
+  <quest ID="More Than a Willing Spirit" Name="Mais que um Espírito Disposto" Accomplishment="Você enfrentou Golgotha e mostrou sua bravura aos Barathrumites." Hagiograph="No mês de =month= do ano de =year=, =name= emergiu das calhas de lixo de Golgotha, vitorioso e banhado em gosma." Gospel="Vagando pela selva a oeste, =name= encontrou um clã de urshiib realizando um ritual secreto. Por causa da camada de gosma imunda =player.t's=, eles acolheram =name= em seu meio e lhe ensinaram seus segredos.">
+    <step ID="Travel to Golgotha" Name="Viajar até Golgotha">
+      <text>Viaje até a grande caverna Golgotha, ao norte de Grit Gate.</text>
+    </step>
+    <step ID="Find a Dysfunctional Waydroid" Name="Encontrar um Viadroide Defeituoso">
+      <text>Encontre um viadroide defeituoso entre as ruínas de Golgotha.</text>
+    </step>
+    <step ID="Repair the Waydroid" Name="Reparar o Viadroide">
+      <text>Repare o viadroide.</text>
+    </step>
+    <step ID="Return to Grit Gate" Name="Voltar a Grit Gate">
+      <text>Volte a Grit Gate com o viadroide e fale com os Barathrumites.</text>
+    </step>
+  </quest>
+  <quest ID="Decoding the Signal" Name="Decifrando o Sinal" Accomplishment="Você falou com o betilo no Templo da Rocha e decifrou o sinal misterioso." Hagiograph="Bravura! =name= mergulhou na boca de uma plataforma de gelo aberta e conversou com um betilo na língua sagrada." Gospel="Dentro de um bloco de gelo gigante, =name= selou a amizade com os Mecanimistas trocando votos sussurrados com um betilo faiscante.">
+    <step ID="Get Q Girl's Instructions onto the Data Disk" Name="Gravar as Instruções de Q Girl no Disco de Dados">
+      <text>Fale com Q Girl na oficina e peça que ela codifique no disco as instruções dela para o betilo.</text>
+    </step>
+    <step ID="Locate the Mechanimist Compound at Bethesda Susa" Name="Localizar o Complexo Mecanimista em Bethesda Susa">
+      <text>Viaje ao norte até a grande caverna Bethesda Susa e localize o templo Mecanimista.</text>
+    </step>
+    <step ID="Decode the Signal" Name="Decifrar o Sinal">
+      <text>Infiltre-se no complexo Mecanimista, aborde o betilo e decifre o sinal.</text>
+    </step>
+    <step ID="Return to Grit Gate" Name="Voltar a Grit Gate">
+      <text>Volte a Grit Gate e fale com Otho.</text>
+    </step>
+  </quest>
+  <quest ID="O Glorious Shekhinah!" Name="Ó Glorioso Shekhinah!" Accomplishment="Por recomendação de um prosélito, você visitou o bazar de mercadores e a grande catedral da Palafita dos Seis Dias." Hagiograph="=name= atravessou as salinas, ao norte e a oeste, até o bazar de mercadores e a grande catedral da Palafita dos Seis Dias. Ali, o povo das palafitas entoou hinos em honra do sultão." Gospel="Depois de atravessar as planícies vazias, =name= viajou até o bazar de mercadores e a catedral da Palafita dos Seis Dias. Ali fez amizade com os Mecanimistas e jogou um artefato no Poço Sagrado.">
+    <step ID="Make a Pilgrimage to the Six Day Stilt" Name="Peregrinar até a Palafita dos Seis Dias">
+      <text>Cruze o Grande Deserto de Sal para visitar o bazar de mercadores e a catedral Mecanimista, onde um prosélito lhe pediu que fizesse a oferenda de uma quinquilharia.</text>
+    </step>
+  </quest>
+  <quest ID="The Earl of Omonporch" Name="O Conde de Omonporch" Accomplishment="Você lidou com Asphodel e garantiu o terreno ao pé do Fuso." Hagiograph="No mês de =month= do ano de =year=, =name= nomeou Asphodel, a Bela, conde de Omonporch e Protetor do Fuso Gjaus." Gospel="Em =year=, =name= nomeou o administrador corrupto Asphodel conde e ministro de Omonporch. Ali, Asphodel decretou a prática de =spice:elements.entity@elements[random].practices.!random= em nome =player.t's=.">
+    <step ID="Travel to Omonporch" Name="Viajar até Omonporch">
+      <text>Viaje ao norte até o Fuso, em Omonporch.</text>
+    </step>
+    <step ID="Secure the Spindle" Name="Garantir o Fuso">
+      <text>Tome o controle do terreno sob o Fuso.</text>
+    </step>
+    <step ID="Return to Grit Gate" Name="Voltar a Grit Gate">
+      <text>Volte a Grit Gate para relatar seu êxito.</text>
+    </step>
+  </quest>
+  <quest ID="Grave Thoughts" Name="Pensamentos Graves">
+    <step ID="Investigate the Rumbling" Name="Investigar o Rumor">
+      <text>Acesse o mainframe e escaneie o xisto ao redor do enclave.</text>
+    </step>
+    <step ID="Speak to Otho" Name="Falar com Otho">
+      <text>Fale com Otho pelo interfone da sala do mainframe ou pessoalmente.</text>
+    </step>
+  </quest>
+  <quest ID="A Call to Arms" Name="Um Chamado às Armas" Accomplishment="Você defendeu com bravura Grit Gate de um ataque dos Putus Templar." Hagiograph="=name= arremessou um batalhão de Filhos e Filhas através de um mainframe gigante, banhando o templo ao redor de vidro e gálio." Gospel="No mês de =month= do ano de =year=, =name= obteve uma vitória decisiva contra as forças Templar combinadas na sangrenta Batalha de Grit Gate. Grit Gate ficou tão devastada por gálio quente e vidro estilhaçado que foi rebatizada de Cemitério de Otho.">
+    <step ID="Prepare Defenses" Name="Preparar as Defesas">
+      <text>Energize os postos de laser, energize os projetores de força, faça overclock dos cromezinhos e ative Rodanis Y em preparação para o ataque dos Putus Templar.</text>
+    </step>
+    <step ID="Defend Grit Gate" Name="Defender Grit Gate">
+      <text>Defenda Grit Gate de seus agressores.</text>
+    </step>
+  </quest>
+  <quest ID="The Assessment" Name="A Avaliação">
+    <step ID="Speak to Otho" Name="Falar com Otho">
+      <text>Fale com Otho para avaliar as perdas sofridas no ataque.</text>
+    </step>
+  </quest>
+  <quest ID="Pax Klanq, I Presume?" Name="Pax Klanq, Presumo?" Accomplishment="Você percorreu a Trilha de Coral e convenceu Pax Klanq, prodígio cogumelo, a fabricar uma bateria projetada por Q Girl." Hagiograph="No vazio do espaço, =name=, o Pedreiro, construiu uma Trilha de Coral de tijolos estelares e conversou com um cogumelo na língua sagrada." Gospel="Numa catedral extradimensional feita de coral e carne de fungo, =name= selou a relação com os fungos casando-se com Pax Klanq.">
+    <step ID="Get Q Girl's Blueprints for the Climber" Name="Obter as Plantas do Escalador com Q Girl">
+      <text>Obtenha as plantas do escalador para entregar a Pax Klanq.</text>
+    </step>
+    <step ID="Seek the Heart of the Rainbow" Name="Buscar o Coração do Arco-Íris">
+      <text>Decifre a primeira parte do enigma.</text>
+    </step>
+    <step ID="Eat the God's Flesh" Name="Comer a Carne do Deus">
+      <text>Decifre a segunda parte do enigma.</text>
+    </step>
+    <step ID="Follow the Coral Path" Name="Seguir a Trilha de Coral">
+      <text>Decifre a terceira parte do enigma.</text>
+    </step>
+    <step ID="Convince Pax Klanq to Construct the Climber" Name="Convencer Pax Klanq a Construir o Escalador">
+      <text>Faça Pax Klanq concordar em fabricar o escalador a partir do projeto de Q Girl.</text>
+    </step>
+    <step ID="Return to Grit Gate" Name="Voltar a Grit Gate">
+      <text>Volte a Grit Gate e fale com Barathrum.</text>
+    </step>
+  </quest>
+  <quest ID="Petals on the Wind" Name="Pétalas ao Vento" Accomplishment="A pedido de uma pária hindren, você viajou até a vila oculta de Bey Lah para investigar um mistério." Hagiograph="O benevolente =name= concordou em intervir nos assuntos do prado a pedido de uma pária do povo-cervo. O sultão reina com bondade!" Gospel="Ao =spice:time.partsOfDay.!random=, sob um céu =spice:commonPhrases.strange.!random.article= e campestre, os hindren de Bey Lah viram no horizonte uma imagem que parecia um grande espelho. Era =name=, e quando chegou, os hindren ergueram um monumento em sua homenagem e passaram a chamar =player.objective= de Kendren do Espelho.">
+    <step ID="Investigate Bey Lah" Name="Investigar Bey Lah">
+      <text>Viaje até a vila oculta de Bey Lah e investigue os problemas de lá.</text>
+    </step>
+  </quest>
+  <quest ID="Find Eskhind" Name="Encontrar Eskhind" Accomplishment="Você encontrou a pária hindren Eskhind e suas irmãs dentro de uma árvore oca." Hagiograph="Lembrai! =name= repreendeu a pária Eskhind por fugir ao seu destino. Desde então ela foi conhecida como Eskhind, a Mansa." Gospel="No mês de =month= do ano de =year=, =name= foi desafiado pela acusada Eskhind para um duelo pelo paradeiro da herança hindren Kindrish. =name= venceu e persuadiu Eskhind a voltar a Bey Lah.">
+    <step ID="Find Eskhind" Name="Encontrar Eskhind">
+      <text>Encontre Eskhind e recupere Kindrish.</text>
+    </step>
+    <step ID="Speak to Warden Neelahind" Name="Falar com o Guardião Neelahind">
+      <text>Fale com o Guardião Neelahind, que era amigo próximo de Eskhind.</text>
+    </step>
+    <step ID="Deliver News of Eskhind" Name="Levar Notícias de Eskhind">
+      <text>Fale com Keh levando notícias de Eskhind.</text>
+    </step>
+  </quest>
+  <quest ID="Love and Fear" Name="Amor e Medo" Accomplishment="Você encontrou e devolveu um poema de amor descartado." Hagiograph="Quão inspiradora é a presença de =name=, que de tal modo redimiu Eskhind, a Mansa, que ela buscou a mão do maior campeão de Bey Lah!" Gospel="No cerne queimado de um toco de árvore, =name= selou a amizade com os hindren de Bey Lah casando-se com Eskhind e com o Guardião Neelahind.">
+    <step ID="Rescue an Imperiled Love" Name="Salvar um Amor em Perigo">
+      <text>Intervenha antes que o destino dos amantes seja selado.</text>
+    </step>
+    <step ID="Return the Love Sonnet" Name="Devolver o Soneto de Amor">
+      <text>Entregue a folha de papel amassada ao seu autor ou ao destinatário.</text>
+    </step>
+  </quest>
+  <quest ID="Kith and Kin" Name="Parentes e Aderentes" Accomplishment="Para o bem ou para o mal do destino de Bey Lah, você resolveu o mistério do desaparecimento de Kindrish e ajudou o Guardião Neelahind a fazer justiça." Hagiograph="Salvador sagrado! =name= trouxe paz e prosperidade ao povo-cervo atribulado do prado de Bey Lah." Gospel="Agindo contra ladrões e as autoridades que os empoderam, =name= conduziu uma investigação na vila de Bey Lah. Graças ao engenho =spice:elements.entity@elements[random].adjectives.!random= =player.t's=, o Guardião Neelahind pôde fazer justiça como se deve.">
+    <step ID="Brief Warden Neelahind" Name="Informar o Guardião Neelahind">
+      <text>Conte ao Guardião de Bey Lah sobre a natureza controversa do roubo de Kindrish.</text>
+    </step>
+    <step ID="Discover all the evidence" Name="Descobrir todas as provas">
+      <text>Descubra todas as provas que possam levar ao ladrão.</text>
+    </step>
+    <step ID="Accuse the thief" Name="Acusar o ladrão">
+      <text>Fale com o Guardião Neelahind levando as provas do ocorrido e acuse o ladrão que levou Kindrish.</text>
+    </step>
+  </quest>
+  <quest ID="The Buried Watchers" Name="Os Vigias Sepultados" Accomplishment="Você visitou um grupo de mopango que habita a Tumba." Hagiograph="Nas profundezas da Tumba dos Devoradores, em Omonporch, =name= tropeçou num clã de mopango que realizava um ritual secreto. O clã aceitou o sultão em seu seio e lhe ensinou seus segredos." Gospel="Nas profundezas da Tumba dos Devoradores, em Omonporch, =name= tropeçou num clã de mopango que realizava um ritual secreto. O clã aceitou o =sultanTerm= em seu seio e lhe ensinou seus segredos.">
+    <step ID="Visit the Mopango Settlement in the Tomb of the Eaters" Name="Visitar o Assentamento Mopango na Tumba dos Devoradores">
+      <text>Encontre Vivira, uma torreta amistosa nas catacumbas do noroeste, e diga que Zothom o enviou.</text>
+    </step>
+  </quest>
+  <quest ID="Fraying Favorites" Name="Favoritos Desgastados">
+    <step ID="Talk to Lebah" Name="Falar com Lebah">
+      <text>Pergunte a Lebah sobre o encontro com o dispositivo repulsivo.</text>
+    </step>
+    <step ID="Recover the Repulsive Device" Name="Recuperar o Dispositivo Repulsivo">
+      <text>Localize k-Goninon nas Catacumbas do Povo e recupere o dispositivo repulsivo.</text>
+    </step>
+    <step ID="Speak with the Watchers" Name="Falar com os Vigias">
+      <text>Pergunte aos vigias mopango Dadogom, Doyoba, Gyamyo e Yona sobre o dispositivo repulsivo.</text>
+    </step>
+    <step ID="Use the Repulsive Device" Name="Usar o Dispositivo Repulsivo">
+      <text>Escolha a melhor forma de usar o dispositivo repulsivo.</text>
+    </step>
+  </quest>
+  <quest ID="Tomb of the Eaters" Name="Tumba dos Devoradores" Accomplishment="Você voltou da Tumba dos Devoradores após desativar com sucesso o campo magnético do Fuso.">
+    <step ID="Recover the Mark of Death" Name="Recuperar a Marca da Morte">
+      <text>Recupere o sigilo perdido que os Devoradores usavam para marcar seus mortos.</text>
+    </step>
+    <step ID="Inscribe the Mark" Name="Inscrever a Marca">
+      <text>Tatue a marca no seu corpo.</text>
+    </step>
+    <step ID="Enter the Tomb of the Eaters" Name="Entrar na Tumba dos Devoradores">
+      <text>Consiga entrar na Tumba lacrada.</text>
+    </step>
+    <step ID="Ascend the Tomb and Cross into Brightsheol" Name="Subir a Tumba e Cruzar para Brightsheol">
+      <text>Suba a Tumba e encontre a câmara funerária de Resheph. De lá, descubra um meio de viajar a Brightsheol.</text>
+    </step>
+    <step ID="Disable the Spindle's Magnetic Field" Name="Desativar o Campo Magnético do Fuso">
+      <text>Acesse a unidade de controle do Fuso e desligue o campo.</text>
+    </step>
+    <step ID="Return to Grit Gate" Name="Voltar a Grit Gate">
+      <text>Volte a Grit Gate e fale com Barathrum.</text>
+    </step>
+  </quest>
+  <quest ID="Landing Pads" Name="Plataformas de Pouso">
+    <step ID="Consult Settlements" Name="Consultar os Assentamentos">
+      <text>Convença os líderes de pelo menos três assentamentos a abrigar os slynth.</text>
+    </step>
+    <step ID="Sanctuary Candidates" Name="Candidatos a Santuário">
+      <text>Estas facções concordaram em hospedar os slynth.</text>
+    </step>
+    <step ID="Bid the Slynth to Choose" Name="Pedir aos Slynth que Escolham">
+      <text>Diga a Thah que reúna os slynth e tome uma decisão.</text>
+    </step>
+  </quest>
+  <quest ID="Return to the Hydropon" Name="Voltar ao Hydropon">
+    <step ID="Return to the Hydropon" Name="Voltar ao Hydropon">
+      <text>Quando os slynth chegarem ao novo lar, fale com Thah no hydropon.</text>
+    </step>
+  </quest>
+  <quest ID="If, Then, Else" Name="Se, Então, Senão" Accomplishment="Você ajudou Chavvah, a Árvore da Vida, a completar o ritual do -senão e a cortar para sempre um de seus sinos de entidade." Hagiograph="Beleza na subtração! O podador =name= talhou a Árvore da Vida numa forma mais estética." Gospel="Agindo de acordo com as muitas vontades da Árvore da Vida, =name= levou uma pedra de trânsito ao brilhante Soft sob o tronco de Chavvah. Ali, realizou um ritual secreto e voltou à superfície para sempre transformado.">
+    <step ID="Gather Tau's Chime" Name="Reunir o Sino de Tau">
+      <text>Recupere o sino de Tau do galho dela no keter.</text>
+    </step>
+    <step ID="Go to the Bottom of Taproot" Name="Descer ao Fundo da Taproot">
+      <text>Desça pela raiz-mestra de Chavvah até o fim dela, a 40 estratos de profundidade.</text>
+    </step>
+    <step ID="Reunite Tau with Her Chime" Name="Reunir Tau com o Seu Sino">
+      <text>Toque o sino dela na Taproot e conclua o ritual do -senão.</text>
+    </step>
+    <step ID="Return to the Keter" Name="Voltar ao Keter">
+      <text>Volte ao keter e fale com Dyvvrach.</text>
+    </step>
+  </quest>
+  <quest ID="The Golem" Name="O Golem" Accomplishment="">
+    <step ID="Soup" Name="Obter o Fluido Sanguíneo">
+      <text>Leve 20 dracmas de sopa primordial a Pax Klanq.</text>
+    </step>
+    <step ID="Body" Name="Escolher um Corpo">
+      <text>Forneça um seguidor de nível 30 ou mais.</text>
+    </step>
+    <step ID="Catalyst" Name="Escolher um Catalisador">
+      <text>Forneça 3 dracmas de um líquido puro.</text>
+    </step>
+    <step ID="Atzmus" Name="Escolher um Atzmus">
+      <text>Forneça o membro de uma criatura.</text>
+    </step>
+    <step ID="Armament" Name="Escolher um Armamento">
+      <text>Forneça uma arma de zetacromo.</text>
+    </step>
+    <step ID="Incantation" Name="Escolher uma Invocação">
+      <text>Forneça uma entrada da sua cronologia.</text>
+    </step>
+    <step ID="Hamsa" Name="Escolher uma Hamsa">
+      <text>Forneça um item que pese 5 lb ou menos.</text>
+    </step>
+    <step ID="Power" Name="Adquirir uma Fonte de Energia da Ascensão">
+      <text>Forneça 3 dracmas de fluxo de nêutrons ou encontre outra fonte de energia.</text>
+    </step>
+  </quest>
+  <quest ID="We Are Starfreight" Name="Somos Starfreight">
+    <step ID="Barathrum" Name="Preparar-se para Ascender">
+      <text>Coloque Barathrum no golem.</text>
+    </step>
+    <step ID="Ascend" Name="Ascender">
+      <text>Acione os mecanismos de ascensão do Fuso.</text>
+    </step>
+  </quest>
+  <quest ID="Reclamation" Name="Recuperação">
+    <property Name="MessageLeaving">
+      Abandonar o campo de batalha pode dar tempo aos Templar para se reagruparem e causar mais baixas entre os Barathrumites. Prosseguir?
+      </property>
+    <property Name="MessageArrival">
+      {{m|ULLLLLLLLLLLLQ!}}
+      
+      O gemido dolorido do mundo, dos nefilins, ressoa, e seu corpo pulsa no ar elétrico!
+      
+      Ele chegou, {{R|=direction=}}.
+      </property>
+    <property Name="MessageArrivalSuper">
+      {{m|QQQYQQQYQQQYQQQYQQQ!}}
+
+      Ejeções de explosão estelar chovem em fitas ardentes, e seu corpo quase é reduzido a nada pelos gemidos indizíveis do universo primordial!
+
+      =name= desce, {{R|=direction=}}.
+      </property>
+    <step ID="Warleader1" Name="Derrotar =name=">
+      <text>Elimine a ameaça do chefe de guerra Templar no perímetro de Omonporch.</text>
+    </step>
+    <step ID="Warleader2" Name="Derrotar =name=">
+      <text>Elimine a ameaça do chefe de guerra Templar no perímetro de Omonporch.</text>
+    </step>
+    <step ID="Warleader3" Name="Derrotar =name=">
+      <text>Elimine a ameaça do chefe de guerra Templar no perímetro de Omonporch.</text>
+    </step>
+    <step ID="Warleader4" Name="Derrotar =name=">
+      <text>Elimine a ameaça do chefe de guerra Templar no perímetro de Omonporch.</text>
+    </step>
+    <step ID="Nephal" Name="Besta Rastejante">
+      <text>Elimine a ameaça de =name=.</text>
+    </step>
+  </quest>
+</quests>

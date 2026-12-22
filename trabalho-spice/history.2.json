@@ -1,0 +1,631 @@
+{
+  "history": {
+    "regions=": {
+      "names": [
+        "=name=",
+        "=^:namesWithFlair.!random="
+      ],
+      "namesWithFlair": [
+        "Pináculo de =basename=",
+        "o Povoado de =basename=",
+        "o Santuário de =basename=",
+        "Campanário de =basename=",
+        "Malha de =basename=",
+        "Novo(a) =basename=",
+        "Velho(a) =basename=",
+        "Gruta de =basename=",
+        "Caverna de =basename=",
+        "Covil de =basename=",
+        "Vale Oco de =basename=",
+        "Duna de =basename=",
+        "Emaranhado de =basename=",
+        "Lamaçal de =basename=",
+        "Nó de =basename="
+      ],
+      "terrain": {
+        "Saltdunes": {
+          "over": [
+            "sobre as planícies",
+            "sob rajadas de sal envenenado",
+            "soterrado sob as dunas crescentes"
+          ]
+        },
+        "Tremblezone": {
+          "over": [
+            "sobre as planícies",
+            "sob rajadas de sal envenenado",
+            "soterrado sob as dunas crescentes"
+          ]
+        },
+        "Saltmarsh": {
+          "over": [
+            "envolto em vagalumes",
+            "emaranhado em algas-salmoura",
+            "nas águas paradas do brejo"
+          ],
+          "creatureRegionAdjective": [
+            "do brejo",
+            "da salmoura",
+            "de nenúfar",
+            "de clareira",
+            "de lama",
+            "de água salgada",
+            "de junco"
+          ],
+          "creatureRegionNoun": [
+            "morador do brejo",
+            "caçador da salmoura",
+            "comedor de nenúfares",
+            "comedor de brejo",
+            "comedor de lama"
+          ],
+          "creatureAlteredLocale": [
+            "o brejo"
+          ],
+          "creatureAlteredCast": [
+            "um aspecto salobro"
+          ],
+          "baseColor": [
+            "y",
+            "w",
+            "g"
+          ],
+          "pluralRegionName": [
+            "brejos"
+          ],
+          "regionCrop": [
+            "vinhas-d'água"
+          ]
+        },
+        "Watervine": {
+          "over": [
+            "envolto em vagalumes",
+            "emaranhado em algas-salmoura",
+            "nas águas paradas do brejo"
+          ]
+        },
+        "DesertCanyon": {
+          "over": [
+            "no fundo de uma fenda da terra",
+            "sob a sombra labiríntica",
+            "aninhado no xisto que se esfarela"
+          ],
+          "creatureRegionAdjective": [
+            "de cânion",
+            "de vala",
+            "de vale",
+            "de penhasco",
+            "de garganta"
+          ],
+          "creatureRegionNoun": [
+            "morador de garganta",
+            "comedor de xisto",
+            "penhascano",
+            "escalador de encosta",
+            "erosionista"
+          ],
+          "creatureAlteredLocale": [
+            "os cânions"
+          ],
+          "creatureAlteredCast": [
+            "um aspecto xistoso"
+          ],
+          "baseColor": [
+            "y",
+            "y",
+            "w",
+            "w",
+            "r"
+          ],
+          "pluralRegionName": [
+            "cânions do deserto"
+          ],
+          "regionCrop": [
+            "maçãs-estrela"
+          ]
+        },
+        "Hills": {
+          "over": [
+            "aninhado entre as colinas salpicadas de sal",
+            "em um vale fendido",
+            "iluminado pelo alto sol de sal"
+          ],
+          "creatureRegionAdjective": [
+            "de colina",
+            "de montículo",
+            "de sol",
+            "de pedra",
+            "de rocha",
+            "de morro"
+          ],
+          "creatureRegionNoun": [
+            "comedor de cal",
+            "morador de colinas",
+            "tostador de sol",
+            "comedor de pedra",
+            "filho das colinas"
+          ],
+          "creatureAlteredLocale": [
+            "as colinas"
+          ],
+          "creatureAlteredCast": [
+            "um aspecto pedregoso"
+          ],
+          "baseColor": [
+            "y",
+            "w",
+            "Y"
+          ],
+          "pluralRegionName": [
+            "colinas"
+          ],
+          "regionCrop": [
+            "maçãs-estrela"
+          ]
+        },
+        "Flowerfields": {
+          "over": [
+            "sobre o solo prismático",
+            "em um prado de madressilva",
+            "pela estepe coberta de pétalas"
+          ]
+        },
+        "Jungle": {
+          "over": [
+            "escondido pelo dossel sufocante",
+            "estrangulado pelas raízes até a terra",
+            "ecoando os pios dos macacos contra suas paredes cromadas"
+          ]
+        },
+        "DeepJungle": {
+          "over": [
+            "escondido pelo dossel sufocante",
+            "envolto no labirinto de raízes",
+            "dentro de um feixe de nimbo escavado"
+          ]
+        },
+        "RiverSvy": {
+          "over": [
+            "inundado pelas enxurradas do Svy",
+            "apodrecido pela água salgada",
+            "sob as carcaças cromadas dos gigantes"
+          ]
+        },
+        "Water": {
+          "over": [
+            "inundado pelas enxurradas do rio",
+            "apodrecido pela água salgada",
+            "sob as carcaças cromadas dos gigantes"
+          ]
+        },
+        "Fungal": {
+          "over": [
+            "dentro de uma nebulosa de esporos",
+            "por riachos de sopa primordial",
+            "sob um caleidoscópio de cogumelos"
+          ]
+        },
+        "BananaGrove": {
+          "over": [
+            "inundado pelas enxurradas do rio",
+            "apodrecido pela água salgada",
+            "sob as carcaças cromadas dos gigantes"
+          ]
+        },
+        "LakeHinnom": {
+          "over": [
+            "florescendo de algas",
+            "entremeado de dedos de coral",
+            "por um leito poroso de esponja"
+          ]
+        },
+        "PalladiumReef": {
+          "over": [
+            "sob a treliça coberta de pólipos",
+            "entremeado de dedos de coral",
+            "plissado ao labirinto de coral"
+          ]
+        },
+        "MoonStair": {
+          "over": [
+            "pelo labirinto de cristal",
+            "cercado por poças de estática morna",
+            "em uma clareira de mármore negro",
+            "envolto pelo zumbido"
+          ]
+        },
+        "Ruins": {
+          "over": [
+            "sob um arco cromado",
+            "por nós de ferrugem trançada",
+            "sepultado em um sarcófago de circuitos"
+          ]
+        },
+        "BaroqueRuins": {
+          "over": [
+            "sob uma balaustrada de cristaço",
+            "sobre as cornijas de orquídeas-estrela",
+            "atrás de um friso enigmático",
+            "sepultado em um sarcófago de circuitos"
+          ]
+        },
+        "Mountains": {
+          "over": [
+            "no alto de uma fortaleza elevada",
+            "contemplando a selva envenenada",
+            "talhado no calcário"
+          ]
+        },
+        "OpalDuskwaters": {
+          "over": [
+            "inundado pelas enxurradas do Opal",
+            "apodrecido pela água salgada",
+            "sob as carcaças cromadas dos gigantes"
+          ]
+        },
+        "RiverOpal": {
+          "over": [
+            "inundado pelas enxurradas do Opal",
+            "apodrecido pela água salgada",
+            "sob as carcaças cromadas dos gigantes"
+          ]
+        },
+        "RiverYonth": {
+          "over": [
+            "inundado pelas enxurradas do Yonth",
+            "apodrecido pela água salgada",
+            "sob as carcaças cromadas dos gigantes"
+          ]
+        },
+        "MountainStream": {
+          "over": [
+            "inundado por enxurradas aluviais",
+            "apodrecido pela água salgada",
+            "sob as carcaças cromadas dos gigantes"
+          ]
+        },
+        "RustWell": {
+          "over": [
+            "sob um arco cromado",
+            "por nós de ferrugem trançada",
+            "sepultado em um sarcófago de circuitos"
+          ]
+        }
+      },
+      "government": {
+        "@types": [
+          "city-states",
+          "precincts",
+          "districts",
+          "quarters",
+          "provinces",
+          "city-states",
+          "city-states"
+        ],
+        "city-states": {
+          "name": [
+            "autarquia",
+            "república",
+            "cidade-estado",
+            "monarquia",
+            "aristocracia",
+            "oligarquia",
+            "democracia",
+            "teocracia"
+          ],
+          "nameArticle": "a",
+          "of": "de"
+        },
+        "precincts": {
+          "name": [
+            "precinto"
+          ],
+          "nameArticle": "",
+          "of": ""
+        },
+        "districts": {
+          "name": [
+            "distrito"
+          ],
+          "nameArticle": "",
+          "of": ""
+        },
+        "quarters": {
+          "name": [
+            "quarteirão"
+          ],
+          "nameArticle": "",
+          "of": ""
+        },
+        "provinces": {
+          "name": [
+            "província"
+          ],
+          "nameArticle": "",
+          "of": ""
+        }
+      },
+      "topology": {
+        "@types": [
+          "random"
+        ],
+        "random": {}
+      },
+      "organizingPrinciple": {
+        "@types": [
+          "function",
+          "wealth",
+          "profession",
+          "function",
+          "religion"
+        ],
+        "profession": {
+          "name": "profession",
+          "@types": [
+            "=spice:professions.@random="
+          ],
+          "generic": {
+            "thingsTheyDid": [
+              "=spice:professions.entity@organizingPrincipleType.plural= exerciam seu ofício em isolamento",
+              "=spice:professions.entity@organizingPrincipleType.plural= se reuniam para exercer sua arte"
+            ]
+          },
+          "_staticfailureredirect": "spice.history.regions.organizingPrinciple.profession.generic.thingsTheyDid.!random"
+        },
+        "function": {
+          "@types": [
+            "gardens",
+            "pools",
+            "museums",
+            "college",
+            "waste",
+            "consulate",
+            "market",
+            "forums",
+            "residential",
+            "theaters",
+            "food storage",
+            "pipe hub",
+            "prison",
+            "barracks",
+            "temple",
+            "tavern"
+          ],
+          "gardens": {
+            "titles": [
+              "jardim",
+              "arboreto",
+              "pomar"
+            ],
+            "thingsTheyDid": [
+              "os Devoradores admiravam sua flora estranha"
+            ]
+          },
+          "pools": {
+            "titles": [
+              "lago",
+              "nascente",
+              "lagoa"
+            ],
+            "thingsTheyDid": [
+              "poças tranquilas acalmavam o coração dos Devoradores"
+            ]
+          },
+          "museums": {
+            "titles": [
+              "museu",
+              "biblioteca"
+            ],
+            "thingsTheyDid": [
+              "obras de arte eram colecionadas e estimadas"
+            ]
+          },
+          "college": {
+            "titles": [
+              "colégio",
+              "liceu",
+              "seminário"
+            ],
+            "thingsTheyDid": [
+              "os Devoradores realizavam seus estudos enigmáticos"
+            ]
+          },
+          "waste": {
+            "titles": [
+              "descarte",
+              "lixo",
+              "escória"
+            ],
+            "thingsTheyDid": [
+              "o lixo era armazenado, compactado e atomizado"
+            ]
+          },
+          "consulate": {
+            "titles": [
+              "consulado",
+              "embaixada"
+            ],
+            "thingsTheyDid": [
+              "Devoradores comungavam com culturas mais estranhas que a deles"
+            ]
+          },
+          "market": {
+            "titles": [
+              "mercado"
+            ],
+            "thingsTheyDid": [
+              "curiosidades trocavam de mãos enluvadas"
+            ]
+          },
+          "forums": {
+            "titles": [
+              "fórum"
+            ],
+            "thingsTheyDid": [
+              "disputas e duelos verbais eram travados"
+            ]
+          },
+          "residential": {
+            "titles": [
+              "casa",
+              "moradia"
+            ],
+            "thingsTheyDid": [
+              "os Devoradores moravam e sonhavam"
+            ]
+          },
+          "theaters": {
+            "titles": [
+              "teatro",
+              "hipódromo",
+              "odeão",
+              "coliseu",
+              "ginásio"
+            ],
+            "thingsTheyDid": [
+              "atores encenavam seus roteiros cósmicos"
+            ]
+          },
+          "food storage": {
+            "titles": [
+              "celeiro",
+              "silo"
+            ],
+            "thingsTheyDid": [
+              "o trigo murchava devagar"
+            ]
+          },
+          "pipe hub": {
+            "titles": [
+              "cano",
+              "sistema hidráulico",
+              "canal"
+            ],
+            "thingsTheyDid": [
+              "um labirinto de canos transportava os bens dos Devoradores"
+            ]
+          },
+          "prison": {
+            "titles": [
+              "prisão"
+            ],
+            "thingsTheyDid": [
+              "alguns infelizes eram marginalizados e esquecidos"
+            ]
+          },
+          "barracks": {
+            "titles": [
+              "quartel",
+              "guarnição"
+            ],
+            "thingsTheyDid": [
+              "soldados marchavam ao som dos lamentos dos caídos"
+            ]
+          },
+          "temple": {
+            "titles": [
+              "templo",
+              "santuário",
+              "tabernáculo"
+            ],
+            "thingsTheyDid": [
+              "os Devoradores faziam oferendas a deuses estranhos"
+            ]
+          },
+          "tavern": {
+            "titles": [
+              "bar",
+              "taverna",
+              "clube"
+            ],
+            "thingsTheyDid": [
+              "dados eram lançados e narizes eram esnobados"
+            ]
+          }
+        },
+        "wealth": {
+          "@types": [
+            "poor",
+            "middle-class",
+            "rich"
+          ],
+          "poor": {
+            "titles": [
+              "cortiço",
+              "gueto",
+              "bairro pobre"
+            ],
+            "titleArticle": "o",
+            "thingsTheyDid": [
+              "os pobres se amontoavam e sonhavam",
+              "chapas de metal eram fincadas em estacas para abrigar os pobres"
+            ]
+          },
+          "middle-class": {
+            "titles": [
+              "sítio",
+              "poleiro",
+              "bairro"
+            ],
+            "titleArticle": "o",
+            "thingsTheyDid": [
+              "as classes médias passeavam e zombavam",
+              "ruas se cruzavam em ângulos retos"
+            ]
+          },
+          "rich": {
+            "titles": [
+              "mansão",
+              "salão",
+              "palácio",
+              "solar",
+              "castelo"
+            ],
+            "titleArticle": "",
+            "thingsTheyDid": [
+              "os ricos se trancavam em torres altas",
+              "os ricos erguiam monumentos opulentos a si mesmos"
+            ]
+          }
+        },
+        "religion": {
+          "@types": [
+            "=spice:elements.@random=",
+            "=spice:elements.@random=",
+            "=spice:elements.@random=",
+            "=spice:elements.@random=",
+            "=spice:elements.@random=",
+            "=spice:elements.@random=",
+            "=spice:elements.@random=",
+            "=spice:elements.@random=",
+            "=spice:elements.@random=",
+            "sultans",
+            "godless",
+            "godless",
+            "godless"
+          ],
+          "sultans": {
+            "nouns": [
+              "sultão"
+            ],
+            "thingsTheyDid": [
+              "os Devoradores canonizavam sultões do passado e cantavam seus louvores"
+            ]
+          },
+          "godless": {
+            "thingsTheyDid": [
+              "os Devoradores cuspiam nos santuários dos deuses"
+            ]
+          },
+          "generic": {
+            "thingsTheyDid": [
+              "os Devoradores santificavam =spice.entity:orgPrincipleStash=",
+              "os Devoradores exaltavam a natureza divina de =spice.entity:orgPrincipleStash="
+            ]
+          },
+          "_staticfailureredirect": "spice.history.regions.organizingPrinciple.religion.generic.thingsTheyDid.!random"
+        }
+      }
+    }
+  }
+}

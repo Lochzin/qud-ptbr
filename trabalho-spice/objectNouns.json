@@ -1,0 +1,20 @@
+{
+  "objectNouns=": [
+    "=spice:geometricPatterns.!random=",
+    "=spice:itemTypes.!random.!random=",
+    "=spice:commonPhrases.hearth.!random=",
+    "=spice:commonPhrases.ghost.!random=",
+    "=spice:commonPhrases.shire.!random=",
+    "=spice:commonPhrases.wagon.!random=",
+    "=spice:instancesOf.tinyBodyPart.!random=",
+    "=spice:instancesOf.sandOrSalt.!random=",
+    "=spice:elements.!random.nouns.!random=",
+    "=spice:elements.!random.nouns.!random=",
+    "=spice:professions.!random.singular=",
+    "=spice:professions.!random.guildhall=",
+    "=spice:commonPhrases.farm.!random=",
+    "=spice:commonPhrases.kin.!random=",
+    "=spice:commonPhrases.shrine.!random=",
+    "=spice:commonPhrases.mug.!random="
+  ]
+}

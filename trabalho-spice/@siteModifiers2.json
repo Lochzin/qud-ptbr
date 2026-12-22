@@ -1,0 +1,10 @@
+{
+  "@siteModifiers2=": [
+    "basicColors",
+    "ordinal",
+    "anatomicalLocation",
+    "2Dshapes",
+    "3Dshapes",
+    "metals"
+  ]
+}

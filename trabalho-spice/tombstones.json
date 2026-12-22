@@ -1,0 +1,276 @@
+{
+  "tombstones=": {
+    "intro": [
+      "Aqui Jaz",
+      "Descanse em Paz",
+      "Aqui Repousa",
+      "Aqui Jaz o Corpo de",
+      "Aqui Repousa o Corpo de",
+      "Em Memória de",
+      "Em Amorosa Memória de"
+    ],
+    "genericUrnIntro": [
+      "Em Memória de",
+      "Em Amorosa Memória de",
+      "Sonhe em Paz",
+      "Aqui Jazem os Restos de"
+    ],
+    "barathrumiteUrnIntro": [
+      "Em Memória de",
+      "Em Amorosa Memória de",
+      "Sonhe em Paz",
+      "Aqui Jazem os Restos de"
+    ],
+    "ydFreeholderUrnIntro": [
+      "Aqui Repousa na Luz dos Amigos",
+      "Repouse com os Amigos",
+      "Sob este Recife Jaz",
+      "Sonhe à Luz de Nossa Freehold",
+      "=^:genericUrnIntro.!random=",
+      "=^:genericUrnIntro.!random=",
+      "=^:genericUrnIntro.!random=",
+      "=^:genericUrnIntro.!random="
+    ],
+    "eaterUrnIntro": [
+      "Aqui Repousa na Luz de Gjaus",
+      "Aqui, Abrigado(a) sob Gjaus, Está",
+      "Em Memória de",
+      "Repouse na Luz de Gjaus",
+      "Em Amorosa Memória de",
+      "Sonhe em Paz",
+      "Sonhe na Luz de Gjaus"
+    ],
+    "urnIntroByFaction": {
+      "Eater": "=spice:tombstones.eaterUrnIntro.!random=",
+      "YdFreehold": "=spice:tombstones.ydFreeholderUrnIntro.!random=",
+      "Barathrumites": "=spice:tombstones.barathrumiteUrnIntro.!random=",
+      "generic": "=spice:tombstones.genericUrnIntro.!random=",
+      "_failureredirect": "spice.tombstones.urnIntroByFaction.generic"
+    },
+    "cryptIntroSingular": [
+      "Aqui Repousa =maybeFamilyCognomen=",
+      "Aqui Jaz =maybeFamilyCognomen=",
+      "Dentro Jaz =maybeFamilyCognomen=",
+      "Dentro Repousa =maybeFamilyCognomen=",
+      "Aqui, Abrigado(a) sob Gjaus, Está =maybeFamilyCognomen="
+    ],
+    "cryptIntroPlural": [
+      "Aqui Repousam =maybeFamilyCognomen=",
+      "Aqui Jazem =maybeFamilyCognomen=",
+      "Dentro Jazem =maybeFamilyCognomen=",
+      "Dentro Repousam =maybeFamilyCognomen=",
+      "Aqui, Abrigados sob Gjaus, Estão =maybeFamilyCognomen="
+    ],
+    "cryptPlaque": {
+      "familyTitleSingular": [
+        "=familyName=",
+        "O(A) =spice:commonPhrases.familySingular.!random= de =familyName=",
+        "O(A) =spice:commonPhrases.familySingular.!random= =familyName=",
+        "A Família de =familyName=",
+        "A Família =familyName="
+      ],
+      "familyTitlePlural": [
+        "Os(As) =spice:commonPhrases.familyPlural.!random= de =familyName=",
+        "Os(As) =spice:commonPhrases.familyPlural.!random= =familyName="
+      ],
+      "tutor": {
+        "cognomenNoun": "=spice:instancesOf.tutor.!random=",
+        "familyCognomen": [
+          "=^:cognomenNoun|pluralize= de",
+          "=^:cognomenNoun|pluralize= =spice:instancesOf.tutorAdj.!random= de",
+          "=spice:personNouns.!random|pluralize= =spice:instancesOf.tutorAdj.!random= de",
+          "=^:cognomenNoun|pluralize= =spice:adjectives.!random= de"
+        ],
+        "familyWords": [
+          "=spice:commonPhrases.wisdom.!random= =markovSeed:is=",
+          "Só os =spice:instancesOf.tutorAdj.!random= sabem =markovSeed:what=",
+          "=spice:commonPhrases.wisdom.!random=, =spice:elements.scholarship.nounsPlural.!random= e =markovSeed:a=",
+          "Questione =markovSeed:the="
+        ]
+      },
+      "warrior": {
+        "cognomenNoun": "=spice:instancesOf.warrior.!random=",
+        "familyCognomen": [
+          "=^:cognomenNoun|pluralize= de",
+          "=^:cognomenNoun|pluralize= =spice:instancesOf.warriorAdj.!random= de",
+          "=spice:personNouns.!random|pluralize= =spice:instancesOf.warriorAdj.!random= de",
+          "=^:cognomenNoun|pluralize= =spice:adjectives.!random= de"
+        ],
+        "familyWords": [
+          "=spice:instancesOf.warriorIdeal.!random= =markovSeed:is=",
+          "=spice:instancesOf.approach.!random= =spice:instancesOf.warriorFoe.!random= =markovSeed:with=",
+          "=spice:instancesOf.trembleBefore.!random= =markovSeed:the=",
+          "=spice:instancesOf.warriorIdeal.!random=, =spice:elements.might.nounsPlural.!random= e =markovSeed:a="
+        ]
+      },
+      "priest": {
+        "cognomenNoun": "=spice:instancesOf.priest.!random=",
+        "familyCognomen": [
+          "=^:cognomenNoun|pluralize= de",
+          "=^:cognomenNoun|pluralize= =spice:instancesOf.priestAdj.!random= de",
+          "=spice:personNouns.!random|pluralize= =spice:instancesOf.priestAdj.!random= de",
+          "=^:cognomenNoun|pluralize= =spice:adjectives.!random= de"
+        ],
+        "familyWords": [
+          "=spice:instancesOf.priestIdeal.!random= =markovSeed:is=",
+          "=spice:instancesOf.bless.!random= =markovSeed:the=",
+          "=spice:commonPhrases.love.!random= =spice:nouns.!random=, =markovSeed:for,so,because=",
+          "=spice:commonPhrases.voice.!random= =spice:commonPhrases.prayer.!random= =markovSeed:for="
+        ]
+      },
+      "royal": {
+        "cognomenNoun": "=spice:instancesOf.kindred.!random=",
+        "familyCognomen": [
+          "=^:cognomenNoun|pluralize= de",
+          "=^:cognomenNoun|pluralize= =spice:instancesOf.royalAdj.!random= de",
+          "=spice:personNouns.!random|pluralize= =spice:instancesOf.royalAdj.!random= de",
+          "=^:cognomenNoun|pluralize= =spice:adjectives.!random= de"
+        ],
+        "familyWords": [
+          "Nosso(a) =spice:nouns.!random= =markovSeed:is=",
+          "Nós =markovSeed:are,do,see,feel,know,have,say,go,take=",
+          "=spice:commonPhrases.hark.!random=! =shortMarkov="
+        ]
+      }
+    },
+    "aCreature": [
+      "=aCreatureName=",
+      "=aCreatureName=",
+      "=aLegendaryCreatureName="
+    ],
+    "specialCausesDeath": [
+      "morreu de causas naturais",
+      "morreu de velhice",
+      "morreu de causas =spice:adjectives.!random=",
+      "morreu de causas =spice:adjectives.!random="
+    ],
+    "furnitureDeath": [
+      "esmagado(a) sob =furnitureName-an=",
+      "preso(a) dentro de =furnitureName-an=",
+      "prendeu =their= =bodyPartName= =spice:instancesOf.furnitureStuckPreposition.!random= =furnitureName-an="
+    ],
+    "martyrDeath": [
+      "=spice:instancesOf.murdered.!random= por =spice:commonPhrases.honoring.!random= =sacredThing=",
+      "=spice:instancesOf.murdered.!random= por =sacredThing=",
+      "=spice:instancesOf.groupMurdered_By.!random= por =spice:commonPhrases.honoring.!random= =sacredThing=",
+      "=spice:instancesOf.groupMurdered_By.!random= por =sacredThing="
+    ],
+    "generallyMurdered": [
+      "Esfaqueado(a) até a morte por =dude.a.name:withTitles|strip=",
+      "Apunhalado(a) por =dude.a.name:withTitles|strip=",
+      "Fuzilado(a) por =dude.a.name:withTitles|strip=",
+      "Envenenado(a) por =dude.a.name:withTitles|strip=",
+      "Empurrado(a) de um penhasco por =dude.a.name:withTitles|strip=",
+      "Enganado(a) por =dude.a.name:withTitles|strip= para pular num lago de lava",
+      "Afogado(a) num lago por =dude.a.name:withTitles|strip=",
+      "Jogado(a) num poço de ácido por =dude.a.name:withTitles|strip="
+    ],
+    "itemDeath1": [
+      "Morto(a) em duelo por =item.a.name|strip=",
+      "[x3]Morto(a) em duelo por =item.a.name:asIfKnown|strip=",
+      "Sucumbiu ao desespero após perder =item.a.name|strip=",
+      "[x3]Sucumbiu ao desespero após perder =item.a.name:asIfKnown|strip="
+    ],
+    "itemDeath2": [
+      "Esmagado(a) até a morte por queda de =item.name:includeAdjunctNoun|strip=",
+      "[x3]Esmagado(a) até a morte por queda de =item.name:asIfKnown:includeAdjunctNoun|strip=",
+      "Caiu de um penhasco ao tentar recuperar algo perdido: =item.name:includeAdjunctNoun|strip=",
+      "[x3]Caiu de um penhasco ao tentar recuperar algo perdido: =item.name:asIfKnown:includeAdjunctNoun|strip="
+    ],
+    "factionDeath": [
+      "Assassinado(a) em circunstâncias misteriosas por =faction.the.name=",
+      "Devorado(a) vivo(a) por =faction.the.name=",
+      "Sacrificado(a) por =faction.the.name=",
+      "Assassinado(a) após desdenhar de =faction.the.name=",
+      "Morto(a) após cozinhar uma refeição rançosa para =faction.the.name=",
+      "Queimado(a) na fogueira por =faction.the.name=",
+      "Jogado(a) de um penhasco por =faction.the.name=",
+      "Enterrado(a) vivo(a) por =faction.the.name=",
+      "Arrebentado(a) a golpes em retaliação por roubar de =faction.the.name=",
+      "Apunhalado(a) em retaliação por roubar de =faction.the.name=",
+      "Baleado(a) em retaliação por roubar de =faction.the.name=",
+      "Cozido(a) para sustento por =faction.the.name=",
+      "Mumificado(a) por =faction.the.name=",
+      "Picado(a) em pedacinhos por =faction.the.name=",
+      "Coberto(a) de cera derretida por =faction.the.name=",
+      "Esquartejado(a) por =faction.the.name="
+    ],
+    "foodDeath": [
+      "Engasgou com =food.a.name|strip=",
+      "Comeu =food.shortname|strip= demais",
+      "Morreu de desnutrição por comer apenas =food.shortname|strip="
+    ],
+    "tonicDeath1": [
+      "Engoliu =tonic.a.name|strip=",
+      "[x3]Engoliu =tonic.a.name:asIfKnown|strip=",
+      "Teve overdose de =tonic.a.name|strip=",
+      "[x3]Teve overdose de =tonic.a.name:asIfKnown|strip=",
+      "Ingeriu por acidente =tonic.a.name|strip=",
+      "[x3]Ingeriu por acidente =tonic.a.name:asIfKnown|strip="
+    ],
+    "tonicDeath2": [
+      "Injetou uma dose a mais de =tonic.name|strip=",
+      "[x3]Injetou uma dose a mais de =tonic.name:asIfKnown|strip="
+    ],
+    "gasDeath": [
+      "Morreu sufocado(a) com =gas.a.name|strip=",
+      "[x3]Morreu sufocado(a) com =gas.a.name:asIfKnown|strip=",
+      "Sufocou em =gas.name:includeAdjunctNoun|strip=",
+      "[x3]Sufocou em =gas.name:includeAdjunctNoun:asIfKnown|strip=",
+      "Respirou =gas.name:includeAdjunctNoun|strip= demais",
+      "[x3]Respirou =gas.name:includeAdjunctNoun:asIfKnown|strip= demais",
+      "Liberou um cilindro de =gas.name:includeAdjunctNoun|strip=",
+      "[x3]Liberou um cilindro de =gas.name:includeAdjunctNoun:asIfKnown|strip="
+    ],
+    "grenadeDeath": [
+      "Sentou em =grenade.a.name|strip=",
+      "[x3]Sentou em =grenade.a.name:asIfKnown|strip=",
+      "Engoliu =grenade.a.name|strip=",
+      "[x3]Engoliu =grenade.a.name:asIfKnown|strip=",
+      "Esqueceu de =grenade.a.name|strip=",
+      "[x3]Esqueceu de =grenade.a.name:asIfKnown|strip=",
+      "Derrubou =grenade.a.name|strip=",
+      "[x3]Derrubou =grenade.a.name:asIfKnown|strip="
+    ],
+    "bookDeath1": [
+      "Atingido(a) na cabeça com um exemplar de =book.name:asIfKnown|strip=",
+      "Queimado(a) na fogueira por divulgar =book.name:asIfKnown|strip="
+    ],
+    "bookDeath2": [
+      "Ficou obcecado(a) por =book.name:asIfKnown|strip= e esqueceu de comer"
+    ],
+    "lightDeath": [
+      "Morreu queimado(a) por =light.a.name|strip=",
+      "[x3]Morreu queimado(a) por =light.a.name:asIfKnown|strip=",
+      "Imolado(a) em =light.a.name|strip=",
+      "[x3]Imolado(a) em =light.a.name:asIfKnown|strip=",
+      "Envolvido(a) em chamas por =light.a.name|strip=",
+      "[x3]Envolvido(a) em chamas por =light.a.name:asIfKnown|strip=",
+      "Adormeceu sobre =light.a.name|strip=",
+      "[x3]Adormeceu sobre =light.a.name:asIfKnown|strip="
+    ],
+    "liquidDeath": [
+      "Bebeu =liquid.name:includeAdjunctNoun|strip= envenenado(a)",
+      "[x3]Bebeu =liquid.name:asIfKnown:includeAdjunctNoun|strip= envenenado(a)"
+    ],
+    "apeDeath": [
+      "Fez sons de zombaria demais para =ape.a.name:withTitles|strip=",
+      "[x3]Fez sons de zombaria demais para =ape.a.name:withTitles:asIfKnown|strip="
+    ],
+    "naturalDeath": [
+      "Morreu de velhice",
+      "Morreu de causas naturais"
+    ],
+    "genericDeath": [
+      "Morreu de causas naturais",
+      "Morreu de causas não naturais",
+      "Morreu de causas misteriosas",
+      "Morreu de causas metafísicas",
+      "Morreu de causas matemáticas",
+      "Morreu de causas químicas",
+      "Morreu de causas cerimoniais",
+      "Morreu de causas desconhecidas",
+      "Morreu de causas magmáticas"
+    ]
+  }
+}

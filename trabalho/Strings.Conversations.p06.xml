@@ -1,0 +1,1418 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="Conversation Aloysius.Omonporch.Text" ID="I know that Omonporch is a miserable, hot place and Asphodel is a self-important churl.&#10;&#10;I don't even like bananas.">
+Sei que Omonporch é um lugar miserável e quente e que Asphodel é um rústico pretensioso.
+
+Nem gosto de bananas.
+  </string>
+  <string Context="Conversation Aloysius.Omonporch.EndChoice.Text" ID="Live and drink in peace, Aloysius.">
+Viva e beba em paz, Aloysius.
+  </string>
+  <string Context="Conversation Aloysius.Rumbling.Text" ID="Yes, and I fear the worst. Hie to Ereshkigal. She will know what to do.">
+Sim, e temo o pior. Corra até Ereshkigal. Ela saberá o que fazer.
+  </string>
+  <string Context="Conversation Aloysius.Rumbling.EndChoice.Text" ID="Live and drink in peace, Aloysius.">
+Viva e beba em paz, Aloysius.
+  </string>
+  <string Context="Conversation Aloysius.Klanq.Text" ID="I have met Pax Klanq. I was puffed on.&#10;&#10;Candidly, I prefer fungi edible and inert.">
+Conheci Pax Klanq. Fui soprado.
+
+Francamente, prefiro fungos comestíveis e inertes.
+  </string>
+  <string Context="Conversation Aloysius.Klanq.EndChoice.Text" ID="Live and drink in peace, Aloysius.">
+Viva e beba em paz, Aloysius.
+  </string>
+  <string Context="Conversation Aloysius.Children.Text" ID="My chromelings, my machines, my crops. I tend to them and they tend to me.">
+Meus cromelinhos, minhas máquinas, minhas lavouras. Cuido deles e eles cuidam de mim.
+  </string>
+  <string Context="Conversation Aloysius.Children.EndChoice.Text" ID="Live and drink in peace, Aloysius.">
+Viva e beba em paz, Aloysius.
+  </string>
+  <string Context="Conversation Aloysius.Quiet.Text" ID="Speaking to other organics is as strenuous to me as any physical exercise.&#10;&#10;My reclusiveness is not born of antipathy; I simply cannot converse as easily as you do and don't wish to learn how.">
+Falar com outros orgânicos me cansa tanto quanto qualquer exercício físico.
+
+Meu recolhimento não nasce de antipatia; simplesmente não consigo conversar com a facilidade que você tem e não desejo aprender.
+  </string>
+  <string Context="Conversation Aloysius.Quiet.EndChoice.Text" ID="Live and drink in peace, Aloysius.">
+Viva e beba em paz, Aloysius.
+  </string>
+  <string Context="Conversation Aloysius.Ereshkigal.Text" ID="Ereshkigal is the mainframe computer of Grit Gate. She keeps watch through the thin world, as she would put it, while we maintain her presence in the thick world.&#10;&#10;I feel as though she and I understand one another.">
+Ereshkigal é o computador mainframe de Grit Gate. Ela vigia através do mundo tênue, como ela diria, enquanto nós mantemos sua presença no mundo espesso.
+
+Sinto que ela e eu nos entendemos.
+  </string>
+  <string Context="Conversation Aloysius.Ereshkigal.EndChoice.Text" ID="Live and drink in peace, Aloysius.">
+Viva e beba em paz, Aloysius.
+  </string>
+  <string Context="Conversation Hortensa.Start.Text" ID="=player.OffspringTerm=, who are you?">
+=player.OffspringTerm=, quem é você?
+  </string>
+  <string Context="Conversation Hortensa.Start2.Text" ID="Stay safe, =name=. Please.">
+Fique em segurança, =name=. Por favor.
+  </string>
+  <string Context="Conversation Hortensa.Start2.EndChoice.Text" ID="Live and drink, Hortensa.">
+Viva e beba, Hortensa.
+  </string>
+  <string Context="Conversation Hortensa.Recame.Text" ID="=name=, you are back! I feared we would lose you in the Tomb, but you look better than well. Perhaps I should have had greater faith, or at least less worry.&#10;&#10;Have you visited Barathrum's workshop, by the by? Klanq and Q Girl await you there.">
+=name=, você voltou! Temi que o perdêssemos na Tumba, mas você parece mais que bem. Talvez eu devesse ter tido mais fé, ou pelo menos menos preocupação.
+
+A propósito, já visitou a oficina de Barathrum? Klanq e Q Girl o aguardam lá.
+  </string>
+  <string Context="Conversation Hortensa.Recame.IHaveChoice.Text" ID="I have.">
+Já.
+  </string>
+  <string Context="Conversation Hortensa.Recame.IHaventChoice.Text" ID="Not yet.">
+Ainda não.
+  </string>
+  <string Context="Conversation Hortensa.IHavent.Text" ID="Hie there now. Being tardy with Klanq carries risk, not so much from its offense as from its idle curiosity.">
+Vá lá agora. Atrasar-se com Klanq traz risco, não tanto pela ofensa quanto pela curiosidade ociosa.
+  </string>
+  <string Context="Conversation Hortensa.IHavent.EndChoice.Text" ID="Very well. Live and drink.">
+Muito bem. Viva e beba.
+  </string>
+  <string Context="Conversation Hortensa.IHave.Text" ID="I am further relieved to know of another perspective looking upon this work. Klanq's presence here is vital, but it discomfits me: I cannot help but consider the introduction of chaos to an already chaotic endeavor to be a... conflagratory strategy.">
+Fico ainda mais aliviada de saber que outro olhar observa este trabalho. A presença de Klanq aqui é vital, mas me incomoda: não posso deixar de considerar que introduzir caos num empreendimento já caótico seja uma estratégia... conflagratória.
+  </string>
+  <string Context="Conversation Hortensa.IHave.EndChoice.Text" ID="I will exercise my best judgement. Live and drink.">
+Exercerei meu melhor juízo. Viva e beba.
+  </string>
+  <string Context="Conversation Hortensa.Post Arms.Text" ID="I drink in the sight of you, cub. Thank you for keeping safe.">
+Bebo a visão de você, filhote. Obrigada por se manter a salvo.
+  </string>
+  <string Context="Conversation Hortensa.Post Arms.TombQuestChoice.Text" ID="I must enter Brightsheol through the Tomb of the Eaters.">
+Preciso entrar em Brightsheol pela Tumba dos Devoradores.
+  </string>
+  <string Context="Conversation Hortensa.Post Arms.GreetingsChoice.Text" ID="Drink deeply of life, Hortensa. Let's talk.">
+Beba fundo da vida, Hortensa. Vamos conversar.
+  </string>
+  <string Context="Conversation Hortensa.Post Arms.EndChoice.Text" ID="You too. Live and drink.">
+Você também. Viva e beba.
+  </string>
+  <string Context="Conversation Hortensa.TombQuest.Text" ID="...  I do not like this.&#10;&#10;I know you will go. Please take care where you dig; mopango wanderers say the hot blood of Eater artifice yet runs in the guts of that place.">
+...  Não gosto disso.
+
+Sei que você irá. Por favor, cuide onde escava; andarilhos mopango dizem que o sangue quente da engenhosidade dos Devoradores ainda corre nas entranhas daquele lugar.
+  </string>
+  <string Context="Conversation Hortensa.TombQuest.EndChoice.Text" ID="I thank you.">
+Agradeço.
+  </string>
+  <string Context="Conversation Hortensa.Greetings.Text" ID="Drink deeply of life, =player.offspringTerm=. Are you finding your way?">
+Beba fundo da vida, =player.offspringTerm=. Está achando seu caminho?
+  </string>
+  <string Context="Conversation Hortensa.Greetings.BethesdaChoice.Text" ID="Do you know anything about Bethesda Susa?">
+Sabe algo sobre Bethesda Susa?
+  </string>
+  <string Context="Conversation Hortensa.Greetings.OmonporchChoice.Text" ID="What do you know about Omonporch and the self-appointed Earl?">
+O que sabe sobre Omonporch e o Conde autonomeado?
+  </string>
+  <string Context="Conversation Hortensa.Greetings.RumblingChoice.Text" ID="Did you feel that rumbling, Hortensa?">
+Sentiu aquele estrondo, Hortensa?
+  </string>
+  <string Context="Conversation Hortensa.Greetings.KlanqChoice.Text" ID="Have you ever met Pax Klanq?">
+Já conheceu Pax Klanq?
+  </string>
+  <string Context="Conversation Hortensa.Greetings.HowLongChoice.Text" ID="Your hair is so gray! How long have you lived in Grit Gate?">
+Seu cabelo é tão grisalho! Há quanto tempo vive em Grit Gate?
+  </string>
+  <string Context="Conversation Hortensa.Greetings.OtherBarathrumitesChoice.Text" ID="Could you tell me about the other Barathrumites?">
+Poderia me falar dos outros Barathrumites?
+  </string>
+  <string Context="Conversation Hortensa.Greetings.LiquidTinkerChoice.Text" ID="Are you a liquid-tinker?">
+Você é funileira de líquidos?
+  </string>
+  <string Context="Conversation Hortensa.Bethesda.Text" ID="There are pools of convalessence there. You see, when cryogenic mist condenses, it forms a cool, luminous liquid that's restorative if you're able to bathe in it.&#10;&#10;Oh! And in one of the ruined wards, the Alchemist keeps their shop. Who's the Alchemist, you ask? A sort of enigmatic figure -- amateur liquid-tinker, poet, merchant. Their methods aren't scientific, but they are useful if you're seeking a specific kind of liquid. Just be careful around them, =name=.">
+Há poças de convalescência lá. Veja, quando a névoa criogênica se condensa, forma um líquido fresco e luminoso, restaurador se você puder banhar-se nele.
+
+Ah! E numa das alas em ruínas o Alquimista mantém sua loja. Quem é o Alquimista, você pergunta? Uma figura enigmática -- funileiro de líquidos amador, poeta, mercador. Os métodos não são científicos, mas são úteis se você busca um tipo específico de líquido. Só tenha cuidado com ele, =name=.
+  </string>
+  <string Context="Conversation Hortensa.Bethesda.OmonporchChoice.Text" ID="What do you know about Omonporch and the self-appointed Earl?">
+O que sabe sobre Omonporch e o Conde autonomeado?
+  </string>
+  <string Context="Conversation Hortensa.Bethesda.RumblingChoice.Text" ID="Did you feel that rumbling, Hortensa?">
+Sentiu aquele estrondo, Hortensa?
+  </string>
+  <string Context="Conversation Hortensa.Bethesda.KlanqChoice.Text" ID="Have you ever met Pax Klanq?">
+Já conheceu Pax Klanq?
+  </string>
+  <string Context="Conversation Hortensa.Bethesda.HowLongChoice.Text" ID="Your hair is so gray! How long have you lived in Grit Gate?">
+Seu cabelo é tão grisalho! Há quanto tempo vive em Grit Gate?
+  </string>
+  <string Context="Conversation Hortensa.Bethesda.OtherBarathrumitesChoice.Text" ID="Could you tell me about the other Barathrumites?">
+Poderia me falar dos outros Barathrumites?
+  </string>
+  <string Context="Conversation Hortensa.Bethesda.LiquidTinkerChoice.Text" ID="Are you a liquid-tinker?">
+Você é funileira de líquidos?
+  </string>
+  <string Context="Conversation Hortensa.Omonporch.Text" ID="Nothing other than a pet theory of mine that the Spindle is a liquid in laminar flow.">
+Nada além de uma teoria minha de estimação: que o Fuso é um líquido em fluxo laminar.
+  </string>
+  <string Context="Conversation Hortensa.Omonporch.BethesdaChoice.Text" ID="Do you know anything about Bethesda Susa?">
+Sabe algo sobre Bethesda Susa?
+  </string>
+  <string Context="Conversation Hortensa.Omonporch.RumblingChoice.Text" ID="Did you feel that rumbling, Hortensa?">
+Sentiu aquele estrondo, Hortensa?
+  </string>
+  <string Context="Conversation Hortensa.Omonporch.KlanqChoice.Text" ID="Have you ever met Pax Klanq?">
+Já conheceu Pax Klanq?
+  </string>
+  <string Context="Conversation Hortensa.Omonporch.HowLongChoice.Text" ID="Your hair is so gray! How long have you lived in Grit Gate?">
+Seu cabelo é tão grisalho! Há quanto tempo vive em Grit Gate?
+  </string>
+  <string Context="Conversation Hortensa.Omonporch.OtherBarathrumitesChoice.Text" ID="Could you tell me about the other Barathrumites?">
+Poderia me falar dos outros Barathrumites?
+  </string>
+  <string Context="Conversation Hortensa.Omonporch.LiquidTinkerChoice.Text" ID="Are you a liquid-tinker?">
+Você é funileira de líquidos?
+  </string>
+  <string Context="Conversation Hortensa.Rumbling.Text" ID="Yes! I was even provided with a brief premonition of it, as my workbench liquids are sensitive to small vibrations around the enclave.">
+Sim! Tive até um breve presságio, pois os líquidos da minha bancada são sensíveis a pequenas vibrações em torno do enclave.
+  </string>
+  <string Context="Conversation Hortensa.Rumbling.BethesdaChoice.Text" ID="Do you know anything about Bethesda Susa?">
+Sabe algo sobre Bethesda Susa?
+  </string>
+  <string Context="Conversation Hortensa.Rumbling.OmonporchChoice.Text" ID="What do you know about Omonporch and the self-appointed Earl?">
+O que sabe sobre Omonporch e o Conde autonomeado?
+  </string>
+  <string Context="Conversation Hortensa.Rumbling.KlanqChoice.Text" ID="Have you ever met Pax Klanq?">
+Já conheceu Pax Klanq?
+  </string>
+  <string Context="Conversation Hortensa.Rumbling.HowLongChoice.Text" ID="Your hair is so gray! How long have you lived in Grit Gate?">
+Seu cabelo é tão grisalho! Há quanto tempo vive em Grit Gate?
+  </string>
+  <string Context="Conversation Hortensa.Rumbling.OtherBarathrumitesChoice.Text" ID="Could you tell me about the other Barathrumites?">
+Poderia me falar dos outros Barathrumites?
+  </string>
+  <string Context="Conversation Hortensa.Rumbling.LiquidTinkerChoice.Text" ID="Are you a liquid-tinker?">
+Você é funileira de líquidos?
+  </string>
+  <string Context="Conversation Hortensa.Klanq.Text" ID="Oh, yes. You see, years and years ago, we were studying optics in the course of our research into laser technology. Barathrum was giving a lecture to some guest attendees, and...&#10;&#10;Oh, I'd rather not talk about it.">
+Ah, sim. Veja, anos e anos atrás, estudávamos óptica no curso das nossas pesquisas sobre tecnologia laser. Barathrum dava uma palestra a alguns convidados, e...
+
+Ah, prefiro não falar disso.
+  </string>
+  <string Context="Conversation Hortensa.Klanq.BethesdaChoice.Text" ID="Do you know anything about Bethesda Susa?">
+Sabe algo sobre Bethesda Susa?
+  </string>
+  <string Context="Conversation Hortensa.Klanq.OmonporchChoice.Text" ID="What do you know about Omonporch and the self-appointed Earl?">
+O que sabe sobre Omonporch e o Conde autonomeado?
+  </string>
+  <string Context="Conversation Hortensa.Klanq.RumblingChoice.Text" ID="Did you feel that rumbling, Hortensa?">
+Sentiu aquele estrondo, Hortensa?
+  </string>
+  <string Context="Conversation Hortensa.Klanq.HowLongChoice.Text" ID="Your hair is so gray! How long have you lived in Grit Gate?">
+Seu cabelo é tão grisalho! Há quanto tempo vive em Grit Gate?
+  </string>
+  <string Context="Conversation Hortensa.Klanq.OtherBarathrumitesChoice.Text" ID="Could you tell me about the other Barathrumites?">
+Poderia me falar dos outros Barathrumites?
+  </string>
+  <string Context="Conversation Hortensa.Klanq.LiquidTinkerChoice.Text" ID="Are you a liquid-tinker?">
+Você é funileira de líquidos?
+  </string>
+  <string Context="Conversation Hortensa.HowLong.Text" ID="{{emote|*Hortensa chuckles.*}}&#10;&#10;Years. Decades on decades. Centuries, perhaps. Most of these wet-earred cubs were merely sketches in their mothers' dreambooks when I arrived to study under Barathrum. We knew so little then, know so little now.">
+{{emote|*Hortensa ri baixinho.*}}
+
+Anos. Décadas sobre décadas. Séculos, talvez. A maioria desses filhotes de orelha molhada eram só esboços nos livros de sonhos das mães quando cheguei para estudar com Barathrum. Sabíamos tão pouco então, sabemos tão pouco agora.
+  </string>
+  <string Context="Conversation Hortensa.HowLong.OtherBarathrumitesChoice.Text" ID="Could you tell me about the other Barathrumites?">
+Poderia me falar dos outros Barathrumites?
+  </string>
+  <string Context="Conversation Hortensa.HowLong.LiquidTinkerChoice.Text" ID="Are you a liquid-tinker?">
+Você é funileira de líquidos?
+  </string>
+  <string Context="Conversation Hortensa.LiquidTinker.Text" ID="{{emote|*Hortensa chuckles.*}}&#10;&#10;You are sharp, =name=. In a way that's what I am. But liquids are more willful than scrap. I can't solder them together; they would run away, hide in the shale cracks, slowly come apart and disappear. I moreso think of myself as a wisewoman in dialogue with them -- I manage their moods and phases. My notebooks are full of their quirks and caprices. It's a wonder, isn't it, how at just the right temperature and pressure the continuity of matter is smashed apart? How the gaseous butterfly flits out of the dense worm?">
+{{emote|*Hortensa ri baixinho.*}}
+
+Você é perspicaz, =name=. De certo modo é o que sou. Mas líquidos são mais voluntariosos que sucata. Não posso soldá-los; fugiriam, se esconderiam nas fendas do xisto, aos poucos se desfariam e sumiriam. Penso em mim antes como uma sábia em diálogo com eles -- manejo seus humores e fases. Meus cadernos estão cheios de suas manias e caprichos. É uma maravilha, não é, como na temperatura e pressão certas a continuidade da matéria se estilhaça? Como a borboleta gasosa escapa da lagarta densa?
+  </string>
+  <string Context="Conversation Hortensa.LiquidTinker.HowLongChoice.Text" ID="How long have you lived in Grit Gate?">
+Há quanto tempo vive em Grit Gate?
+  </string>
+  <string Context="Conversation Hortensa.LiquidTinker.OtherBarathrumitesChoice.Text" ID="Could you tell me about the other Barathrumites?">
+Poderia me falar dos outros Barathrumites?
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.Text" ID="I won't denigrate them, =name=, or presume to speak for what's in their hearts. But I can direct you around the contours of the impressions they've left on me.&#10;&#10;Who would you like to hear about, =player.offspringTerm=?">
+Não vou denegri-los, =name=, nem presumir falar pelo que têm no coração. Mas posso orientá-lo pelos contornos das impressões que deixaram em mim.
+
+De quem gostaria de ouvir, =player.offspringTerm=?
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.BarathrumChoice.Text" ID="Barathrum.">
+Barathrum.
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.OthoChoice.Text" ID="Otho.">
+Otho.
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.JacoboChoice.Text" ID="Jacobo.">
+Jacobo.
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.SparafucileChoice.Text" ID="Sparafucile.">
+Sparafucile.
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.Q GirlChoice.Text" ID="Q Girl.">
+Q Girl.
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.MafeoChoice.Text" ID="Mafeo.">
+Mafeo.
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.IseppaChoice.Text" ID="Iseppa.">
+Iseppa.
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.NeekChoice.Text" ID="Neek.">
+Neek.
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.DardiChoice.Text" ID="Dardi.">
+Dardi.
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.Shem -1Choice.Text" ID="Shem -1.">
+Shem -1.
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.AloysiusChoice.Text" ID="Aloysius.">
+Aloysius.
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.EreshkigalChoice.Text" ID="Ereshkigal.">
+Ereshkigal.
+  </string>
+  <string Context="Conversation Hortensa.OtherBarathrumites.StartChoice.Text" ID="I'd like to ask about something else.">
+Gostaria de perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Hortensa.Barathrum.Text" ID="Larger than life. Paternal. Concerned. The lenses of his eyes are focused on the far points of the world.">
+Maior que a vida. Paterno. Preocupado. As lentes de seus olhos estão focadas nos pontos distantes do mundo.
+  </string>
+  <string Context="Conversation Hortensa.Barathrum.OthoChoice.Text" ID="Otho.">
+Otho.
+  </string>
+  <string Context="Conversation Hortensa.Barathrum.JacoboChoice.Text" ID="Jacobo.">
+Jacobo.
+  </string>
+  <string Context="Conversation Hortensa.Barathrum.SparafucileChoice.Text" ID="Sparafucile.">
+Sparafucile.
+  </string>
+  <string Context="Conversation Hortensa.Barathrum.Q GirlChoice.Text" ID="Q Girl.">
+Q Girl.
+  </string>
+  <string Context="Conversation Hortensa.Barathrum.MafeoChoice.Text" ID="Mafeo.">
+Mafeo.
+  </string>
+  <string Context="Conversation Hortensa.Barathrum.IseppaChoice.Text" ID="Iseppa.">
+Iseppa.
+  </string>
+  <string Context="Conversation Hortensa.Barathrum.NeekChoice.Text" ID="Neek.">
+Neek.
+  </string>
+  <string Context="Conversation Hortensa.Barathrum.DardiChoice.Text" ID="Dardi.">
+Dardi.
+  </string>
+  <string Context="Conversation Hortensa.Barathrum.Shem -1Choice.Text" ID="Shem -1.">
+Shem -1.
+  </string>
+  <string Context="Conversation Hortensa.Barathrum.AloysiusChoice.Text" ID="Aloysius.">
+Aloysius.
+  </string>
+  <string Context="Conversation Hortensa.Barathrum.EreshkigalChoice.Text" ID="Ereshkigal.">
+Ereshkigal.
+  </string>
+  <string Context="Conversation Hortensa.Barathrum.StartChoice.Text" ID="I'd like to ask about something else.">
+Gostaria de perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Hortensa.Otho.Text" ID="Brassy. If you bent him he might snap. The way I treat liquids on my burner, Otho treats the units of the enclave.">
+Metálico. Se o dobrarem, pode estalar. Do jeito que trato líquidos no meu bico de Bunsen, Otho trata as unidades do enclave.
+  </string>
+  <string Context="Conversation Hortensa.Otho.BarathrumChoice.Text" ID="Barathrum.">
+Barathrum.
+  </string>
+  <string Context="Conversation Hortensa.Otho.JacoboChoice.Text" ID="Jacobo.">
+Jacobo.
+  </string>
+  <string Context="Conversation Hortensa.Otho.SparafucileChoice.Text" ID="Sparafucile.">
+Sparafucile.
+  </string>
+  <string Context="Conversation Hortensa.Otho.Q GirlChoice.Text" ID="Q Girl.">
+Q Girl.
+  </string>
+  <string Context="Conversation Hortensa.Otho.MafeoChoice.Text" ID="Mafeo.">
+Mafeo.
+  </string>
+  <string Context="Conversation Hortensa.Otho.IseppaChoice.Text" ID="Iseppa.">
+Iseppa.
+  </string>
+  <string Context="Conversation Hortensa.Otho.NeekChoice.Text" ID="Neek.">
+Neek.
+  </string>
+  <string Context="Conversation Hortensa.Otho.DardiChoice.Text" ID="Dardi.">
+Dardi.
+  </string>
+  <string Context="Conversation Hortensa.Otho.Shem -1Choice.Text" ID="Shem -1.">
+Shem -1.
+  </string>
+  <string Context="Conversation Hortensa.Otho.AloysiusChoice.Text" ID="Aloysius.">
+Aloysius.
+  </string>
+  <string Context="Conversation Hortensa.Otho.EreshkigalChoice.Text" ID="Ereshkigal.">
+Ereshkigal.
+  </string>
+  <string Context="Conversation Hortensa.Otho.StartChoice.Text" ID="I'd like to ask about something else.">
+Gostaria de perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Hortensa.Jacobo.Text" ID="Sharp as a tack, and living a life of deep meaning. Inventive and orderly. I can't say I understand his music, but I do love how expressive he is with it.">
+Afiado como uma navalha, e vivendo uma vida de profundo sentido. Inventivo e ordenado. Não digo que entendo sua música, mas amo como ele é expressivo nela.
+  </string>
+  <string Context="Conversation Hortensa.Jacobo.BarathrumChoice.Text" ID="Barathrum.">
+Barathrum.
+  </string>
+  <string Context="Conversation Hortensa.Jacobo.OthoChoice.Text" ID="Otho.">
+Otho.
+  </string>
+  <string Context="Conversation Hortensa.Jacobo.SparafucileChoice.Text" ID="Sparafucile.">
+Sparafucile.
+  </string>
+  <string Context="Conversation Hortensa.Jacobo.Q GirlChoice.Text" ID="Q Girl.">
+Q Girl.
+  </string>
+  <string Context="Conversation Hortensa.Jacobo.MafeoChoice.Text" ID="Mafeo.">
+Mafeo.
+  </string>
+  <string Context="Conversation Hortensa.Jacobo.IseppaChoice.Text" ID="Iseppa.">
+Iseppa.
+  </string>
+  <string Context="Conversation Hortensa.Jacobo.NeekChoice.Text" ID="Neek.">
+Neek.
+  </string>
+  <string Context="Conversation Hortensa.Jacobo.DardiChoice.Text" ID="Dardi.">
+Dardi.
+  </string>
+  <string Context="Conversation Hortensa.Jacobo.Shem -1Choice.Text" ID="Shem -1.">
+Shem -1.
+  </string>
+  <string Context="Conversation Hortensa.Jacobo.AloysiusChoice.Text" ID="Aloysius.">
+Aloysius.
+  </string>
+  <string Context="Conversation Hortensa.Jacobo.EreshkigalChoice.Text" ID="Ereshkigal.">
+Ereshkigal.
+  </string>
+  <string Context="Conversation Hortensa.Jacobo.StartChoice.Text" ID="I'd like to ask about something else.">
+Gostaria de perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Hortensa.Sparafucile.Text" ID="Oh, I have such a precious vantage point on my sweet neighbor! When he achieves a moment of perfection in his craft -- a flawlessly spiraled barrel, a mound of powder measured to the grain -- he beams like the high salt sun. What a lovely smile.">
+Ah, tenho um ponto de vista tão precioso sobre meu doce vizinho! Quando ele alcança um momento de perfeição no ofício -- um cano em espiral impecável, um montinho de pólvora medido ao grão -- ele reluz como o alto sol de sal. Que sorriso lindo.
+  </string>
+  <string Context="Conversation Hortensa.Sparafucile.BarathrumChoice.Text" ID="Barathrum.">
+Barathrum.
+  </string>
+  <string Context="Conversation Hortensa.Sparafucile.OthoChoice.Text" ID="Otho.">
+Otho.
+  </string>
+  <string Context="Conversation Hortensa.Sparafucile.JacoboChoice.Text" ID="Jacobo.">
+Jacobo.
+  </string>
+  <string Context="Conversation Hortensa.Sparafucile.Q GirlChoice.Text" ID="Q Girl.">
+Q Girl.
+  </string>
+  <string Context="Conversation Hortensa.Sparafucile.MafeoChoice.Text" ID="Mafeo.">
+Mafeo.
+  </string>
+  <string Context="Conversation Hortensa.Sparafucile.IseppaChoice.Text" ID="Iseppa.">
+Iseppa.
+  </string>
+  <string Context="Conversation Hortensa.Sparafucile.NeekChoice.Text" ID="Neek.">
+Neek.
+  </string>
+  <string Context="Conversation Hortensa.Sparafucile.DardiChoice.Text" ID="Dardi.">
+Dardi.
+  </string>
+  <string Context="Conversation Hortensa.Sparafucile.Shem -1Choice.Text" ID="Shem -1.">
+Shem -1.
+  </string>
+  <string Context="Conversation Hortensa.Sparafucile.AloysiusChoice.Text" ID="Aloysius.">
+Aloysius.
+  </string>
+  <string Context="Conversation Hortensa.Sparafucile.EreshkigalChoice.Text" ID="Ereshkigal.">
+Ereshkigal.
+  </string>
+  <string Context="Conversation Hortensa.Sparafucile.StartChoice.Text" ID="I'd like to ask about something else.">
+Gostaria de perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Hortensa.Q Girl.Text" ID="She explodes like gas and dust in a quiet corner of the galaxy. Radiant. Revolutionary. She's a good listener and companion for supper, which you mightn't expect.">
+Ela explode como gás e poeira num canto quieto da galáxia. Radiante. Revolucionária. É boa ouvinte e boa companhia para a ceia, o que você talvez não esperasse.
+  </string>
+  <string Context="Conversation Hortensa.Q Girl.BarathrumChoice.Text" ID="Barathrum.">
+Barathrum.
+  </string>
+  <string Context="Conversation Hortensa.Q Girl.OthoChoice.Text" ID="Otho.">
+Otho.
+  </string>
+  <string Context="Conversation Hortensa.Q Girl.SparafucileChoice.Text" ID="Sparafucile.">
+Sparafucile.
+  </string>
+  <string Context="Conversation Hortensa.Q Girl.JacoboChoice.Text" ID="Jacobo.">
+Jacobo.
+  </string>
+  <string Context="Conversation Hortensa.Q Girl.MafeoChoice.Text" ID="Mafeo.">
+Mafeo.
+  </string>
+  <string Context="Conversation Hortensa.Q Girl.IseppaChoice.Text" ID="Iseppa.">
+Iseppa.
+  </string>
+  <string Context="Conversation Hortensa.Q Girl.NeekChoice.Text" ID="Neek.">
+Neek.
+  </string>
+  <string Context="Conversation Hortensa.Q Girl.DardiChoice.Text" ID="Dardi.">
+Dardi.
+  </string>
+  <string Context="Conversation Hortensa.Q Girl.Shem -1Choice.Text" ID="Shem -1.">
+Shem -1.
+  </string>
+  <string Context="Conversation Hortensa.Q Girl.AloysiusChoice.Text" ID="Aloysius.">
+Aloysius.
+  </string>
+  <string Context="Conversation Hortensa.Q Girl.EreshkigalChoice.Text" ID="Ereshkigal.">
+Ereshkigal.
+  </string>
+  <string Context="Conversation Hortensa.Q Girl.StartChoice.Text" ID="I'd like to ask about something else.">
+Gostaria de perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Hortensa.Mafeo.Text" ID="After supper I like to retreat to the library, take a storybook off the shelves, flop down on the chairbear, and lose myself in another world. Many of these worlds feature palaces, markets, gardens, ships. Many of those places have bells. When they do, I always think of Mafeo. More than anyone else, Mafeo could be a character in the bright world of a story, where this dusty place is itself confined to a mere storybook.">
+Depois da ceia gosto de me retirar à biblioteca, tirar um livro de histórias da prateleira, desabar no ursofá e me perder em outro mundo. Muitos desses mundos têm palácios, mercados, jardins, navios. Muitos desses lugares têm sinos. Quando têm, sempre penso em Mafeo. Mais que qualquer outro, Mafeo poderia ser personagem do mundo luminoso de uma história, onde este lugar empoeirado fica ele próprio confinado a um mero livro de histórias.
+  </string>
+  <string Context="Conversation Hortensa.Mafeo.BarathrumChoice.Text" ID="Barathrum.">
+Barathrum.
+  </string>
+  <string Context="Conversation Hortensa.Mafeo.OthoChoice.Text" ID="Otho.">
+Otho.
+  </string>
+  <string Context="Conversation Hortensa.Mafeo.SparafucileChoice.Text" ID="Sparafucile.">
+Sparafucile.
+  </string>
+  <string Context="Conversation Hortensa.Mafeo.JacoboChoice.Text" ID="Jacobo.">
+Jacobo.
+  </string>
+  <string Context="Conversation Hortensa.Mafeo.Q GirlChoice.Text" ID="Q Girl.">
+Q Girl.
+  </string>
+  <string Context="Conversation Hortensa.Mafeo.IseppaChoice.Text" ID="Iseppa.">
+Iseppa.
+  </string>
+  <string Context="Conversation Hortensa.Mafeo.NeekChoice.Text" ID="Neek.">
+Neek.
+  </string>
+  <string Context="Conversation Hortensa.Mafeo.DardiChoice.Text" ID="Dardi.">
+Dardi.
+  </string>
+  <string Context="Conversation Hortensa.Mafeo.Shem -1Choice.Text" ID="Shem -1.">
+Shem -1.
+  </string>
+  <string Context="Conversation Hortensa.Mafeo.AloysiusChoice.Text" ID="Aloysius.">
+Aloysius.
+  </string>
+  <string Context="Conversation Hortensa.Mafeo.EreshkigalChoice.Text" ID="Ereshkigal.">
+Ereshkigal.
+  </string>
+  <string Context="Conversation Hortensa.Mafeo.StartChoice.Text" ID="I'd like to ask about something else.">
+Gostaria de perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Hortensa.Iseppa.Text" ID="Our sleepy sage. So sweet. She calms me. I sit in her room and we muse on the nature of things.">
+Nossa sábia sonolenta. Tão doce. Ela me acalma. Sento no quarto dela e meditamos sobre a natureza das coisas.
+  </string>
+  <string Context="Conversation Hortensa.Iseppa.BarathrumChoice.Text" ID="Barathrum.">
+Barathrum.
+  </string>
+  <string Context="Conversation Hortensa.Iseppa.OthoChoice.Text" ID="Otho.">
+Otho.
+  </string>
+  <string Context="Conversation Hortensa.Iseppa.SparafucileChoice.Text" ID="Sparafucile.">
+Sparafucile.
+  </string>
+  <string Context="Conversation Hortensa.Iseppa.JacoboChoice.Text" ID="Jacobo.">
+Jacobo.
+  </string>
+  <string Context="Conversation Hortensa.Iseppa.Q GirlChoice.Text" ID="Q Girl.">
+Q Girl.
+  </string>
+  <string Context="Conversation Hortensa.Iseppa.MafeoChoice.Text" ID="Mafeo.">
+Mafeo.
+  </string>
+  <string Context="Conversation Hortensa.Iseppa.NeekChoice.Text" ID="Neek.">
+Neek.
+  </string>
+  <string Context="Conversation Hortensa.Iseppa.DardiChoice.Text" ID="Dardi.">
+Dardi.
+  </string>
+  <string Context="Conversation Hortensa.Iseppa.Shem -1Choice.Text" ID="Shem -1.">
+Shem -1.
+  </string>
+  <string Context="Conversation Hortensa.Iseppa.AloysiusChoice.Text" ID="Aloysius.">
+Aloysius.
+  </string>
+  <string Context="Conversation Hortensa.Iseppa.EreshkigalChoice.Text" ID="Ereshkigal.">
+Ereshkigal.
+  </string>
+  <string Context="Conversation Hortensa.Iseppa.StartChoice.Text" ID="I'd like to ask about something else.">
+Gostaria de perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Hortensa.Neek.Text" ID="I've instructed Neek since they were a lil' cub. What a strange one! Bouncey. Full of smiles. But brilliant in their own way. My favorite book in all the world is Neek's &quot;Spiderwebs on Hoversleds&quot;. Who would have ever thought?">
+Instruo Neek desde que era um filhote. Que esquisito! Saltitante. Cheio de sorrisos. Mas brilhante à sua maneira. Meu livro favorito de todo o mundo é "Teias de Aranha em Trenós Flutuantes", de Neek. Quem diria?
+  </string>
+  <string Context="Conversation Hortensa.Neek.BarathrumChoice.Text" ID="Barathrum.">
+Barathrum.
+  </string>
+  <string Context="Conversation Hortensa.Neek.OthoChoice.Text" ID="Otho.">
+Otho.
+  </string>
+  <string Context="Conversation Hortensa.Neek.SparafucileChoice.Text" ID="Sparafucile.">
+Sparafucile.
+  </string>
+  <string Context="Conversation Hortensa.Neek.JacoboChoice.Text" ID="Jacobo.">
+Jacobo.
+  </string>
+  <string Context="Conversation Hortensa.Neek.Q GirlChoice.Text" ID="Q Girl.">
+Q Girl.
+  </string>
+  <string Context="Conversation Hortensa.Neek.MafeoChoice.Text" ID="Mafeo.">
+Mafeo.
+  </string>
+  <string Context="Conversation Hortensa.Neek.IseppaChoice.Text" ID="Iseppa.">
+Iseppa.
+  </string>
+  <string Context="Conversation Hortensa.Neek.DardiChoice.Text" ID="Dardi.">
+Dardi.
+  </string>
+  <string Context="Conversation Hortensa.Neek.Shem -1Choice.Text" ID="Shem -1.">
+Shem -1.
+  </string>
+  <string Context="Conversation Hortensa.Neek.AloysiusChoice.Text" ID="Aloysius.">
+Aloysius.
+  </string>
+  <string Context="Conversation Hortensa.Neek.EreshkigalChoice.Text" ID="Ereshkigal.">
+Ereshkigal.
+  </string>
+  <string Context="Conversation Hortensa.Neek.StartChoice.Text" ID="I'd like to ask about something else.">
+Gostaria de perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Hortensa.Dardi.Text" ID="Fiery. Blustery. Like the stews he cooks. If you're going to chat with him, make sure you have your schedule cleared and a ewer of honeyed wine.">
+Fogoso. Borrascoso. Como os ensopados que cozinha. Se for conversar com ele, certifique-se de ter a agenda livre e uma jarra de vinho com mel.
+  </string>
+  <string Context="Conversation Hortensa.Dardi.BarathrumChoice.Text" ID="Barathrum.">
+Barathrum.
+  </string>
+  <string Context="Conversation Hortensa.Dardi.OthoChoice.Text" ID="Otho.">
+Otho.
+  </string>
+  <string Context="Conversation Hortensa.Dardi.SparafucileChoice.Text" ID="Sparafucile.">
+Sparafucile.
+  </string>
+  <string Context="Conversation Hortensa.Dardi.JacoboChoice.Text" ID="Jacobo.">
+Jacobo.
+  </string>
+  <string Context="Conversation Hortensa.Dardi.Q GirlChoice.Text" ID="Q Girl.">
+Q Girl.
+  </string>
+  <string Context="Conversation Hortensa.Dardi.MafeoChoice.Text" ID="Mafeo.">
+Mafeo.
+  </string>
+  <string Context="Conversation Hortensa.Dardi.IseppaChoice.Text" ID="Iseppa.">
+Iseppa.
+  </string>
+  <string Context="Conversation Hortensa.Dardi.NeekChoice.Text" ID="Neek.">
+Neek.
+  </string>
+  <string Context="Conversation Hortensa.Dardi.Shem -1Choice.Text" ID="Shem -1.">
+Shem -1.
+  </string>
+  <string Context="Conversation Hortensa.Dardi.AloysiusChoice.Text" ID="Aloysius.">
+Aloysius.
+  </string>
+  <string Context="Conversation Hortensa.Dardi.EreshkigalChoice.Text" ID="Ereshkigal.">
+Ereshkigal.
+  </string>
+  <string Context="Conversation Hortensa.Dardi.StartChoice.Text" ID="I'd like to ask about something else.">
+Gostaria de perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Hortensa.Shem -1.Text" ID="Precious Shem. They've such a wider view of the world than we do. What a momentous obligation we've created for ourselves, and how I wouldn't undo it!">
+Querido Shem. Eles têm uma visão do mundo muito mais ampla que a nossa. Que obrigação monumental criamos para nós mesmos, e como eu não a desfaria!
+  </string>
+  <string Context="Conversation Hortensa.Shem -1.BarathrumChoice.Text" ID="Barathrum.">
+Barathrum.
+  </string>
+  <string Context="Conversation Hortensa.Shem -1.OthoChoice.Text" ID="Otho.">
+Otho.
+  </string>
+  <string Context="Conversation Hortensa.Shem -1.SparafucileChoice.Text" ID="Sparafucile.">
+Sparafucile.
+  </string>
+  <string Context="Conversation Hortensa.Shem -1.JacoboChoice.Text" ID="Jacobo.">
+Jacobo.
+  </string>
+  <string Context="Conversation Hortensa.Shem -1.Q GirlChoice.Text" ID="Q Girl.">
+Q Girl.
+  </string>
+  <string Context="Conversation Hortensa.Shem -1.MafeoChoice.Text" ID="Mafeo.">
+Mafeo.
+  </string>
+  <string Context="Conversation Hortensa.Shem -1.IseppaChoice.Text" ID="Iseppa.">
+Iseppa.
+  </string>
+  <string Context="Conversation Hortensa.Shem -1.NeekChoice.Text" ID="Neek.">
+Neek.
+  </string>
+  <string Context="Conversation Hortensa.Shem -1.DardiChoice.Text" ID="Dardi.">
+Dardi.
+  </string>
+  <string Context="Conversation Hortensa.Shem -1.AloysiusChoice.Text" ID="Aloysius.">
+Aloysius.
+  </string>
+  <string Context="Conversation Hortensa.Shem -1.EreshkigalChoice.Text" ID="Ereshkigal.">
+Ereshkigal.
+  </string>
+  <string Context="Conversation Hortensa.Shem -1.StartChoice.Text" ID="I'd like to ask about something else.">
+Gostaria de perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Hortensa.Aloysius.Text" ID="I've shared my honey with that prickly troglodyte for more years than I can count. I can't help but like him, and while he won't admit it, he feels the same about me.">
+Partilho meu mel com aquele troglodita espinhoso há mais anos do que sei contar. Não posso deixar de gostar dele, e, embora não admita, ele sente o mesmo por mim.
+  </string>
+  <string Context="Conversation Hortensa.Aloysius.BarathrumChoice.Text" ID="Barathrum.">
+Barathrum.
+  </string>
+  <string Context="Conversation Hortensa.Aloysius.OthoChoice.Text" ID="Otho.">
+Otho.
+  </string>
+  <string Context="Conversation Hortensa.Aloysius.SparafucileChoice.Text" ID="Sparafucile.">
+Sparafucile.
+  </string>
+  <string Context="Conversation Hortensa.Aloysius.JacoboChoice.Text" ID="Jacobo.">
+Jacobo.
+  </string>
+  <string Context="Conversation Hortensa.Aloysius.Q GirlChoice.Text" ID="Q Girl.">
+Q Girl.
+  </string>
+  <string Context="Conversation Hortensa.Aloysius.MafeoChoice.Text" ID="Mafeo.">
+Mafeo.
+  </string>
+  <string Context="Conversation Hortensa.Aloysius.IseppaChoice.Text" ID="Iseppa.">
+Iseppa.
+  </string>
+  <string Context="Conversation Hortensa.Aloysius.NeekChoice.Text" ID="Neek.">
+Neek.
+  </string>
+  <string Context="Conversation Hortensa.Aloysius.DardiChoice.Text" ID="Dardi.">
+Dardi.
+  </string>
+  <string Context="Conversation Hortensa.Aloysius.Shem -1Choice.Text" ID="Shem -1.">
+Shem -1.
+  </string>
+  <string Context="Conversation Hortensa.Aloysius.EreshkigalChoice.Text" ID="Ereshkigal.">
+Ereshkigal.
+  </string>
+  <string Context="Conversation Hortensa.Aloysius.StartChoice.Text" ID="I'd like to ask about something else.">
+Gostaria de perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Hortensa.Ereshkigal.Text" ID="She's a sphinx! So enigmatic that one. It's not entirely clear if she was there, waiting, when Q Girl succeeded at retreading the mainframe's guts, or if she sparked into being that very moment. Or was it some synthesis of the two?">
+Ela é uma esfinge! Tão enigmática, aquela ali. Não está inteiramente claro se ela já estava lá, esperando, quando Q Girl conseguiu refazer as entranhas do mainframe, ou se faiscou à existência naquele exato momento. Ou terá sido alguma síntese dos dois?
+  </string>
+  <string Context="Conversation Hortensa.Ereshkigal.BarathrumChoice.Text" ID="Barathrum.">
+Barathrum.
+  </string>
+  <string Context="Conversation Hortensa.Ereshkigal.OthoChoice.Text" ID="Otho.">
+Otho.
+  </string>
+  <string Context="Conversation Hortensa.Ereshkigal.SparafucileChoice.Text" ID="Sparafucile.">
+Sparafucile.
+  </string>
+  <string Context="Conversation Hortensa.Ereshkigal.JacoboChoice.Text" ID="Jacobo.">
+Jacobo.
+  </string>
+  <string Context="Conversation Hortensa.Ereshkigal.Q GirlChoice.Text" ID="Q Girl.">
+Q Girl.
+  </string>
+  <string Context="Conversation Hortensa.Ereshkigal.MafeoChoice.Text" ID="Mafeo.">
+Mafeo.
+  </string>
+  <string Context="Conversation Hortensa.Ereshkigal.IseppaChoice.Text" ID="Iseppa.">
+Iseppa.
+  </string>
+  <string Context="Conversation Hortensa.Ereshkigal.NeekChoice.Text" ID="Neek.">
+Neek.
+  </string>
+  <string Context="Conversation Hortensa.Ereshkigal.DardiChoice.Text" ID="Dardi.">
+Dardi.
+  </string>
+  <string Context="Conversation Hortensa.Ereshkigal.Shem -1Choice.Text" ID="Shem -1.">
+Shem -1.
+  </string>
+  <string Context="Conversation Hortensa.Ereshkigal.AloysiusChoice.Text" ID="Aloysius.">
+Aloysius.
+  </string>
+  <string Context="Conversation Hortensa.Ereshkigal.StartChoice.Text" ID="I'd like to ask about something else.">
+Gostaria de perguntar sobre outra coisa.
+  </string>
+  <string Context="Conversation Shem.Start.Text" ID="{{emote|*Shem whispers*}}&#10;&#10;You're not supposed to be here. But I won't tell.">
+{{emote|*Shem sussurra*}}
+
+Você não devia estar aqui. Mas não vou contar.
+  </string>
+  <string Context="Conversation Shem.Start2.Text" ID="Should I hide in the library? I believe it's the clever thing to do.">
+Devo me esconder na biblioteca? Acredito que seja o mais esperto a fazer.
+  </string>
+  <string Context="Conversation Shem.Start2.EndChoice.Text" ID="Stay safe, Shem.">
+Fique em segurança, Shem.
+  </string>
+  <string Context="Conversation Shem.Start3.Text.Text" ID="Approach. Be easy. You are my herefriend, my nowfriend.">
+Aproxime-se. Fique à vontade. Você é meu amigo-daqui, meu amigo-de-agora.
+  </string>
+  <string Context="Conversation Shem.Start3.Text.Text2" ID="Would you like to read me a story?">
+Gostaria de me ler uma história?
+  </string>
+  <string Context="Conversation Shem.Start3.Text.Text3" ID="I know of so many other ways to be.">
+Conheço tantas outras maneiras de ser.
+  </string>
+  <string Context="Conversation Shem.Start3.Text.Text4" ID="Where does it end?">
+Onde termina?
+  </string>
+  <string Context="Conversation Shem.Start3.Text.Text5" ID="I live, but do I drink?">
+Eu vivo, mas será que bebo?
+  </string>
+  <string Context="Conversation Shem.Start3.Text.Text6" ID="Would you like to eat vapor?">
+Gostaria de comer vapor?
+  </string>
+  <string Context="Conversation Shem.Start3.Text.Text7" ID="Quetzal, I say.">
+Quetzal, eu digo.
+  </string>
+  <string Context="Conversation Shem.Start3.Text.Text8" ID="{{emote|*Shem nods.*}}">
+{{emote|*Shem acena.*}}
+  </string>
+  <string Context="Conversation Shem.Start3.Text.Text9" ID="The gaseous butterfly flits out of the dense worm.">
+A borboleta gasosa escapa da lagarta densa.
+  </string>
+  <string Context="Conversation Shem.Start3.Text.Text10" ID="I am sharp. I am handy.">
+Sou afiado. Sou habilidoso.
+  </string>
+  <string Context="Conversation Shem.Start3.Text.Text11" ID="{{emote|*Shem yawns.*}} I am yawning.">
+{{emote|*Shem boceja.*}} Estou bocejando.
+  </string>
+  <string Context="Conversation Shem.Start3.Text.Text12" ID="'Immaculate Chrome' is my favorite.">
+'Cromo Imaculado' é meu favorito.
+  </string>
+  <string Context="Conversation Shem.Start3.ShemSafe.Text" ID="I'm glad you are safe, Shem.">
+Fico feliz que você esteja a salvo, Shem.
+  </string>
+  <string Context="Conversation Shem.Start3.ShemPax.Text" ID="What do you think of Klanq's visit?">
+O que acha da visita de Klanq?
+  </string>
+  <string Context="Conversation Shem.Start3.ShemSpeak.Text" ID="You're a chromeling... that speaks? Can you understand me?">
+Você é um cromelinho... que fala? Consegue me entender?
+  </string>
+  <string Context="Conversation Shem.Start3.Shem-1.Text" ID="Why are you called Shem -1?">
+Por que você se chama Shem -1?
+  </string>
+  <string Context="Conversation Shem.Start3.ShemFriend.Text" ID="I am your friend, Shem.">
+Sou seu amigo, Shem.
+  </string>
+  <string Context="Conversation Shem.Start3.ShemEnd.Text" ID="Live and... remain ever rustless.">
+Viva e... permaneça sempre sem ferrugem.
+  </string>
+  <string Context="Conversation Shem.YouAreSafe.Text" ID="I am glad you are safe, =name=.">
+Fico feliz que você esteja a salvo, =name=.
+  </string>
+  <string Context="Conversation Shem.Klanq.Text" ID="I wonder if the distributed consciousness of a fungal entity is similar to that of a distributed machine mind. I shall ask Father when he is not so busy.">
+Pergunto-me se a consciência distribuída de uma entidade fúngica se parece com a de uma mente de máquina distribuída. Perguntarei ao Pai quando ele não estiver tão ocupado.
+  </string>
+  <string Context="Conversation Shem.Speak.Text" ID="Is... is this a question trick? I suppose I cannot know what you intend. Can I understand you?">
+É... é uma pegadinha? Suponho que não posso saber o que você pretende. Posso entender você?
+  </string>
+  <string Context="Conversation Shem.Speak.UnderstandChoice.Text" ID="I just meant to ask if you're able to communicate. It seems so.">
+Só queria perguntar se você consegue se comunicar. Parece que sim.
+  </string>
+  <string Context="Conversation Shem.Understand.Text" ID="What kind words. It seems so with you, too.">
+Que palavras gentis. Parece que com você também.
+  </string>
+  <string Context="Conversation Shem.-1.Text" ID="Would you like to hear? When I was first put together by Father and friends, I was Shem 2, the second iteration of the make-me project.&#10;&#10;As I came along, scampered through the halls, listened to the stories Neek read me, climbed onto Sparafucile's workbench to have my screws replaced, I realized I was not what I could be. And so I downgraded myself to Shem 1.&#10;&#10;That has happened three times.">
+Gostaria de ouvir? Quando fui montado pela primeira vez pelo Pai e amigos, eu era Shem 2, a segunda iteração do projeto faça-me.
+
+À medida que fui crescendo, correndo pelos corredores, ouvindo as histórias que Neek lia para mim, subindo na bancada de Sparafucile para trocar meus parafusos, percebi que não era o que podia ser. E assim me rebaixei a Shem 1.
+
+Isso aconteceu três vezes.
+  </string>
+  <string Context="Conversation Shem.-1.WorriedChoice.Text" ID="Are you worried that you're getting further away from your ideal self?">
+Você teme estar se afastando do seu eu ideal?
+  </string>
+  <string Context="Conversation Shem.Worried.Text" ID="It's unclear to me that I should be.">
+Não está claro para mim que eu devesse.
+  </string>
+  <string Context="Conversation Shem.Friend.Text" ID="I am your friend, =name=.">
+Sou seu amigo, =name=.
+  </string>
+  <string Context="Conversation Jacobo.Start.Text" ID="Who are you? What? Please, do not disturb me.">
+Quem é você? O quê? Por favor, não me perturbe.
+  </string>
+  <string Context="Conversation Jacobo.Start2.Text" ID="The Templar are assaulting the enclave? Oh dear, dear...&#10;&#10;May our guns' lasers shine with the light of the Kasaphescence.">
+Os Templar estão assaltando o enclave? Ai, ai, ai...
+
+Que os lasers de nossas armas brilhem com a luz da Kasaphescence.
+  </string>
+  <string Context="Conversation Jacobo.Start2.EndChoice.Text" ID="I must go.">
+Preciso ir.
+  </string>
+  <string Context="Conversation Jacobo.Recame.Text" ID="Why, =name=, Brightsheol treated you well. There is a new gravity about you; your proverbial boots ring louder in the Annals with each step.&#10;&#10;I imagine you're off to Teach's study? They're already at work down there.">
+Ora, =name=, Brightsheol o tratou bem. Há uma nova gravidade em você; suas botas proverbiais ressoam mais alto nos Anais a cada passo.
+
+Imagino que vá ao escritório do Mestre? Já estão trabalhando lá embaixo.
+  </string>
+  <string Context="Conversation Jacobo.Recame.GuestKlanqChoice.Text" ID="What do you think of Klanq's presence?">
+O que acha da presença de Klanq?
+  </string>
+  <string Context="Conversation Jacobo.Recame.GreetingsChoice.Text" ID="Light shine through you, Jacobo. Let's talk.">
+Que a luz brilhe através de você, Jacobo. Vamos conversar.
+  </string>
+  <string Context="Conversation Jacobo.GuestKlanq.Text" ID="I admit a burning curiosity to see the joined imagination of our Q Girl and Pax Klanq, and no doubt yours as well. Watching such a creation burgeon from empty space to fullness of being would be a joyful entry in the chronicles of my life, but...&#10;&#10;Too many fingers tangle in the honeypot, as my cubhood mentor would tell me.">
+Admito uma curiosidade ardente de ver a imaginação conjunta da nossa Q Girl e de Pax Klanq, e sem dúvida da sua também. Ver tal criação brotar do espaço vazio até a plenitude do ser seria um capítulo alegre nas crônicas da minha vida, mas...
+
+Muitos dedos se enroscam no pote de mel, como me diria meu mentor dos tempos de filhote.
+  </string>
+  <string Context="Conversation Jacobo.GuestKlanq.EndChoice.Text" ID="So they do. Live and drink, Jacobo.">
+Assim é. Viva e beba, Jacobo.
+  </string>
+  <string Context="Conversation Jacobo.Post Arms.Text" ID="Never before had the Templar broken so far through our defenses. We live a new reality now, one harder to weather.&#10;&#10;Is there anything you need, =name=?">
+Nunca antes os Templar tinham rompido nossas defesas tão fundo. Vivemos uma nova realidade agora, mais difícil de suportar.
+
+Precisa de alguma coisa, =name=?
+  </string>
+  <string Context="Conversation Jacobo.Post Arms.TombQuestChoice.Text" ID="I must enter Brightsheol through the Tomb of the Eaters.">
+Preciso entrar em Brightsheol pela Tumba dos Devoradores.
+  </string>
+  <string Context="Conversation Jacobo.Post Arms.GreetingsChoice.Text" ID="Light shine through you, Jacobo. Let's talk.">
+Que a luz brilhe através de você, Jacobo. Vamos conversar.
+  </string>
+  <string Context="Conversation Jacobo.Post Arms.EndChoice.Text" ID="No. Live and drink.">
+Não. Viva e beba.
+  </string>
+  <string Context="Conversation Jacobo.TombQuest.Text" ID="My quills prickle with unease to hear you say such things.&#10;&#10;Be certain to visit the village of Ezra. The Daughter of Exile who lives there is as good a tinker as any I know, and she always has surplus she's willing to sell.">
+Meus espinhos se eriçam de inquietude ao ouvi-lo dizer tais coisas.
+
+Não deixe de visitar a vila de Ezra. A Filha do Exílio que vive lá é tão boa funileira quanto qualquer uma que eu conheça, e sempre tem excedente que aceita vender.
+  </string>
+  <string Context="Conversation Jacobo.TombQuest.EndChoice.Text" ID="I thank you. Live and drink.">
+Agradeço. Viva e beba.
+  </string>
+  <string Context="Conversation Jacobo.Greetings.Text" ID="Light shine through you, friend.">
+Que a luz brilhe através de você, amigo.
+  </string>
+  <string Context="Conversation Jacobo.Greetings.JacoboRumblingChoice.Text" ID="Did you feel that rumbling, Jacobo?">
+Sentiu aquele estrondo, Jacobo?
+  </string>
+  <string Context="Conversation Jacobo.Greetings.BethesdaChoice.Text" ID="Jacobo, do you have advice for entering Bethesda Susa?">
+Jacobo, tem algum conselho para entrar em Bethesda Susa?
+  </string>
+  <string Context="Conversation Jacobo.Greetings.MusicChoice.Text" ID="Is that... music... coming from your loudspeaker?&#10;It sounds like a bell echoing in the void backward through time.">
+Isso é... música... saindo do seu alto-falante?
+Soa como um sino ecoando no vazio, de trás para a frente no tempo.
+  </string>
+  <string Context="Conversation Jacobo.Greetings.OrbChoice.Text" ID="That chrome orb earring you're wearing. What's the meaning of it?">
+Esse brinco de orbe cromado que você usa. Qual é o significado dele?
+  </string>
+  <string Context="Conversation Jacobo.Greetings.MachineChoice.Text" ID="You have so many data disks.">
+Você tem tantos discos de dados.
+  </string>
+  <string Context="Conversation Jacobo.Greetings.GritGateChoice.Text" ID="What can you tell me about Grit Gate?">
+O que pode me contar sobre Grit Gate?
+  </string>
+  <string Context="Conversation Jacobo.Bethesda.Text" ID="The Temple of the Rock is cut off from the wider world, and I hear the Mechanimist colonists no longer recognize High Priest Eschelstadt. That said, if you are favored by the Mechanimists, if you are welcome in their holy places, then I've no doubt that Phinae Hoshaiah will grant you peaceful entry.">
+O Temple of the Rock está isolado do mundo mais amplo, e ouço dizer que os colonos Mecanimistas já não reconhecem o Sumo Sacerdote Eschelstadt. Dito isso, se você é favorecido pelos Mecanimistas, se é bem-vindo em seus lugares santos, não duvido que Phinae Hoshaiah lhe concederá entrada pacífica.
+  </string>
+  <string Context="Conversation Jacobo.Bethesda.MusicChoice.Text" ID="Is that... music... coming from your loudspeaker?&#10;It sounds like a bell echoing in the void backward through time.">
+Isso é... música... saindo do seu alto-falante?
+Soa como um sino ecoando no vazio, de trás para a frente no tempo.
+  </string>
+  <string Context="Conversation Jacobo.Bethesda.OrbChoice.Text" ID="That chrome orb earring you're wearing. What's the meaning of it?">
+Esse brinco de orbe cromado que você usa. Qual é o significado dele?
+  </string>
+  <string Context="Conversation Jacobo.Bethesda.MachineChoice.Text" ID="You have so many data disks.">
+Você tem tantos discos de dados.
+  </string>
+  <string Context="Conversation Jacobo.Bethesda.GritGateChoice.Text" ID="What can you tell me about Grit Gate?">
+O que pode me contar sobre Grit Gate?
+  </string>
+  <string Context="Conversation Jacobo.Music.Text" ID="Yea! So you like it? Sheba Hag and I composed it on a wavelathe. We made a series of songs about the birth and life of the Kasaphescence. Together we call them &quot;Spun on the Cosmic Loom&quot;.">
+Isso! Então gostou? Sheba Hag e eu a compomos num tornoonda. Fizemos uma série de canções sobre o nascimento e a vida da Kasaphescence. Juntas as chamamos de "Fiadas no Tear Cósmico".
+  </string>
+  <string Context="Conversation Jacobo.Music.BethesdaChoice.Text" ID="Jacobo, do you have advice for entering Bethesda Susa?">
+Jacobo, tem algum conselho para entrar em Bethesda Susa?
+  </string>
+  <string Context="Conversation Jacobo.Music.ShebaChoice.Text" ID="Sheba Hag?">
+Sheba Hag?
+  </string>
+  <string Context="Conversation Jacobo.Music.KasaphescenceChoice.Text" ID="What's the Kasaphescence?">
+O que é a Kasaphescence?
+  </string>
+  <string Context="Conversation Jacobo.Music.MechanimistChoice.Text" ID="So you're a Mechanimist?">
+Então você é um Mecanimista?
+  </string>
+  <string Context="Conversation Jacobo.Music.SongsChoice.Text" ID="Have you made other songs?">
+Fez outras canções?
+  </string>
+  <string Context="Conversation Jacobo.Music.OrbChoice.Text" ID="That chrome orb earring you're wearing. What's the meaning of it?">
+Esse brinco de orbe cromado que você usa. Qual é o significado dele?
+  </string>
+  <string Context="Conversation Jacobo.Music.MachineChoice.Text" ID="You have so many data disks.">
+Você tem tantos discos de dados.
+  </string>
+  <string Context="Conversation Jacobo.Music.GritGateChoice.Text" ID="What can you tell me about Grit Gate?">
+O que pode me contar sobre Grit Gate?
+  </string>
+  <string Context="Conversation Jacobo.Sheba.Text" ID="Oh, Sheba Hagadias. She's the librarian at the cathedral of the Six Day Stilt. My water-sister and cohort in chrome.">
+Ah, Sheba Hagadias. É a bibliotecária da catedral da Palafita dos Seis Dias. Minha irmã-d'água e companheira no cromo.
+  </string>
+  <string Context="Conversation Jacobo.Sheba.BethesdaChoice.Text" ID="Jacobo, do you have advice for entering Bethesda Susa?">
+Jacobo, tem algum conselho para entrar em Bethesda Susa?
+  </string>
+  <string Context="Conversation Jacobo.Sheba.KasaphescenceChoice.Text" ID="What's the Kasaphescence?">
+O que é a Kasaphescence?
+  </string>
+  <string Context="Conversation Jacobo.Sheba.MechanimistChoice.Text" ID="So you're a Mechanimist?">
+Então você é um Mecanimista?
+  </string>
+  <string Context="Conversation Jacobo.Sheba.SongsChoice.Text" ID="Have you made other songs?">
+Fez outras canções?
+  </string>
+  <string Context="Conversation Jacobo.Sheba.OrbChoice.Text" ID="That chrome orb earring you're wearing. What's the meaning of it?">
+Esse brinco de orbe cromado que você usa. Qual é o significado dele?
+  </string>
+  <string Context="Conversation Jacobo.Sheba.MachineChoice.Text" ID="You have so many data disks.">
+Você tem tantos discos de dados.
+  </string>
+  <string Context="Conversation Jacobo.Sheba.GritGateChoice.Text" ID="What can you tell me about Grit Gate?">
+O que pode me contar sobre Grit Gate?
+  </string>
+  <string Context="Conversation Jacobo.Kasaphescence.Text" ID="Beauty manifest, whose chromium shoals are Awe itself. In my belief system, She's the being from whom all metal was birthed, out in the ever-void. There are pieces of Her in every chrome belfry and every machine. Even bits of Her in our own blood.&#10;&#10;For me, Her essence extends beyond mere metal. Anything that's ordered, She infuses: a poem, a mathematical proof, a clean workspace... so definitely not Q Girl's.">
+A Beleza manifesta, cujos baixios cromados são o próprio Assombro. Na minha crença, Ela é o ser de quem todo metal nasceu, lá no vazio eterno. Há pedaços Dela em cada campanário de cromo e em cada máquina. Até fragmentos Dela em nosso próprio sangue.
+
+Para mim, Sua essência vai além do mero metal. Tudo que é ordenado, Ela infunde: um poema, uma prova matemática, uma bancada limpa... portanto, definitivamente não a de Q Girl.
+  </string>
+  <string Context="Conversation Jacobo.Kasaphescence.BethesdaChoice.Text" ID="Jacobo, do you have advice for entering Bethesda Susa?">
+Jacobo, tem algum conselho para entrar em Bethesda Susa?
+  </string>
+  <string Context="Conversation Jacobo.Kasaphescence.MechanimistChoice.Text" ID="So you're a Mechanimist?">
+Então você é um Mecanimista?
+  </string>
+  <string Context="Conversation Jacobo.Kasaphescence.OrbChoice.Text" ID="That chrome orb earring you're wearing. What's the meaning of it?">
+Esse brinco de orbe cromado que você usa. Qual é o significado dele?
+  </string>
+  <string Context="Conversation Jacobo.Kasaphescence.MachineChoice.Text" ID="You have so many data disks.">
+Você tem tantos discos de dados.
+  </string>
+  <string Context="Conversation Jacobo.Kasaphescence.GritGateChoice.Text" ID="What can you tell me about Grit Gate?">
+O que pode me contar sobre Grit Gate?
+  </string>
+  <string Context="Conversation Jacobo.Mechanimist.Text" ID="Of a sort, yes. I'm part of a branch who deify the Kasaphescence only. We believe the argent fathers to be earthly beings: important to the faith's early history but not divine.">
+De certo modo, sim. Faço parte de um ramo que deifica apenas a Kasaphescence. Cremos que os pais argênteos sejam seres terrenos: importantes para a história inicial da fé, mas não divinos.
+  </string>
+  <string Context="Conversation Jacobo.Mechanimist.BethesdaChoice.Text" ID="Jacobo, do you have advice for entering Bethesda Susa?">
+Jacobo, tem algum conselho para entrar em Bethesda Susa?
+  </string>
+  <string Context="Conversation Jacobo.Mechanimist.SongsChoice.Text" ID="Have you made other songs?">
+Fez outras canções?
+  </string>
+  <string Context="Conversation Jacobo.Mechanimist.OrbChoice.Text" ID="That chrome orb earring you're wearing. What's the meaning of it?">
+Esse brinco de orbe cromado que você usa. Qual é o significado dele?
+  </string>
+  <string Context="Conversation Jacobo.Mechanimist.MachineChoice.Text" ID="You have so many data disks.">
+Você tem tantos discos de dados.
+  </string>
+  <string Context="Conversation Jacobo.Mechanimist.GritGateChoice.Text" ID="What can you tell me about Grit Gate?">
+O que pode me contar sobre Grit Gate?
+  </string>
+  <string Context="Conversation Jacobo.Songs.Text" ID="Many. Many. This is my third collaboration with Sheba. Our first two collections were called &quot;Immaculate Chrome&quot; and &quot;Outside In&quot;.">
+Muitas. Muitas. Esta é minha terceira colaboração com Sheba. Nossas duas primeiras coletâneas se chamaram "Cromo Imaculado" e "Fora para Dentro".
+  </string>
+  <string Context="Conversation Jacobo.Songs.BethesdaChoice.Text" ID="Jacobo, do you have advice for entering Bethesda Susa?">
+Jacobo, tem algum conselho para entrar em Bethesda Susa?
+  </string>
+  <string Context="Conversation Jacobo.Songs.ShebaChoice.Text" ID="Sheba Hag?">
+Sheba Hag?
+  </string>
+  <string Context="Conversation Jacobo.Songs.KasaphescenceChoice.Text" ID="What's the Kasaphescence?">
+O que é a Kasaphescence?
+  </string>
+  <string Context="Conversation Jacobo.Songs.OrbChoice.Text" ID="That chrome orb earring you're wearing. What's the meaning of it?">
+Esse brinco de orbe cromado que você usa. Qual é o significado dele?
+  </string>
+  <string Context="Conversation Jacobo.Songs.MachineChoice.Text" ID="You have so many data disks.">
+Você tem tantos discos de dados.
+  </string>
+  <string Context="Conversation Jacobo.Songs.GritGateChoice.Text" ID="What can you tell me about Grit Gate?">
+O que pode me contar sobre Grit Gate?
+  </string>
+  <string Context="Conversation Jacobo.Orb.Text" ID="Oh, it's the silver rondure. It's a mark of devotion to the Kasaphescence.">
+Ah, é a rotunda de prata. É uma marca de devoção à Kasaphescence.
+  </string>
+  <string Context="Conversation Jacobo.Orb.BethesdaChoice.Text" ID="Jacobo, do you have advice for entering Bethesda Susa?">
+Jacobo, tem algum conselho para entrar em Bethesda Susa?
+  </string>
+  <string Context="Conversation Jacobo.Orb.KasaphescenceChoice.Text" ID="What's the Kasaphescence?">
+O que é a Kasaphescence?
+  </string>
+  <string Context="Conversation Jacobo.Orb.MechanimistChoice.Text" ID="So you're a Mechanimist?">
+Então você é um Mecanimista?
+  </string>
+  <string Context="Conversation Jacobo.Orb.MusicChoice.Text" ID="Is that... music... coming from your loudspeaker?&#10;It sounds like a bell echoing in the void backward through time.">
+Isso é... música... saindo do seu alto-falante?
+Soa como um sino ecoando no vazio, de trás para a frente no tempo.
+  </string>
+  <string Context="Conversation Jacobo.Orb.MachineChoice.Text" ID="You have so many data disks.">
+Você tem tantos discos de dados.
+  </string>
+  <string Context="Conversation Jacobo.Orb.GritGateChoice.Text" ID="What can you tell me about Grit Gate?">
+O que pode me contar sobre Grit Gate?
+  </string>
+  <string Context="Conversation Jacobo.Machine.Text" ID="Don't I know it. I've had to invent eight separate systems of organization to manage them all. At the moment I'm trying out a new one, Harmonices Spiralis. Spiral towers with heights increasing according to the harmonic series of numbers. It's... fine.&#10;&#10;The problem is I'm always inscribing more disks. New contraptions. Reverse-engineered artifacts. It's a good problem to have, I suppose.&#10;&#10;Take a look. See if any interest you.">
+Nem me fale. Tive de inventar oito sistemas distintos de organização para gerenciá-los todos. No momento estou testando um novo, a Harmonices Spiralis. Torres em espiral com alturas crescentes segundo a série harmônica dos números. É... razoável.
+
+O problema é que estou sempre gravando mais discos. Novas engenhocas. Artefatos de engenharia reversa. É um bom problema de se ter, suponho.
+
+Dê uma olhada. Veja se algum lhe interessa.
+  </string>
+  <string Context="Conversation Jacobo.Machine.BethesdaChoice.Text" ID="Jacobo, do you have advice for entering Bethesda Susa?">
+Jacobo, tem algum conselho para entrar em Bethesda Susa?
+  </string>
+  <string Context="Conversation Jacobo.Machine.MusicChoice.Text" ID="Is that... music... coming from your loudspeaker?&#10;It sounds like a bell echoing in the void backward through time.">
+Isso é... música... saindo do seu alto-falante?
+Soa como um sino ecoando no vazio, de trás para a frente no tempo.
+  </string>
+  <string Context="Conversation Jacobo.Machine.OrbChoice.Text" ID="That chrome orb earring you're wearing. What's the meaning of it?">
+Esse brinco de orbe cromado que você usa. Qual é o significado dele?
+  </string>
+  <string Context="Conversation Jacobo.Machine.GritGateChoice.Text" ID="What can you tell me about Grit Gate?">
+O que pode me contar sobre Grit Gate?
+  </string>
+  <string Context="Conversation Jacobo.GritGate.Text" ID="We're a vibrant community here. A circle of monks mapping the outer lattices and raising viaducts where we need to.&#10;&#10;We remain secluded to protect ourselves. Otho and Barathrum insist on it. They are wise, and I defer to them. My collaboration with Sheba Hag does cause them worry, but they tolerate it, bless their hearts.">
+Somos uma comunidade vibrante aqui. Um círculo de monges mapeando as treliças exteriores e erguendo viadutos onde precisamos.
+
+Permanecemos reclusos para nos proteger. Otho e Barathrum insistem nisso. São sábios, e me submeto a eles. Minha colaboração com Sheba Hag lhes causa preocupação, mas a toleram, Deus lhes abençoe o coração.
+  </string>
+  <string Context="Conversation Jacobo.GritGate.BethesdaChoice.Text" ID="Jacobo, do you have advice for entering Bethesda Susa?">
+Jacobo, tem algum conselho para entrar em Bethesda Susa?
+  </string>
+  <string Context="Conversation Jacobo.GritGate.Sheba2Choice.Text" ID="Sheba Hag?">
+Sheba Hag?
+  </string>
+  <string Context="Conversation Jacobo.GritGate.MusicChoice.Text" ID="Is that... music... coming from your loudspeaker?&#10;It sounds like a bell echoing in the void backward through time.">
+Isso é... música... saindo do seu alto-falante?
+Soa como um sino ecoando no vazio, de trás para a frente no tempo.
+  </string>
+  <string Context="Conversation Jacobo.GritGate.OrbChoice.Text" ID="That chrome orb earring you're wearing. What's the meaning of it?">
+Esse brinco de orbe cromado que você usa. Qual é o significado dele?
+  </string>
+  <string Context="Conversation Jacobo.GritGate.MachineChoice.Text" ID="You have so many data disks.">
+Você tem tantos discos de dados.
+  </string>
+  <string Context="Conversation Jacobo.Sheba2.Text" ID="Oh, Sheba Hagadias. She's the librarian at the cathedral of the Six Day Stilt. My water-sister and cohort in chrome.">
+Ah, Sheba Hagadias. É a bibliotecária da catedral da Palafita dos Seis Dias. Minha irmã-d'água e companheira no cromo.
+  </string>
+  <string Context="Conversation Jacobo.Sheba2.BethesdaChoice.Text" ID="Jacobo, do you have advice for entering Bethesda Susa?">
+Jacobo, tem algum conselho para entrar em Bethesda Susa?
+  </string>
+  <string Context="Conversation Jacobo.Sheba2.MusicChoice.Text" ID="Is that... music... coming from your loudspeaker?&#10;It sounds like a bell echoing in the void backward through time.">
+Isso é... música... saindo do seu alto-falante?
+Soa como um sino ecoando no vazio, de trás para a frente no tempo.
+  </string>
+  <string Context="Conversation Jacobo.Sheba2.OrbChoice.Text" ID="That chrome orb earring you're wearing. What's the meaning of it?">
+Esse brinco de orbe cromado que você usa. Qual é o significado dele?
+  </string>
+  <string Context="Conversation Jacobo.Sheba2.MachineChoice.Text" ID="You have so many data disks.">
+Você tem tantos discos de dados.
+  </string>
+  <string Context="Conversation Jacobo.Sheba2.GritGateChoice.Text" ID="What can you tell me about Grit Gate?">
+O que pode me contar sobre Grit Gate?
+  </string>
+  <string Context="Conversation Jacobo.Rumbling.Text" ID="Argggggggh! Yes! Three towers of disks came crashing down!">
+Arggggggh! Sim! Três torres de discos desabaram!
+  </string>
+  <string Context="Conversation Jacobo.Rumbling.MusicChoice.Text" ID="Is that... music... coming from your loudspeaker?&#10;It sounds like a bell echoing in the void backward through time.">
+Isso é... música... saindo do seu alto-falante?
+Soa como um sino ecoando no vazio, de trás para a frente no tempo.
+  </string>
+  <string Context="Conversation Jacobo.Rumbling.OrbChoice.Text" ID="That chrome orb earring you're wearing. What's the meaning of it?">
+Esse brinco de orbe cromado que você usa. Qual é o significado dele?
+  </string>
+  <string Context="Conversation Jacobo.Rumbling.MachineChoice.Text" ID="You have so many data disks.">
+Você tem tantos discos de dados.
+  </string>
+  <string Context="Conversation Jacobo.Rumbling.GritGateChoice.Text" ID="What can you tell me about Grit Gate?">
+O que pode me contar sobre Grit Gate?
+  </string>
+  <string Context="Conversation Neek.Start.Text" ID="{{emote|*Neek stares at you awkwardly.*}}">
+{{emote|*Neek o encara sem jeito.*}}
+  </string>
+  <string Context="Conversation Neek.Start2.Text" ID="Aaahhhhhhhhh!">
+Aaahhhhhhhhh!
+  </string>
+  <string Context="Conversation Neek.Start2.EndChoice.Text" ID="I'll protect you, Neek.">
+Vou proteger você, Neek.
+  </string>
+  <string Context="Conversation Neek.Start3.Text" ID="..............................................">
+..............................................
+  </string>
+  <string Context="Conversation Neek.Start3.JokeChoice.Text" ID="...Greetings?">
+...Saudações?
+  </string>
+  <string Context="Conversation Neek.Start3.BethesdaChoice.Text" ID="Do you know anything about Bethesda Susa?">
+Sabe algo sobre Bethesda Susa?
+  </string>
+  <string Context="Conversation Neek.Start3.OmonporchChoice.Text" ID="What do you know about the Earl of Omonporch?">
+O que sabe sobre o Conde de Omonporch?
+  </string>
+  <string Context="Conversation Neek.Start3.RumblingChoice.Text" ID="What was that rumbling?">
+Que estrondo foi aquele?
+  </string>
+  <string Context="Conversation Neek.Start3.KlanqChoice.Text" ID="What do you know about Pax Klanq?">
+O que sabe sobre Pax Klanq?
+  </string>
+  <string Context="Conversation Neek.Start3.GoingOnChoice.Text" ID="What do you think about everything going on?">
+O que acha de tudo o que está acontecendo?
+  </string>
+  <string Context="Conversation Neek.Start3.DoChoice.Text" ID="What do you do around here, Neek?">
+O que você faz por aqui, Neek?
+  </string>
+  <string Context="Conversation Neek.Start3.HairChoice.Text" ID="Your hair is so... rectangular.">
+Seu cabelo é tão... retangular.
+  </string>
+  <string Context="Conversation Neek.Start3.GritGateChoice.Text" ID="What can you tell me about Grit Gate?">
+O que pode me contar sobre Grit Gate?
+  </string>
+  <string Context="Conversation Neek.Joke.Text" ID="It's sort of like &quot;Neek stares at you awkwardly&quot; no but I'm just kidding, heh. I'm just 'jidding'.">
+É tipo "Neek o encara sem jeito", não, mas tô brincando, hehe. Só tô 'brincadindo'.
+  </string>
+  <string Context="Conversation Neek.Joke.JiddingChoice.Text" ID="What?">
+O quê?
+  </string>
+  <string Context="Conversation Neek.Joke.EndChoice.Text" ID="Live and drink, friend.">
+Viva e beba, amigo.
+  </string>
+  <string Context="Conversation Neek.Bethesda.Text" ID="It's sort of like this. You go to the baetyl. You talk to it and you say, &quot;Look, where is every beaded bracelet in the jungle? Where is every beaded bracelet in the watervine marsh? Where is every beaded bracelet in the River Svy?&quot;&#10;&#10;Then it tells you and you go get the bracelets.">
+É tipo assim. Você vai ao betilo. Fala com ele e diz: "Olha, cadê cada pulseira de miçangas na selva? Cadê cada pulseira de miçangas no brejo de vinha-d'água? Cadê cada pulseira de miçangas no Rio Svy?"
+
+Aí ele te conta e você vai buscar as pulseiras.
+  </string>
+  <string Context="Conversation Neek.Bethesda.EndChoice.Text" ID="Live and drink, friend.">
+Viva e beba, amigo.
+  </string>
+  <string Context="Conversation Neek.Omonporch.Text" ID="Asphodel!! I like xem. I get it. It's sort of like you don't want to be here, you don't want to there, you want to be somewhere else. Your own earldom, maybe.">
+Asphodel!! Eu gosto de xem. Entendo. É tipo você não quer estar aqui, não quer estar lá, quer estar em outro lugar. Seu próprio condado, talvez.
+  </string>
+  <string Context="Conversation Neek.Omonporch.StartChoice.Text" ID="I see, Neek.">
+Entendo, Neek.
+  </string>
+  <string Context="Conversation Neek.Omonporch.EndChoice.Text" ID="Live and drink, friend.">
+Viva e beba, amigo.
+  </string>
+  <string Context="Conversation Neek.Rumbling.Text" ID="You felt it too! Every. rock. moved. Wooooooow! It's sort of like a community dance we all performed together. Mafeo. Sparafucile. The chromelings. The rocks. Everyone else.">
+Você sentiu também! Cada. pedra. se mexeu! Uooooow! É tipo uma dança comunitária que todo mundo dançou junto. Mafeo. Sparafucile. Os cromelinhos. As pedras. Todo o resto.
+  </string>
+  <string Context="Conversation Neek.Rumbling.EndChoice.Text" ID="Live and drink, friend.">
+Viva e beba, amigo.
+  </string>
+  <string Context="Conversation Neek.Klanq.Text" ID="What's Pax Klanq?">
+O que é Pax Klanq?
+  </string>
+  <string Context="Conversation Neek.Klanq.StartChoice.Text" ID="Oh.">
+Ah.
+  </string>
+  <string Context="Conversation Neek.Klanq.EndChoice.Text" ID="Live and drink, friend.">
+Viva e beba, amigo.
+  </string>
+  <string Context="Conversation Neek.GoingOn.Text" ID="Klanq. Klanq. Klanq. Klanq. Pax Klanq.&#10;&#10;I would ask to go downstairs but there is not mush room there. Or there is but that's why there's not. It's like, &quot;Neek doesn't need to hear about it.&quot;">
+Klanq. Klanq. Klanq. Klanq. Pax Klanq.
+
+Eu pediria pra descer, mas lá embaixo não tem muito cogu-espaço. Ou tem, mas é por isso que não tem. É tipo, "Neek não precisa ouvir sobre isso".
+  </string>
+  <string Context="Conversation Neek.GoingOn.StartChoice.Text" ID="Oh.">
+Ah.
+  </string>
+  <string Context="Conversation Neek.GoingOn.EndChoice.Text" ID="Live and drink, friend.">
+Viva e beba, amigo.
+  </string>
+  <string Context="Conversation Neek.Jidding.Text" ID="{{emote|*Neek stares at you awkwardly.*}}">
+{{emote|*Neek o encara sem jeito.*}}
+  </string>
+  <string Context="Conversation Neek.Jidding.EndChoice.Text" ID="Live and drink, Neek.">
+Viva e beba, Neek.
+  </string>
+  <string Context="Conversation Neek.Do.Text" ID="It's like what I *don't* do is drink Hortensa's sludge soup samples. I drank them once and she saw me and just sort of smiled tactfully but I could tell on the inside she was like &quot;WOOOOOOOOW&quot; so I don't do it.&#10;&#10;Neek winks at you! Ha ha ha. She knows I still do it.">
+É tipo o que eu *não* faço é beber as amostras de sopa de lodo da Hortensa. Bebi uma vez e ela me viu e só meio que sorriu com tato, mas deu pra ver que por dentro ela tava tipo "UOOOOOOOW", então não faço.
+
+Neek pisca pra você! Ha ha ha. Ela sabe que eu ainda faço.
+  </string>
+  <string Context="Conversation Neek.Do.EndChoice.Text" ID="Live and drink, Neek.">
+Viva e beba, Neek.
+  </string>
+  <string Context="Conversation Neek.Hair.Text" ID="Neek, chanting: &quot;RECTANGLE HAIR! RECTANGLE HAIR! RECTANGLE HAIR!&quot;&#10;&#10;It's sort of like when prehistoric lizards would grow big sails to regulate their body temperatures and you'd say, &quot;I like it, but it looks so organically generated. What if you filed it into a sharp rectangle?&quot;">
+Neek, cantando: "CABELO RETANGULAR! CABELO RETANGULAR! CABELO RETANGULAR!"
+
+É tipo quando lagartos pré-históricos criavam grandes velas pra regular a temperatura do corpo e você dizia: "Gostei, mas parece tão organicamente gerado. E se você limasse num retângulo afiado?"
+  </string>
+  <string Context="Conversation Neek.GritGate.Text" ID="It's a big bear city with a lot of books and scratched brass and strange noises. But if you start chanting in sync with the noises Otho will hush you. It's sort of like this, let me explain.&#10;&#10;Iseppa is napping so you peek into her room and rearrange her papers.&#10;Then you walk down the hall and say &quot;ding ding&quot; so Mafeo shakes his head and dings back.&#10;Then you foaminate by Hortensa. You foaminate right on by. You hug her too.&#10;Then you scoot over and hug Spara.&#10;Then you scoot over to Jacobo and look over his shoulder and nod like this.&#10;&#10;{{emote|*Neek nods thoughtfully.*}}">
+É uma cidade grande de ursos com muitos livros e latão arranhado e barulhos estranhos. Mas se você começa a cantar no ritmo dos barulhos, o Otho te manda calar. É tipo assim, deixa eu explicar.
+
+A Iseppa tá cochilando, então você espia o quarto dela e rearranja os papéis dela.
+Aí você anda pelo corredor e diz "ding ding" pro Mafeo balançar a cabeça e dingar de volta.
+Aí você espuma pela Hortensa. Você espuma direto por ela. Abraça ela também.
+Aí você escorrega até o Spara e abraça ele.
+Aí você escorrega até o Jacobo e olha por cima do ombro dele e acena assim.
+
+{{emote|*Neek acena pensativo.*}}
+  </string>
+  <string Context="Conversation Neek.GritGate2.Text" ID="You go and run at Q Girl and tap all the gadgets and tap her on the head.&#10;Then you sneak by Otho's office.&#10;Then you hug Shem -1 and you drag them to the library and read to them. Sometimes Barathrum and Hortensa are in there, and they smile at you.&#10;Then you get hungry and you roll toward the kitchen. You slurp honey from the vase and Dardi glares at you. You say, &quot;I'm just 'jidding'.&quot;&#10;Then you climb the pipes and whisper to Aloysius, &quot;Live and drink, live and drink, live and drink.&quot;&#10;Then you pat the chromelings on their heads. You say to Ereshkigal, &quot;boom boom boom boom boom I love you.&quot;&#10;Then you sneak into storage and pat all the chromelings on their heads.&#10;You take a nap in the peptic chair.&#10;Then you get a bright idea and go back to your room to write it in your notebook.">
+Você vai correndo até a Q Girl e toca em todas as engenhocas e toca na cabeça dela.
+Aí você se esgueira pelo escritório do Otho.
+Aí você abraça o Shem -1 e arrasta ele pra biblioteca e lê pra ele. Às vezes o Barathrum e a Hortensa estão lá, e sorriem pra você.
+Aí você fica com fome e rola pra cozinha. Você sorve mel do vaso e o Dardi te encara furioso. Você diz: "Eu só tô 'brincadindo'."
+Aí você sobe pelos canos e sussurra pro Aloysius: "Viva e beba, viva e beba, viva e beba."
+Aí você afaga os cromelinhos na cabeça. Você diz pra Ereshkigal: "bum bum bum bum bum eu te amo."
+Aí você se esgueira pro depósito e afaga todos os cromelinhos na cabeça.
+Você tira uma soneca na cadeira péptica.
+Aí você tem uma ideia brilhante e volta pro quarto pra escrever no caderno.
+  </string>
+  <string Context="Conversation Neek.GritGate2.EndChoice.Text" ID="Live and drink, Neek.">
+Viva e beba, Neek.
+  </string>
+  <string Context="Conversation Gritgate Intercom.Start.Text" ID="{{B|[{{C|Voice transmitting through panel}}]}}&#10;&#10;Be gone, wayfarer. This is no place for you.">
+{{B|[{{C|Voz transmitida por um painel}}]}}
+
+Vá embora, viajante. Este não é lugar para você.
+  </string>
+  <string Context="Conversation Gritgate Intercom.Start.TradeEntranceChoice.Text" ID="I come by way of Joppa. The elder Irudad calls me friend.">
+Venho por Joppa. O ancião Irudad me chama de amigo.
+  </string>
+  <string Context="Conversation Gritgate Intercom.Start.GiveDiskChoice.Text" ID="Wait! My name is =name=. I've come into possession of a data disk stamped with a peculiar sigil. Does this have meaning to your order of tinkers? Might you examine it?">
+Espere! Meu nome é =name=. Entrei na posse de um disco de dados marcado com um sigilo peculiar. Isto tem significado para sua ordem de funileiros? Poderiam examiná-lo?
+  </string>
+  <string Context="Conversation Gritgate Intercom.Start.GiveDiskChoice2.Text" ID="Wait! My name is =name=. I've come into possession of a data disk stamped with a peculiar sigil. Does this have meaning to your order of tinkers? Might you examine it?">
+Espere! Meu nome é =name=. Entrei na posse de um disco de dados marcado com um sigilo peculiar. Isto tem significado para sua ordem de funileiros? Poderiam examiná-lo?
+  </string>
+  <string Context="Conversation Gritgate Intercom.Start.TradeEntranceChoice2.Text" ID="I am a merchant, cave dweller. I wish only to trade.">
+Sou mercador, morador das cavernas. Só desejo negociar.
+  </string>
+  <string Context="Conversation Gritgate Intercom.Start.GiveDiskChoice3.Text" ID="Wait! My name is =name=. I bring a message from Argyve of Joppa.">
+Espere! Meu nome é =name=. Trago uma mensagem de Argyve de Joppa.
+  </string>
+  <string Context="Conversation Gritgate Intercom.Start.GiveDiskChoice4.Text" ID="Wait! My name is =name=. The people of =villageZeroName= recently came into possession of a data disk, onto which a strange signal was recorded. At their behest I carry the disk with me. They say your tutelage is to be my reward.">
+Espere! Meu nome é =name=. O povo de =villageZeroName= entrou há pouco na posse de um disco de dados, no qual foi gravado um sinal estranho. A pedido deles, levo o disco comigo. Dizem que a instrução de vocês será minha recompensa.
+  </string>
+  <string Context="Conversation Gritgate Intercom.GiveDisk.Text" ID="[A slot opens from the center of the door and a metal tray slides out]">
+[Uma fenda se abre no centro da porta e uma bandeja de metal desliza para fora]
+  </string>
+  <string Context="Conversation Gritgate Intercom.GiveDisk.GaveDiskFromVillageChoice.Text" ID="[Place stamped disk in tray]">
+[Colocar o disco marcado na bandeja]
+  </string>
+  <string Context="Conversation Gritgate Intercom.GiveDisk.GaveDiskSoloChoice.Text" ID="[Place scratched disk in tray]">
+[Colocar o disco arranhado na bandeja]
+  </string>
+  <string Context="Conversation Gritgate Intercom.GiveDisk.GaveDiskChoice.Text" ID="[Place disk in tray]">
+[Colocar o disco na bandeja]
+  </string>
+  <string Context="Conversation Gritgate Intercom.GiveDisk.EndChoice.Text" ID="Uh, I'll come back later with it.">
+Ah, volto mais tarde com ele.
+  </string>
+  <string Context="Conversation Gritgate Intercom.GaveDiskFromVillage.Text" ID="[several minutes pass]&#10;&#10;So you wish to study with us. Unfortunately, we require more than a willing spirit.&#10;&#10;Qud is not =villageZeroName=. You will need to prove your worth, that you might not waste our time and efforts. Travel to the great cavern Golgotha to the north. Within its halls you will find a cache of dysfunctional waydroids.&#10;&#10;Recover one, repair it, and return here. If we are satisfied with your work, you will be admitted to our order. Otherwise, you will not be.&#10;&#10;Do you accept this arrangement?">
+[passam-se vários minutos]
+
+Então deseja estudar conosco. Infelizmente, exigimos mais que um espírito disposto.
+
+Qud não é =villageZeroName=. Será preciso provar seu valor, para que não desperdice nosso tempo e esforço. Viaje até a grande caverna Golgotha, ao norte. Em seus salões você encontrará um acervo de viadroides disfuncionais.
+
+Recupere um, conserte-o e volte aqui. Se estivermos satisfeitos com seu trabalho, será admitido em nossa ordem. Caso contrário, não será.
+
+Aceita este acordo?
+  </string>
+  <string Context="Conversation Gritgate Intercom.GaveDiskFromVillage.EndChoice.Text" ID="Yes.">
+Sim.
+  </string>
+  <string Context="Conversation Gritgate Intercom.GaveDiskFromVillage.EndChoice2.Text" ID="No, I'm not interested.">
+Não, não tenho interesse.
+  </string>
+  <string Context="Conversation Gritgate Intercom.GaveDiskSolo.Text" ID="[several minutes pass]&#10;&#10;The disk you bring is encoded with an important signal. To discuss it further, we must admit you to our order. Unfortunately, we require more than a willing spirit.&#10;&#10;You will need to prove your worth, that you might not waste our time and efforts. Travel to the great cavern Golgotha to the north. Within its halls you will find a cache of dysfunctional waydroids.&#10;&#10;Recover one, repair it, and return here. If we are satisfied with your work, you will be admitted as an apprentice. Otherwise, you will be turned away.&#10;&#10;Do you accept this arrangement?">
+[passam-se vários minutos]
+
+O disco que você traz está codificado com um sinal importante. Para discuti-lo mais, precisamos admiti-lo em nossa ordem. Infelizmente, exigimos mais que um espírito disposto.
+
+Será preciso provar seu valor, para que não desperdice nosso tempo e esforço. Viaje até a grande caverna Golgotha, ao norte. Em seus salões você encontrará um acervo de viadroides disfuncionais.
+
+Recupere um, conserte-o e volte aqui. Se estivermos satisfeitos com seu trabalho, será admitido como aprendiz. Caso contrário, será mandado embora.
+
+Aceita este acordo?
+  </string>
+  <string Context="Conversation Gritgate Intercom.GaveDiskSolo.EndChoice.Text" ID="Yes.">
+Sim.
+  </string>
+  <string Context="Conversation Gritgate Intercom.GaveDiskSolo.EndChoice2.Text" ID="No, I'm not interested.">
+Não, não tenho interesse.
+  </string>
+  <string Context="Conversation Gritgate Intercom.GaveDisk.Text" ID="[several minutes pass]&#10;&#10;So it seems that you are indeed Argyve's apprentice. He wishes you to study with us. Unfortunately, we require more than a willing spirit.&#10;&#10;Qud is not Joppa. You will need to prove your worth, that you might not waste our time and efforts. Travel to the great cavern Golgotha to the north. Within its halls you will find a cache of dysfunctional waydroids.&#10;&#10;Recover one, repair it, and return here. If we are satisfied with your work, you will be admitted to our order. Otherwise, you will not be.&#10;&#10;Do you accept this arrangement?">
+[passam-se vários minutos]
+
+Parece, então, que você é de fato aprendiz de Argyve. Ele deseja que estude conosco. Infelizmente, exigimos mais que um espírito disposto.
+
+Qud não é Joppa. Será preciso provar seu valor, para que não desperdice nosso tempo e esforço. Viaje até a grande caverna Golgotha, ao norte. Em seus salões você encontrará um acervo de viadroides disfuncionais.
+
+Recupere um, conserte-o e volte aqui. Se estivermos satisfeitos com seu trabalho, será admitido em nossa ordem. Caso contrário, não será.
+
+Aceita este acordo?
+  </string>
+  <string Context="Conversation Gritgate Intercom.GaveDisk.EndChoice.Text" ID="Yes.">
+Sim.
+  </string>
+  <string Context="Conversation Gritgate Intercom.GaveDisk.EndChoice2.Text" ID="No, I'm not interested.">
+Não, não tenho interesse.
+  </string>
+  <string Context="Conversation Gritgate Intercom.Start2.Text" ID="Have you completed the task?">
+Cumpriu a tarefa?
+  </string>
+  <string Context="Conversation Gritgate Intercom.Start2.RepairedWaydroidChoice.Text" ID="Yes.">
+Sim.
+  </string>
+  <string Context="Conversation Gritgate Intercom.Start2.TradeEntranceChoice.Text" ID="Not yet. But I require entrance to the city for the purposes of trade.">
+Ainda não. Mas preciso entrar na cidade para fins de comércio.
+  </string>
+  <string Context="Conversation Gritgate Intercom.Start3.Text" ID="Welcome, wayfarer.">
+Bem-vindo, viajante.
+  </string>
+  <string Context="Conversation Gritgate Intercom.Start3.TradeEntranceChoice.Text" ID="I require entrance to the city.">
+Preciso entrar na cidade.
+  </string>
+  <string Context="Conversation Gritgate Intercom.TradeEntrance.Text" ID="Enter then, traveler.">
+Entre, então, viajante.
+  </string>
+  <string Context="Conversation Gritgate Intercom.RepairedWaydroid.Text" ID="[The slot opens from the center of the door. A bright red light shines through.]&#10;&#10;[Several minutes pass.]&#10;&#10;You may enter. Simply walk through the force barrier. Make your first two lefts and speak to Steward Otho in his office.">
+[A fenda se abre no centro da porta. Uma luz vermelha e brilhante atravessa.]
+
+[Passam-se vários minutos.]
+
+Pode entrar. Basta atravessar a barreira de força. Faça suas duas primeiras curvas à esquerda e fale com o Intendente Otho em seu escritório.
+  </string>
+  <string Context="Conversation Mafeo.Start.Text" ID="I always knew this part of our story would come. Our efforts today determine the genre of the tale we tell. Is this a triumphant epic, or a tale of woe?&#10;&#10;Fight well, =player.formalAddressTerm=.">
+Sempre soube que esta parte da nossa história chegaria. Nossos esforços de hoje determinam o gênero do conto que contamos. É uma epopeia triunfante ou um conto de aflição?
+
+Lute bem, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation Mafeo.Start.EndChoice.Text" ID="I will.">
+Lutarei.
+  </string>
+  <string Context="Conversation Mafeo.Post Arms.Text" ID="Such interesting times we inhabit, =name=!&#10;&#10;Good to see you well. Is there anything you need?">
+Que tempos interessantes habitamos, =name=!
+
+Bom vê-lo bem. Precisa de alguma coisa?
+  </string>
+  <string Context="Conversation Mafeo.Post Arms.TombQuestChoice.Text" ID="I must enter Brightsheol through the Tomb of the Eaters.">
+Preciso entrar em Brightsheol pela Tumba dos Devoradores.
+  </string>
+  <string Context="Conversation Mafeo.Post Arms.GuestKlanqChoice.Text" ID="What do you think of the situation?">
+O que acha da situação?
+  </string>
+  <string Context="Conversation Mafeo.Post Arms.EndChoice.Text" ID="Not at this time. Live and drink.">
+No momento não. Viva e beba.
+  </string>
+  <string Context="Conversation Mafeo.GuestKlanq.Text" ID="What novelty, to shelter the mysterious Klanq! I have heard no stories of this tinker-fungus that could be described as dull, though 'calamitous' could apply to more than one.&#10;&#10;My mind tells tales of what might be brewing in the basement, but I am quite relieved to be out here rather than down there.">
+Que novidade, abrigar o misterioso Klanq! Não ouvi nenhuma história desse funileiro-fungo que se pudesse chamar de enfadonha, embora 'calamitosa' sirva para mais de uma.
+
+Minha mente conta contos do que talvez esteja fermentando no porão, mas estou bastante aliviado por estar aqui fora e não lá embaixo.
+  </string>
+  <string Context="Conversation Mafeo.GuestKlanq.EndChoice.Text" ID="So they do. Live and drink, Mafeo.">
+Assim é. Viva e beba, Mafeo.
+  </string>
+  </strings>

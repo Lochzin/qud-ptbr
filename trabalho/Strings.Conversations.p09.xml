@@ -1,0 +1,1302 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="Conversation Eskhind.What are you saying?.What should I do?Choice.Text" ID="What do you expect me to do, then?">
+O que espera que eu faça, então?
+  </string>
+  <string Context="Conversation Eskhind.You claim innocence?.Text" ID="Yes. I am falsely accused.&#10;&#10;See, Bey Lah strives to forget anyone who sees the outside. The gerontocracy ensures that its leaders will always be aging and fearful. Pariahs like me can be easily accused of crimes committed by Keh or her cronies.">
+Sim. Sou acusada falsamente.
+
+Veja, Bey Lah se esforça por esquecer quem vê o lado de fora. A gerontocracia garante que seus líderes sempre sejam envelhecidos e temerosos. Párias como eu podem ser facilmente acusados de crimes cometidos por Keh ou seus capangas.
+  </string>
+  <string Context="Conversation Eskhind.You claim innocence?.You think Keh stole the treasure?Choice.Text" ID="You think Keh stole the treasure?">
+Você acha que Keh roubou o tesouro?
+  </string>
+  <string Context="Conversation Eskhind.You claim innocence?.Why should I believe you?Choice.Text" ID="Why should I believe you?">
+Por que eu deveria acreditar em você?
+  </string>
+  <string Context="Conversation Eskhind.You claim innocence?.Lies.Choice.Text" ID="Lies. You are trying to manipulate me.">
+Mentiras. Você está tentando me manipular.
+  </string>
+  <string Context="Conversation Eskhind.You claim innocence?.What should I do?Choice.Text" ID="What do you expect me to do, then?">
+O que espera que eu faça, então?
+  </string>
+  <string Context="Conversation Eskhind.I suspected this..Text" ID="Well, good. I would give you a prize for your insight, but times have been lean.&#10;&#10;As you say, the Hindriarch is obviously framing me. As a pariah, I am an ideal patsy for Keh. Much as I love my people, they are weak of will and do not question the Grand-Doe.">
+Bem, ótimo. Eu lhe daria um prêmio pela perspicácia, mas os tempos andam magros.
+
+Como diz, a Hindriarca está claramente me incriminando. Como pária, sou o bode expiatório ideal para Keh. Por mais que ame meu povo, são de vontade fraca e não questionam a Vó-Corça.
+  </string>
+  <string Context="Conversation Eskhind.I suspected this..You think Keh stole the treasure?Choice.Text" ID="You really think Keh stole the treasure?">
+Acha mesmo que Keh roubou o tesouro?
+  </string>
+  <string Context="Conversation Eskhind.I suspected this..Why should I believe you?Choice.Text" ID="Why should I believe you?">
+Por que eu deveria acreditar em você?
+  </string>
+  <string Context="Conversation Eskhind.I suspected this..Lies.Choice.Text" ID="Lies. You are trying to manipulate me.">
+Mentiras. Você está tentando me manipular.
+  </string>
+  <string Context="Conversation Eskhind.I suspected this..What should I do?Choice.Text" ID="What can be done, then?">
+O que se pode fazer, então?
+  </string>
+  <string Context="Conversation Eskhind.I suspected this..Eskhind is rudeChoice.Text" ID="You didn't need to be rude about it.">
+Não precisava ser rude.
+  </string>
+  <string Context="Conversation Eskhind.You think Keh stole the treasure?.Text" ID="Ay, you kendren are just as thick as the elders. I'd hoped otherwise.&#10;&#10;Yes, I am suggesting that old Grand-Doe is trying to fool you, and the village as well. I'm not certain that she stole it herself, but an investigation might undermine her authority, and she cannot have that.">
+Ay, vocês, kendren, são tão duros quanto os anciãos. Eu esperava o contrário.
+
+Sim, estou sugerindo que a velha Vó-Corça tenta enganar você, e a vila também. Não tenho certeza de que ela mesma roubou, mas uma investigação pode minar sua autoridade, e ela não pode permitir isso.
+  </string>
+  <string Context="Conversation Eskhind.You think Keh stole the treasure?.What should I do?Choice.Text" ID="What should I do, then?">
+O que devo fazer, então?
+  </string>
+  <string Context="Conversation Eskhind.You think Keh stole the treasure?.Eskhind is rudeChoice.Text" ID="You don't need to be so rude.">
+Não precisa ser tão rude.
+  </string>
+  <string Context="Conversation Eskhind.Why should I believe you?.Text" ID="Why should you believe me? Well, why should you believe Keh? Ayvah, think about this!&#10;&#10;I'm not asking you to give me your unconditional trust, understand? Only to extend to me the same level of trust you give Keh. Is that not reasonable? Is that not just?">
+Por que deveria acreditar em mim? Bem, por que deveria acreditar em Keh? Ayvah, pense nisto!
+
+Não peço que me dê confiança incondicional, entende? Apenas que me estenda o mesmo nível de confiança que dá a Keh. Isso não é razoável? Isso não é justo?
+  </string>
+  <string Context="Conversation Eskhind.Why should I believe you?.What should I do?Choice.Text" ID="What are you suggesting I do?">
+O que está sugerindo que eu faça?
+  </string>
+  <string Context="Conversation Eskhind.Lies..Text" ID="Ayvah. I'd wanted Grand-Doe to be wrong about you kendren, but perhaps you are all violent fools after all.&#10;&#10;I'm not asking you to trust me, only to extend to me the same level of trust you give Keh. Is that not reasonable?">
+Ayvah. Eu queria que a Vó-Corça estivesse errada sobre vocês, kendren, mas talvez sejam todos tolos violentos, afinal.
+
+Não peço que confie em mim, apenas que me estenda o mesmo nível de confiança que dá a Keh. Isso não é razoável?
+  </string>
+  <string Context="Conversation Eskhind.Lies..What should I do?Choice.Text" ID="What are you suggesting I do?">
+O que está sugerindo que eu faça?
+  </string>
+  <string Context="Conversation Eskhind.Lies..Eskhind is rudeChoice.Text" ID="You don't need to be so rude.">
+Não precisa ser tão rude.
+  </string>
+  <string Context="Conversation Eskhind.Lies..EndChoice.Text" ID="You've wasted enough of my time. Prepare to die.">
+Você já desperdiçou meu tempo demais. Prepare-se para morrer.
+  </string>
+  <string Context="Conversation Eskhind.Eskhind is rude.Text" ID="Rude? How dare--&#10;&#10;No, I... I apologize for my rudeness. Please understand that we have lost so much by leaving Bey Lah. My mind is not in a gentle place, and being revisited by the tyranny I left behind is causing newly-closed wounds to open.&#10;&#10;Forgive my tone, but please understand: I did not steal Kindrish. You are being used.">
+Rude? Como ousa--
+
+Não, eu... peço desculpas pela rudeza. Por favor, entenda que perdemos tanto ao deixar Bey Lah. Minha mente não está num lugar gentil, e ser visitada de novo pela tirania que deixei para trás faz feridas recém-fechadas se abrirem.
+
+Perdoe meu tom, mas entenda: eu não roubei Kindrish. Você está sendo usado.
+  </string>
+  <string Context="Conversation Eskhind.Eskhind is rude.What should I do?Choice.Text" ID="What should I do?">
+O que devo fazer?
+  </string>
+  <string Context="Conversation Eskhind.What should I do?.Text" ID="The proof is in the petals, kendren. You want justice? Find out what really happened.&#10;&#10;If you find evidence, Warden Neelahind will support you. Speak to her. She is loyal to Grand-Doe, but more loyal to the truth.&#10;&#10;I will return to the village and we will sort this out. The Hindriarch will have to tolerate my presence until my name is cleared.">
+A prova está nas pétalas, kendren. Quer justiça? Descubra o que realmente aconteceu.
+
+Se achar evidências, a Guardiã Neelahind o apoiará. Fale com ela. É leal à Vó-Corça, mas mais leal à verdade.
+
+Voltarei à vila e resolveremos isto. A Hindriarca terá de tolerar minha presença até que meu nome seja limpo.
+  </string>
+  <string Context="Conversation Eskhind.What should I do?.EndChoice.Text" ID="I'll look into this, but you'd better not go missing.">
+Vou investigar, mas é bom você não sumir.
+  </string>
+  <string Context="Conversation Eskhind.What should I do?.EndChoice2.Text" ID="I will. Live and drink.">
+Não sumirei. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Start3.Text" ID="Go tell Keh that I will remain in Bey Lah until this is sorted.">
+Vá dizer a Keh que ficarei em Bey Lah até que isto se resolva.
+  </string>
+  <string Context="Conversation Eskhind.Start3.EndChoice.Text" ID="Very well. Live and drink.">
+Muito bem. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Start4.Text" ID="Moon and Sun, =name=.">
+Lua e Sol, =name=.
+  </string>
+  <string Context="Conversation Eskhind.Start4.EskHappyEndChoice.Text" ID="How are things with Neelahind?">
+Como vão as coisas com Neelahind?
+  </string>
+  <string Context="Conversation Eskhind.Start4.QuestionsChoice.Text" ID="I have questions for you.">
+Tenho perguntas para você.
+  </string>
+  <string Context="Conversation Eskhind.Start4.EndChoice.Text" ID="Wisdom and Will, Eskhind.">
+Sabedoria e Vontade, Eskhind.
+  </string>
+  <string Context="Conversation Eskhind.EskHappyEnd.Text" ID="Things are good. Better than I dreamed. I owe you so much for your intervention, =name=.&#10;&#10;I still can't quite believe that my feelings are requited. I am at once elated and terrified. But this is good. My future is brighter now.&#10;&#10;Thank you.">
+Vão bem. Melhor do que sonhei. Devo tanto a você pela intervenção, =name=.
+
+Ainda não consigo acreditar que meus sentimentos são correspondidos. Estou ao mesmo tempo exultante e aterrorizada. Mas é bom. Meu futuro é mais brilhante agora.
+
+Obrigada.
+  </string>
+  <string Context="Conversation Eskhind.EskHappyEnd.EndChoice.Text" ID="May it brighten even further. Live and drink.">
+Que fique ainda mais brilhante. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Start5.Text" ID="What is it, kendren?">
+O que é, kendren?
+  </string>
+  <string Context="Conversation Eskhind.Start5.QuestionsChoice.Text" ID="I have questions for you.">
+Tenho perguntas para você.
+  </string>
+  <string Context="Conversation Eskhind.Start5.SonnetPromptChoice.Text" ID="Does this crumpled sheet of paper belong to you?">
+Esta folha de papel amassada é sua?
+  </string>
+  <string Context="Conversation Eskhind.Start5.EndChoice.Text" ID="Nothing. Live and drink.">
+Nada. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Questions.Text" ID="Ask away.">
+Pergunte.
+  </string>
+  <string Context="Conversation Eskhind.Questions.SonnetPromptChoice.Text" ID="Does this crumpled sheet of paper belong to you?">
+Esta folha de papel amassada é sua?
+  </string>
+  <string Context="Conversation Eskhind.Questions.WhyChoice.Text" ID="Why did you leave Bey Lah?">
+Por que você deixou Bey Lah?
+  </string>
+  <string Context="Conversation Eskhind.Questions.WhoChoice.Text" ID="Who might have stolen Kindrish?">
+Quem poderia ter roubado Kindrish?
+  </string>
+  <string Context="Conversation Eskhind.Questions.WhatChoice.Text" ID="What evidence should I be looking for?">
+Que evidências devo procurar?
+  </string>
+  <string Context="Conversation Eskhind.Questions.NeelahindChoice.Text" ID="You and the Warden were close, were you not?">
+Você e a Guardiã eram próximas, não eram?
+  </string>
+  <string Context="Conversation Eskhind.Questions.BrotherChoice.Text" ID="The Hindriarch mentioned that you have a brother. Where is he?">
+A Hindriarca mencionou que você tem um irmão. Onde ele está?
+  </string>
+  <string Context="Conversation Eskhind.Questions.EndChoice.Text" ID="Nothing for now. Live and drink.">
+Por ora nada. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Why.Text" ID="Why? Why did I leave a single parasang square piece of land upon which I was expected to live my entire life, forever obeying a woman whose sole qualification of rule is her gender and age? Why did I leave a place where we eat the same damned soup for nine out of ten meals and the height of occupational versatility is leatherworking?&#10;&#10;The question isn't why I left, it's why I'm the only one who chose to do so, why none of my pleas were convincing to the hindren I love. If we would just open the borders, it would never have come to this.">
+Por quê? Por que deixei um único pedaço de terra de uma parassanga quadrada no qual esperavam que eu vivesse a vida inteira, obedecendo para sempre a uma mulher cuja única qualificação para governar é seu gênero e idade? Por que deixei um lugar onde comemos a mesma maldita sopa em nove de dez refeições e o auge da versatilidade profissional é o curtimento de couro?
+
+A pergunta não é por que parti, é por que sou a única que escolheu fazê-lo, por que nenhum dos meus apelos convenceu os hindren que amo. Se ao menos abríssemos as fronteiras, nunca teria chegado a isto.
+  </string>
+  <string Context="Conversation Eskhind.Why.WhoChoice.Text" ID="Who might have stolen Kindrish?">
+Quem poderia ter roubado Kindrish?
+  </string>
+  <string Context="Conversation Eskhind.Why.WhatChoice.Text" ID="What evidence should I be looking for?">
+Que evidências devo procurar?
+  </string>
+  <string Context="Conversation Eskhind.Why.NeelahindChoice.Text" ID="You and the Warden were close, were you not?">
+Você e a Guardiã eram próximas, não eram?
+  </string>
+  <string Context="Conversation Eskhind.Why.BrotherChoice.Text" ID="The Hindriarch mentioned that you have a brother. Where is he?">
+A Hindriarca mencionou que você tem um irmão. Onde ele está?
+  </string>
+  <string Context="Conversation Eskhind.Why.EndChoice.Text" ID="Nothing for now. Live and drink.">
+Por ora nada. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Who.Text" ID="The Hindriarch is the most likely suspect, in my opinion. She might have kept it for herself or sold it. I've been suspicious of her pet bodyguard, Kesehind, for years--I wouldn't put it past him to steal the treasure himself.&#10;&#10;That said, it might have been an outsider like you. I doubt any of the villagers had the nerve to steal such a valuable object, but I suppose it's faintly possible.&#10;&#10;But it wasn't Neelahind. You won't find a purer heart in all of Qud than hers.">
+A Hindriarca é a suspeita mais provável, na minha opinião. Pode ter ficado com ele ou vendido. Desconfio há anos do guarda-costas de estimação dela, Kesehind -- não duvido que ele mesmo roube o tesouro.
+
+Dito isso, pode ter sido um forasteiro como você. Duvido que algum aldeão tivesse coragem de roubar objeto tão valioso, mas suponho que seja vagamente possível.
+
+Mas não foi Neelahind. Você não achará coração mais puro em todo Qud que o dela.
+  </string>
+  <string Context="Conversation Eskhind.Who.WhyChoice.Text" ID="Why did you leave Bey Lah?">
+Por que você deixou Bey Lah?
+  </string>
+  <string Context="Conversation Eskhind.Who.WhatChoice.Text" ID="What evidence should I be looking for?">
+Que evidências devo procurar?
+  </string>
+  <string Context="Conversation Eskhind.Who.NeelahindChoice.Text" ID="You and the Warden were close, were you not?">
+Você e a Guardiã eram próximas, não eram?
+  </string>
+  <string Context="Conversation Eskhind.Who.BrotherChoice.Text" ID="The Hindriarch mentioned that you have a brother. Where is he?">
+A Hindriarca mencionou que você tem um irmão. Onde ele está?
+  </string>
+  <string Context="Conversation Eskhind.Who.EndChoice.Text" ID="Nothing for now. Live and drink.">
+Por ora nada. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.What.Text" ID="Objects out of place, certainly. Bey Lah produces little and sees almost no violence, so signs of the outside world should be easy to find.&#10;&#10;You may wish to talk to the villagers, too. My people are starved for entertainment, gossip travels fast, and we are all notoriously poor liars.">
+Objetos fora do lugar, com certeza. Bey Lah produz pouco e quase não vê violência, então sinais do mundo exterior devem ser fáceis de achar.
+
+Talvez queira falar com os aldeões também. Meu povo é faminto de entretenimento, a fofoca corre rápido e somos todos notoriamente maus mentirosos.
+  </string>
+  <string Context="Conversation Eskhind.What.WhyChoice.Text" ID="Why did you leave Bey Lah?">
+Por que você deixou Bey Lah?
+  </string>
+  <string Context="Conversation Eskhind.What.WhoChoice.Text" ID="Who might have stolen Kindrish?">
+Quem poderia ter roubado Kindrish?
+  </string>
+  <string Context="Conversation Eskhind.What.NeelahindChoice.Text" ID="You and the Warden were close, were you not?">
+Você e a Guardiã eram próximas, não eram?
+  </string>
+  <string Context="Conversation Eskhind.What.BrotherChoice.Text" ID="The Hindriarch mentioned that you have a brother. Where is he?">
+A Hindriarca mencionou que você tem um irmão. Onde ele está?
+  </string>
+  <string Context="Conversation Eskhind.What.EndChoice.Text" ID="Nothing for now. Live and drink.">
+Por ora nada. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Neelahind.Text" ID="Yes. We were close. More than close.&#10;&#10;If it tore my heart to ragged halves to leave my people behind, leaving Neelahind shredded it into scraps.">
+Sim. Éramos próximas. Mais que próximas.
+
+Se deixar meu povo para trás me partiu o coração em metades esfarrapadas, deixar Neelahind o reduziu a retalhos.
+  </string>
+  <string Context="Conversation Eskhind.Neelahind.WhyChoice.Text" ID="Why did you leave Bey Lah?">
+Por que você deixou Bey Lah?
+  </string>
+  <string Context="Conversation Eskhind.Neelahind.WhoChoice.Text" ID="Who might have stolen Kindrish?">
+Quem poderia ter roubado Kindrish?
+  </string>
+  <string Context="Conversation Eskhind.Neelahind.WhatChoice.Text" ID="What evidence should I be looking for?">
+Que evidências devo procurar?
+  </string>
+  <string Context="Conversation Eskhind.Neelahind.BrotherChoice.Text" ID="The Hindriarch mentioned that you have a brother. Where is he?">
+A Hindriarca mencionou que você tem um irmão. Onde ele está?
+  </string>
+  <string Context="Conversation Eskhind.Neelahind.EndChoice.Text" ID="Nothing for now. Live and drink.">
+Por ora nada. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Brother.Text" ID="I have no brother. My two sisters are all the blood family I can claim.">
+Não tenho irmão. Minhas duas irmãs são todo o sangue de família que posso reivindicar.
+  </string>
+  <string Context="Conversation Eskhind.Brother.Keh believesChoice.Text" ID="Keh seems to believe otherwise.">
+Keh parece acreditar no contrário.
+  </string>
+  <string Context="Conversation Eskhind.Brother.WhyChoice.Text" ID="Why did you leave Bey Lah?">
+Por que você deixou Bey Lah?
+  </string>
+  <string Context="Conversation Eskhind.Brother.WhoChoice.Text" ID="Who might have stolen Kindrish?">
+Quem poderia ter roubado Kindrish?
+  </string>
+  <string Context="Conversation Eskhind.Brother.WhatChoice.Text" ID="What evidence should I be looking for?">
+Que evidências devo procurar?
+  </string>
+  <string Context="Conversation Eskhind.Brother.NeelahindChoice.Text" ID="You and the Warden were close, were you not?">
+Você e a Guardiã eram próximas, não eram?
+  </string>
+  <string Context="Conversation Eskhind.Brother.EndChoice.Text" ID="Nothing for now. Live and drink.">
+Por ora nada. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Keh believes.Text" ID="Keh believes that she gets final say regarding who is a sister or brother. Regardless of what the sibling in question thinks.&#10;&#10;That's part of why I left.">
+Keh acredita que tem a palavra final sobre quem é irmã ou irmão. Seja o que for que o irmão em questão pense.
+
+É parte do motivo de eu ter partido.
+  </string>
+  <string Context="Conversation Eskhind.Keh believes.QuestionsChoice.Text" ID="May I ask further questions?">
+Posso fazer mais perguntas?
+  </string>
+  <string Context="Conversation Eskhind.Keh believes.EndChoice.Text" ID="Understood. Live and drink.">
+Entendido. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.SonnetPrompt.Text" ID="Oh. Oh no. Yes, that's. That's mine.&#10;&#10;I meant to burn it. I probably should have burned it. I wish I had burned it.&#10;&#10;May I please have it back?">
+Ah. Ah, não. Sim, é. É meu.
+
+Eu pretendia queimá-lo. Provavelmente devia tê-lo queimado. Queria tê-lo queimado.
+
+Posso tê-lo de volta, por favor?
+  </string>
+  <string Context="Conversation Eskhind.SonnetPrompt.SonnetBurnChoice.Text" ID="So you can burn it?">
+Para poder queimá-lo?
+  </string>
+  <string Context="Conversation Eskhind.SonnetPrompt.SonnetNoChoice.Text" ID="Hmm. No, I think not.">
+Hmm. Não, acho que não.
+  </string>
+  <string Context="Conversation Eskhind.SonnetNo.Text" ID="You have me helpless. That poem is my clumsy expression of a deep truth that frightens me. It is a risk that I lacked the strength to take or leave.&#10;&#10;My heart quails in your hands, kendren.">
+Você me deixa indefesa. Esse poema é minha expressão desajeitada de uma verdade profunda que me assusta. É um risco que não tive força para correr nem para deixar.
+
+Meu coração estremece em suas mãos, kendren.
+  </string>
+  <string Context="Conversation Eskhind.SonnetNo.SonnetBurnChoice.Text" ID="You wish you had burned such a vital truth?">
+Você queria ter queimado uma verdade tão vital?
+  </string>
+  <string Context="Conversation Eskhind.SonnetNo.EndChoice.Text" ID="It shall quail a bit longer. Live and drink.">
+Estremecerá um pouco mais. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.SonnetBurn.Text" ID="No! Yes? I don't know.&#10;&#10;Yes, I wish I burned it, but I wish I had given it. I wish I had never written it, or I had written it better, or I had simply confessed in person. I wish I had a harder heart.&#10;&#10;I wish you would give it back, or burn it, or give it to her.">
+Não! Sim? Não sei.
+
+Sim, queria tê-lo queimado, mas queria tê-lo entregado. Queria nunca tê-lo escrito, ou tê-lo escrito melhor, ou ter simplesmente confessado pessoalmente. Queria ter um coração mais duro.
+
+Queria que você o devolvesse, ou o queimasse, ou o desse a ela.
+  </string>
+  <string Context="Conversation Eskhind.SonnetBurn.SonnetIntentionsChoice.Text" ID="If I do give it back, what will you do with it?">
+Se eu o devolver, o que fará com ele?
+  </string>
+  <string Context="Conversation Eskhind.SonnetBurn.SonnetDeliveryChoice.Text" ID="I could give it to her.">
+Eu poderia dá-lo a ela.
+  </string>
+  <string Context="Conversation Eskhind.SonnetBurn.EndChoice.Text" ID="This got a bit intense. Live and drink.">
+Isto ficou meio intenso. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.SonnetIntentions.Text" ID="I was trying not to think too hard about any of this until you found my poem, so... I can't say.&#10;&#10;But I can't ignore this sign of my cowardice, not after you found it.">
+Eu tentava não pensar demais em nada disso até você achar meu poema, então... não sei dizer.
+
+Mas não posso ignorar este sinal da minha covardia, não depois que o achou.
+  </string>
+  <string Context="Conversation Eskhind.SonnetIntentions.SonnetGivenChoice.Text" ID="Take the poem. Be brave.">
+Pegue o poema. Seja corajosa.
+  </string>
+  <string Context="Conversation Eskhind.SonnetIntentions.SonnetDeliveryChoice.Text" ID="Shall I deliver the poem for you?">
+Devo entregar o poema por você?
+  </string>
+  <string Context="Conversation Eskhind.SonnetIntentions.EndChoice.Text" ID="I will think further on this.">
+Vou pensar mais nisto.
+  </string>
+  <string Context="Conversation Eskhind.SonnetGiven.Text" ID="Kendren... =name=. I will try.&#10;&#10;I... thank you. Live and drink.">
+Kendren... =name=. Tentarei.
+
+Eu... obrigada. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.SonnetGiven.EndChoice.Text" ID="Live and drink, Eskhind.">
+Viva e beba, Eskhind.
+  </string>
+  <string Context="Conversation Eskhind.SonnetDelivery.Text" ID="Deliver it? But how do you even know who--&#10;&#10;Mm. Never mind. My head is spinning. I think that if... the poem were to find itself in the warden's hands, that would perhaps be a good thing. Maybe.">
+Entregá-lo? Mas como você sequer sabe quem--
+
+Mm. Deixe pra lá. Minha cabeça gira. Acho que se... o poema fosse parar nas mãos da guardiã, talvez fosse bom. Talvez.
+  </string>
+  <string Context="Conversation Eskhind.SonnetDelivery.EndChoice.Text" ID="Then perhaps it will. Live and drink.">
+Então talvez pare. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.SonnetDelivery.SonnetGivenChoice.Text" ID="No, Eskhind. Take the poem. Be brave.">
+Não, Eskhind. Pegue o poema. Seja corajosa.
+  </string>
+  <string Context="Conversation Eskhind.Start6.Text" ID="I couldn't save them.&#10;&#10;I tried. I tried to save them.">
+Não consegui salvá-las.
+
+Tentei. Tentei salvá-las.
+  </string>
+  <string Context="Conversation Eskhind.Start6.InsultChoice.Text" ID="I think this poem is yours.">
+Acho que este poema é seu.
+  </string>
+  <string Context="Conversation Eskhind.Start6.EndChoice.Text" ID="Condolences. Live and drink.">
+Pêsames. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Start7.Text" ID="I'm uneasy. What is this mounting dread? I cannot talk now.">
+Estou inquieta. O que é este pavor crescente? Não posso falar agora.
+  </string>
+  <string Context="Conversation Eskhind.StayLong.Text" ID="If it isn't the hero kendren, =name=.&#10;&#10;Welcome back to Bey Lah! Stay as long as you like.">
+Se não é o kendren herói, =name=.
+
+Bem-vindo de volta a Bey Lah! Fique o quanto quiser.
+  </string>
+  <string Context="Conversation Eskhind.StayLong.KindrishReturnChoice.Text" ID="Hindriarch, I have found Kindrish.">
+Hindriarca, encontrei Kindrish.
+  </string>
+  <string Context="Conversation Eskhind.StayLong.EskHindriarchChoice.Text" ID="How is life as Hindriarch?">
+Como é a vida de Hindriarca?
+  </string>
+  <string Context="Conversation Eskhind.StayLong.EndChoice.Text" ID="You're welcome. Live and drink.">
+De nada. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Start8.Text" ID="Hah! Real justice? I never thought I'd see the like, not here. Well done!&#10;&#10;I'll admit, I would have preferred to avoid becoming Hindriarch, but I'm hoping to bring my people to a more Democratic form of governance. Then I can vote myself out.">
+Hah! Justiça de verdade? Nunca pensei em ver algo assim, não aqui. Muito bem!
+
+Admito que preferiria ter evitado me tornar Hindriarca, mas espero levar meu povo a uma forma de governo mais Democrática. Aí posso votar para me tirar.
+  </string>
+  <string Context="Conversation Eskhind.Start8.EndChoice.Text" ID="Live and drink, Hindriarch.">
+Viva e beba, Hindriarca.
+  </string>
+  <string Context="Conversation Eskhind.Start9.Text" ID="Welcome back to Bey Lah, =name=. Stay as long as you like.">
+Bem-vindo de volta a Bey Lah, =name=. Fique o quanto quiser.
+  </string>
+  <string Context="Conversation Eskhind.Start9.MessageReceivedChoice.Text" ID="I believe this poem is yours.">
+Creio que este poema é seu.
+  </string>
+  <string Context="Conversation Eskhind.Start9.EskHindriarchChoice.Text" ID="How is life as Hindriarch?">
+Como é a vida de Hindriarca?
+  </string>
+  <string Context="Conversation Eskhind.Start9.EndChoice.Text" ID="Live and drink, Hindriarch.">
+Viva e beba, Hindriarca.
+  </string>
+  <string Context="Conversation Eskhind.Start10.Text" ID="You have my gratitude for this exoneration, kendren. This worked out better than I expected thanks to you.&#10;&#10;I'll admit, I would have preferred to avoid becoming Hindriarch, but I'm hoping to bring my people to a more Democratic form of governance. Then I can vote myself out.">
+Tem minha gratidão por esta absolvição, kendren. Saiu melhor do que eu esperava graças a você.
+
+Admito que preferiria ter evitado me tornar Hindriarca, mas espero levar meu povo a uma forma de governo mais Democrática. Aí posso votar para me tirar.
+  </string>
+  <string Context="Conversation Eskhind.Start10.MessageReceivedChoice.Text" ID="I believe this poem is yours.">
+Creio que este poema é seu.
+  </string>
+  <string Context="Conversation Eskhind.MessageReceived.Text" ID="Oh! Well. For you to bring me this after returning me to Bey Lah...&#10;&#10;{{emote|*she smiles.*}}&#10;&#10;Message received, =name=. If I expect my people to face their fear of the unknown, I owe it to them to face mine.&#10;&#10;I will confess my feelings to Neelahind, give her the poem I wrote, and accept whatever reply she has for me. Thank you again.">
+Ah! Bem. Que você me traga isto depois de me devolver a Bey Lah...
+
+{{emote|*ela sorri.*}}
+
+Mensagem recebida, =name=. Se espero que meu povo enfrente o medo do desconhecido, devo a eles enfrentar o meu.
+
+Confessarei meus sentimentos a Neelahind, darei a ela o poema que escrevi e aceitarei a resposta que ela tiver para mim. Obrigada de novo.
+  </string>
+  <string Context="Conversation Eskhind.MessageReceived.EndChoice.Text" ID="You're welcome. Live and drink.">
+De nada. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Start11.Text" ID="Kendren! I am glad to see you.&#10;&#10;Thank you again for bringing Neela around, and please forgive her reservation. She mourns the people she thought she knew, but our future will be brighter together.">
+Kendren! Fico feliz em ver você.
+
+Obrigada de novo por trazer Neela à razão, e por favor perdoe a reserva dela. Ela chora o povo que achava conhecer, mas nosso futuro será mais brilhante juntas.
+  </string>
+  <string Context="Conversation Eskhind.Start11.EndChoice.Text" ID="Of course. Live and drink.">
+Claro. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Start12.Text" ID="Kendren, thank you.&#10;&#10;Things may seem grim, but I have a new strength with Neela by my side.">
+Kendren, obrigada.
+
+As coisas podem parecer sombrias, mas tenho uma nova força com Neela ao meu lado.
+  </string>
+  <string Context="Conversation Eskhind.Start13.Text" ID="Oh, it's you. Need to rest by the fire?&#10;&#10;It's fine, my wrath has clarified. You were never the problem. Live and drink.">
+Ah, é você. Precisa descansar junto ao fogo?
+
+Está tudo bem, minha ira se esclareceu. Você nunca foi o problema. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Start13.InsultChoice.Text" ID="I think this poem is yours.">
+Acho que este poema é seu.
+  </string>
+  <string Context="Conversation Eskhind.SlynthRequest.Text" ID="You're just trying to keep dear Esk informed, then? Or could it be that you're wondering if that home may be Bey Lah?">
+Está apenas tentando manter a querida Esk informada, então? Ou será que se pergunta se esse lar pode ser Bey Lah?
+  </string>
+  <string Context="Conversation Eskhind.SlynthRequestAccept.Text" ID="{{emote|*The Hindriarch returns at long last, expression bright.*}}&#10;&#10;By majority vote, the slynth are welcome to take up permanent residence here in Bey Lah! I didn't think we were ready, but I suppose my people showed me otherwise. &#10;&#10;They will effectively be apprentices to the village until they choose a vocation. If they choose to come here, that is to say.">
+{{emote|*A Hindriarca retorna por fim, com expressão radiante.*}}
+
+Por voto majoritário, os slynth são bem-vindos para fixar residência permanente aqui em Bey Lah! Não achei que estivéssemos prontos, mas suponho que meu povo me mostrou o contrário.
+
+Serão efetivamente aprendizes da vila até escolherem uma vocação. Se escolherem vir para cá, isto é.
+  </string>
+  <string Context="Conversation Eskhind.SlynthRequestAccept.EndChoice.Text" ID="You have my thanks, Hindriarch.">
+Tem meus agradecimentos, Hindriarca.
+  </string>
+  <string Context="Conversation Eskhind.SlynthRequestReject.Text" ID="I am afeared to even mention this notion to the villagers. Can you imagine my epitaph?&#10;&#10;&quot;Here lies the youngest Hindriarch in Bey Lah's history, trampled to death because she suggested we invite in a people most readily described as 'lah with legs'.&quot;&#10;&#10;If they trusted you more, maybe we could put it to a vote. But as it is? No. Sorry, =name=.">
+Tenho medo até de mencionar esta ideia aos aldeões. Imagina meu epitáfio?
+
+"Aqui jaz a mais jovem Hindriarca da história de Bey Lah, pisoteada até a morte por sugerir que convidássemos um povo mais bem descrito como 'lah com pernas'."
+
+Se confiassem mais em você, talvez pudéssemos pôr em votação. Mas assim? Não. Desculpe, =name=.
+  </string>
+  <string Context="Conversation Eskhind.SlynthAbout.Text" ID="We are on the tips of our hooves, =name=! Any word about the slynth?">
+Estamos na ponta dos cascos, =name=! Alguma palavra sobre os slynth?
+  </string>
+  <string Context="Conversation Eskhind.SlynthArrived.Text" ID="Never greater has been my desire to be voted out of office.&#10;&#10;Oh, not because of the slynth! Well, yes, because of the slynth, but it's because I'd rather be out there with them -- scouting, guarding, even tending to lah would be better than all this dry supervisory work.&#10;&#10;Room, board, assignments... it never occurred to me that immigration would require such intensive logistics.">
+Nunca desejei tanto ser votada para fora do cargo.
+
+Ah, não por causa dos slynth! Bem, sim, por causa dos slynth, mas é que preferiria estar lá fora com eles -- batendo, vigiando, até cuidar de lah seria melhor que todo este trabalho seco de supervisão.
+
+Alojamento, refeições, tarefas... nunca me ocorreu que a imigração exigiria logística tão intensa.
+  </string>
+  <string Context="Conversation Eskhind.SlynthArrived.StartChoice.Text" ID="My thanks, Hindriarch.">
+Meus agradecimentos, Hindriarca.
+  </string>
+  <string Context="Conversation Eskhind.SlynthSettled.Text" ID="Live and drink, =name=!&#10;&#10;At long last I bear a lighter load of work coordinating our new family members. I won't claim that all of my people are fully comfortable with the slynth, but the faundren love them.">
+Viva e beba, =name=!
+
+Por fim carrego uma carga menor de trabalho coordenando os novos membros da família. Não direi que todo o meu povo está plenamente à vontade com os slynth, mas os faundren os adoram.
+  </string>
+  <string Context="Conversation Eskhind.SlynthSettled.StartChoice.Text" ID="My thanks again, Hindriarch.">
+Meus agradecimentos de novo, Hindriarca.
+  </string>
+  <string Context="Conversation Eskhind.Insult.Text" ID="{{emote|*Eskhind looks at the crumpled sheet of paper for several long seconds, then looks at you for several even longer seconds.*}}&#10;&#10;Why can't you just shoot me like the other kendren? Those wounds heal better, and death would be preferable to what you have done to me.&#10;&#10;{{emote|*crumpling the paper up once again, Eskhind lights it aflame and tosses it away as it burns.*}}&#10;&#10;Go sit on a tumbling pod. I've had enough of you.">
+{{emote|*Eskhind olha a folha de papel amassada por vários segundos longos, depois olha para você por segundos ainda mais longos.*}}
+
+Por que não atira em mim como os outros kendren? Essas feridas saram melhor, e a morte seria preferível ao que você fez comigo.
+
+{{emote|*amassando o papel mais uma vez, Eskhind o acende em chamas e o joga longe enquanto queima.*}}
+
+Vá sentar numa vagem rolante. Já tive o bastante de você.
+  </string>
+  <string Context="Conversation Eskhind.Insult.EmptyApologyChoice.Text" ID="I'm sorry.">
+Sinto muito.
+  </string>
+  <string Context="Conversation Eskhind.EmptyApology.Text" ID="{{emote|*The hindren pariah ignores you.*}}">
+{{emote|*A pária hindren ignora você.*}}
+  </string>
+  <string Context="Conversation Eskhind.Start14.Text" ID="Don't you have someone else to bother?&#10;&#10;Live and drink piss.">
+Não tem outra pessoa para incomodar?
+
+Viva e beba mijo.
+  </string>
+  <string Context="Conversation Eskhind.Start14.InsultChoice.Text" ID="I think this poem is yours.">
+Acho que este poema é seu.
+  </string>
+  <string Context="Conversation Eskhind.Start14.EndChoice.Text" ID="Rude.">
+Grosseira.
+  </string>
+  <string Context="Conversation Eskhind.KindrishReturn.Text" ID="Oh, so you have! Amazing work, kendren. We owe you more than we can give, but here is what we can give nonetheless.&#10;&#10;You are more than welcome here in Bey Lah any time.">
+Ah, então encontrou! Trabalho incrível, kendren. Devemos a você mais do que podemos dar, mas aqui está o que podemos dar mesmo assim.
+
+Você é mais que bem-vindo em Bey Lah a qualquer hora.
+  </string>
+  <string Context="Conversation Eskhind.KindrishReturn.EndChoice.Text" ID="Live and drink, Hindriarch.">
+Viva e beba, Hindriarca.
+  </string>
+  <string Context="Conversation Eskhind.EskHindriarch.Text" ID="Extremely frustrating! But I am yet hopeful.&#10;&#10;My people are resistant to change, but they don't seem opposed to the idea of a Democracy. I need to give them a measure of time before we hold an election, but they'll ultimately agree as long as I am acting Hindriarch.&#10;&#10;Then, fates willing, they will vote me out. I'll be voting for Isahind, myself. Once I convince her to run.">
+Frustrante ao extremo! Mas ainda tenho esperança.
+
+Meu povo resiste à mudança, mas não parece se opor à ideia de uma Democracia. Preciso dar-lhes certo tempo antes de fazermos uma eleição, mas acabarão concordando enquanto eu for Hindriarca interina.
+
+Então, se os destinos quiserem, votarão para me tirar. Votarei em Isahind, eu mesma. Quando a convencer a concorrer.
+  </string>
+  <string Context="Conversation Eskhind.EskHindriarch.EndChoice.Text" ID="May fortune favor you. Live and drink.">
+Que a fortuna o favoreça. Viva e beba.
+  </string>
+  <string Context="Conversation Eskhind.Start15.Text" ID="=name=.">
+=name=.
+  </string>
+  <string Context="Conversation Eskhind.Start15.EndChoice.Text" ID="Eskhind.">
+Eskhind.
+  </string>
+  <string Context="Conversation Meyehind.Start.Text" ID="Bey Lah is gone. I hope you're happy.">
+Bey Lah se foi. Espero que esteja feliz.
+  </string>
+  <string Context="Conversation Meyehind.Start2.Text" ID="Our world is ending...">
+Nosso mundo está acabando...
+  </string>
+  <string Context="Conversation Meyehind.Start3.Text" ID="Live and drink, =name=.">
+Viva e beba, =name=.
+  </string>
+  <string Context="Conversation Meyehind.Start4.Text" ID="Perhaps it was too much to wish that Bey Lah would change.&#10;&#10;But Esk is happy again. That makes me feel happy too.">
+Talvez fosse demais desejar que Bey Lah mudasse.
+
+Mas Esk está feliz de novo. Isso me deixa feliz também.
+  </string>
+  <string Context="Conversation Meyehind.Start5.Text" ID="I can't imagine why you would think we want your company, kendren.">
+Não imagino por que acha que queremos sua companhia, kendren.
+  </string>
+  <string Context="Conversation Meyehind.Start6.Text" ID="Leave us alone.">
+Deixe-nos em paz.
+  </string>
+  <string Context="Conversation Meyehind.Start7.Text" ID="Thank you for what you've done for our sister.">
+Obrigada pelo que fez por nossa irmã.
+  </string>
+  <string Context="Conversation Meyehind.Start8.Text" ID="If you've nothing you need of me, kendren, I'd just as soon hold my peace.">
+Se não precisa de nada de mim, kendren, prefiro guardar meu silêncio.
+  </string>
+  <string Context="Conversation Meyehind.Start8.ShowSonnetChoice.Text" ID="Does this poem belong to you?">
+Este poema é seu?
+  </string>
+  <string Context="Conversation Meyehind.Start8.MeyequeriesChoice.Text" ID="May I ask you some questions?">
+Posso fazer algumas perguntas?
+  </string>
+  <string Context="Conversation Meyehind.Start8.EndChoice.Text" ID="Very well. Live and drink.">
+Muito bem. Viva e beba.
+  </string>
+  <string Context="Conversation Meyehind.Meyequeries.Text" ID="I suppose.">
+Suponho que sim.
+  </string>
+  <string Context="Conversation Meyehind.Meyequeries.Family.Text" ID="Tell me about your family.">
+Fale-me da sua família.
+  </string>
+  <string Context="Conversation Meyehind.Meyequeries.Brother.Text" ID="Keh told me that Eskhind has a brother.">
+Keh me disse que Eskhind tem um irmão.
+  </string>
+  <string Context="Conversation Meyehind.Meyequeries.Culprit.Text" ID="Who do you think stole Kindrish?">
+Quem acha que roubou Kindrish?
+  </string>
+  <string Context="Conversation Meyehind.Meyequeries.EndChoice.Text" ID="Never mind. Live and drink.">
+Deixe pra lá. Viva e beba.
+  </string>
+  <string Context="Conversation Meyehind.Brother.Text" ID="... did she.">
+... disse, é?
+  </string>
+  <string Context="Conversation Meyehind.Brother.DemandChoice.Text" ID="Where is he? Tell me what happened to him.">
+Onde ele está? Diga-me o que aconteceu com ele.
+  </string>
+  <string Context="Conversation Meyehind.Brother.CorrectChoice.Text" ID="But she doesn't, does she? Only sisters.">
+Mas ela não tem, tem? Só irmãs.
+  </string>
+  <string Context="Conversation Meyehind.Culprit.Text" ID="I don't like to speculate on a matter I know so little of, nor one whose outcome so dearly affects my life.&#10;&#10;If what you want is a strongly-worded accusation based on nothing, Liihart is the sister to talk to.">
+Não gosto de especular sobre assunto que conheço tão pouco, nem aquele cujo desfecho afeta tanto minha vida.
+
+Se o que quer é uma acusação enfática baseada em nada, Liihart é a irmã com quem falar.
+  </string>
+  <string Context="Conversation Meyehind.Culprit.EndChoice.Text" ID="That's all for now. Live and drink.">
+É só por ora. Viva e beba.
+  </string>
+  <string Context="Conversation Meyehind.Correct.Text" ID="{{emote|*You see Meyehind's body relax a bit.*}}&#10;&#10;That's right, kendren.&#10;&#10;It's naught to do with the case anyway. Only cold tradition and the cold heart that keeps it.">
+{{emote|*Você vê o corpo de Meyehind relaxar um pouco.*}}
+
+Isso mesmo, kendren.
+
+Não tem a ver com o caso, de qualquer forma. Só a fria tradição e o frio coração que a mantém.
+  </string>
+  <string Context="Conversation Meyehind.Correct.EndChoice.Text" ID="That's all for now. Live and drink.">
+É só por ora. Viva e beba.
+  </string>
+  <string Context="Conversation Meyehind.Demand.Text" ID="{{emote|*Meyehind's glare turns withering for the few seconds it takes before she turns her face and body away from you.*}}">
+{{emote|*O olhar de Meyehind se torna fulminante pelos poucos segundos até ela virar o rosto e o corpo para longe de você.*}}
+  </string>
+  <string Context="Conversation Meyehind.Demand.EndChoice.Text" ID="...?">
+...?
+  </string>
+  <string Context="Conversation Meyehind.Family.Text" ID="What's to tell? We are outcasts, pushed to the margins by our people for the crime of harmless deviance.&#10;&#10;It's beyond perverse to call us back just so Grand-Doe can punish us further.">
+O que há para contar? Somos párias, empurradas às margens por nosso povo pelo crime de uma inofensiva divergência.
+
+É mais que perverso nos chamar de volta só para que a Vó-Corça nos puna mais.
+  </string>
+  <string Context="Conversation Meyehind.Family.EndChoice.Text" ID="That's all for now. Live and drink.">
+É só por ora. Viva e beba.
+  </string>
+  <string Context="Conversation Meyehind.ShowSonnet.Text" ID="Hm! No, Eskhind wrote that, but I thought she burned it.&#10;&#10;If you return it to anyone, you should return it to her.">
+Hm! Não, Eskhind escreveu isso, mas pensei que ela tinha queimado.
+
+Se for devolvê-lo a alguém, devolva a ela.
+  </string>
+  <string Context="Conversation Meyehind.ShowSonnet.EndChoice.Text" ID="Thank you. Live and drink.">
+Obrigado. Viva e beba.
+  </string>
+  <string Context="Conversation Liihart.Start.Text" ID="................................">
+................................
+  </string>
+  <string Context="Conversation Liihart.Start2.Text" ID="....">
+....
+  </string>
+  <string Context="Conversation Liihart.Start3.Text" ID="Hey, =name=. Live and drink.">
+Ei, =name=. Viva e beba.
+  </string>
+  <string Context="Conversation Liihart.Start4.Text" ID="This sucks.&#10;&#10;...but you're not so bad.">
+Isto é uma droga.
+
+...mas você não é tão ruim.
+  </string>
+  <string Context="Conversation Liihart.Start5.Text" ID="..................">
+..................
+  </string>
+  <string Context="Conversation Liihart.Start6.Text" ID="... what a waste.">
+... que desperdício.
+  </string>
+  <string Context="Conversation Liihart.Start7.Text" ID="Oh! =name=.&#10;&#10;It makes me happy to see you.">
+Ah! =name=.
+
+Me deixa feliz ver você.
+  </string>
+  <string Context="Conversation Liihart.Start8.Text" ID="Um... thank you.&#10;&#10;Live and drink.">
+Hum... obrigada.
+
+Viva e beba.
+  </string>
+  <string Context="Conversation Liihart.Start9.Text" ID="{{emote|*Liihart stares at you for several quiet seconds.*}}&#10;&#10;Live and drink.">
+{{emote|*Liihart encara você por vários segundos silenciosos.*}}
+
+Viva e beba.
+  </string>
+  <string Context="Conversation Liihart.Start9.ShowSonnetChoice.Text" ID="Does this poem belong to you?">
+Este poema é seu?
+  </string>
+  <string Context="Conversation Liihart.Start9.StoneQueryChoice.Text" ID="May I ask you some questions?">
+Posso fazer algumas perguntas?
+  </string>
+  <string Context="Conversation Liihart.Start9.EndChoice.Text" ID="Live and drink, reticent one.">
+Viva e beba, reticente.
+  </string>
+  <string Context="Conversation Liihart.StoneQuery.Text" ID=".....">
+.....
+  </string>
+  <string Context="Conversation Liihart.StoneQuery.StonePushChoice.Text" ID="I said, may I ask you some questions?">
+Eu disse, posso fazer algumas perguntas?
+  </string>
+  <string Context="Conversation Liihart.StoneQuery.StoneSilenceChoice.Text" ID="You are not partial to talking.">
+Você não é chegada a falar.
+  </string>
+  <string Context="Conversation Liihart.StoneQuery.EndChoice.Text" ID="Well then. Live and drink.">
+Bem, então. Viva e beba.
+  </string>
+  <string Context="Conversation Liihart.StonePush.Text" ID="{{emote|*she glares in silence*}}">
+{{emote|*ela encara em silêncio*}}
+  </string>
+  <string Context="Conversation Liihart.StonePush.StonePushChoice.Text" ID="Answer me.">
+Responda-me.
+  </string>
+  <string Context="Conversation Liihart.StonePush.StoneSilenceChoice.Text" ID="You are not partial to talking.">
+Você não é chegada a falar.
+  </string>
+  <string Context="Conversation Liihart.StonePush.EndChoice.Text" ID="Never mind. Live and drink.">
+Deixe pra lá. Viva e beba.
+  </string>
+  <string Context="Conversation Liihart.StoneSilence.Text" ID="... correct.">
+... correto.
+  </string>
+  <string Context="Conversation Liihart.StoneSilence.GentlePushChoice.Text" ID="I'm trying to exonerate your sister. Can you help?">
+Estou tentando inocentar sua irmã. Pode ajudar?
+  </string>
+  <string Context="Conversation Liihart.StoneSilence.StonePushChoice.Text" ID="So you can answer my questions. You just don't want to.">
+Então você pode responder minhas perguntas. Só não quer.
+  </string>
+  <string Context="Conversation Liihart.StoneSilence.EndChoice.Text" ID="Never mind. Live and drink.">
+Deixe pra lá. Viva e beba.
+  </string>
+  <string Context="Conversation Liihart.GentlePush.Text" ID="Eskhind didn't do it. It was probably Keh.&#10;&#10;That's all I know. I mind my business.&#10;&#10;Wish you would too.">
+Eskhind não fez isso. Provavelmente foi Keh.
+
+É tudo que sei. Cuido da minha vida.
+
+Queria que você também cuidasse.
+  </string>
+  <string Context="Conversation Liihart.GentlePush.EndChoice.Text" ID="Fair enough. Live and drink.">
+Justo. Viva e beba.
+  </string>
+  <string Context="Conversation Liihart.ShowSonnet.Text" ID="Oh! Eskhind wrote that.&#10;&#10;You should give that to Neelahind. It was supposed to go to Neelahind.">
+Ah! Eskhind escreveu isso.
+
+Você devia dar à Neelahind. Era para ir para a Neelahind.
+  </string>
+  <string Context="Conversation Liihart.ShowSonnet.NotEskChoice.Text" ID="Not Eskhind?">
+Não para Eskhind?
+  </string>
+  <string Context="Conversation Liihart.ShowSonnet.EndChoice.Text" ID="Thank you. Live and drink.">
+Obrigado. Viva e beba.
+  </string>
+  <string Context="Conversation Liihart.NotEsk.Text" ID="No, no, give it to Neelahind.&#10;&#10;Esk will thank you later.">
+Não, não, dê à Neelahind.
+
+Esk agradecerá depois.
+  </string>
+  <string Context="Conversation Liihart.NotEsk.EndChoice.Text" ID="I see, thank you. Live and drink.">
+Entendo, obrigado. Viva e beba.
+  </string>
+  <string Context="Conversation Isahind.Start.Text" ID="I'd rather not talk. Sorry.">
+Prefiro não falar. Desculpe.
+  </string>
+  <string Context="Conversation Isahind.Start2.Text" ID="Strange and rocky times have befallen Bey Lah.&#10;&#10;But I'm confident that we can get through this, as we always do. Shall we trade?">
+Tempos estranhos e pedregosos acometeram Bey Lah.
+
+Mas confio que passaremos por isto, como sempre. Negociamos?
+  </string>
+  <string Context="Conversation Isahind.Start3.Text" ID="My friend! Thank you so much for helping our village!&#10;&#10;Our prosperity means that I have new goods for you to peruse, if you're interested.">
+Meu amigo! Muito obrigada por ajudar nossa vila!
+
+Nossa prosperidade significa que tenho novas mercadorias para você examinar, se tiver interesse.
+  </string>
+  <string Context="Conversation Isahind.Start4.Text" ID="As if a new Hindriarch weren't enough, I hear we might become a Democracy! How thrilling.&#10;&#10;This is a new chapter in Bey Lah's history, kendren. Would you care to trade?">
+Como se uma nova Hindriarca não bastasse, ouço dizer que podemos virar uma Democracia! Que emocionante.
+
+É um novo capítulo na história de Bey Lah, kendren. Gostaria de negociar?
+  </string>
+  <string Context="Conversation Isahind.Start5.Text" ID="Amazing! The youngest hindriarch in Bey Lah's preserved history, if only temporarily so.&#10;&#10;Care to buy a souvenir to commemorate this historic occasion?">
+Incrível! A hindriarca mais jovem da história preservada de Bey Lah, ainda que só temporariamente.
+
+Quer comprar uma lembrança para comemorar esta ocasião histórica?
+  </string>
+  <string Context="Conversation Isahind.Start6.Text" ID="Oh! A real live kendren, here in our village! Live and drink, lovely friend!&#10;&#10;If you'd care to trade, I have a modest amount of local goods I can offer.">
+Ah! Um kendren de verdade, vivo, aqui em nossa vila! Viva e beba, querido amigo!
+
+Se quiser negociar, tenho uma quantia modesta de mercadorias locais para oferecer.
+  </string>
+  <string Context="Conversation Isahind.Start6.ShowSonnetChoice.Text" ID="Does this poem belong to you?">
+Este poema é seu?
+  </string>
+  <string Context="Conversation Isahind.Start6.EndChoice.Text" ID="I have all I need. Live and drink.">
+Tenho tudo de que preciso. Viva e beba.
+  </string>
+  <string Context="Conversation Isahind.ShowSonnet.Text" ID="No, that's not mine. But it looks lovely!">
+Não, não é meu. Mas parece lindo!
+  </string>
+  <string Context="Conversation Isahind.ShowSonnet.EndChoice.Text" ID="I see. Live and drink.">
+Entendo. Viva e beba.
+  </string>
+  <string Context="Conversation Kesehind.Start.Text" ID="Why are you talking to me?">
+Por que está falando comigo?
+  </string>
+  <string Context="Conversation Kesehind.Start2.Text" ID="No sudden moves around the Hindriarch, kendren. I am watching you.">
+Nada de movimentos bruscos perto da Hindriarca, kendren. Estou de olho em você.
+  </string>
+  <string Context="Conversation Kesehind.Start2.Who are you?Choice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation Kesehind.Start2.ShowSonnetChoice.Text" ID="Does this poem belong to you?">
+Este poema é seu?
+  </string>
+  <string Context="Conversation Kesehind.ShowSonnet.Text" ID="Do I look like a poet to you, kendren?">
+Pareço poeta para você, kendren?
+  </string>
+  <string Context="Conversation Kesehind.ShowSonnet.EndChoice.Text" ID="I suppose not. Live and drink.">
+Suponho que não. Viva e beba.
+  </string>
+  <string Context="Conversation Kesehind.Who are you?.Text" ID="I am Kesehind, protector of Hindriarch Keh, the Grand-Doe of Bey Lah.">
+Sou Kesehind, protetor da Hindriarca Keh, a Vó-Corça de Bey Lah.
+  </string>
+  <string Context="Conversation Kesehind.Who are you?.QuestionsChoice.Text" ID="May I ask you some questions?">
+Posso fazer algumas perguntas?
+  </string>
+  <string Context="Conversation Kesehind.Who are you?.EndChoice.Text" ID="I see. Live and drink.">
+Entendo. Viva e beba.
+  </string>
+  <string Context="Conversation Kesehind.Questions.Text" ID="You may not.">
+Não pode.
+  </string>
+  <string Context="Conversation Kesehind.Questions.EndChoice.Text" ID="Oh.">
+Ah.
+  </string>
+  <string Context="Conversation AgateSeveranceStar.Start.Text" ID="You are either very brave or very foolish, to stop me in my path. Perhaps both. What do you want?">
+Você é muito corajoso ou muito tolo por me barrar o caminho. Talvez ambos. O que quer?
+  </string>
+  <string Context="Conversation AgateSeveranceStar.Start.EndChoice.Text" ID="Nothing. Live and drink.">
+Nada. Viva e beba.
+  </string>
+  <string Context="Conversation Lulihart.Start.Text" ID="Be careful in the flower fields.&#10;&#10;Even with Bey Lah marked on your map, it's easy to get lost. Lost travelers feed the lah.">
+Cuidado nos campos de flores.
+
+Mesmo com Bey Lah marcada no mapa, é fácil se perder. Viajantes perdidos alimentam a lah.
+  </string>
+  <string Context="Conversation Lulihart.Start.EndChoice.Text" ID="I will be careful, thank you.">
+Terei cuidado, obrigado.
+  </string>
+  <string Context="Conversation Lulihart.Start2.Text" ID="Hold a moment, =player.formalAddressTerm=. Are you looking for work?">
+Um momento, =player.formalAddressTerm=. Procura trabalho?
+  </string>
+  <string Context="Conversation Lulihart.Start2.Job seekerChoice.Text" ID="I am.">
+Sou.
+  </string>
+  <string Context="Conversation Lulihart.Start2.RefuseChoice.Text" ID="I am not.">
+Não procuro.
+  </string>
+  <string Context="Conversation Lulihart.SlynthRequest.Text" ID="I can't help but wonder why you're telling me this in particular. I am not a mayor, nor even a citizen. I am a drifter, a pariah, and my 'people' are those who have no home anywhere else.&#10;&#10;... and here I wonder a bit less. You're asking me to whisper into the winds on behalf of the slynth, aren't you?">
+Não posso deixar de me perguntar por que me conta isso em particular. Não sou prefeita, nem sequer cidadã. Sou uma andarilha, uma pária, e meu 'povo' são os que não têm lar em lugar nenhum.
+
+... e aqui me pergunto um pouco menos. Está me pedindo para sussurrar aos ventos em nome dos slynth, não é?
+  </string>
+  <string Context="Conversation Lulihart.SlynthRequestAccept.Text" ID="What a strange fate, to pass from new sentience to outcast with no steps in between. Regardless, if it is their will and you vouch for them, that is enough for me. Tell the slynth that should they choose to wander, the wind will blow at their backs.">
+Que destino estranho, passar de nova senciência a pária sem passos intermediários. De todo modo, se é a vontade deles e você os atesta, é o bastante para mim. Diga aos slynth que, se escolherem vagar, o vento soprará às suas costas.
+  </string>
+  <string Context="Conversation Lulihart.SlynthRequestAccept.EndChoice.Text" ID="You have my thanks, Lulihart.">
+Tem meus agradecimentos, Lulihart.
+  </string>
+  <string Context="Conversation Lulihart.SlynthRequestReject.Text" ID="It is hardly so simple, =name=. We drifters hold no hierarchy. I can whisper all I like, but no winds will blow behind the slynth if your name cannot stir more than a breeze. Make yourself known to Pariahs and ask me again.">
+Não é tão simples, =name=. Nós, andarilhos, não temos hierarquia. Posso sussurrar à vontade, mas nenhum vento soprará atrás dos slynth se seu nome não agita mais que uma brisa. Faça-se conhecido entre os Párias e me pergunte de novo.
+  </string>
+  <string Context="Conversation Lulihart.SlynthAbout.Text" ID="Still gathering landing pads for your drifting vessels, then, =name=?">
+Ainda juntando pistas de pouso para seus navios à deriva, então, =name=?
+  </string>
+  <string Context="Conversation Lulihart.SlynthAbout.StartChoice.Text" ID="Yes, I am.">
+Sim, estou.
+  </string>
+  <string Context="Conversation Lulihart.SlynthArrived.Text" ID="New voices, strange and beautiful, carry on the salt breeze.&#10;&#10;Some will no doubt be silenced by sun, blade, thirst, bullet, or glow, but they will not fall still alone.">
+Vozes novas, estranhas e belas, viajam na brisa salgada.
+
+Algumas sem dúvida serão silenciadas por sol, lâmina, sede, bala ou brilho, mas não cairão em quietude sozinhas.
+  </string>
+  <string Context="Conversation Lulihart.SlynthArrived.StartChoice.Text" ID="My thanks, Lulihart.">
+Meus agradecimentos, Lulihart.
+  </string>
+  <string Context="Conversation Lulihart.SlynthSettled.Text" ID="Live and drink, =name=.&#10;&#10;Have you seen your slynth out there? My sources tell me that they are, for the most part, traveling well enough with others. They stop by my tent from time to time to visit and smoke with me, as you do.&#10;&#10;One might assume they were born for this kind of life.">
+Viva e beba, =name=.
+
+Viu seus slynth por aí? Minhas fontes dizem que, em sua maioria, viajam bem o bastante com outros. Passam na minha tenda de vez em quando para visitar e fumar comigo, como você.
+
+Poder-se-ia supor que nasceram para este tipo de vida.
+  </string>
+  <string Context="Conversation Lulihart.SlynthSettled.StartChoice.Text" ID="My thanks again, Lulihart.">
+Meus agradecimentos de novo, Lulihart.
+  </string>
+  <string Context="Conversation Lulihart.Refuse.Text" ID="I see. In that case, rest and speak a bit with me, won't you? My worries can wait another day.&#10;&#10;That said, if you change your mind, you'll come find me, won't you?">
+Entendo. Nesse caso, descanse e converse um pouco comigo, sim? Minhas preocupações podem esperar mais um dia.
+
+Dito isso, se mudar de ideia, virá me procurar, não?
+  </string>
+  <string Context="Conversation Lulihart.Refuse.EndChoice.Text" ID="Perhaps. Live and drink.">
+Talvez. Viva e beba.
+  </string>
+  <string Context="Conversation Lulihart.Job seeker.Text" ID="Lovely. Take a seat. Chew the bark with me, and I will tell you what I know.&#10;&#10;I've heard tell that my ancestral hometown, Bey Lah, is in some kind of trouble. They've opened their borders for the first time I know of and are specifically seeking to hire kendren -- that's their word for outsiders like you. Would you be willing to go see what they need?">
+Ótimo. Sente-se. Mastigue casca comigo, e direi o que sei.
+
+Ouvi dizer que minha cidade ancestral, Bey Lah, está em apuros. Abriram suas fronteiras pela primeira vez de que tenho notícia e buscam especificamente contratar kendren -- é como chamam forasteiros como você. Estaria disposto a ir ver do que precisam?
+  </string>
+  <string Context="Conversation Lulihart.Job seeker.WhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation Lulihart.Job seeker.HowChoice.Text" ID="How do you know this?">
+Como sabe disso?
+  </string>
+  <string Context="Conversation Lulihart.Job seeker.WhyChoice.Text" ID="Why do you care?">
+Por que se importa?
+  </string>
+  <string Context="Conversation Lulihart.Job seeker.Why NotChoice.Text" ID="Why don't you go there yourself?">
+Por que você mesma não vai lá?
+  </string>
+  <string Context="Conversation Lulihart.Job seeker.Very WellChoice.Text" ID="Very well, I will go to Bey Lah as you ask.">
+Muito bem, irei a Bey Lah como pede.
+  </string>
+  <string Context="Conversation Lulihart.Job seeker.RefuseChoice.Text" ID="Pass. This task is not to my liking.">
+Passo. Esta tarefa não me agrada.
+  </string>
+  <string Context="Conversation Lulihart.Who.Text" ID="My name is Lulihart. The blood of the hindren runs through my veins, but two of my three parents were kendren, so that blood is... dilute, and salt-brined from being born out here.&#10;&#10;Dilute, salty blood. Heh.">
+Meu nome é Lulihart. O sangue dos hindren corre em minhas veias, mas dois dos meus três pais eram kendren, então esse sangue é... diluído, e salgado por ter nascido aqui fora.
+
+Sangue diluído e salgado. Heh.
+  </string>
+  <string Context="Conversation Lulihart.Who.Very WellChoice.Text" ID="Very well, I will go to Bey Lah as you ask.">
+Muito bem, irei a Bey Lah como pede.
+  </string>
+  <string Context="Conversation Lulihart.Who.HowChoice.Text" ID="How do you know about Bey Lah's trouble?">
+Como sabe do problema de Bey Lah?
+  </string>
+  <string Context="Conversation Lulihart.Who.WhyChoice.Text" ID="Why do you care about Bey Lah?">
+Por que se importa com Bey Lah?
+  </string>
+  <string Context="Conversation Lulihart.Who.Why NotChoice.Text" ID="Why don't you go there yourself?">
+Por que você mesma não vai lá?
+  </string>
+  <string Context="Conversation Lulihart.Who.RefuseChoice.Text" ID="Pass. This task is not to my liking.">
+Passo. Esta tarefa não me agrada.
+  </string>
+  <string Context="Conversation Lulihart.How.Text" ID="My water goes to scouts to keep a distant eye on Bey Lah. To make sure that it is still there, still safe.&#10;&#10;I have never been within a parasang of my people's land, but I know exactly where the once-hidden village stands. I will share this knowledge with you if you agree to consider whatever their request may be.">
+Minha água vai para batedores que vigiam Bey Lah de longe. Para garantir que ainda está lá, ainda segura.
+
+Nunca estive a uma parassanga da terra do meu povo, mas sei exatamente onde fica a vila outrora escondida. Compartilharei esse saber com você se concordar em considerar qualquer pedido que façam.
+  </string>
+  <string Context="Conversation Lulihart.How.Very WellChoice.Text" ID="Very well, I will go to Bey Lah as you ask.">
+Muito bem, irei a Bey Lah como pede.
+  </string>
+  <string Context="Conversation Lulihart.How.WhoChoice.Text" ID="Wait, who are you?">
+Espere, quem é você?
+  </string>
+  <string Context="Conversation Lulihart.How.WhyChoice.Text" ID="Why do you care?">
+Por que se importa?
+  </string>
+  <string Context="Conversation Lulihart.How.Why NotChoice.Text" ID="Why don't you go there yourself?">
+Por que você mesma não vai lá?
+  </string>
+  <string Context="Conversation Lulihart.How.RefuseChoice.Text" ID="Pass. This task is not to my liking.">
+Passo. Esta tarefa não me agrada.
+  </string>
+  <string Context="Conversation Lulihart.Why.Text" ID="Even blood as thin as mine ties me to the cervidian meadow. The hindren may not say so, but they are my family.">
+Até um sangue tão ralo quanto o meu me liga ao prado cervídeo. Os hindren podem não dizer, mas são minha família.
+  </string>
+  <string Context="Conversation Lulihart.Why.Very WellChoice.Text" ID="Very well, I will go to Bey Lah as you ask.">
+Muito bem, irei a Bey Lah como pede.
+  </string>
+  <string Context="Conversation Lulihart.Why.WhoChoice.Text" ID="And who are you?">
+E quem é você?
+  </string>
+  <string Context="Conversation Lulihart.Why.HowChoice.Text" ID="How do you know Bey Lah's trouble?">
+Como sabe do problema de Bey Lah?
+  </string>
+  <string Context="Conversation Lulihart.Why.Why NotChoice.Text" ID="Why don't you go there yourself?">
+Por que você mesma não vai lá?
+  </string>
+  <string Context="Conversation Lulihart.Why.RefuseChoice.Text" ID="Pass. This task is not to my liking.">
+Passo. Esta tarefa não me agrada.
+  </string>
+  <string Context="Conversation Lulihart.Why Not.Text" ID="I am not welcome in Bey Lah.&#10;&#10;My blood is not pure, and I was not born in the meadow. These things make my name as salt in the mouths of true hindren.&#10;&#10;They are misguided, but they are my misguided family. They stagnate as Qud changes around them. I worry.">
+Não sou bem-vinda em Bey Lah.
+
+Meu sangue não é puro, e não nasci no prado. Isso faz meu nome ser sal na boca dos hindren verdadeiros.
+
+Estão equivocados, mas são minha família equivocada. Estagnam enquanto Qud muda ao redor. Me preocupo.
+  </string>
+  <string Context="Conversation Lulihart.Why Not.Very WellChoice.Text" ID="Very well, I will go to Bey Lah as you ask.">
+Muito bem, irei a Bey Lah como pede.
+  </string>
+  <string Context="Conversation Lulihart.Why Not.WhoChoice.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation Lulihart.Why Not.HowChoice.Text" ID="How do you know this?">
+Como sabe disso?
+  </string>
+  <string Context="Conversation Lulihart.Why Not.WhyChoice.Text" ID="Why do you care?">
+Por que se importa?
+  </string>
+  <string Context="Conversation Lulihart.Why Not.RefuseChoice.Text" ID="Pass. This task is not to my liking.">
+Passo. Esta tarefa não me agrada.
+  </string>
+  <string Context="Conversation Lulihart.Very Well.Text" ID="Bless you, =player.formalAddressTerm=. I feel better knowing that at least one kendren will reach back to aid my kin. They are on the cusp of a new fate, and I wish to see it while I yet live.&#10;&#10;Let me advise you of Bey Lah's location, and here is a little chew-boon for your trouble.">
+Deus o abençoe, =player.formalAddressTerm=. Sinto-me melhor sabendo que ao menos um kendren estenderá a mão para ajudar meus parentes. Estão à beira de um novo destino, e desejo vê-lo enquanto ainda vivo.
+
+Deixe-me informá-lo da localização de Bey Lah, e aqui vai um pouco de chew-boon pelo trabalho.
+  </string>
+  <string Context="Conversation Lulihart.Very Well.EndChoice.Text" ID="Thank you, Lulihart. Live and drink.">
+Obrigado, Lulihart. Viva e beba.
+  </string>
+  <string Context="Conversation Lulihart.Start3.Text" ID="I hear that Bey Lah's status is once again quo. I hoped for a measure more of change, but thousands of years of tradition do not give so easily.&#10;&#10;Thank you for helping my foolish people.">
+Ouvi que o status de Bey Lah voltou a ser quo. Esperava um pouco mais de mudança, mas milhares de anos de tradição não cedem tão fácil.
+
+Obrigada por ajudar meu povo tolo.
+  </string>
+  <string Context="Conversation Lulihart.Start4.Text" ID="I've heard that the youngest Hindriarch in history now leads Bey Lah, and their warden aims to join the Quetzal Caucus. You've worked wonders, kendren.&#10;&#10;I can't wait to see what happens next.">
+Ouvi dizer que a Hindriarca mais jovem da história agora lidera Bey Lah, e que sua guardiã pretende se juntar ao Quetzal Caucus. Você fez maravilhas, kendren.
+
+Mal posso esperar para ver o que acontece depois.
+  </string>
+  <string Context="Conversation Lulihart.Start5.Text" ID="Every flame burns low one day, but the warmth of my people's story still carries me forward.&#10;&#10;Bey Lah has not survived joining Qud, but the hindren live on, and our legacy will never be wholly lost.&#10;&#10;I wonder what became of Kindrish.">
+Toda chama arde baixa um dia, mas o calor da história do meu povo ainda me leva adiante.
+
+Bey Lah não sobreviveu à entrada em Qud, mas os hindren vivem, e nosso legado jamais se perderá por inteiro.
+
+Pergunto-me o que foi feito de Kindrish.
+  </string>
+  <string Context="Conversation Lulihart.Start6.Text" ID="Come smoke with me, friend. Set a spell.">
+Venha fumar comigo, amigo. Fique um pouco.
+  </string>
+  <string Context="Conversation Angohind.Start.Text" ID="Kendren! A moment of your time, please. You are =name=, yes? You seek to solve a mystery here in the village, yes?">
+Kendren! Um momento do seu tempo, por favor. Você é =name=, sim? Busca resolver um mistério aqui na vila, sim?
+  </string>
+  <string Context="Conversation Angohind.Start.ShowSonnetChoice.Text" ID="Does this poem belong to you?">
+Este poema é seu?
+  </string>
+  <string Context="Conversation Angohind.Start.IntroductionsChoice.Text" ID="I am, and yes.">
+Sou, e sim.
+  </string>
+  <string Context="Conversation Angohind.Start.How did you know?Choice.Text" ID="How did you know all that?">
+Como soube de tudo isso?
+  </string>
+  <string Context="Conversation Angohind.Start.IntroductionsChoice2.Text" ID="Who are you?">
+Quem é você?
+  </string>
+  <string Context="Conversation Angohind.Start.EndChoice.Text" ID="I don't have time for this. Live and drink.">
+Não tenho tempo para isto. Viva e beba.
+  </string>
+  <string Context="Conversation Angohind.ShowSonnet.Text" ID="Poem? Oh! This is a Shakespriggan sonnet, but I didn't write it--the rhymes are a bit facile, and love poems don't interest me.&#10;&#10;I've been teaching Eskhind about sonnets, so she must have written this. But that means... oh, poor thing.">
+Poema? Ah! É um soneto shakesprigeano, mas não fui eu que escrevi -- as rimas são um tanto fáceis, e poemas de amor não me interessam.
+
+Venho ensinando sonetos a Eskhind, então ela deve tê-lo escrito. Mas isso significa que... ah, pobrezinha.
+  </string>
+  <string Context="Conversation Angohind.ShowSonnet.EndChoice.Text" ID="Thank you. Live and drink.">
+Obrigado. Viva e beba.
+  </string>
+  <string Context="Conversation Angohind.How did you know?.Text" ID="I hoped you would ask! I closely study the works of the great bard, Willow Shakesprig. In particular, I am most fond of the stories of the Great Plant Detective, Hemlock Cones. Through these stories, I have learned to hone my perceptions and deductive skill to a fine point. It is my dearest hope that one day I shall be known not as Angohind, village bookworm... but Angohind, Master Detective.&#10;&#10;My grandhind has forbidden me from looking into the strange doings in the village, but she said nothing about me teaching you the ins and outs of detective work! What say you?">
+Esperava que perguntasse! Estudo de perto as obras do grande bardo, Willow Shakesprig. Em especial, sou mais afeiçoado às histórias do Grande Detetive Botânico, Hemlock Cones. Por meio delas, aprendi a afinar minhas percepções e dedução até um ponto fino. Meu mais caro desejo é que um dia seja conhecido não como Angohind, o rato de biblioteca da vila... mas como Angohind, Mestre Detetive.
+
+Minha avó me proibiu de investigar os acontecimentos estranhos da vila, mas não disse nada sobre eu lhe ensinar os meandros do trabalho de detetive! O que me diz?
+  </string>
+  <string Context="Conversation Angohind.How did you know?.AcceptanceChoice.Text" ID="I am listening.">
+Estou ouvindo.
+  </string>
+  <string Context="Conversation Angohind.How did you know?.EndChoice.Text" ID="I should... go. Live and drink.">
+Devo... ir. Viva e beba.
+  </string>
+  <string Context="Conversation Angohind.Introductions.Text" ID="Yes, yes of course.&#10;&#10;I am Angohind: grandson of esteemed Elder Eselhind, young scholar of Shakesprig, and best dressed hindren in Bey Lah. I am also, as luck would have it, an aspirant investigator with an ear... for mystery.&#10;&#10;My grandhind has forbidden me from looking into the strange doings in the village, but she said nothing about me teaching you the ins and outs of detective work! What say you?">
+Sim, sim, claro.
+
+Sou Angohind: neto da estimada Anciã Eselhind, jovem erudito de Shakesprig e o hindren mais bem vestido de Bey Lah. Sou também, por sorte, um aspirante a investigador com ouvido... para o mistério.
+
+Minha avó me proibiu de investigar os acontecimentos estranhos da vila, mas não disse nada sobre eu lhe ensinar os meandros do trabalho de detetive! O que me diz?
+  </string>
+  <string Context="Conversation Angohind.Introductions.AcceptanceChoice.Text" ID="I am listening.">
+Estou ouvindo.
+  </string>
+  <string Context="Conversation Angohind.Introductions.EndChoice.Text" ID="No thank you. Live and drink.">
+Não, obrigado. Viva e beba.
+  </string>
+  <string Context="Conversation Angohind.Acceptance.Text" ID="Oh, truly? You won't regret this, kendren, I promise! So, let's get to it!&#10;&#10;Every mystery hinges on the detection and interpretation of evidence. As Hemlock Cones said:&#10;&#10;Ere any prosecution can commence,&#10;Accusers must obtain some evidence.&#10;The solving lies in seeing and locating&#10;Supporting clues as well as implicating.">
+Ah, verdade? Não se arrependerá, kendren, prometo! Então vamos lá!
+
+Todo mistério depende da detecção e interpretação de evidências. Como disse Hemlock Cones:
+
+Antes que acusação possa vingar,
+Provas o acusador deve juntar.
+O desfecho está em ver e achar
+Pistas que apoiem e que possam incriminar.
+  </string>
+  <string Context="Conversation Angohind.Acceptance.Finding evidenceChoice.Text" ID="How do I find evidence?">
+Como encontro evidências?
+  </string>
+  <string Context="Conversation Angohind.Acceptance.Defining evidenceChoice.Text" ID="What makes something evidence?">
+O que torna algo uma evidência?
+  </string>
+  <string Context="Conversation Angohind.Acceptance.Implicating evidenceChoice.Text" ID="What is implicating evidence?">
+O que é evidência incriminadora?
+  </string>
+  <string Context="Conversation Angohind.Acceptance.Supporting evidenceChoice.Text" ID="What is supporting evidence?">
+O que é evidência de apoio?
+  </string>
+  <string Context="Conversation Angohind.Acceptance.Multiple culprits?Choice.Text" ID="What if evidence indicates multiple culprits?">
+E se as evidências apontarem vários culpados?
+  </string>
+  <string Context="Conversation Angohind.Finding evidence.Text" ID="Professor Cones taught me everything about finding evidence!&#10;&#10;Though evidence you found upon the ground may yet be sound,&#10;If it will be sufficient is a toss-up.&#10;Examine all your suspects and their homes and all around,&#10;And find a witness who may dish the gossip.&#10;&#10;You can find evidence by looking at things on the ground, but you can also look at your suspects to see if there's anything off about them. You can also ask around to see if anyone has seen or heard anything strange, and different witnesses may have different things to report.">
+O Professor Cones me ensinou tudo sobre encontrar evidências!
+
+Embora a prova achada ao chão ainda possa ser sã,
+Se bastará é aposta de azar.
+Examine suspeitos, casas e arredores, sem afã,
+E ache testemunha que o falatório possa dar.
+
+Você pode encontrar evidências olhando as coisas no chão, mas também pode olhar seus suspeitos para ver se há algo estranho neles. Também pode perguntar por aí se alguém viu ou ouviu algo estranho, e testemunhas diferentes podem ter coisas diferentes a relatar.
+  </string>
+  <string Context="Conversation Angohind.Finding evidence.Supporting evidenceChoice.Text" ID="What about supporting evidence?">
+E a evidência de apoio?
+  </string>
+  <string Context="Conversation Angohind.Finding evidence.Defining evidenceChoice.Text" ID="What makes something evidence?">
+O que torna algo uma evidência?
+  </string>
+  <string Context="Conversation Angohind.Finding evidence.Multiple culprits?Choice.Text" ID="What if I find implicating evidence for multiple suspects?">
+E se eu achar evidência incriminadora de vários suspeitos?
+  </string>
+  <string Context="Conversation Angohind.Finding evidence.EndChoice.Text" ID="Thank you for your help, Angohind. Live and drink.">
+Obrigado pela ajuda, Angohind. Viva e beba.
+  </string>
+  <string Context="Conversation Angohind.Defining evidence.Text" ID="Evidence is any sign of something gone amiss. The Great Plant Detective gave some good examples in Act II of the tragedy of Gimlet:&#10;&#10;So! Sweep the full estate for signs of {{W|trade}},&#10;Their shady night-time dealings to expose&#10;Now look for signs of {{W|craft}}, see what was made&#10;For to conceal a treasure hidden close.&#10;But darker still, if {{W|illness}} signs we find&#10;A desperate contagion may yet lurk&#10;And darkest yet, more {{W|violence}} may reply&#10;To those who stumble 'pon their grisly work.">
+Evidência é qualquer sinal de que algo saiu errado. O Grande Detetive Botânico deu bons exemplos no Ato II da tragédia de Gimlet:
+
+Pois bem! Varra a propriedade em busca de sinais de {{W|comércio}},
+Seus negócios sombrios da noite a revelar
+Agora procure sinais de {{W|ofício}}, veja o que foi feito
+Pois um tesouro oculto quer-se bem guardar.
+Mas mais sombrio ainda, se sinais de {{W|doença}} acharmos
+Um contágio desesperado pode à espreita estar
+E o mais sombrio, mais {{W|violência}} pode responder
+A quem tropeçar em seu cruel labutar.
+  </string>
+  <string Context="Conversation Angohind.Defining evidence.Finding evidenceChoice.Text" ID="How do I find evidence?">
+Como encontro evidências?
+  </string>
+  <string Context="Conversation Angohind.Defining evidence.Defining evidenceChoice.Text" ID="What makes something evidence?">
+O que torna algo uma evidência?
+  </string>
+  <string Context="Conversation Angohind.Defining evidence.Implicating evidenceChoice.Text" ID="What is implicating evidence?">
+O que é evidência incriminadora?
+  </string>
+  <string Context="Conversation Angohind.Defining evidence.Supporting evidenceChoice.Text" ID="What is supporting evidence?">
+O que é evidência de apoio?
+  </string>
+  <string Context="Conversation Angohind.Defining evidence.Multiple culprits?Choice.Text" ID="What if evidence indicates multiple culprits?">
+E se as evidências apontarem vários culpados?
+  </string>
+  <string Context="Conversation Angohind.Implicating evidence.Text" ID="Implicating evidence is what it sounds like: evidence that implicates someone's involvement in a crime. For example, if someone observed strange behavior in a person, or if you found something weird in a person's room, or even if you observe them behaving strangely =player.reflexive=! That's implicating evidence.&#10;&#10;Most of the time, a piece of implicating evidence isn't proof of a crime in and of itself, but when presented alongside supporting evidence, implicating evidence is the seed of truth from which grows the long frond of justice.">
+Evidência incriminadora é exatamente o que parece: evidência que implica o envolvimento de alguém em um crime. Por exemplo, se alguém observou um comportamento estranho em uma pessoa, ou se você encontrou algo esquisito no quarto de uma pessoa, ou até se =player.reflexive= observa a pessoa se comportando de forma estranha! Isso é evidência incriminadora.
+
+Na maioria das vezes, uma prova incriminadora não é por si só a prova de um crime, mas, apresentada junto a provas que a sustentam, é a semente de verdade da qual cresce a longa fronde da justiça.
+  </string>
+  <string Context="Conversation Angohind.Implicating evidence.Supporting evidenceChoice.Text" ID="What about supporting evidence?">
+E a evidência de apoio?
+  </string>
+  <string Context="Conversation Angohind.Implicating evidence.Finding evidenceChoice.Text" ID="How do I find evidence?">
+Como encontro evidências?
+  </string>
+  <string Context="Conversation Angohind.Implicating evidence.Multiple culprits?Choice.Text" ID="What if I find implicating evidence for multiple suspects?">
+E se eu achar evidência incriminadora de vários suspeitos?
+  </string>
+  <string Context="Conversation Angohind.Implicating evidence.EndChoice.Text" ID="Thank you for your help, Angohind. Live and drink.">
+Obrigado pela ajuda, Angohind. Viva e beba.
+  </string>
+  <string Context="Conversation Angohind.Supporting evidence.Text" ID="Supporting evidence can be any sign that something is amiss that you can't directly tie to an individual. One common example is a bloodstain, which indicates that violence was committed but doesn't tell you by whom.&#10;&#10;At its heart, supporting evidence is most powerful when paired with implicating evidence. Once you have both, you'll be in a good position to accuse a suspect of wrongdoing.">
+Evidência de apoio pode ser qualquer sinal de que algo está errado que você não consegue ligar diretamente a um indivíduo. Um exemplo comum é uma mancha de sangue, que indica que houve violência mas não diz por quem.
+
+No fundo, a evidência de apoio é mais poderosa quando combinada com evidência incriminadora. Uma vez que tenha ambas, estará em boa posição para acusar um suspeito de delito.
+  </string>
+  <string Context="Conversation Angohind.Supporting evidence.Implicating evidenceChoice.Text" ID="What about implicating evidence?">
+E a evidência incriminadora?
+  </string>
+  <string Context="Conversation Angohind.Supporting evidence.Finding evidenceChoice.Text" ID="How do I find evidence?">
+Como encontro evidências?
+  </string>
+  <string Context="Conversation Angohind.Supporting evidence.Multiple culprits?Choice.Text" ID="What if I find implicating evidence for multiple suspects?">
+E se eu achar evidência incriminadora de vários suspeitos?
+  </string>
+  <string Context="Conversation Angohind.Supporting evidence.EndChoice.Text" ID="Thank you for your help, Angohind. Live and drink.">
+Obrigado pela ajuda, Angohind. Viva e beba.
+  </string>
+  <string Context="Conversation Angohind.Multiple culprits?.Text" ID="As Professor Cones said:&#10;&#10;We know the reach of law, however long,&#10;Is not the finest judge of right and wrong.&#10;Choose not what evidence thou wilt present&#10;Ere its consequence is evident.&#10;&#10;In short, you must use your judgment and intuition, kendren.">
+Como disse o Professor Cones:
+
+Sabemos que da lei o alcance, por longo que seja,
+Nem sempre o melhor juiz do justo e do errado almeja.
+Não escolha a prova que quer apresentar
+Antes de a consequência estar a clarear.
+
+Em suma, você deve usar seu juízo e sua intuição, kendren.
+  </string>
+  <string Context="Conversation Angohind.Multiple culprits?.Evidence exceptionsChoice.Text" ID="What if I accuse the wrong person?">
+E se eu acusar a pessoa errada?
+  </string>
+  <string Context="Conversation Angohind.Multiple culprits?.Evidence is not created equalChoice.Text" ID="You're saying that what evidence I choose to show will affect the outcome of the case?">
+Está dizendo que a evidência que escolho mostrar afetará o desfecho do caso?
+  </string>
+  <string Context="Conversation Angohind.Multiple culprits?.Gaming the systemChoice.Text" ID="Then what's to keep me from simply choosing the outcome I want?">
+Então o que me impede de simplesmente escolher o desfecho que quero?
+  </string>
+  <string Context="Conversation Angohind.Multiple culprits?.QuestionsChoice.Text" ID="I have further questions.">
+Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Angohind.Evidence exceptions.Text" ID="That's always a risk, kendren.&#10;&#10;Neelahind knows everyone in the village very well. If you present supporting evidence that contradicts something the Warden knows to be true about the suspect, well, she probably won't believe you. In fact, she might not let you accuse that person again, so be careful.&#10;&#10;If you make too many bad accusations, you might lose credibility with her entirely.">
+Esse risco sempre existe, kendren.
+
+Neelahind conhece muito bem todos na vila. Se apresentar evidência de apoio que contradiga algo que a Guardiã sabe ser verdade sobre o suspeito, bem, ela provavelmente não acreditará. Na verdade, pode não deixar você acusar essa pessoa de novo, então cuidado.
+
+Se fizer acusações ruins demais, pode perder a credibilidade com ela por completo.
+  </string>
+  <string Context="Conversation Angohind.Evidence exceptions.QuestionsChoice.Text" ID="I see. I have further questions.">
+Entendo. Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Angohind.Evidence exceptions.EndChoice.Text" ID="Thank you for the help, Angohind. Live and drink.">
+Obrigado pela ajuda, Angohind. Viva e beba.
+  </string>
+  <string Context="Conversation Angohind.Gaming the system.Text" ID="Well, your conscience, surely.&#10;&#10;You wouldn't be so unethical as to manipulate the resolution of a crime to your own ends. W-would you?">
+Bem, sua consciência, com certeza.
+
+Você não seria tão antiético a ponto de manipular a resolução de um crime para seus próprios fins. V-você seria?
+  </string>
+  <string Context="Conversation Angohind.Gaming the system.QuestionsChoice.Text" ID="As you say it. I have further questions.">
+Já que diz. Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Angohind.Gaming the system.EndChoice.Text" ID="Well, I should get going. Live and drink.">
+Bem, devo ir. Viva e beba.
+  </string>
+  <string Context="Conversation Angohind.Evidence is not created equal.Text" ID="Precisely. The evidence you present paints a picture that will forever hang in the halls of Bey Lah's history. Our fate is in your hands.&#10;&#10;Hemlock Cones once said:&#10;&#10;As like begets like in daily life&#10;so too in mystery.&#10;Should I paint pictures full of strife&#10;thus violence comes to be.&#10;If I in craft or trade should deal&#10;then deals shall deal by troth&#10;But if I pestilence reveal-&#10;no honey be enough.">
+Precisamente. A evidência que apresenta pinta um quadro que ficará para sempre nos salões da história de Bey Lah. Nosso destino está em suas mãos.
+
+Hemlock Cones disse certa vez:
+
+Como o igual gera o igual na vida diária
+assim também no mistério.
+Se eu pinto quadros de ira funerária
+a violência vira critério.
+Se em ofício ou comércio eu me meter
+os tratos de fé se hão de firmar
+Mas se a peste eu revelar-
+nem mel há de bastar.
+  </string>
+  <string Context="Conversation Angohind.Evidence is not created equal.QuestionsChoice.Text" ID="I see. I have further questions.">
+Entendo. Tenho mais perguntas.
+  </string>
+  <string Context="Conversation Angohind.Evidence is not created equal.EndChoice.Text" ID="Thank you for your help, Angohind. Live and drink.">
+Obrigado pela ajuda, Angohind. Viva e beba.
+  </string>
+  <string Context="Conversation Angohind.Questions.Text" ID="Please, ask away!">
+Por favor, pergunte!
+  </string>
+  <string Context="Conversation Angohind.Questions.Finding evidenceChoice.Text" ID="How do I find evidence?">
+Como encontro evidências?
+  </string>
+  <string Context="Conversation Angohind.Questions.Implicating evidenceChoice.Text" ID="What is implicating evidence?">
+O que é evidência incriminadora?
+  </string>
+  <string Context="Conversation Angohind.Questions.Supporting evidenceChoice.Text" ID="What is supporting evidence?">
+O que é evidência de apoio?
+  </string>
+  <string Context="Conversation Angohind.Questions.Multiple culprits?Choice.Text" ID="What if evidence indicates multiple culprits?">
+E se as evidências apontarem vários culpados?
+  </string>
+  <string Context="Conversation Angohind.Questions.Evidence exceptionsChoice.Text" ID="What if I accuse the wrong person?">
+E se eu acusar a pessoa errada?
+  </string>
+  <string Context="Conversation Angohind.Questions.EndChoice.Text" ID="That is all. Live and drink, faundren.">
+É só isso. Viva e beba, faundren.
+  </string>
+  <string Context="Conversation Angohind.Start2.Text" ID="Welcome back, Detective =name=.&#10;&#10;Everything's in order here, more or less.">
+Bem-vindo de volta, Detetive =name=.
+
+Tudo em ordem por aqui, mais ou menos.
+  </string>
+  <string Context="Conversation Angohind.Start3.Text" ID="You should be proud, Detective =name=.&#10;&#10;The hand of justice can be harsh, but it is fair. You have been its agent here.">
+Deve se orgulhar, Detetive =name=.
+
+A mão da justiça pode ser dura, mas é justa. Você foi seu agente aqui.
+  </string>
+  <string Context="Conversation Angohind.Start4.Text" ID="So much change! I've been investigating the 'Democracy' that Hindriarch Esk has been espousing, and it strikes me as rife with vulnerabilities to malicious actors. Perhaps it can be refined.">
+Quanta mudança! Venho investigando a 'Democracia' que a Hindriarca Esk tem defendido, e me parece repleta de vulnerabilidades a agentes mal-intencionados. Talvez possa ser refinada.
+  </string>
+  <string Context="Conversation Angohind.Start5.Text" ID="Stunning! Eskhind as Hindriarch?&#10;&#10;Those poetry lessons I had been giving her must have inspired in her a sense of civic duty.">
+Impressionante! Eskhind como Hindriarca?
+
+Aquelas aulas de poesia que eu lhe dava devem ter inspirado nela um senso de dever cívico.
+  </string>
+  <string Context="Conversation Angohind.Start6.Text" ID="Is this really the world we live in?&#10;&#10;How cruel.">
+É mesmo este o mundo em que vivemos?
+
+Que cruel.
+  </string>
+  <string Context="Conversation Angohind.Start7.Text" ID="Something strange is afoot here in Bey Lah, and no mistake.&#10;&#10;But I am forbidden from investigating. If only there were another detective that I could advise...">
+Algo estranho está acontecendo aqui em Bey Lah, sem dúvida.
+
+Mas estou proibido de investigar. Se ao menos houvesse outro detetive a quem eu pudesse aconselhar...
+  </string>
+  <string Context="Conversation HindrenPariah.Start.Text.Text2" ID="Live and drink, wanderer.">
+Viva e beba, andarilho.
+  </string>
+  <string Context="Conversation HindrenPariah.Start.Text.Text3" ID="Live and drink, kendren.">
+Viva e beba, kendren.
+  </string>
+  <string Context="Conversation HindrenPariah.Start.Text.Text4" ID="Take your time. The journey will wait for you.">
+Sem pressa. A jornada esperará por você.
+  </string>
+  <string Context="Conversation HindrenPariah.Start.Text.Text5" ID="Please don't ask me where Bey Lah is. I will not tell you.">
+Por favor, não me pergunte onde fica Bey Lah. Não direi.
+  </string>
+  <string Context="Conversation HindrenPariah.Start.Text.Text6" ID="I dream of returning to Bey Lah sometimes, but I know that's not my fate.">
+Às vezes sonho em voltar a Bey Lah, mas sei que esse não é meu destino.
+  </string>
+  <string Context="Conversation HindrenPariah.Start.Text.Text7" ID="Moon and sun, traveler.">
+Lua e sol, viajante.
+  </string>
+  </strings>

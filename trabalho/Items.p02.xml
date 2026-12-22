@@ -1,0 +1,1097 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="Cloth Overalls" Load="Merge">
+    <part Name="Render" DisplayName="macacão de pano" />
+    <part Name="Description" Short="Tecido áspero de fiação apertada se enfuna na panturrilha mas se aperta no tornozelo. O peso do pano puxa para baixo as largas alças." />
+  </object>
+  <object Name="Bark Armor" Load="Merge">
+    <part Name="Render" DisplayName="armadura de casca" />
+    <part Name="Description" Short="Tarugos de dogwood desbastado se moldam ao peito, à cintura e à coxa. A casca está roída de besouros." />
+    <xtagGrammar adjunctNoun="traje" massNoun="true" />
+  </object>
+  <object Name="Leather Armor" Load="Merge">
+    <part Name="Render" DisplayName="armadura de couro" />
+    <part Name="Description" Short="Couro de bode fervido foi cortado em couraça e guarnecido de tiras e fivelas de ferro. Cheira a cera de abelha." />
+    <xtagGrammar adjunctNoun="traje" massNoun="true" />
+  </object>
+  <object Name="Vine-Weave Tunic" Load="Merge">
+    <part Name="Render" DisplayName="túnica de {{y-g-g-y-y sequence|trama de vinha}}" />
+    <part Name="Description" Short="As tripas juncosas de um emaranhado de hera foram arrancadas, entrelaçadas e douradas com uma faixa bordada." />
+  </object>
+  <object Name="Studded Leather Armor" Load="Merge">
+    <part Name="Render" DisplayName="armadura de couro tachonado" />
+    <part Name="Description" Short="Pinos de cromo antigos e inescrutáveis, pescados do mar de lixo, tacham grossas cunhas de couro de bode fervido." />
+    <xtagGrammar adjunctNoun="traje" massNoun="true" />
+  </object>
+  <object Name="Pocketed Vest" Load="Merge">
+    <part Name="Render" DisplayName="colete de bolsos" />
+    <part Name="Description" Short="Uma saia áspera foi levada a uma costureira de bolsos e aparelhada para mergulhar em cavernas e pescar bugigangas." />
+  </object>
+  <object Name="Sooty Smock" Load="Merge">
+    <part Name="Render" DisplayName="bata fuliginosa" />
+    <part Name="Description" Short="Um avental marcado de crateras de carbono da cor do vazio que suga a luz, coisa sonhada por sofistas que viam as estrelas correrem para seu terceiro excluído." />
+  </object>
+  <object Name="Slate Frock" Load="Merge">
+    <part Name="Render" DisplayName="vestido cor de ardósia" />
+    <part Name="Description" Short="O linho foi cortado na forma do corpo e posto num banho de tintura de folhas de dicalyptus e limalha de ferro, para ganhar um lustro cromado." />
+  </object>
+  <object Name="Umber Frock" Load="Merge">
+    <part Name="Render" DisplayName="vestido cor de úmbria" />
+    <part Name="Description" Short="Linho áspero e coçante foi fiado grosseiramente, cortado na forma e apertado por uma corda de cânhamo." />
+  </object>
+  <object Name="Ring Mail" Load="Merge">
+    <part Name="Render" DisplayName="cota de anéis" />
+    <part Name="Description" Short="Uma camisa de couro é revestida de argolas de aço costuradas." />
+    <xtagGrammar adjunctNoun="conjunto" massNoun="true" />
+  </object>
+  <object Name="Chain Mail" Load="Merge">
+    <part Name="Render" DisplayName="cota de malha" />
+    <part Name="Description" Short="Uma malha reluzente de argolas entrelaçadas, tiradas do coração de aço do mar de lixo." />
+    <xtagGrammar adjunctNoun="conjunto" massNoun="true" />
+  </object>
+  <object Name="Steel Plate Mail" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|armadura de placas de aço}}" />
+    <part Name="Description" Short="Aço batido a vara é moldado às lúnulas peitorais e costurado a uma veste de baixo de couro de bode acolchoado." />
+    <xtagGrammar adjunctNoun="traje" massNoun="true" />
+  </object>
+  <object Name="Puma Chitin Vest" Load="Merge">
+    <part Name="Render" DisplayName="colete de {{leopard|quitina de puma}}" />
+    <part Name="Description" Short="Um colete de enchimento fúngico misturado, cortado da muda de um felino quitinoso da selva, foi pintado e vitrificado até ficar lúcido." />
+  </object>
+  <object Name="Elastyne Skin Suit" Load="Merge">
+    <part Name="Render" DisplayName="traje colante de {{K|elastano}}" />
+    <part Name="Description" Short="Um rolo de tecido fiado e elástico foi cortado num macacão colante para se esgueirar." />
+  </object>
+  <object Name="Patchwork Coat" Load="Merge">
+    <part Name="Render" DisplayName="casaco de {{patchwork|retalhos}}" />
+    <part Name="Description" Short="Tecidos de todo o planalto -- edredom acolchoado, trama de canossalgue, elastano pegajoso -- foram tingidos e costurados numa jaqueta de caos colorido." />
+  </object>
+  <object Name="Carbide Plate Armor" Load="Merge">
+    <part Name="Render" DisplayName="armadura de placas de {{b|carbeto}}" />
+    <part Name="Description" Short="Metal dobrado e entalhado, de um anil fosco, é moldado às lúnulas peitorais e costurado a uma veste de baixo de couro de bode acolchoado." />
+    <xtagGrammar adjunctNoun="traje" massNoun="true" />
+  </object>
+  <object Name="Slate Mantle" Load="Merge">
+    <part Name="Render" DisplayName="manto cor de ardósia" />
+    <part Name="Description" Short="O pano foi tingido num banho de folhas de dicalyptus e limalha de ferro para ganhar um lustro cromado, e depois talhado numa saia de ombros franzida." />
+  </object>
+  <object Name="Flexivest" Load="Merge">
+    <part Name="Render" DisplayName="flexicolete" />
+    <part Name="Description" Short="Uma faixa de elastano é esticada rente sobre uma couraça de plástico semirrígido, formando uma malha manobrável." />
+  </object>
+  <object Name="Rubber Suit" Load="Merge">
+    <part Name="Render" DisplayName="{{w|traje de borracha}}" />
+    <part Name="Description" Short="Uma luz ofuscante reluz no traje liso e elástico de seiva vulcanizada e cria uma bolsa amniótica pós-parto." />
+  </object>
+  <object Name="Plastifer Jerkin" Load="Merge">
+    <part Name="Render" DisplayName="gibão de {{plastifer|plastiferro}}" />
+    <part Name="Description" Short="Uma couraça de espuma de gás aprisionado enrijece no instante em que recebe pressão. Sua superfície cárstica está salpicada das abrasões coloridas dos milênios e das reações químicas que produzem; o material ultrapassou os anéis externos de sua vida útil esperada e mergulhou no vazio do não-saber." />
+  </object>
+  <object Name="Plastifer Chem Vest" Load="Merge">
+    <part Name="Render" DisplayName="colete {{G|químico}} de {{plastifer|plastiferro}}" />
+    <part Name="Description" Short="Uma couraça de espuma de gás aprisionado enrijece no instante em que recebe pressão. Sua superfície cárstica é guarnecida de bainhas de tubos e salpicada das abrasões coloridas dos milênios e das reações químicas que produzem; o material ultrapassou os anéis externos de sua vida útil esperada e mergulhou no vazio do não-saber." />
+    <part Name="ReduceEnergyCosts" ScopeDescription="no custo de energia para aplicar um injetor" NameForStatus="StentSystem" />
+  </object>
+  <object Name="Recycling Suit" Load="Merge">
+    <part Name="Render" DisplayName="{{B|traje reciclador}}" />
+    <part Name="Description" Short="Tubos de borracha serpenteiam por elastano recuperado, guarnecido de filtros para reaproveitar a água servida do corpo extenuado." />
+  </object>
+  <object Name="Leafy Vest" Load="Merge">
+    <part Name="Render" DisplayName="colete {{leafy|folhoso}}" />
+    <part Name="Description" Short="Couro de bode é recheado na vertical com uma camada de terra fértil, e as mudas são nutridas até formar um arbusto ambulante." />
+  </object>
+  <object Name="Fullerite Plate Mail" Load="Merge">
+    <part Name="Render" DisplayName="armadura de placas de {{K|fulerita}}" />
+    <part Name="Description" Short="Metal hiperdenso, negro de meteoro, foi superaquecido e batido nas formas do ombro e do peito." />
+    <xtagGrammar adjunctNoun="traje" massNoun="true" />
+  </object>
+  <object Name="Fullerite Flake Armor" Load="Merge">
+    <part Name="Render" DisplayName="armadura de lascas de {{K|fulerita}}" />
+    <part Name="Description" Short="Lascas desbastadas de uma grande cunha do metal grávido foram fundidas a quente a algum tipo de couro animal." />
+    <xtagGrammar adjunctNoun="traje" massNoun="true" />
+  </object>
+  <object Name="Crysteel Shardmail" Load="Merge">
+    <part Name="Render" DisplayName="{{K|cota-de-cacos de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram o carbono a temperaturas solares e o despejaram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas atomizaram e soltaram vanádio -- o brilho verde -- no coletor, imperfeiçoando o metal e lhe conferindo seu matiz característico." />
+    <xtagGrammar adjunctNoun="traje" massNoun="true" />
+  </object>
+  <object Name="Nanoweave Vest" Load="Merge">
+    <part Name="Render" DisplayName="colete de nanotrama" />
+    <part Name="Description" Short="As fibras múltiplas são coloridas e têm um toque comovente como nenhum outro tecido. Uma trama molecular foi passada por urdiduras que encolhem num tear fractal." />
+  </object>
+  <object Name="Thermo Cask" Load="Merge">
+    <part Name="Render" DisplayName="barril {{thermo|térmico}}" />
+    <part Name="Description" Short="Tubos de tetravidro com refrigerante e anticongelante serpenteiam sobre os compressores da malha-barril, e serpentinas de condensador e evaporador brotam dos ombros como árvores ancestrais acima do arbusto do isolamento." />
+  </object>
+  <object Name="Gas Tumbler" Load="Merge">
+    <part Name="Render" DisplayName="tambor de gás" />
+    <part Name="Description" Short="Cilindros de cristaço tingidos estão encaixados num suporte de costas. Suas válvulas saltam de pressurizadores de fluxo, e um leque de mangueiras permite vários fluxos de entrada." />
+    <part Name="BootSequence" VerbOnBootInitialized="girar" VerbOnBootDone="estourar" VerbOnBootAborted="engasgar" />
+  </object>
+  <object Name="Flawless Crysteel Shardmail" Load="Merge">
+    <part Name="Render" DisplayName="{{K|cota-de-cacos de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram o carbono a temperaturas solares e o despejaram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas atomizaram e soltaram vanádio -- o brilho verde -- no coletor, imperfeiçoando o metal e lhe conferindo seu matiz característico. As peças manchadas de partículas de poeira foram descartadas e dadas de comer aos litóvoros, restando apenas os prismas hexagonais perfeitos." />
+    <xtagGrammar adjunctNoun="traje" massNoun="true" />
+  </object>
+  <object Name="High-Energy Thermo Cask" Load="Merge">
+    <part Name="Render" DisplayName="barril {{thermo|térmico}} de alta energia" />
+    <part Name="Description" Short="Uma densa rede de tubos dilatados de tetravidro conduz refrigerante e anticongelante sobre os compressores gigantes da malha-barril. Motores de ventilação zumbem baixo, e serpentinas de condensador e evaporador brotam dos ombros como árvores ancestrais acima do arbusto do isolamento." />
+  </object>
+  <object Name="Enigma Cone" Load="Merge">
+    <part Name="Render" DisplayName="cone {{B|enigma}}" />
+    <part Name="Description" Short="Uma concha calcária foi entalhada em vestido de armação. Suas espirais agradam o olho com uma geometria aprazível antes de guinarem para uma desarmonia incômoda e vertiginosa." />
+  </object>
+  <object Name="Zetachrome Lune" Load="Merge">
+    <part Name="Render" DisplayName="lúnula de {{zetachrome|zetacromo}}" />
+    <part Name="Description" Short="O plasma de quarks e glúons esfriou depressa e se extinguiu nos picos de vazio do universo primevo, exceto onde os glóbulos ficaram presos em dobras 6D do espaço-tempo. Ali deslizaram na esteira por bilhões de anos, até que seres os descobriram, construíram máquinas para extraí-los e esfriá-los, e os reaqueceram em suas fornalhas estelares." />
+  </object>
+  <object Name="Quilted Shawl" Load="Merge">
+    <part Name="Render" DisplayName="{{C-c sequence|xale}} {{W-w sequence|acolchoado}}" />
+    <part Name="Description" Short="Lã de muitas cores foi comprada a cavalo dos camelitas e trazida de além do Mar Pálido e de sua grande bacia de sal. Depois que os Issachar a fiaram na roda, um morador do pântano atou à mão o tzitzit." />
+  </object>
+  <object Name="Worn Burnoose" Load="Merge">
+    <part Name="Render" DisplayName="albornoz gasto" />
+    <part Name="Description" Short="A lã grossa de bode se desfia onde as escovas pentearam o sal e o silício." />
+  </object>
+  <object Name="Albino Monkey Braid" Load="Merge">
+    <part Name="Render" DisplayName="trança de macaco {{Y|albino}}" />
+    <part Name="Description" Short="Tosquiado do dorso de um lêmure sagrado, o pelo é entrelaçado numa trança de profeta." />
+  </object>
+  <object Name="Scarlet Shawl" Load="Merge">
+    <part Name="Render" DisplayName="xale {{R|escarlate}}" />
+    <part Name="Description" Short="Um manto de seda para os ombros foi cortado e tingido com insetos esmagados, raspados de um carvalho da Bacia de Íris." />
+  </object>
+  <object Name="Leather Cloak" Load="Merge">
+    <part Name="Render" DisplayName="capa de couro" />
+    <part Name="Description" Short="Uma mortalha de couro de bode, manchada em círculos pelos ácidos do tempo." />
+  </object>
+  <object Name="Panther's Cloak" Load="Merge">
+    <part Name="Render" DisplayName="capa de pantera" />
+    <part Name="Description" Short="Há um deslumbre malhado no couro cortado que eleva quem o veste a uma identidade de pantera." />
+  </object>
+  <object Name="Issachari Banner" Load="Merge">
+    <part Name="Render" DisplayName="estandarte {{issachari|Issachari}}" />
+    <part Name="Description" Short="Ponto de platina num campo branco de sal só é reconhecível aos olhos dos Issachari, treinados por miragens. O estandarte foi costurado numa gola escarlate." />
+  </object>
+  <object Name="Mechanical Wings" Load="Merge">
+    <part Name="Render" DisplayName="asas mecânicas" />
+    <part Name="Description" Short="A força é empurrada por espinhas de bronze numa série improvável de batidas, e então sombrinhas se abrem para apanhar o vento mercurial." />
+  </object>
+  <object Name="Nylon Bodypack" Load="Merge">
+    <part Name="Render" DisplayName="mochila de náilon" />
+    <part Name="Description" Short="Pelos de origem desconhecida grudam na estampa de losangos das alças de náilon do quadril e do ombro. Bolsas com zíper e botões permitem carregar todas as ferramentas do subsolo de que se precisa." />
+  </object>
+  <object Name="Grassy Yurtmat" Load="Merge">
+    <part Name="Render" DisplayName="tapete-de-iurta {{leafy|relvosa}}" />
+    <part Name="Description" Short="A massa de folhas e musgo em crochê que atapeta as yurts fumegantes dos homens-bode foi costurada a uma gola de couro, dando a quem a usa a aparência de um arbusto rastejante." />
+  </object>
+  <object Name="Ape Fur Cloak" Load="Merge">
+    <part Name="Render" DisplayName="capa de {{Y|pele de símio}}" />
+    <part Name="Description" Short="Pele macia é cortada do couro alabastrino de um símio albino numa capa de ombros largos." />
+  </object>
+  <object Name="Portable Beehive" Load="Merge">
+    <part Name="Render" DisplayName="{{bee|colmeia}} portátil" />
+    <part Name="Description" Short="Abelhas rastejam pela armação de ripas montada nas costas. Mais algumas voejam por perto." />
+  </object>
+  <object Name="Chrome Mantle" Load="Merge">
+    <part Name="Render" DisplayName="manto {{c|cromado}}" />
+    <part Name="Description" Short="Um ponto reluzente, ao estilo de circuitos, se bifurca pelo tecido do ombro." />
+  </object>
+  <object Name="Molly Netting" Load="Merge">
+    <part Name="Render" DisplayName="rede molly" />
+    <part Name="Description" Short="Um antigo ritual de cordoaria foi usado para tecer uma rede de costas com tiras fibrosas e de sustentação." />
+  </object>
+  <object Name="Ironweave Cloak" Load="Merge">
+    <part Name="Render" DisplayName="capa de ferrotrama" />
+    <part Name="Description" Short="Um pano prateado e fluido se move com a leveza do tecido e então endurece na quietude ou sob a pressão do contato. Uma leve pátina começa a se formar na costura." />
+  </object>
+  <object Name="Praetorian's Cloak" Load="Merge">
+    <part Name="Render" DisplayName="capa {{w|de pretoriano}}" />
+    <part Name="Description" Short="Uma cobertura de mil fios ganha seu matiz candente do minério azulante e da luz áspera da plataforma estrangeira e oriental do Grande Deserto." />
+  </object>
+  <object Name="Gyrocopter Backpack" Load="Merge">
+    <part Name="Render" DisplayName="mochila {{b-B-Y-Y-Y-Y-Y-Y-B-b alternation|girocóptero}}" />
+    <part Name="Description" Short="Pás articuladas se desdobram formando um parafuso aéreo, soprado para cima por um propulsor de ar montado embaixo. Ao ser ativado, quem o equipa alça voo." />
+    <part Name="BootSequence" VerbOnBootInitialized="tossir" VerbOnBootDone="zumbir" VerbOnBootAborted="engasgar" />
+    <part Name="MechanicalWings" NameForStatus="DriveTrain" FlightSourceDescription="Mochila Girocóptero" />
+  </object>
+  <object Name="Helping Hands" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|{{R|m}}ãos {{R|a}}migas}}" />
+    <part Name="Description" Short="Mãos protéticas enluvadas se prendem às pontas de hastes articuladas. O mecanismo de controle fica numa caixa de falsa espinha." />
+  </object>
+  <object Name="Banner of the Holy Rhombus" Load="Merge">
+    <part Name="Render" DisplayName="estandarte do {{r|Losango Sagrado}}" />
+    <part Name="Description" Short="O ar circula e o pano-estandarte respira; as bordas do losango vermelho encolhem e se alongam. O sangue corre pelas artérias do tempo até o tecido da nova carne." />
+  </object>
+  <object Name="Mercurial Cloak" Load="Merge">
+    <part Name="Render" DisplayName="capa {{mercurial|mercurial}}" />
+    <part Name="Description" Short="O movimento põe em animação aos trancos os pássaros bordados nas pregas macias do pano." />
+  </object>
+  <object Name="Quartzfur Cloak" Load="Merge">
+    <part Name="Render" DisplayName="capa de {{Y|pelo-de-quartzo}}" />
+    <part Name="Description" Short="Pele cravejada de prismas foi tosquiada de um macaco morto e serrada numa capa." />
+    <part Name="ModGlassArmor" MessageTemplate="=target.Does:sofrer= =amount= de dano da armadura de quartzo." MessageWithOriginTemplate="=target.Does:sofrer= =amount= de dano da armadura de quartzo =origin.possessive=." />
+  </object>
+  <object Name="Strength Exo" Load="Merge">
+    <part Name="Render" DisplayName="{{K-y-K-K-K-K-K-K-K-K sequence|exoesqueleto}} {{W-W-W-W-W-R sequence|motorizado}}" />
+    <part Name="BootSequence" VerbOnBootInitialized="chiar" VerbOnBootDone="zumbir" VerbOnBootAborted="baquear" />
+    <part Name="EquipStatBoost" NameForStatus="ServoAssist" />
+    <part Name="Description" Short="Tubos cor de ardósia se montam como andaime da forma humana." />
+  </object>
+  <object Name="Rainboweave Cloak" Load="Merge">
+    <part Name="Render" DisplayName="capa de {{rainbow|arcotrama}}" />
+    <part Name="Description" Short="Pontos de matéria descontígua se juntam em crescente a um vento simulado. Juntos, curvam a luz em todo o espectro e borram o torso de quem a veste numa bagunça policromática." />
+  </object>
+  <object Name="Ogre Fur Cloak" Load="Merge">
+    <part Name="Render" DisplayName="capa de {{W|pele de ogro}}" />
+    <part Name="Description" Short="Pele grossa é cortada do couro espesso de um símio-ogro numa capa de ombros largos." />
+  </object>
+  <object Name="Kaleidocera Cape" Load="Merge">
+    <part Name="Render" DisplayName="capa de {{kaleidoslug|caleidocera}}" />
+    <part Name="Description" Short="Cerata pendem da capa como capim-prisma de um prado ventoso. Espelham ricos matizes de cerúleo, rubi, orquídea-estrela e vazio; juntos, brilham num efeito resplandecente." />
+  </object>
+  <object Name="Palladium Mesh Tabard" Load="Merge">
+    <part Name="Render" DisplayName="tabardo de {{palladium mesh|malha de paládio}}" />
+    <part Name="Description" Short="Eletrodos brilham na treliça por toda a trama de uuflax. As mangas, alargadas à moda, exibem os circuitos heráldicos dourados e cianos." />
+  </object>
+  <object Name="Gigantic Chassis Plate" Load="Merge">
+    <part Name="Render" DisplayName="{{c|placa de chassi}}" />
+    <part Name="Description" Short="Uma placa gigantesca de cromo queimado e laminado foi desmembrada de uma escavadeira. Ela cobre de sombra seu monstruoso portador como uma vela estelar." />
+  </object>
+  <object Name="Witchwood Wreath" Load="Merge">
+    <part Name="Render" DisplayName="guirlanda de {{W|pau-bruxo}}" />
+    <part Name="Description" Short="Galhos da árvore-bruxa são aparados e trançados numa guirlanda para o hindsun." />
+    <part Name="Harvestable" HarvestVerb="desmontar" />
+  </object>
+  <object Name="Wide-brimmed Hat" Load="Merge">
+    <part Name="Render" DisplayName="chapéu de aba larga" />
+    <part Name="Description" Short="A copa foi amassada pelo uso em cem vincos de papel, e a aba está manchada pelas assinaturas fractais do suor e do sal." />
+  </object>
+  <object Name="Gentling Collar" Load="Merge">
+    <part Name="Render" DisplayName="cone amansador" />
+    <part Name="Description" Short="Em papel de lã e acrílico, a dor da experiência é alisada até o cone uniforme da criança. Pinças arteriais espiam da superfície interna. O cone é preso por uma corrente de latão, adornado com contas de vidro e marcado no ápice com o Losango Sagrado, sinal do preço da inocência." />
+  </object>
+  <object Name="Leather Cap" Load="Merge">
+    <part Name="Render" DisplayName="gorro de couro" />
+    <part Name="Description" Short="Um envoltório de couro para o crânio, costurado sem aba, para quem prefere caber em frestas a sombrear o olho cravejado." />
+  </object>
+  <object Name="Crimson Hood" Load="Merge">
+    <part Name="Render" DisplayName="capuz {{r|carmesim}}" />
+    <part Name="Description" Short="Renda vermelha emoldura o rosto para realçar as faces alegradas de sol da esposa de um vinhateiro." />
+  </object>
+  <object Name="Knollworm Skull" Load="Merge">
+    <part Name="Render" DisplayName="crânio de minhoca-de-morro" />
+    <part Name="Description" Short="Um bico hediondo se inclina sobre a cavidade cerebral e sombreia o rosto na luz assustadora de um sol fraco e dolorido." />
+  </object>
+  <object Name="Steel Helmet" Load="Merge">
+    <part Name="Render" DisplayName="elmo de {{Y|aço}}" />
+    <part Name="Description" Short="Um segundo crânio foi erguido em cone de uma chapa de metal dessulfurizado. Há iniciais minúsculas riscadas nele." />
+  </object>
+  <object Name="Elastyne Skull Cap" Load="Merge">
+    <part Name="Render" DisplayName="touca de {{K|elastano}}" />
+    <part Name="Description" Short="Uma touca da gosma que os arconautas chamam de elástico negro foi pescada de grutas de borracha e grudada no couro cabeludo." />
+  </object>
+  <object Name="Electric Snail Shell" Load="Merge">
+    <part Name="Render" DisplayName="concha de caracol elétrico" />
+    <part Name="Description" Short="Uma boca de caverna em espiral, de concha amarelada, protege a cabeça prejudicando só um pouco a visão." />
+  </object>
+  <object Name="Ape Fur Hat" Load="Merge">
+    <part Name="Render" DisplayName="chapéu de {{Y|pele de símio}}" />
+    <part Name="Description" Short="Pele macia é cortada do couro alabastrino de um símio albino numa boina com protetores de orelha." />
+  </object>
+  <object Name="Square Cap" Load="Merge">
+    <part Name="Render" DisplayName="barrete quadrado" />
+    <part Name="Description" Short="Um quadrado vestível modelado na tábua de argamassa do pedreiro e decorado com uma borla colorida." />
+  </object>
+  <object Name="Chain Coif" Load="Merge">
+    <part Name="Render" DisplayName="coifa de malha" />
+    <part Name="Description" Short="Uma folha de elos de aço, com um furo, se ajusta sobre a cabeça e o pescoço." />
+  </object>
+  <object Name="BaseForkHornedHelmet" Load="Merge">
+    <part Name="Render" DisplayName="elmo de {{horned|chifres}} bifurcados" />
+    <part Name="Description" Short="As galhadas cobertas de musgo de algum grande alce parecem ter crescido através de um elmo de couro sem idade." />
+  </object>
+  <object Name="Headlamp" Load="Merge">
+    <part Name="Render" DisplayName="lanterna de cabeça" />
+    <part Name="Description" Short="Uma luz halógena fica presa a uma tira de couro para a cabeça." />
+  </object>
+  <object Name="Miner's Helmet" Load="Merge">
+    <part Name="Render" DisplayName="capacete de mineiro" />
+    <part Name="Description" Short="Uma cúpula de ferro e polpa endurecida contém sua própria fonte de luz." />
+  </object>
+  <object Name="Plastifer Bonnet" Load="Merge">
+    <part Name="Render" DisplayName="touca de {{plastifer|plastiferro}}" />
+    <part Name="Description" Short="Um capuz de espuma de gás aprisionado enrijece no instante em que recebe pressão. Sua superfície cárstica está salpicada das abrasões coloridas dos milênios e das reações químicas que produzem; o material ultrapassou os anéis externos de sua vida útil esperada e mergulhou no vazio do não-saber." />
+  </object>
+  <object Name="Leafy Helm" Load="Merge">
+    <part Name="Render" DisplayName="elmo {{leafy|folhoso}}" />
+    <part Name="Description" Short="Folhas crescem sobre uma camada abaulada de terra vestível." />
+  </object>
+  <object Name="Ganglionic Teleprojector" Load="Merge">
+    <part Name="Render" DisplayName="teleprojetor ganglionar" />
+    <part Name="Description" Short="Uma viseira canelada é envolta em fios de filamento de tungstênio. Duas antenas se enrolam a partir das têmporas, à semelhança robótica." />
+  </object>
+  <object Name="Fullerite Armet" Load="Merge">
+    <part Name="Render" DisplayName="armete de {{K|fulerita}}" />
+    <part Name="Description" Short="O metal amassado por pedras, de um crepúsculo envelhecido, envolve o cérebro num segundo crânio." />
+  </object>
+  <object Name="Quartzfur Hat" Load="Merge">
+    <part Name="Render" DisplayName="chapéu de {{Y|pelo-de-quartzo}}" />
+    <part Name="Description" Short="Pele cravejada de prismas foi tosquiada de um macaco morto e serrada num chapéu." />
+    <part Name="ModGlassArmor" MessageTemplate="=target.Does:sofrer= =amount= de dano da armadura de quartzo." MessageWithOriginTemplate="=target.Does:sofrer= =amount= de dano da armadura de quartzo =origin.possessive=." />
+  </object>
+  <object Name="Crysteel Coronet" Load="Merge">
+    <part Name="Render" DisplayName="{{K|diadema de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram o carbono a temperaturas solares e o despejaram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas atomizaram e soltaram vanádio -- o brilho verde -- no coletor, imperfeiçoando o metal e lhe conferindo seu matiz característico." />
+  </object>
+  <object Name="Ogre Fur Hat" Load="Merge">
+    <part Name="Render" DisplayName="chapéu de {{W|pele de ogro}}" />
+    <part Name="Description" Short="Pele grossa é cortada do couro espesso de um símio-ogro numa boina com protetores de orelha." />
+  </object>
+  <object Name="Flawless Crysteel Coronet" Load="Merge">
+    <part Name="Render" DisplayName="{{K|diadema de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram o carbono a temperaturas solares e o despejaram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas atomizaram e soltaram vanádio -- o brilho verde -- no coletor, imperfeiçoando o metal e lhe conferindo seu matiz característico. As peças manchadas de partículas de poeira foram descartadas e dadas de comer aos litóvoros, restando apenas os prismas hexagonais perfeitos." />
+  </object>
+  <object Name="Psychic Meridian" Load="Merge">
+    <part Name="Render" DisplayName="{{psymeridian|meridiano psíquico}}" />
+    <part Name="Description" Short="Matéria-pensamento etérea foi depositada pela pressão do reino material numa substância gelificada e enrolada num círculo. É cravejada de microvida cristalina, simbiontes chocados no âmago do mar psíquico." />
+    <part Name="RulesDescription" Text="Ataques psíquicos fracassados contra você fazem o atacante sofrer hemorragia." />
+  </object>
+  <object Name="Enigma Cap" Load="Merge">
+    <part Name="Render" DisplayName="gorro {{B|enigma}}" />
+    <part Name="Description" Short="Uma concha calcária foi cortada na ponta. Suas espirais agradam o olho com uma geometria aprazível antes de guinarem para uma desarmonia incômoda e vertiginosa." />
+  </object>
+  <object Name="Zetachrome Apex" Load="Merge">
+    <part Name="Render" DisplayName="ápice de {{zetachrome|zetacromo}}" />
+    <part Name="Description" Short="O plasma de quarks e glúons esfriou depressa e se extinguiu nos picos de vazio do universo primevo, exceto onde os glóbulos ficaram presos em dobras 6D do espaço-tempo. Ali deslizaram na esteira por bilhões de anos, até que seres os descobriram, construíram máquinas para extraí-los e esfriá-los, e os reaqueceram em suas fornalhas estelares." />
+  </object>
+  <object Name="Mental Aggregator" Load="Merge">
+    <part Name="Render" DisplayName="agregador mental" />
+    <part Name="Description" Short="Uma folha enrugada de metal fino como papel se projeta no ângulo de repouso." />
+  </object>
+  <object Name="Psychodyne Helmet" Load="Merge">
+    <part Name="Render" DisplayName="capacete psicodínamo" />
+    <part Name="Description" Short="Tetraxenonovidro desvia para o azul a luz que atinge a casca externa. Do lado de dentro, eletroímãs excitam um forro de tecido de molusco-estrela para criar a acústica psíquica perfeita." />
+    <part Name="EquipStatBoost" NameForStatus="PsychodyneCircuitry" />
+  </object>
+  <object Name="Issachari Sun Veil" Load="Merge">
+    <part Name="Render" DisplayName="véu {{r-R-W sequence|solar}} {{issachari|Issachari}}" />
+    <part Name="Description" Short="Pano no matiz que bane o sol, da cor da visão do sal, dobrado rente à cabeça e ao pescoço.&#10;" />
+  </object>
+  <object Name="Smiling Sun Mask" Load="Merge">
+    <part Name="Render" DisplayName="máscara do {{sun|sol}} sorridente" />
+    <part Name="Description" Short="O sol resplandece na pedra-sabão, com faces altas e orgulhosas de ocre e dentes. A sombra de uma copa ao meio-dia anuncia uma linha de árvores mais densa de folhagem do que qualquer outra no planalto ou em todo o norte de Moghra'yi." />
+  </object>
+  <object Name="Frowning Moon Mask" Load="Merge">
+    <part Name="Render" DisplayName="máscara da {{moon|lua}} carrancuda" />
+    <part Name="Description" Short="A lua fecha a cara para uma selva invisível, as crateras da testa sombreadas com cinza animal e roídas até uma crista natural pelo hálito venenoso dos deuses." />
+  </object>
+  <object Name="Sun and Moon Mask" Load="Merge">
+    <part Name="Render" DisplayName="máscara do {{sun|sol}} e da {{moon|lua}}" />
+    <part Name="Description" Short="Fogo quente na pedra-sabão sangra na noite úmida num limiar crepuscular traçado em sangue. Quem usa a máscara assume esta e todas as dualidades." />
+  </object>
+  <object Name="Gentling Mask" Load="Merge">
+    <part Name="Render" DisplayName="máscara amansadora" />
+    <part Name="Description" Short="Em papel de lã e acrílico, a dor da experiência é alisada até o aspecto de uma criança. Pinças neuronais espiam da superfície interna côncava. A máscara é presa por uma corrente de latão, adornada com contas de vidro e marcada na testa com o Losango Sagrado, sinal do preço da inocência." />
+  </object>
+  <object Name="Goggles" Load="Merge">
+    <part Name="Render" DisplayName="óculos de proteção" />
+    <part Name="Description" Short="Aros de latão cromado e faixas de couro são cortados com precisão a partir do molde de um funileiro, mas a verdadeira assinatura está no vidro: uma dispersão de fraturas do tamanho de ciscos, deixadas pelos altos vendavais de sal." />
+    <xtagGrammar adjunctNoun="par" />
+  </object>
+  <object Name="Mirrorshades" Load="Merge">
+    <part Name="Render" DisplayName="{{mirrorshades|óculos espelhados}}" />
+    <part Name="Description" Short="Pontos de luz se quebram no fosso prateado e voltam correndo a seu lugar de origem. O significante se torna o significado; o simulacro se realiza." />
+    <part Name="RefractLight" Verb="refletir" />
+  </object>
+  <object Name="Night-vision Goggles" Load="Merge">
+    <part Name="Render" DisplayName="óculos de visão noturna" />
+    <part Name="Description" Short="Binóculos com anéis de foco leem os sinais da luz infravermelha e produzem uma imagem texturizada de verdes mornos ao olho." />
+    <xtagGrammar adjunctNoun="par" />
+  </object>
+  <object Name="Vinewood Sap Mask" Load="Merge">
+    <part Name="Render" DisplayName="máscara de seiva de pau-de-vinha" />
+    <part Name="Description" Short="Uma bolsa triangular dobrada de juta foi impregnada de seiva de pau-de-vinha para absorver vapores nocivos." />
+  </object>
+  <object Name="Gas Mask" Load="Merge">
+    <part Name="Render" DisplayName="máscara de gás" />
+    <part Name="Description" Short="Uma máscara de plástico durável foi equipada com um filtro simples para proteger contra gases nocivos." />
+  </object>
+  <object Name="Telescopic Monocle" Load="Merge">
+    <part Name="Render" DisplayName="monóculo telescópico" />
+    <part Name="Description" Short="Vidro curvo arremata o mais estreito de uma série de tubos concêntricos de latão. O mais largo tem uma tira de couro para a cabeça." />
+    <part Name="Toolbox" BehaviorDescription="Dá um bônus para identificar artefatos como se sua Inteligência fosse 5 pontos maior." NameForStatus="Magnification" />
+  </object>
+  <object Name="Spectacles" Load="Merge">
+    <part Name="Render" DisplayName="óculos" />
+    <part Name="Description" Short="Duas amêndoas de vidro em aros de arame tornam a afiar as bordas do mundo." />
+  </object>
+  <object Name="Polyhedral Rings" Load="Merge">
+    <part Name="Render" DisplayName="anéis {{Y-y-m-M-m-y-Y-M-m-y sequence|poliédricos}}" />
+    <part Name="Description" Short="Os aros exibem facetas rômbicas que refletem a luz em comprimentos de onda entre ameixa e quartzo." />
+  </object>
+  <object Name="Silver Rondure" Load="Merge">
+    <part Name="Render" DisplayName="{{silvery|esfera de prata}}" />
+    <part Name="Description" Short="A prata foi derretida e fundida numa esfera perfeita, em veneração isomórfica à Kasaphescence." />
+  </object>
+  <object Name="Telemetric Visor" Load="Merge">
+    <part Name="Render" DisplayName="{{C|viseira}} {{telemetric|telemétrica}}" />
+    <part Name="Description" Short="A lúnula de vidro é banhada de informação pelos canais eletromagnéticos." />
+    <part Name="IntPropertyChanger" NameForStatus="Techscanning" />
+  </object>
+  <object Name="VISAGE" Load="Merge">
+    <part Name="Render" DisplayName="{{visage|VISAGE}}" />
+    <part Name="Description" Short="Visual Instrument and Sensory Augmentation (Edição G)&#10;&#10;Os dados são pintados de lá para cá entre as lúnulas de vidro da viseira e do bracelete. Enquanto o acabamento externo brilha dourado na Edição F, neste modelo ele se apaga em cinza." />
+    <part Name="MultiIntPropertyChanger" NameForStatus="ScanSystems" />
+  </object>
+  <object Name="Night-Sight Interpolators" Load="Merge">
+    <part Name="Render" DisplayName="interpoladores de {{K|visão noturna}}" />
+    <part Name="Description" Short="Moldes em anel na armação de metal laminado coletam dados sensoriais do ambiente e os usam para ampliar o campo de visão." />
+    <part Name="RulesDescription" Text="Concede visão noturna.&#10;Você enxerga duas casas além do primeiro objeto que obstrui sua linha de visão." />
+    <xtagGrammar adjunctNoun="par" />
+  </object>
+  <object Name="Dream Rondure" Load="Merge">
+    <part Name="Render" DisplayName="{{dreamy|esfera de sonho}}" />
+    <part Name="Description" Short="Matéria de sonho avivada incha até forças de maré e eletrifica a membrana da esfera. Solta fumaça em mármore." />
+  </object>
+  <object Name="Dazzle Cheek" Load="Merge">
+    <part Name="Render" DisplayName="face deslumbrante" />
+    <part Name="Description" Short="A geometria nada pelos diodos de cristal da máscara. Sua expressão sorri no tom hipnagógico." />
+    <part Name="EquipStatBoost" NameForStatus="DazzleCamouflageSystem" />
+    <part Name="AddsRep" NameForStatus="HypnoticGenerator" />
+  </object>
+  <object Name="BaseBeadBracelet" Load="Merge">
+    <part Name="Render" DisplayName="bracelete" />
+    <part Name="Description" Short="Arcos de vidro cortados e pescados do mar de lixo foram combinados por paleta e furados em contas. Foram enfiados num fio seco de tripa de bode e trocados de cima a baixo do Rio Svy." />
+  </object>
+  <object Name="Bracelet1" Load="Merge">
+    <part Name="Render" DisplayName="bracelete {{R-W-w-r sequence|de contas}}" />
+  </object>
+  <object Name="Bracelet2" Load="Merge">
+    <part Name="Render" DisplayName="bracelete {{C-B-b-c sequence|de contas}}" />
+  </object>
+  <object Name="Bracelet3" Load="Merge">
+    <part Name="Render" DisplayName="bracelete {{m-M sequence|de contas}}" />
+  </object>
+  <object Name="Blood-stained neck-ring" Load="Merge">
+    <part Name="Render" DisplayName="colar-anel" />
+    <part Name="Description" Short="Um largo tubo de cobre de encanamento serve de gorjal improvisado. Está salpicado em padrões de sangue de verme e ferrugem do mar." />
+  </object>
+  <object Name="Compass Bracelet" Load="Merge">
+    <part Name="Render" DisplayName="bracelete-bússola" />
+    <part Name="Description" Short="Uma lente de vidro aprisiona uma agulha magnetizada e fica dentro de uma pulseira de couro." />
+    <part Name="NavigationBonus" NameForStatus="Compass" />
+  </object>
+  <object Name="Wrist Fan" Load="Merge">
+    <part Name="Render" DisplayName="ventilador de pulso" />
+    <part Name="Description" Short="Pás de aerofólio em miniatura giram na face circular e sopram um ar suave." />
+    <part Name="PartsGas" NameForStatus="RotaryMotor" />
+  </object>
+  <object Name="Snakeskin Armlet" Load="Merge">
+    <part Name="Render" DisplayName="bracelete de {{snakeskin|pele de cobra}}" />
+    <part Name="Description" Short="Um corte esguio de latão foi forjado num cadinho serpentino e pintado com as listras irritantes da natureza." />
+  </object>
+  <object Name="LeatherBracer" Load="Merge">
+    <part Name="Render" DisplayName="braçadeira de couro" />
+    <part Name="Description" Short="Esta braçadeira simples é feita de couro de javali fervido e amarrada com cadarço trançado. As tiras de couro protetor são feitas para desviar golpes de raspão no braço e proteger arqueiros ruins de suas próprias cordas erráticas." />
+  </object>
+  <object Name="Bio-Scanning Bracelet" Load="Merge">
+    <part Name="Render" DisplayName="bracelete de {{bio|bioescaneamento}}" />
+    <part Name="Description" Short="É um minigráfico mutável de voltagens de sinais vitais captadas nas assinaturas de calor e som da fauna próxima." />
+    <part Name="IntPropertyChanger" NameForStatus="Bioscanning" />
+  </object>
+  <object Name="Structural Scanning Bracelet" Load="Merge">
+    <part Name="Render" DisplayName="bracelete de {{Y-y-y-K-K-y-y-Y sequence|escaneamento}} {{structural|estrutural}}" />
+    <part Name="Description" Short="No suporte de pulso, modelos tridimensionais em forma de eco expõem as irregularidades estruturais de objetos inanimados simples por perto." />
+    <part Name="IntPropertyChanger" NameForStatus="StructuralScanning" />
+  </object>
+  <object Name="Hologram Bracelet" Load="Merge">
+    <part Name="Render" DisplayName="bracelete {{hologram|holográfico}}" />
+    <part Name="Description" Short="Um fecho de pulseira tem um botão de cobalto brilhante.&#10;&quot;Você acha que este é o verdadeiro =name=? É, sim.&quot;" />
+  </object>
+  <object Name="Force Bracelet" Load="Merge">
+    <part Name="Render" DisplayName="bracelete de força" />
+    <part Name="Description" Short="Um pequeno interruptor hexagonal atravessa uma braçadeira de cromo sem adornos." />
+  </object>
+  <object Name="Wristcalc" Load="Merge">
+    <part Name="Render" DisplayName="calculadora de pulso" />
+    <part Name="Description" Short="Diodos queimam sua luz ciano através de uma atmosfera de vidro curvada em torno de um elo de metal." />
+    <part Name="Toolbox" BehaviorDescription="Equipado e energizado, este item dá um bônus para identificar artefatos como se sua Inteligência fosse 2 pontos maior." NameForStatus="Database" />
+    <part Name="ActiveLightSource" NameForStatus="Screen" />
+  </object>
+  <object Name="Precinct Navigator" Load="Merge">
+    <part Name="Render" DisplayName="navegador de distrito" />
+    <part Name="Description" Short="Linhas de grade e um ponto vermelho estão pintados na lúnula de vidro, e retângulos simples retratam as ruas de cromo, outrora ordenadas, que desde então irromperam como raízes retorcidas pelo espaço e pelo tempo." />
+    <part Name="NavigationBonus" NameForStatus="NavigationSystems" />
+  </object>
+  <object Name="Homoelectric Wrist Warmer" Load="Merge">
+    <part Name="Render" DisplayName="aquecedor de pulso homoelétrico" />
+    <part Name="Description" Short="Uma manga tricotada se aquece pela estática do contato." />
+  </object>
+  <object Name="Slip Ring" Load="Merge">
+    <part Name="Render" DisplayName="anel deslizante" />
+    <part Name="Description" Short="Uma graxa escorregadia reveste os poros dispostos em hexágonos na superfície do toro de metal. Há uma tampa de pressão para recarregar o lubrificante." />
+  </object>
+  <object Name="Displacer Bracelet" Load="Merge">
+    <part Name="Render" DisplayName="bracelete {{displacer|deslocador}}" />
+    <part Name="Description" Short="Hieróglifos de flutuação estão incisos na superfície interna deste toro de metal reluzente." />
+  </object>
+  <object Name="Ontological Anchor" Load="Merge">
+    <part Name="Render" DisplayName="{{K|âncora ontológica}}" />
+    <part Name="Description" Short="Metal plutônico é gravado com uma projeção bidimensional do favo dodecaédrico rômbico, que lhe permite se prender às linhas de ley da região." />
+  </object>
+  <object Name="Tri-Hologram Bracelet" Load="Merge">
+    <part Name="Render" DisplayName="bracelete tri-{{hologram|holográfico}}" />
+    <part Name="Description" Short="Barras dividem o fecho da pulseira em três faixas; um botão de cobalto convoca o resto do quarteto." />
+  </object>
+  <object Name="Transkinetic Cuffs" Load="Merge">
+    <part Name="Render" DisplayName="punhos {{transkinetic|transcinéticos}}" />
+    <part Name="Description" Short="Um mostrador estala a intervalos exatos no pulso de metal, e prata mercurial corre pela tubulação ao longo da manga de plastiferro." />
+  </object>
+  <object Name="BaseGlove" Load="Merge">
+    <xtagGrammar adjunctNoun="par" />
+  </object>
+  <object Name="BaseGauntlet" Load="Merge">
+    <xtagGrammar adjunctNoun="par" />
+  </object>
+  <object Name="Boar-skin gloves" Load="Merge">
+    <part Name="Render" DisplayName="luvas de couro de javali" />
+    <part Name="Description" Short="Luvas cortadas do couro de javalis do fundo do cânion, usadas pelos cortadores de brine para se proteger dos espinhos do caule." />
+  </object>
+  <object Name="Leather Gloves" Load="Merge">
+    <part Name="Render" DisplayName="luvas de couro" />
+    <part Name="Description" Short="Um morador de cânion da centésima geração cortou couro de bode no molde de uma mão de osso que despontava da parede de cal antiga de sua oficina." />
+  </object>
+  <object Name="Steel Gauntlets" Load="Merge">
+    <part Name="Render" DisplayName="manoplas de {{Y|aço}}" />
+    <part Name="Description" Short="Escamas de aço polvilhadas de sal amarram os dedos e o pulso num exoesqueleto de metal." />
+  </object>
+  <object Name="Ulnar Stimulators" Load="Merge">
+    <part Name="Render" DisplayName="estimuladores ulnares" />
+    <part Name="Description" Short="Luvas justas de malha condutora dão choques nas mãos até o alto desempenho." />
+  </object>
+  <object Name="Ape Fur Gloves" Load="Merge">
+    <part Name="Render" DisplayName="luvas de {{Y|pele de símio}}" />
+    <part Name="Description" Short="Pele macia é cortada do couro alabastrino de um símio albino em luvas de dedos grossos." />
+  </object>
+  <object Name="Elastyne Gloves" Load="Merge">
+    <part Name="Render" DisplayName="luvas de {{K|elastano}}" />
+    <part Name="Description" Short="Luvas da gosma que os arconautas chamam de elástico negro foram pescadas de grutas de borracha e talhadas sob medida para a mão." />
+  </object>
+  <object Name="Chain Gauntlets" Load="Merge">
+    <part Name="Render" DisplayName="manoplas de malha" />
+    <part Name="Description" Short="Luvas de couro são reforçadas com arame extrudado, meticulosamente enrolado em centenas de elos de corrente." />
+  </object>
+  <object Name="Carbide Gauntlets" Load="Merge">
+    <part Name="Render" DisplayName="manoplas de {{b|carbeto}}" />
+    <part Name="Description" Short="Metal dobrado e entalhado, de um anil fosco, é cortado à mão e costurado a um par de luvas de baixo de couro de bode acolchoado." />
+  </object>
+  <object Name="Plastifer Gloves" Load="Merge">
+    <part Name="Render" DisplayName="luvas de {{plastifer|plastiferro}}" />
+    <part Name="Description" Short="Luvas de espuma de gás aprisionado enrijecem no instante em que recebem pressão. Suas superfícies cársticas estão salpicadas das abrasões coloridas dos milênios e das reações químicas que produzem; seu material ultrapassou os anéis externos de sua vida útil esperada e mergulhou no vazio do não-saber." />
+  </object>
+  <object Name="Fullerite Gauntlets" Load="Merge">
+    <part Name="Render" DisplayName="manoplas de {{K|fulerita}}" />
+    <part Name="Description" Short="Metal hiperdenso, negro de meteoro, foi superaquecido e batido na forma articulada de dedos e palma." />
+  </object>
+  <object Name="Quartzfur Gloves" Load="Merge">
+    <part Name="Render" DisplayName="luvas de {{Y|pelo-de-quartzo}}" />
+    <part Name="Description" Short="Pele cravejada de prismas foi tosquiada de um macaco morto e serrada num par de luvas." />
+    <part Name="ModGlassArmor" MessageTemplate="=target.Does:sofrer= =amount= de dano da armadura de quartzo." MessageWithOriginTemplate="=target.Does:sofrer= =amount= de dano da armadura de quartzo =origin.possessive=." />
+  </object>
+  <object Name="Crysteel Gauntlets" Load="Merge">
+    <part Name="Render" DisplayName="{{K|manoplas de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram o carbono a temperaturas solares e o despejaram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas atomizaram e soltaram vanádio -- o brilho verde -- no coletor, imperfeiçoando o metal e lhe conferindo seu matiz característico." />
+  </object>
+  <object Name="Ogre Fur Gloves" Load="Merge">
+    <part Name="Render" DisplayName="luvas de {{W|pele de ogro}}" />
+    <part Name="Description" Short="Pele grossa é cortada do couro espesso de um símio-ogro em luvas de dedos largos, e nós gigantes dos dedos, serrados em ponta, as atravessam." />
+  </object>
+  <object Name="Flawless Crysteel Gauntlets" Load="Merge">
+    <part Name="Render" DisplayName="{{K|manoplas de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram o carbono a temperaturas solares e o despejaram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas atomizaram e soltaram vanádio -- o brilho verde -- no coletor, imperfeiçoando o metal e lhe conferindo seu matiz característico. As peças manchadas de partículas de poeira foram descartadas e dadas de comer aos litóvoros, restando apenas os prismas hexagonais perfeitos." />
+  </object>
+  <object Name="Kaleidocera Muffs" Load="Merge">
+    <part Name="Render" DisplayName="regalos de {{kaleidoslug|caleidocera}}" />
+    <part Name="Description" Short="Cerata pendem dos regalos como mofo de cristal num anel de árvore. Espelham ricos matizes de cerúleo, rubi, orquídea-estrela e vazio; juntos, brilham num efeito resplandecente." />
+  </object>
+  <object Name="Precision Nanon Fingers" Load="Merge">
+    <part Name="Render" DisplayName="dedos {{Y|nanon}} de precisão" />
+    <part Name="Description" Short="Extensores de dedo de fulereno se abrem como unhas da moda da corte. Sua espessura encolhe ou desencolhe conforme a tarefa, graças a servos minúsculos embutidos na membrana." />
+    <part Name="RulesDescription" Text="Os efeitos percentuais de suas armas têm 3X mais chance de ocorrer, incluindo a chance base de acerto crítico." />
+    <part Name="AdjustSpecialEffectChances" NameForStatus="NanonOptimization" />
+  </object>
+  <object Name="Zetachrome Gloves" Load="Merge">
+    <part Name="Render" DisplayName="luvas de {{zetachrome|zetacromo}}" />
+    <part Name="Description" Short="O plasma de quarks e glúons esfriou depressa e se extinguiu nos picos de vazio do universo primevo, exceto onde os glóbulos ficaram presos em dobras 6D do espaço-tempo. Ali deslizaram na esteira por bilhões de anos, até que seres os descobriram, construíram máquinas para extraí-los e esfriá-los, e os reaqueceram em suas fornalhas estelares." />
+  </object>
+  <object Name="Leyline Puppeteers" Load="Merge">
+    <part Name="Render" DisplayName="{{psymeridian|titereiros de ley}}" />
+    <part Name="Description" Short="Sulcos de canal são cortados nas palmas das luvas, secas pela estática, nos padrões impossíveis da geometria das linhas de ley. Os dedos se articulam em radiais que se cruzam e tecem o latente até o ser." />
+    <part Name="RulesDescription" Text="Requer 1 dracma de fluxo de nêutrons para funcionar.&#10;Chance muito pequena, a cada rodada, de consumir o fluxo de nêutrons.&#10;+10 de brilho psíquico" />
+    <part Name="ChargeSink" NameForStatus="LeyHarmonicCircuitry" />
+    <part Name="EquipStatBoost" NameForStatus="TemporalSheathing" />
+  </object>
+  <object Name="BaseBoot" Load="Merge">
+    <xtagGrammar adjunctNoun="par" />
+  </object>
+  <object Name="Leather Moccasins" Load="Merge">
+    <part Name="Render" DisplayName="mocassins de couro" />
+    <part Name="Description" Short="As gáspeas de couro de javali estão arranhadas de pequenas fissuras que faíscam em quartzo raspado pelo vento." />
+  </object>
+  <object Name="Sandals" Load="Merge">
+    <part Name="Render" DisplayName="sandálias" />
+    <part Name="Description" Short="Um par de calçados de tiras com as solas rachadas em padrões senoidais de andar no cascalho." />
+  </object>
+  <object Name="Croccasins" Load="Merge">
+    <part Name="Render" DisplayName="{{crochide|crocomocassins}}" />
+    <part Name="Description" Short="Escudos córneos se dispõem como lanças de pedra ao redor da frente do sapato. A luz reflete no brilho do esmalte." />
+  </object>
+  <object Name="Leather Boots" Load="Merge">
+    <part Name="Render" DisplayName="botas de couro" />
+    <part Name="Description" Short="Um cordão de fio de ouro pescado das entranhas computacionais do subsolo amarra o couro de um javali morto, talhado em calçado." />
+  </object>
+  <object Name="Magnetized Boots" Load="Merge">
+    <part Name="Render" DisplayName="botas magnetizadas" />
+    <part Name="Description" Short="Da vira à alma sob a bota manchada de tinta, uma fina placa de níquel magnetizado solda à força quem a usa ao solo de ferro." />
+    <part Name="SaveModifier" NameForStatus="MagSoles" />
+  </object>
+  <object Name="Sandals of the River-Wives" Load="Merge">
+    <part Name="Render" DisplayName="sandálias das esposas-do-rio" />
+    <part Name="Description" Short="Uma pérola de cânion prende as tiras da sandália, bordadas com a imagística sincrética das ninfas das águas ligeiras. Como o próprio fluxo da geleira, a veneração de Calipso desceu com os mystai pelo favo partido e entrou pelas fissuras do xisto sob o monte das oliveiras. Ali se fraturou nos mistérios das esposas de muitos nomes, onde a memória da água doce ficou mais facetada que sua lisa superfície de origem." />
+  </object>
+  <object Name="Chain Boots" Load="Merge">
+    <part Name="Render" DisplayName="botas de malha" />
+    <part Name="Description" Short="Botas de couro são reforçadas com arame extrudado, meticulosamente enrolado em centenas de elos de corrente." />
+  </object>
+  <object Name="Steel Boots" Load="Merge">
+    <part Name="Render" DisplayName="botas de {{Y|aço}}" />
+    <part Name="Description" Short="Faixas de aço com suas cicatrizes de alavanca foram rebitadas a um par de botas pregueadas de couro de javali." />
+  </object>
+  <object Name="Elastyne Slippers" Load="Merge">
+    <part Name="Render" DisplayName="sapatilhas de {{K|elastano}}" />
+    <part Name="Description" Short="Uma faixa da gosma que os arconautas chamam de elástico negro foi pescada de grutas de borracha e grudada nos pés." />
+  </object>
+  <object Name="Carbide Boots" Load="Merge">
+    <part Name="Render" DisplayName="botas de {{b|carbeto}}" />
+    <part Name="Description" Short="Metal dobrado e entalhado, de um anil fosco, cinge um par de botas pescadas do lago." />
+  </object>
+  <object Name="Spring Boots" Load="Merge">
+    <part Name="Render" DisplayName="botas saltadoras" />
+    <part Name="Description" Short="Algum funileiro engenhoso fundiu um tendão de mola em volta de cada bota para imitar o passo de uma grande ave em disparada." />
+    <part Name="RulesDescription" Text="Desde que você use este item há pelo menos 100 rodadas, você corre a três vezes sua velocidade de movimento." />
+  </object>
+  <object Name="Grease Boots" Load="Merge">
+    <part Name="Render" DisplayName="botas de aço engraxadas" />
+    <part Name="Description" Short="Faixas de aço com suas cicatrizes de alavanca foram rebitadas a um par de botas pregueadas de couro de javali. As solas foram besuntadas com cera deslizante raspada das prensas hidráulicas da tumba dos Devoradores." />
+  </object>
+  <object Name="Plastifer Sneakers" Load="Merge">
+    <part Name="Render" DisplayName="tênis de {{plastifer|plastiferro}}" />
+    <part Name="Description" Short="Um par de tênis de espuma de gás aprisionado enrijece no instante em que recebe pressão. Suas superfícies cársticas estão salpicadas das abrasões coloridas dos milênios e das reações químicas que produzem; o material ultrapassou os anéis externos de sua vida útil esperada e mergulhou no vazio do não-saber." />
+  </object>
+  <object Name="Yeshyrskin Slippers" Load="Merge">
+    <part Name="Render" DisplayName="sapatilhas de pele de yeshyr" />
+    <part Name="Description" Short="Fio de prata aperta um corte plumoso de pele do fantasmagórico yeshyr, caçado nas ruínas de pomares ao norte de Odrum. Elas são presas por uma pérola fumegante." />
+  </object>
+  <object Name="Fullerite Boots" Load="Merge">
+    <part Name="Render" DisplayName="botas de {{K|fulerita}}" />
+    <part Name="Description" Short="Faixas soldadas de crepúsculo envelhecido protegem as pernas, mas prendem quem as usa à terra como minério." />
+  </object>
+  <object Name="Step Sowers" Load="Merge">
+    <part Name="Render" DisplayName="semeadoras de pa{{g|s}}sos" />
+    <part Name="Description" Short="O tornozelo é apertado por uma tira de couro e uma fivela de folha de ouro; matéria vegetal esmagada suja as solas." />
+  </object>
+  <object Name="Rocket Skates" Load="Merge">
+    <part Name="Render" DisplayName="{{K|patins}} {{rocket|foguete}}" />
+    <part Name="Description" Short="A bota com aletas e rodas tinha se tornado o emblema de várias seitas de socionautas no Sultanato Tardio. Por décadas, seus progenitores correram desabalados pelos dutos de cápsulas da arcologia decadente, desmontando-a placa por placa, perseguidos pela guarda mas levados por seus patins à segurança de esconderijos orlados de musgo. A metáfora foi escrita em letras garrafais nas entranhas de vidro da cidade: Queime o passado. Dispare rumo ao futuro." />
+    <part Name="BootSequence" VerbOnBootInitialized="tossir" VerbOnBootDone="chamejar" VerbOnBootAborted="engasgar" />
+    <part Name="SaveModifier" NameForStatus="DriveTrain" />
+    <part Name="TemperatureAdjuster" NameForStatus="EmissionsControl" />
+  </object>
+  <object Name="Crysteel Boots" Load="Merge">
+    <part Name="Render" DisplayName="{{K|botas de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram o carbono a temperaturas solares e o despejaram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas atomizaram e soltaram vanádio -- o brilho verde -- no coletor, imperfeiçoando o metal e lhe conferindo seu matiz característico." />
+  </object>
+  <object Name="Ninefold Boots" Load="Merge">
+    <part Name="Render" DisplayName="botas {{ninefold|nônuplas}}" />
+    <part Name="Description" Short="Caligrafias estão incisas em linhas e colunas irregulares que serpenteiam pela lateral e pelo contraforte da bota. Sua massa de caracteres parece orbitar uma declaração central: &quot;O caminho está contraído.&quot; O resto da escrita está gravado numa variedade de signos e estilos que oferecem interpretações rivais e compostas da proclamação enigmática." />
+  </object>
+  <object Name="Flawless Crysteel Boots" Load="Merge">
+    <part Name="Render" DisplayName="{{K|botas de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram o carbono a temperaturas solares e o despejaram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas atomizaram e soltaram vanádio -- o brilho verde -- no coletor, imperfeiçoando o metal e lhe conferindo seu matiz característico. As peças manchadas de partículas de poeira foram descartadas e dadas de comer aos litóvoros, restando apenas os prismas hexagonais perfeitos." />
+  </object>
+  <object Name="3D Cobblers" Load="Merge">
+    <part Name="Render" DisplayName="sapatos 3D" />
+    <part Name="Description" Short="Um tartã caleidoscópico texturiza a lingueta e a gáspea. No contraforte, um quadrado de diodos exibe a imagem de uma parede que se metamorfoseia." />
+  </object>
+  <object Name="Anti-Gravity Boots" Load="Merge">
+    <part Name="Render" DisplayName="{{K|botas antigravidade}}" />
+    <part Name="Description" Short="Tiras de ur-metal nas solas são magnetizadas por bobinas bosônicas, produzindo uma fita contínua de bolhas de massa negativa que repelem quem as usa para cima." />
+    <part Name="MechanicalWings" NameForStatus="AntiGravitySystem" FlightSourceDescription="Botas Antigravidade" />
+  </object>
+  <object Name="Kaleidocera Krakows" Load="Merge">
+    <part Name="Render" DisplayName="cracóvias de {{kaleidoslug|caleidocera}}" />
+    <part Name="Description" Short="Cerata pendem das pontas dos sapatos como a Lua Besouro enrolada na névoa. Espelham ricos matizes de cerúleo, rubi, orquídea-estrela e vazio; juntos, brilham num efeito resplandecente." />
+  </object>
+  <object Name="Zetachrome Pumps" Load="Merge">
+    <part Name="Render" DisplayName="escarpins de {{zetachrome|zetacromo}}" />
+    <part Name="Description" Short="O plasma de quarks e glúons esfriou depressa e se extinguiu nos picos de vazio do universo primevo, exceto onde os glóbulos ficaram presos em dobras 6D do espaço-tempo. Ali deslizaram na esteira por bilhões de anos, até que seres os descobriram, construíram máquinas para extraí-los e esfriá-los, e os reaqueceram em suas fornalhas estelares." />
+  </object>
+  <object Name="Jeweled Sandals" Load="Merge">
+    <part Name="Render" DisplayName="{{y-y-y-g-G-g-y sequence|sandálias cravejadas}}" />
+    <part Name="Description" Short="Uma joia reluzente, receptáculo tanto de melancolias gigantescas quanto de alegrias gigantescas, está engastada numa sandália de tiras de couro de sheyd." />
+  </object>
+  <object Name="BaseFloat" Load="Merge">
+    <part Name="Render" DisplayName="BaseFloat" />
+  </object>
+  <object Name="Light-Obfuscating Lens" Load="Merge">
+    <part Name="Render" DisplayName="lente {{starry|ofuscadora de luz}}" />
+    <part Name="Description" Short="Uma lente do tamanho de um torso, aureolada de ondas de refração, está suspensa no ar." />
+  </object>
+  <object Name="Symbiotic Firefly" Load="Merge">
+    <part Name="Render" DisplayName="{{W-y-y-y sequence|vaga-lume}} simbiótico" />
+    <part Name="Description" Short="Um cisco de luz suave voeja nos padrões da vida." />
+    <part Name="RulesDescription" Text="Emite luz num raio de 4.&#10;Apaga-se para sempre ao ser desequipado." />
+  </object>
+  <object Name="Luminous Mote" Load="Merge">
+    <part Name="Render" DisplayName="{{W-Y-y-K sequence|cisco}} {{W|luminoso}}" />
+    <part Name="Description" Short="A cor rodopia em torno de um cisco de pó brilhante." />
+  </object>
+  <object Name="Floating Glowsphere" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|esfera-lume}} flutuante" />
+    <part Name="Description" Short="Algo fosforescente, parecido com uma opala, cabe na palma da mão e brilha com a luz de auroras absorvidas há milênios. Flutua de modo sobrenatural." />
+  </object>
+  <object Name="Quantum Mote" Load="Merge">
+    <part Name="Render" DisplayName="{{quantum|cisco quântico}}" />
+    <part Name="Description" Short="Partículas piscam a partir de um núcleo probabilístico e aparecem traçadas em camadas discretas de energia." />
+    <part Name="SaveModifier" NameForStatus="ProbabilityField" />
+  </object>
+  <object Name="Point-Defense Drone" Load="Merge">
+    <part Name="Render" DisplayName="drone de defesa de ponto" />
+    <part Name="Description" Short="É um olho robótico com pálpebra de chassi bifurcado, enfeitado com cílios de antena. Um cano minúsculo desponta da pupila e vibra. A pálpebra interna é articulada, permitindo ao drone procurar projéteis que se aproximam e derrubá-los com luz laser." />
+  </object>
+  <object Name="ProjectilePointDefenseLaser" Load="Merge">
+    <part Name="Render" DisplayName="{{B|feixe de laser}}" />
+    <part Name="Projectile" PassByVerb="riscar" />
+    <part Name="TreatAsSolid" Message="A escuridão consome =subject.t=!" />
+  </object>
+  <object Name="Chiral Rings" Load="Merge">
+    <part Name="Render" DisplayName="{{chiral|anéis quirais}}" />
+    <part Name="Description" Short="Anéis gigantes e achatados de cristaço hiper-resfriado correlacionam quem os usa a um corpo astronômico e servem de equador celeste, declinação e meridiano. Suas bordas são limadas num torno nanon e cortam os detritos em órbita." />
+    <xtagGrammar adjunctNoun="conjunto" />
+  </object>
+  <object Name="Black Mote" Load="Merge">
+    <part Name="Render" DisplayName="cisco {{K|negro}}" />
+    <part Name="Description" Short="Uma partícula negra desafia o mundo encharcado de luz e traça uma órbita helicoidal." />
+    <part Name="EquipStatBoost" NameForStatus="LightWarpingSystem" />
+    <part Name="CancelRangedAttacks" Message="=subject.T= =verb:engolir= =object.t=!" NameForStatus="SpaceWarpingSystem" />
+    <part Name="RandomLongRangeTeleportOnDamage" Message="=subject.T= =verb:tropeçar= =object.em.the.name=!" NameForStatus="ProximitySensor" />
+  </object>
+  <object Name="BaseNephilimLightCircle" Load="Merge">
+    <part Name="Render" DisplayName="círculo de luz" />
+    <part Name="RulesDescription" Text="+1 em todos os níveis de mutação&#10;+6 no nível de licença de cibernética" />
+  </object>
+  <object Name="LightCircleAgolgot" Load="Merge">
+    <part Name="Render" DisplayName="círculo de luz no acorde de {{agolgot|Agolgot}}" />
+    <part Name="Description" Short="Minaretes de matiz de bile crua, podridão negra e jade venenoso giram em torno de um ponto zero e se borram em iridescência num arco-íris de moléstia." />
+    <part Name="ArmsOnEquip" BaseHands="Pincers" Category="Arthropod" />
+  </object>
+  <object Name="LightCircleBethsaida" Load="Merge">
+    <part Name="Render" DisplayName="círculo de luz no acorde de {{bethsaida|Bethsaida}}" />
+    <part Name="Description" Short="Minaretes de matiz de víscera, linho de cabelo/unha e rubi de coágulo giram em torno de um ponto zero e se borram em iridescência num arco-íris de lama vital." />
+  </object>
+  <object Name="LightCircleQas" Load="Merge">
+    <part Name="Render" DisplayName="círculo de luz no acorde de {{qas|Qas}}" />
+    <part Name="Description" Short="Minaretes de potencial de força, cromo sem lustro e escala de cinza giram em torno de um ponto zero e se borram em iridescência num arco-íris hexagonal." />
+  </object>
+  <object Name="LightCircleQon" Load="Merge">
+    <part Name="Render" DisplayName="círculo de luz no acorde de {{qon|Qon}}" />
+    <part Name="Description" Short="Minaretes de tinta deslumbrante, brilho abissal e penugem subconsciente giram em torno de um ponto zero e se borram em iridescência num arco-íris de estupor." />
+  </object>
+  <object Name="LightCircleRermadon" Load="Merge">
+    <part Name="Render" DisplayName="círculo de luz no acorde de {{rermadon|Rermadon}}" />
+    <part Name="Description" Short="Minaretes de gás auroral, esmeralda eletrificada e metais fundidos giram em torno de um ponto zero e se borram em iridescência num arco-íris de plasma." />
+  </object>
+  <object Name="LightCircleShugruith" Load="Merge">
+    <part Name="Render" DisplayName="círculo de luz no acorde de {{shugruith|Shugruith}}" />
+    <part Name="Description" Short="Minaretes de matiz de pó de xisto, caracol esmagado e mármore faiscante giram em torno de um ponto zero e se borram em iridescência num arco-íris de mineral." />
+  </object>
+  <object Name="Wooden Buckler" Load="Merge">
+    <part Name="Render" DisplayName="broquel de madeira" />
+    <part Name="Description" Short="Uma roda de espinho-de-cão entalhada com sigilos de clã das colinas é presa ao braço por uma tira de couro." />
+  </object>
+  <object Name="Iron Buckler" Load="Merge">
+    <part Name="Render" DisplayName="broquel de ferro" />
+    <part Name="Description" Short="Uma face corada de ferro minerado foi martelada numa roda para defesa do braço." />
+  </object>
+  <object Name="Steel Buckler" Load="Merge">
+    <part Name="Render" DisplayName="broquel de {{Y|aço}}" />
+    <part Name="Description" Short="Um aro de aço polido foi estampado de uma prensa de metal tombada e guarnecido de uma barra de empunhar." />
+  </object>
+  <object Name="Steel Shield" Load="Merge">
+    <part Name="Render" DisplayName="escudo de {{Y|aço}}" />
+    <part Name="Description" Short="Um escudo amendoado de aço ostenta os hieróglifos do dente e da garra." />
+  </object>
+  <object Name="Carbide Shield" Load="Merge">
+    <part Name="Render" DisplayName="escudo de {{b|carbeto}}" />
+    <part Name="Description" Short="Um escudo amendoado azul ostenta os hieróglifos do dente e da garra." />
+  </object>
+  <object Name="Fullerite Shield" Load="Merge">
+    <part Name="Render" DisplayName="égide de {{K|fulerita}}" />
+    <part Name="Description" Short="A larga e alta égide é um escudo amendoado partido ao meio, de raio de sol e crepúsculo sem estrelas, e em seu plano marcado de espadas está pintado o Losango Sagrado do Templo." />
+  </object>
+  <object Name="Crysteel Shield" Load="Merge">
+    <part Name="Render" DisplayName="{{K|égide de {{crysteel|cristaço}}}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram o carbono a temperaturas solares e o despejaram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas atomizaram e soltaram vanádio -- o brilho verde -- no coletor, imperfeiçoando o metal e lhe conferindo seu matiz característico." />
+  </object>
+  <object Name="Flawless Crysteel Shield" Load="Merge">
+    <part Name="Render" DisplayName="{{K|égide de {{crysteel|cristaço}} impecável}}" />
+    <part Name="Description" Short="Altos-fornos sugaram a energia das marés do planeta, aqueceram o carbono a temperaturas solares e o despejaram em moldes hexagonais. As tenazes de esmeralda usadas para retirar as peças fundidas atomizaram e soltaram vanádio -- o brilho verde -- no coletor, imperfeiçoando o metal e lhe conferindo seu matiz característico." />
+  </object>
+  <object Name="Clay Pot" Load="Merge">
+    <part Name="Render" DisplayName="pote de barro" />
+    <part Name="Description" Short="Um pote de barro do Svy, cozido num forno do pântano, captura alguns punhados do mar de terra e os contém num mundo-bolha." />
+  </object>
+  <object Name="Tread Guard" Load="Merge">
+    <part Name="Render" DisplayName="protetor de esteira" />
+    <part Name="Description" Short="Armações de metal são montadas nas esteiras para protegê-las de detritos que travam as rodas." />
+  </object>
+  <object Name="Stopsvaalinn" Load="Merge">
+    <part Name="Render" DisplayName="{{R-r-K-y-Y sequence|Stopsvalinn}}" />
+    <part Name="Description" Short="Um bolo em camadas de ferrugem de longas eras dá dimensão ao antigo astágono de face plana. Sua frente está pintada com o brasão de uma casa arcaica -- escrita rúnica branca num campo carmesim." />
+    <part Name="RulesDescription" Text="+1 Ego&#10;Você pode ativar este item para conjurar um campo de força à sua frente. Robôs muitas vezes não conseguem avançar até você enquanto o campo de força estiver ativo." />
+    <part Name="TakenAccomplishment" Text="Você recuperou a égide perdida da Casa Yish, =this.refname=." Hagiograph="Lembre como =name= arrancou a lendária égide =this.refname= das patas de um humilde estalaqueixo e afirmou descender dos Saads de Yish!" Gospel="Na Batalha de =landmark.nearest|title=, =name= lutou para subjugar estalaqueixos. =player.Subjective= empunhou um broquel com tal =spice:commonPhrases.finesse.!random= que ele ficou conhecido para sempre como =this.refname=." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Kindrish" Load="Merge">
+    <part Name="Render" DisplayName="{{g-G-y-Y-Y-y-G-g alternation|Kindrish}}" />
+    <part Name="Description" Short="As contas de dente de javali do antigo amuleto foram gastas até tocos pela cartilagem do tempo, mas o cabo flexível que as une é tão forte quanto no dia em que foi tecido. Pendurada no bracelete há uma estatueta de cervo, entalhada numa substância misteriosa que racha a luz como cristal mas pesa como metal, produzindo uma vivacidade sombreada nunca vista em outro lugar." />
+    <part Name="TakenAccomplishment" Text="Você recuperou o bracelete ancestral dos hindren, =this.refname=." Hagiograph="Pela exibição de astúcia extraordinária, =name= conseguiu recuperar =this.refname=, o bracelete ancestral dos hindren, e recebeu assim o título de Grã-Corça." Gospel="Numa taverna no fundo dos ermos de =terrain.t=, =name= perdeu o precioso bracelete Kindrish para um ladrão local. =name= assassinou o ladrão =spice:elements.entity@elements[random].murdermethods.!random= e recuperou de imediato a estimada herança de família." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="BarathrumiteSafetyBand" Load="Merge">
+    <part Name="Render" DisplayName="laço da vida" />
+    <part Name="Description" Short="Um glifo diferente para 'vida' está gravado a luz em cada um de seus segmentos cromados reluzentes." />
+  </object>
+  <object Name="SlogTrophy" Load="Merge">
+    <part Name="Render" DisplayName="{{g-w-w-g-g sequence|annunclus de Slog}}" />
+    <part Name="Description" Short="Uma cinta de músculo em fitas aperta o pulso e o molha com uma graxa ardente." />
+    <part Name="RulesDescription" Text="Você sofre metade do dano de veneno." />
+  </object>
+  <object Name="SkybearJetpack" Load="Merge">
+    <part Name="Render" DisplayName="{{R-r-w-W-Y-y sequence|Voa-Fumo}} do {{b-B-C-c sequence|Urso-do-Céu}}" />
+    <part Name="Description" Short="Duas torres de cromo condutor de sol coroam cilindros de gás ardente, que montam uma treliça de metal de espadas cingindo uma espécie de marca de guilda. Uma 6-hélice de fumaça, assinatura do motor estelar de que este voador é forjado, rodopia rumo ao céu." />
+    <part Name="RulesDescription" Text="Você pode ativar este item para começar a investir.&#10; Enquanto investe, sempre que se move numa direção, você dispara até 20 casas rumo ao inimigo ou obstáculo mais próximo e realiza um ataque.&#10; A cada três casas de investida, você ganha +2 de acerto e +2 nas rolagens de penetração." />
+    <xtagGrammar Proper="true" />
+    <tag Name="IndefiniteArticle" Value="o" />
+    <tag Name="DefiniteArticle" Value="o" />
+    <part Name="TakenAccomplishment" Text="O Urso-Celeste voa de novo! Das garras do passado congelado, você recuperou =this.refname=." Hagiograph="O hálito quente e úmido da subterra desfossilizou o Urso-Celeste e nos informou desta verdade: =name= é Saad Amus, Saad Amus é =name=." Gospel="Durante todo =month=, =name= =spice:commonPhrases.ravaged.!random= a província de Bethesda Susa em =player.possessive= jetpack, =spice:elements.entity@elements[random].ravaging.!random= de =mostHatedFaction.t= e =secondMostHatedFaction.t=. =player.Subjective= ficou conhecido como o Bethesda =spice:commonPhrases.scourge.!random|capitalize=." />
+  </object>
+  <object Name="MurmurMask" Load="Merge">
+    <part Name="Render" DisplayName="{{Y-y-y-Y sequence|máscara}} {{K-C-K sequence|murmúrio}}" />
+    <part Name="Description" Short="Papel, tinta e contas, antes familiares, são rearranjados numa forma bestial. Luzes pálidas da cor do Fuso brilham nas órbitas, e um bico cruel se abre numa quietude ameaçadora. Pelo rosto, correntes de latão prendem os pedaços de inocência rasgada que compõem o Murmúrio." />
+  </object>
+  <object Name="Blackboard" Load="Merge">
+    <part Name="Render" DisplayName="escudo de {{K|fulerita}} brunido" />
+    <part Name="Description" Short="Esta placa negra de metal foi brunida até apagar qualquer símbolo que um dia tenha blasonado sua superfície fosca." />
+  </object>
+  <object Name="ScrapCape" Load="Merge">
+    <part Name="Render" DisplayName="capa de sucata" />
+    <part Name="Description" Short="Lá do fundo do estrato 29, esta capa foi tricotada de lixo; mil anos de história agora drapeados sobre a bunda." />
+  </object>
+  <object Name="n-Pointed Asterisk" Load="Merge">
+    <part Name="Render" DisplayName="asterisco de n pontas" />
+    <part Name="Description" Short="Um corte transversal de recife de lixo foi entalhado na forma de uma estrela. Milênios de coisas vivas, rochas e matéria sucedânea riscam seus braços: um mosaico de pólipos, um buquê de algas, vidro queimado, cromo cunhado, concha de nebulosa, leite de íris e penugem fotônica perdida, descascada de um holograma em decomposição." />
+    <part Name="RulesDescription" Text="Este item não precisa estar equipado para seus efeitos funcionarem.&#10;" />
+    <xtagGrammar iArticle="o" />
+  </object>
+  <object Name="Cyclopean Prism" Load="Merge">
+    <part Name="Render" DisplayName="prisma {{K|amarantino}}" />
+    <part Name="Description" Short="Um prisma triangular sem estrelas, de vidro negro, permanece imóvel." />
+    <xtagGrammar Proper="true" />
+    <tag Name="IndefiniteArticle" Value="o" />
+    <tag Name="DefiniteArticle" Value="o" />
+    <part Name="TakenAccomplishment" Text="Você agarrou o vidro negro do =this.refname= nas mãos." Hagiograph="Amarantino =name=! Encolham-se diante do sultão-deus forjado da própria matéria onírica, que porta o vidro negro!" Gospel="Enquanto vagava pela selva perto de Kyakukya, =name= sonhou que orbitava uma estrela sombria e que em seu vasto disco de acreção empilhava os blocos de construção do eu. Desde então, =name= manteve consigo um prisma triangular sem estrelas." />
+  </object>
+  <object Name="TauChime" Load="Merge">
+    <part Name="Render" DisplayName="carrilhão de cristal imóvel" />
+    <part Name="Description" Short="Pontas afiadas são atravessadas de ametista e safira vivas e brilhantes. As cores permanecem, mas se consomem em urze na luz moribunda. O carrilhão está imóvel como um túmulo." />
+  </object>
+  <object Name="TauHeadpiece" Load="Merge">
+    <part Name="Render" DisplayName="halo {{crystalline|cristalino}}" />
+    <part Name="Description" Short="Púrpura bizantina arde num matiz médio nos prismas afiados e encadeados do cristal. Ele zumbe de vida nova e engenho." />
+    <part Name="RulesDescription" Text="Concede Acelerar Mente: renova uma recarga aleatória ao ser usado." />
+    <part Name="BootSequence" VerbOnBootInitialized="vibrar" VerbOnBootDone="tilintar" VerbOnBootAborted="aquietar" />
+  </object>
+  <object Name="TauDagger" Load="Merge">
+    <part Name="Render" DisplayName="jile {{crystalline|cristalino}}" />
+    <part Name="Description" Short="Cristal quebrado se estreita numa navalha odiosa nas emendas do estilhaço. Rachou na curvatura de ressonância da angústia e caiu de sua rocha-mãe como uma promessa despedaçada." />
+    <part Name="RulesDescription" Text="Ataca a MA em vez da AV." />
+  </object>
+  <object Name="Nacham's Ribbon" Load="Merge">
+    <part Name="Render" DisplayName="{{C-c-K-K-K-K sequence|fita}} {{K-K-K-K-K-c-C-Y sequence|de Nacham}}" />
+    <part Name="Description" Short="Uma cortina de cabos que vibram faz um manto para ombros curvados. Eles soam em frequências neuronais há muito adormecidas." />
+    <part Name="Toolbox" BehaviorDescription="Energizado, este item dá 40% de chance de que um item feito na funilaria receba uma modificação aleatória. Isso pode incluir modificações que normalmente não se fazem na funilaria." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Vaam's Lens" Load="Merge">
+    <part Name="Render" DisplayName="{{C-c-K-K sequence|lente}} {{K-K-K-K-c-C-Y sequence|de Va'am}}" />
+    <part Name="Description" Short="Um tambor-oceano de zircão desconhecido se limpa da poeira até o último cisco por cancelamento eletrostático. A cruz central serve de empunhadura." />
+    <part Name="ReduceCooldowns" NameForStatus="KineticAcceleration" />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Dagasha's Spur" Load="Merge">
+    <part Name="Render" DisplayName="{{K sequence|espora}} {{K-K-K-K-c-C-Y-C-c sequence|de Dagasha}}" />
+    <part Name="Description" Short="Uma coroa de espinhos feita de cristais em ângulos psiônicos reveladores serve de marco no mar psíquico." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Kah's Loop" Load="Merge">
+    <part Name="Render" DisplayName="{{C-c-K-K sequence|laço}} {{K-K-c-C-Y sequence|de Kah}}" />
+    <part Name="Description" Short="Um cabo estriado de pontas de agulha tangentes aperta o membro e aviva sua biomatéria além do esperado." />
+    <part Name="IntPropertyChanger" BehaviorDescription="Quem o usa pode realizar qualquer ação enquanto corre, sem penalidade adicional." NameForStatus="?????" />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="The Kesil Face" Load="Merge">
+    <part Name="Render" DisplayName="Face {{kesil|Kesil}}" />
+    <part Name="Description" Short="Joias reluzentes se espalham pelos contornos de um semblante galáctico, e arestas traçadas entre elas esboçam o contorno de um Tolo de faixa. Ao longe, na crista de cromo, contas de luz viva e abrasadora sugerem a forma de um jarro mediano e, além de seu bico, uma estrutura vasta e cheia de tempo. O interior da máscara é riscado de rendilhados queimados, de quando foi moldada num torno de gálio, depois tingida com as íris ordenhadas dos shedim e posta para secar numa poça de estática morna." />
+    <part Name="RulesDescription" Text="+1 em todos os níveis de mutação&#10;+6 no nível de licença de cibernética" />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="The Shemesh Face" Load="Merge">
+    <part Name="Render" DisplayName="Face {{shemesh|Shemesh}}" />
+    <part Name="Description" Short="Rubis, cornalinas e granadas ardentes estão dispostos como um sol cálido e generoso. Pequenos orbes rochosos passam no espaço próximo do semblante, e no espaço distante um prisma de carga se alonga num vazio mais amplo. O interior da máscara é riscado de rendilhados queimados, de quando foi moldada num torno de gálio, depois tingida com as íris ordenhadas dos shedim e posta para secar numa poça de estática morna." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="The Earth Face" Load="Merge">
+    <part Name="Render" DisplayName="Face da {{earth|Terra}}" />
+    <part Name="Description" Short="No semblante, fitas de nuvem alabastrina circunscrevem um mar de lápis-lazúli e florestas de jade. No meio de tudo, um Fuso perfura a esfera externa e desaparece além da composição. Uma segunda agulha obstruída, que deve ser a sombra do Fuso, absorve a luz lançada pelo céu austral de branco cristalino. O interior da máscara é riscado de rendilhados queimados, de quando foi moldada num torno de gálio, depois tingida com as íris ordenhadas dos shedim e posta para secar numa poça de estática morna." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="The Levant Face" Load="Merge">
+    <part Name="Render" DisplayName="Face do {{levant|Levante}}" />
+    <part Name="Description" Short="Rochas de jaspe se quebram nas bordas da máscara e cercam um mar pálido de quartzo leitoso. O Fuso corta ao meio a larga Face, e a simetria floresce sob ele. O interior da máscara é riscado de rendilhados queimados, de quando foi moldada num torno de gálio, depois tingida com as íris ordenhadas dos shedim e posta para secar numa poça de estática morna." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="The Olive Face" Load="Merge">
+    <part Name="Render" DisplayName="Face da {{olive|Oliveira}}" />
+    <part Name="Description" Short="Um único monte de basalto e malaquita incrustados se abre; uma imagem do Fuso floresce de seu centro e domina o aspecto engrinaldado. O interior da máscara é riscado de rendilhados queimados, de quando foi moldada num torno de gálio, depois tingida com as íris ordenhadas dos shedim e posta para secar numa poça de estática morna." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="The Nil Face" Load="Merge">
+    <part Name="Render" DisplayName="Face {{K|Nula}}" />
+    <part Name="Description" Short="Uma lúnula curvada está rachada onde foi arrancada à força do torno de gálio. Os shedim não tinham mais olhos para colorir a Face escura e final, e ela ficou tempo demais descartada numa poça de estática morna. O sultanato está quebrado." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Repulsive Device" Load="Merge">
+    <part Name="Render" DisplayName="{{M|dispositivo repulsivo}}" />
+    <part Name="Description" Short="Embora tenha mais ou menos o tamanho e o peso de um bebê humano, a forma deste reluzente dispositivo negro lembra mais um feto arrancado cedo do útero. Sua superfície é lisa e morna, com um pulso pálido respirando em algum lugar sob a pele negra como breu. Na ponta da cauda há um orifício cravejado de dentes em gancho, eternamente em busca de um ponto de ancoragem que nunca encontra." />
+  </object>
+  <object Name="Otherpearl" Load="Merge">
+    <part Name="Render" DisplayName="{{otherpearl|Otherpearl}}" />
+    <part Name="Description" Short="Nácar de todas as cores endurecido numa forma ontologicamente perfeita; a matemática das esferas é mera aproximação. Dentro, padrões de éter em fitas estão congelados em estase e se juntam numa vista enluarada, uma cena de algum modo amarrada ao ponto do espaço-tempo de onde você a observou. O sentido desse emparelhamento é desconhecido e incognoscível." />
+    <part Name="RulesDescription" Text="+40 de brilho psíquico&#10;Objetos que você encontra têm cinco vezes mais chance de vir de outras dimensões." />
+    <part Name="TakenAccomplishment" Text="Você agarrou =this.refname= e se vestiu no espelho das realidades." Hagiograph="Ó! Nossos corações viraram restos estelares quando =name= recitou uma elegia à menina desconhecida Eudóxia!" Gospel="No mês de =month= do ano =year=, um administrador corrupto foi nomeado ministro de uma cidade reluzente de ruas de ouro e vidro. =spice:pronouns.subject.!random|capitalize= proibiu a prática de compor elegias, e =name= teve de fugir." />
+    <xtagGrammar Proper="true" />
+    <tag Name="IndefiniteArticle" Value="a" />
+    <tag Name="DefiniteArticle" Value="a" />
+  </object>
+  <object Name="Flange from the Great Machine" Load="Merge">
+    <part Name="Render" DisplayName="flange da {{great machine|Grande Máquina}}" />
+    <part Name="Description" Short="Um lábio espiral gigantesco se partiu da roda motriz da cultura, caiu da órbita de sua abóbada estelar e, pelos métodos erodidos do tempo, chegou aqui. Esporos astroexóticos açoitam sua borda inferior de metaço, peregrinos de um núcleo fúngico quente aguardando entre o agora e algum ponto futuro desconcertante." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Sail from the Great Machine" Load="Merge">
+    <part Name="Render" DisplayName="vela da {{great machine|Grande Máquina}}" />
+    <part Name="Description" Short="Uma vela-pipa florescente de linho extrassolar é tricotada em sarrafos para apanhar o ar venenoso de algum planetoide pantanoso distante e mover um ciclo ecumênico. Seus punhos são bordados com uma pletora sincrética de toda a gama do sonho." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Gear from the Great Machine" Load="Merge">
+    <part Name="Render" DisplayName="engrenagem da {{great machine|Grande Máquina}}" />
+    <part Name="Description" Short="Arrancada do eixo de seu templo-máquina de lanternas, que orbita uma estrela a cerca de cem mil anos-luz, a grande engrenagem paira em estase. Poeira de cem planetas-lares vizinhos cobre a ponta de seus dentes canelados, enquanto seu furo está escorregadio de amaranto e óleo de incenso cultivados ao longo da vida de uma civilização-jardim." />
+    <part Name="ModGlassArmor" MessageTemplate="=target.Does:sofrer= =amount= de dano da armadura dentada." MessageWithOriginTemplate="=target.Does:sofrer= =amount= de dano da armadura dentada =origin.possessive=." />
+    <part Name="RulesDescription" Text="Armas empunhadas bloqueadas por este escudo têm 10% de chance de serem desarmadas." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="Gauge from the Great Machine" Load="Merge">
+    <part Name="Render" DisplayName="medidor da {{great machine|Grande Máquina}}" />
+    <part Name="Description" Short="Um mostrador gigante é traçado com lemniscatas para medir as pressões enteogênicas que se acumulam em núcleos de sóis abissais. O sacerdote da máquina que fazia suas leituras e cantava o mostrador para a esquerda está em dívida com o colega distante cuja roda de conversa inventou a língua assobiada 8000 anos depois." />
+    <part Name="RulesDescription" Text="Achincalhar, Intimidar e Olhar Ameaçador também confundem como Confusão de nível 10." />
+    <xtagGrammar Proper="true" />
+  </object>
+  <object Name="RelicTonic" Load="Merge">
+    <part Name="Description" Short="Um tubo de tetraxenonovidro cintila por dentro com um xarope opalino." />
+    <part Name="RulesDescription" Text="Você ganha ou um bônus permanente de +2 num atributo aleatório ou dois pontos de mutação." GenotypeAlt="Você ganha dois pontos de atributo." />
+  </object>
+  <object Name="RelicBook" Load="Merge">
+    <part Name="Description" Short="A luz se prende em quatro cantoneiras opalinas e num medalhão em relevo no centro de uuflax tesselado. Maravilhas estão tecidas por todo o tomo ciclópico." />
+  </object>
+  <object Name="BaseRelicAxe1" Load="Merge">
+    <part Name="Description" Short="Ferro de sino cerimonial moldado em gume de machado." />
+  </object>
+  <object Name="BaseRelicAxe2" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial moldado em gume de machado." />
+  </object>
+  <object Name="BaseRelicAxe2th" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial moldado num largo gume de machado." />
+  </object>
+  <object Name="BaseRelicDagger1" Load="Merge">
+    <part Name="Description" Short="Ferro de sino cerimonial moldado numa ponta curta." />
+  </object>
+  <object Name="BaseRelicDagger2" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial moldado numa ponta curta." />
+  </object>
+  <object Name="BaseRelicLongsword1" Load="Merge">
+    <part Name="Description" Short="Ferro de sino cerimonial moldado em gume de lâmina." />
+  </object>
+  <object Name="BaseRelicLongsword1th" Load="Merge">
+    <part Name="Description" Short="Ferro de sino cerimonial moldado num gume de lâmina larga." />
+  </object>
+  <object Name="BaseRelicLongsword2" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial moldado em gume de lâmina." />
+  </object>
+  <object Name="BaseRelicLongsword2th" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial moldado num gume de lâmina larga." />
+  </object>
+  <object Name="BaseRelicCudgel1" Load="Merge">
+    <part Name="Description" Short="Ferro de sino cerimonial moldado num prisma hexagonal." />
+  </object>
+  <object Name="BaseRelicCudgel1th" Load="Merge">
+    <part Name="Description" Short="Ferro de sino cerimonial moldado num largo prisma hexagonal." />
+  </object>
+  <object Name="BaseRelicCudgel2" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial moldado num prisma hexagonal." />
+  </object>
+  <object Name="BaseRelicCudgel2th" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial moldado num largo prisma hexagonal." />
+  </object>
+  <object Name="BaseRelicRifle1" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial moldado num cano de alma lisa." />
+  </object>
+  <object Name="BaseRelicRifle2" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial moldado num cano espiralado." />
+  </object>
+  <object Name="BaseRelicRifle3A" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial moldado num cano serrado." />
+  </object>
+  <object Name="BaseRelicRifle3B" Load="Merge">
+    <part Name="Description" Short="Aço de escória cerimonial moldado num cano e raiado com precisão helicoidal." />
+  </object>
+  <object Name="BaseRelicPistol1" Load="Merge">
+    <part Name="Description" Short="Um tambor cromado cerimonial estala no tempo da lua, e o medalhão da empunhadura brilha em linhagem délfica." />
+  </object>
+  <object Name="BaseRelicPistol2" Load="Merge">
+    <part Name="Description" Short="Empunhaduras de acrílico preto se emparelham dos lados do encaixe de carregador cromado cerimonial." />
+  </object>
+  <object Name="BaseRelicPistol3" Load="Merge">
+    <part Name="Description" Short="Um pente fino como lata pende do encaixe de carregador cromado cerimonial." />
+  </object>
+  <object Name="BaseTierArtifact" Load="Merge">
+    <part Name="Description" Short="Glifos minúsculos estão inscritos em cada face externa da caixa de mão." />
+  </object>
+  <object Name="BaseTierBody1_AV" Load="Merge">
+    <part Name="Description" Short="Percas criadas nos silos-aquário de um setor abandonado foram pescadas com rede e esfoladas em tiras. Essas tiras foram curtidas ao cromo e costuradas neste colete." />
+  </object>
+  <object Name="BaseTierBody1_DV" Load="Merge">
+    <part Name="Description" Short="Este vestido é tricotado de uuflax imperecível, roubado de um jardim em arco durante uma disputa sindical entre a guilda dos tecelões e os vidraceiros dos estratos altos." />
+  </object>
+  </objects>

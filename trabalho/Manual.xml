@@ -1,0 +1,554 @@
+<?xml version='1.0' encoding='utf-8'?>
+<help Lang="pt-BR" Encoding="utf-8">
+  <topic name="Quickstart" DisplayName="Início Rápido">
+Estas são nove coisas que você deve fazer ao começar seu jogo.
+Depois disso, use o resto desta Ajuda como manual de referência.
+
+{{W|1. Ande por aí}}
+
+{{?KB|Mova-se pressionando as teclas direcionais (~CmdMoveN, ~CmdMoveE etc.) ou clicando no mapa.}}{{?Gamepad|Indique a direção com ~UI:Navigate e pressione ~Take A Step para se mover, ou segure ~Take A Step para se mover continuamente.}}{{?Gamepad|
+Você também pode explorar o mapa automaticamente com ~CmdAutoExplore.}}
+
+{{W|2. Interaja com as coisas}}
+
+Ande até ficar ao lado de um NPC ou outro objeto e pressione ~CmdUse.
+
+{{W|3. Olhe as coisas}}
+
+{{?KB|Pressione }}~CmdLook para entrar no modo Olhar e então mova o cursor pelo mapa.{{?KB|
+Ou use o {{hotkey|clique direito}} para uma olhada rápida.}}
+
+{{W|4. Use suas habilidades}}
+
+{{?KB|Clique num botão da barra de habilidades na parte de baixo da tela
+ou pressione o atalho dele.}}{{?Gamepad|Navegue pela barra de atalhos na parte de baixo da tela com ~UI:Navigate/left e ~UI:Navigate/right
+e então pressione ~Use Ability para usar uma habilidade.}}
+
+{{W|5. Veja sua ficha de personagem}}
+
+{{?KB|Pressione ~CmdCharacter para ver as informações básicas do personagem.
+Pressione ~CmdEquipment para ver seu equipamento.
+Pressione ~CmdInventory para ver seu inventário.
+Pressione ~CmdJournal para ver seu diário.
+Pressione ~CmdQuests para ver suas missões.
+Pressione ~CmdSkillsPowers para ver suas perícias.
+Pressione ~CmdFactions para ver suas relações com as facções.
+
+Você pode percorrer essas páginas com ~Page Left e ~Page Right.}}{{?Gamepad|Pressione ~CmdCharacter para ver as informações básicas do personagem.
+Navegue pelas outras páginas da ficha de personagem com ~Page Left e ~Page Right.}}
+
+{{W|6. Abra uma lista de pontos de interesse}}
+
+Pressione ~CmdMoveToPointOfInterest.
+
+{{W|7. Exiba informações extras sobre os objetos do mapa}}
+
+Pressione ~Highlight para uma sobreposição com informações extras, como a hostilidade
+das criaturas (vermelho = hostil, amarelo = neutro, verde = amigável) e uma visão clara
+dos itens interessantes.
+
+{{W|8. Ande até outro mapa}}
+
+Basta sair andando pela borda da tela, ou ir para o mapa-múndi com ~CmdMoveU.
+
+{{W|9. Ataque um inimigo}}
+
+Para fazer um ataque básico, basta andar contra uma criatura hostil.
+Ou você pode usar uma habilidade de ataque.
+</topic>
+  <topic name="Attributes" DisplayName="Atributos">
+[[{{C|Força}}]]
+Sua pontuação de Força determina quanto dano corpo a corpo você causa (ao
+melhorar sua penetração de armadura), sua capacidade de resistir a movimento
+forçado e sua capacidade de carga.
+
+[[{{C|Agilidade}}]]
+Sua pontuação de Agilidade determina sua precisão com armas corpo a corpo e
+à distância e sua capacidade de se esquivar de ataques.
+
+[[{{C|Vigor}}]]
+Sua pontuação de Vigor determina seu número de pontos de vida, sua taxa de
+regeneração de pontos de vida e sua capacidade de resistir a venenos e doenças.
+
+[[{{C|Inteligência}}]]
+Sua pontuação de Inteligência determina seu número de pontos de perícia e sua
+capacidade de examinar artefatos.
+
+[[{{C|Vontade}}]]
+Sua pontuação de Vontade modifica a recarga de suas habilidades ativadas,
+determina sua capacidade de resistir a ataques mentais e modifica sua taxa
+de regeneração de pontos de vida.
+
+[[{{C|Ego}}]]
+Sua pontuação de Ego determina a potência de suas mutações mentais, sua
+capacidade de pechinchar com mercadores e sua capacidade de dominar a vontade
+de outras criaturas vivas.
+
+[[{{C|Valor de Armadura e Valor de Esquiva (AV / DV)}}]]
+Seu Valor de Armadura (AV) é uma medida de quão protegido você está contra
+ataques físicos que o atingem. Quanto maior sua pontuação, menor a chance de
+o ataque de um oponente lhe causar dano grave. A maioria dos personagens
+começa com AV base 0.
+
+Seu Valor de Esquiva (DV) é uma medida da probabilidade de você ser atingido
+por ataques físicos. Quanto maior sua pontuação, menor a chance de o ataque
+de um oponente o atingir. Seu DV é modificado pelo seu modificador de
+Agilidade. A maioria dos personagens começa com DV base 6.
+
+[[{{C|Armadura Mental (MA)}}]]
+Sua Armadura Mental (MA) é uma medida de quão protegido você está contra
+ataques mentais, assim como seu Valor de Armadura é uma medida de quão
+protegido você está contra ataques físicos. Quanto maior sua pontuação, menor
+a chance de o ataque mental de um oponente ter um efeito grave sobre você.
+Sua MA é modificada pelo seu modificador de Vontade. A maioria dos personagens
+começa com MA base 4.
+
+[[{{C|Rapidez (QN)}}]]
+Sua pontuação de Rapidez é uma medida de quão depressa você realiza cada uma
+das ações que faz. Sua Rapidez base é 100. Note que há pouquíssimas maneiras
+de aumentar essa pontuação.
+
+[[{{C|Velocidade de Movimento (MS)}}]]
+Sua Velocidade de Movimento é uma medida de quão depressa você anda ou voa.
+Sua Velocidade de Movimento base é 100.
+
+[[{{C|Temperatura (T)}}]]
+Sua temperatura é uma medida de quão quente ou frio você está. Se você estiver
+Gelado, sua Rapidez é reduzida à metade. Se estiver Congelado, não pode realizar
+ações físicas. Se estiver Em Chamas, sofre dano de calor a cada turno até
+reduzir sua temperatura.
+
+[[{{C|Resistência ao Ácido}}]]
+Sua Resistência ao Ácido é uma medida de quanto dano de ácido você absorve. Sua
+Resistência ao Ácido base é 0. Em 100, você fica imune a dano de ácido.
+
+[[{{C|Resistência ao Frio}}]]
+Sua Resistência ao Frio é uma medida de quanto dano de frio você absorve e de quão
+isolado você está de efeitos que reduzem sua temperatura. Sua Resistência ao Frio
+base é 0. Em 100, você fica imune a dano de frio e sua temperatura não pode ser
+reduzida.
+
+[[{{C|Resistência Elétrica}}]]
+Sua Resistência Elétrica é uma medida de quanto dano elétrico você absorve e de
+quão resistivo você é à corrente elétrica. Sua Resistência Elétrica base é 0.
+Em 100, você fica imune a dano elétrico e não conduz eletricidade.
+
+[[{{C|Resistência ao Calor}}]]
+Sua Resistência ao Calor é uma medida de quanto dano de calor você absorve e de quão
+isolado você está de efeitos que aumentam sua temperatura. Sua Resistência ao Calor
+base é 0. Em 100, você fica imune a dano de calor e sua temperatura não pode ser
+aumentada.
+
+</topic>
+  <topic name="Skills" DisplayName="Perícias">
+Suas perícias representam as capacidades que você aprendeu ao longo da
+vida. Cada perícia tem várias técnicas associadas. Você começa com
+várias técnicas determinadas por sua casta ou vocação. Você pode comprar
+outras gastando pontos de perícia, que ganha ao subir de nível (quanto
+maior sua Inteligência, mais pontos de perícia você ganha).
+
+Para comprar uma nova técnica, você precisa antes comprar a técnica de entrada
+de sua perícia. Você precisa cumprir quaisquer requisitos de atributo ou de
+técnica daquilo que está tentando comprar. É possível começar com certas
+técnicas sem ter a técnica de entrada, se sua casta ou vocação as concedeu
+a você.
+
+As técnicas muitas vezes concedem habilidades ativadas. Depois de comprar uma
+técnica, você pode acessar sua nova habilidade ativada pelo menu Gerenciar Habilidades ('~CmdAbilities').
+</topic>
+  <topic name="Mutations and Defects" DisplayName="Mutações e Defeitos">
+Mutações são poderes biológicos especiais concedidos aos habitantes de Qud --
+as Verdadeiras Parentelas das arcologias exteriores não possuem mutações. Há dois tipos
+de mutação: físicas e mentais. Cada mutação tem um nível de mutação
+associado. Os níveis de suas mutações físicas e a recarga das habilidades
+ativadas concedidas por suas mutações físicas são fixos. Por outro lado, os
+níveis de suas mutações mentais são modificados pelo seu modificador de
+Ego, e a recarga das habilidades concedidas por suas mutações mentais é
+ajustada em 5% para cada ponto de Vontade que você tenha acima ou abaixo
+de 16.
+
+A maioria dos personagens começa com mutações de nível 1. Você ganha um ponto
+de mutação ao subir de nível, que pode gastar para aumentar em 1 o nível de
+uma de suas mutações. O nível de nenhuma de suas mutações pode exceder 1 mais
+o nível do seu personagem dividido por 2. Além disso, as mutações só podem ser
+aumentadas com pontos de mutação até o nível máximo de 10, embora suas
+mutações mentais possam exceder esse nível se seu Ego as aumentar além de 10.
+
+Como alternativa, você pode gastar 4 pontos de mutação para escolher uma nova
+mutação entre três mutações sorteadas. A mutação que você escolhe começa
+no nível 1. Se você for uma quimera, recebe uma escolha de mutações físicas;
+se for um esper, recebe mutações mentais; caso contrário, recebe três
+mutações completamente aleatórias. As mutações muitas vezes concedem
+habilidades ativadas. Depois de ganhar uma mutação, você pode acessar sua
+nova habilidade ativada pelo menu Gerenciar Habilidades ('~CmdAbilities').
+
+Defeitos são mutações com efeitos sobretudo negativos. Certos mutantes
+começam com um único defeito. Defeitos não têm nível associado.
+</topic>
+  <topic name="Artifacts" DisplayName="Artefatos">
+Artefatos são itens tão complexos tecnologicamente que poucos habitantes de
+Qud os entendem. Um artefato não identificado aparecerá para você como um
+"Artefato Estranho". Você pode examinar um artefato para tentar identificá-lo.
+Se tiver sucesso, vai estreitar as possibilidades da função desse artefato
+(o que antes era uma "clava", por exemplo, você pode agora identificar como
+um "rifle"). Com o tempo você pode identificar o artefato por completo. Cada
+vez que tenta identificar algo e falha, porém, há uma pequena chance de
+quebrá-lo. Sua chance de identificar um artefato com sucesso depende da sua
+Inteligência.
+</topic>
+  <topic name="Tonics" DisplayName="Tônicos">
+Tônicos são preparados químicos que aprimoram seus atributos mentais e físicos
+de diversas maneiras. Eles são artefatos, então você precisa identificá-los
+com sucesso para entender o que fazem. Ingerir um tônico enquanto está sob os
+efeitos de outro é perigoso; a cada novo tônico que você ingere, a chance de
+os tônicos reagirem mal entre si fica cada vez maior. Quanto maior seu Vigor,
+maior a chance de você conseguir ingerir vários tônicos sem sofrer efeitos
+indesejados.
+
+Os tônicos produzem efeitos mais potentes nas Verdadeiras Parentelas do que nos humanos
+mutantes. Além disso, como a química corporal dos mutantes é inerentemente
+instável, há 5% de chance de um tônico ingerido por um mutante produzir, em
+vez disso, um efeito indesejado.
+
+Os tônicos podem ser preparados com a perícia Funilaria. Além de bits,
+preparar um tônico muitas vezes exige um ingrediente natural.
+</topic>
+  <topic name="Weapons and Armor" DisplayName="Armas e Armaduras">
+[[{{C|Armas}}]]
+Toda arma tem um valor de penetração e um valor de dano
+(por exemplo, {{C|→}}4, {{R|♥}}1d4). O valor de penetração das armas corpo a corpo depende
+da sua Força, embora o valor tenha um teto baseado no material da arma
+(olhe uma arma com 'l' para ver seu teto de penetração). Armas de projéteis
+têm valores de penetração fixos, que não mudam com a sua Força.
+Armas podem modificar outros atributos; olhe uma arma com 'l' para saber por
+completo o que ela faz.
+
+[[{{C|Armaduras}}]]
+A maioria das peças de armadura tem um valor de armadura e um valor de esquiva
+(por exemplo, {{b|♦}}4 {{K|○}}4) que aumentam seu próprio {{b|♦}}AV e {{K|○}}DV (veja {{g|Atributos}}).
+Peças de armadura podem modificar outros atributos; olhe uma peça de armadura
+com 'l' para saber por completo o que ela faz.
+</topic>
+  <topic name="Combat" DisplayName="Combate">
+[[{{C|Combate Corpo a Corpo}}]]
+O combate corpo a corpo é o combate entre dois oponentes adjacentes com armas
+corpo a corpo comuns, como espadas, adagas, machados e clavas. Para atacar um
+oponente hostil adjacente, basta se mover na direção dele. Para atacar outra
+coisa, como um oponente não hostil ou uma parede, use '~CmdAttackDirection'
+e escolha a direção em que deseja atacar.
+
+Quando você faz um ataque corpo a corpo contra um alvo, ocorre a seguinte
+sequência de eventos:
+
+[[{{c|1. Determina-se se você acerta ou não o alvo.}}]]
+Sua rolagem de acerto é 1d20 mais seu modificador de Agilidade mais quaisquer
+bônus que você receba da arma ou de técnicas. Se essa rolagem exceder o Valor
+de Esquiva (DV) do oponente, você acerta. Um ícone de círculo vazio sobre o
+alvo indica que seu ataque errou.
+
+[[{{c|2. Determina-se se ocorre um bloqueio com escudo.}}]]
+Se o alvo tiver um escudo equipado, ele tem 25% de chance base de bloquear
+com ele, chance que aumenta com a perícia. Um bloqueio bem-sucedido soma o Valor
+de Armadura (AV) do escudo ao AV do alvo contra esse ataque.
+
+[[{{c|3. Determina-se quão profundamente seu ataque penetra a armadura do alvo.}}]]
+Cada arma tem um valor de penetração ({{C|→}}4, por exemplo). Esse valor
+representa o Valor de Armadura (AV) que sua arma normalmente penetra com
+facilidade. Se o valor de penetração da sua arma exceder em muito o AV do alvo,
+sua arma provavelmente penetrará várias vezes. Cada vez que sua arma penetra
+a armadura do alvo, ele sofre dano igual ao valor de dano da sua arma
+({{R|♥}}1d4, por exemplo). Um ícone de círculo cheio sobre o alvo indica que
+seu ataque acertou, mas não conseguiu penetrar a armadura do alvo. Um ícone
+de coração indica que seu ataque acertou e penetrou a armadura do alvo.
+
+[[{{c|4. Determina-se se são feitos ataques múltiplos.}}]]
+Há 15% de chance de você fazer um ataque adicional com a mão secundária.
+Personagens com membros múltiplos podem fazer ataques adicionais além desse.
+
+[[{{C|Combate à Distância}}]]
+O combate à distância é o combate entre dois oponentes com armas de projéteis,
+como arcos, pistolas e rifles. Para fazer um ataque à distância, pressione
+'~CmdFire' para mirar a arma e então '~CmdFire' de novo para disparar.
+
+Quando você faz um ataque à distância, ocorre a seguinte sequência de eventos:
+
+[[{{c|1. Determina-se a trajetória do seu projétil.}}]]
+O quanto um projétil tende a se desviar da trajetória prevista é determinado
+pela sua Agilidade e pela precisão da arma.
+
+[[{{c|2. Atinge-se o primeiro objeto de tamanho médio ou maior ao longo da}}
+{{c|trajetória do projétil.}}]]
+
+[[{{c|3. Determina-se quão profundamente o projétil penetra a armadura do alvo.}}]]
+Isso é resolvido da mesma forma que um ataque corpo a corpo.
+
+[[{{c|4. Determina-se se são feitos ataques múltiplos.}}]]
+Certas técnicas permitem disparar vários projéteis com certas armas
+de projéteis.
+
+Se você estiver em combate corpo a corpo com mais de um oponente hostil, há
+50% de chance de cada ataque à distância que você fizer sair descontrolado
+(desviando 45 graus para a esquerda ou para a direita).
+</topic>
+  <topic name="Saving Throws" DisplayName="Testes de Salvaguarda">
+Certos efeitos ou habilidades exigem que as criaturas façam testes de
+salvaguarda ou arquem com as consequências. Cada teste tem um atributo e uma
+dificuldade associados. Para passar num teste, rola-se 1d20 como base e
+soma-se o modificador do atributo relevante. Se esse número igualar ou
+exceder a dificuldade, você passa. Caso contrário, falha. Alguns testes
+contra habilidades de criaturas também somam à dificuldade o modificador de
+atributo da criatura.
+</topic>
+  <topic name="Action Costs" DisplayName="Custos de Ação">
+O tempo que se leva para fazer algo é medido em termos de custo de ação.
+A maioria das tarefas tem custo de ação 1000. Sua Rapidez aumenta o ritmo com
+que você recupera esse custo, permitindo que você aja com mais frequência
+do que criaturas mais lentas.
+
+Algumas perícias, mutações e equipamentos permitem realizar ações
+específicas com custo de ação reduzido ou zero.
+</topic>
+  <topic name="Credits" DisplayName="Créditos">
+
+                                 [[{{C|Criado por}}
+                      Brian Bucklew e Jason Grinblat
+                      
+
+               QA &amp;&amp; Design Adicional - Nick Decapua
+               Programação Adicional - Corey Frang
+                              Música - Craig Hamilton            
+                                  QA - Autumn McDonell
+               Programação Adicional - Bastia Rosen
+           Texto &amp;&amp; Design Adicionais - Caelyn Sandel
+                    Música Adicional - Brandon Tanner        
+                      Arte dos Tiles - Samuel Wilson
+       Design de Interface Adicional - Polat Yarisci
+                       Design de Som - A Shell in the Pit
+            QA, Design Adicional &amp;&amp;
+               Programação Adicional - Thaumatic Systems        
+               Programação Adicional - Brian Reynolds
+                Consultoria Jurídica - Thomas C. Allison, P.A.
+                      
+                       Arte de Fundo - Cyril van der Haegen
+                    Arte do Logotipo - Laura &amp;&amp; Jeff Bucholtz
+                Gestão de Comunidade - Ivy Melinda &amp;&amp; the mayor team
+
+
+                                {{C|Publicado por}}
+                                Kitfox Games
+
+                                Tina Liu
+                                Xin Ran Liu
+                                Alexandra Orlando
+                                Tanya X. Short
+                                
+
+                                {{C|Agradecimentos especiais}}
+                                Ashenai
+                                Riley Vincent
+                                Gibbed
+                                Floorislava
+                                Dr Amazing
+                                Devonaut
+                                Vaos
+                                Tyskil
+                                Lakren
+                                Stelas
+                                Social Animal
+                                Contra Duck
+                                Saberwulf
+                                Megaflare
+                                Doctorfrog
+                                Palecur
+                                NovaPolice
+                                Mirdath
+                                The Glow
+                                Dyzzy
+                                Schister
+                                Lazybuttons
+                                Colonp
+                                Niff
+                                Matterhorn
+                                Clamiam
+                                Donraj
+                                Randy Marsh
+                                Rabbi
+                                Getter77
+                                Capuchin
+                                Wafflecopter
+                                Nomikos
+                                Magitek
+                                Andrew Smash
+                                Vastin
+                                Frumple
+                                Sappho
+                                Soulwynd
+                                Cpbpunch
+                                Tarran
+                                Brian Turcotte
+                                Oryx
+                                Jim Shepard, Dungeonmans
+                                MightyMerch
+                                Eva Problems, Carbide Chef
+                                a nonsense bird
+                                Tarn &amp;&amp; Zach Adams
+                                
+
+                                {{C|Apoiadores}}
+                                Reed (humano mutante) e Tiffany (coelha)
+                                epsalon
+                                Tim Linscott
+                                Cody, The Rat
+                                iconmaster
+                                Coal
+                                Reuben Eadon
+                                Goldkin
+                                mdct
+                                Rusted Jake Matz
+                                Benjamin T. Steed
+                                Xerkie!
+                                Dij
+                                LongueVanne
+                                50RCERESS
+                                Chef Agate Severance Star
+                                awful_falafel
+                                Jonny Robertson
+                                Ian Wall
+                                Orion Perruc-Reyes
+                                Ryan Orlando (Fat Thunder)
+                                FS Colley
+                                Asunaro
+                                Trevor Clack
+                                Gillian Eggleston
+                                Nerem
+                                Somsnosa
+                                Ivy Sly
+                                livelongcoffee
+                                SMB64 (Koshi)
+                                NO Press
+                                EveryZig314
+                                Floopygapples
+                                Eric Hulen
+                                Caine DeWitt
+                                Eric Anthony Rodriguez
+                                Nathaniel Krell
+                                Boo-cher
+                                Pax Frank
+                                Matteo De Cristofaro
+                                Meo
+                                Boyarde Roneen
+                                wastrel
+                                Drew Kerrigan
+                                Jordan Wood
+                                Kasey Patrick Morgan
+                                Callum Love
+                                Petrichor "petrak@7604"
+                                Devon Cupo
+                                Big Simple
+                                Kevin Orren
+                                Lennart Schefe
+                                Beemancer
+                                Lady Eithné, Queen of Brokilon
+                                Nic Gard
+                                NeroPrime
+                                InfiniteTidalWave
+                                Aveon Zero
+                                Joshua Southerland
+                                _tr
+                                James Earle
+                                Nick Correale
+                                MichaÅ‚ Byczko                                
+                                Reuben Eadon
+                                Shane Allcroft
+                                Aidan Page
+                                Earthly Delights Ogdo
+                                John Szevin
+                                Shane Allcroft
+                                Kelly Joyce
+                                Cleo Lamb
+                                Mike Sipior
+                                James Canter
+                                Joshua Buckley
+                                Qingyao Sun
+                                CHOWARD
+                                Luke J.
+                                Gobi Silverfrog, siver and gold goddess
+                                Ethan Rigby
+                                Ethan "Kobold" CB
+                                Maria Ross Colton Chamberlin
+                                {{w-W-Y-Y-Y-Y-Y-W-w sequence|Paingouin}} "Jordan B."
+                                James Lagervall
+                                Doug "Severian" Callahan
+                                Leo Durante
+                                Rarden
+                                Ray ({{r|books}})
+                                awful_falafel
+                                ambersand
+                                dmajorduckie
+                                Lukas Wagner (König Muskelmagen)
+                                Marek Pohlodek
+                                Kamille Rose
+                                Retes;Nome
+                                Sabboth Ochoa
+                                Almea
+                                Caleb Ulichney
+                                Visnex
+                                CreativeCorpse
+                                Kelly Vincent
+                                Teagan Erika Stephanie Strickland
+                                Mirthful Sloth
+                                beepy roboticvenusian (enchiridion)
+                                AvianAnarchy
+                                Gavin Conover
+
+  ]]
+</topic>
+  <topic name="Open Source Licenses" DisplayName="Licenças de Código Aberto">
+[[{{c|Licença de Harmony (https://github.com/pardeike/Harmony)}}
+  {{W|MIT License}}
+
+  Copyright (c) 2017 Andreas Pardeike
+
+{{c|Licença de FuzzySharp (https://github.com/JakeBayer/FuzzySharp)}}
+  {{W|MIT License}}
+
+  Copyright (c) 2018 
+  
+{{c|Licença de UnityStandaloneFileBrowser
+ (https://github.com/gkngkc/UnityStandaloneFileBrowser)}}
+  {{W|MIT License}}
+
+  Copyright (c) 2017 Gökhan Gökçe
+
+{{c|Licença de ZString (https://github.com/Cysharp/ZString)}}
+  {{W|MIT License}}
+
+  Copyright (c) 2020 Yoshifumi Kawai / Cysharp, Inc.
+
+{{c|Licença de UniTask (https://github.com/Cysharp/UniTask)}}
+  {{W|MIT License}}
+
+  Copyright (c) 2019 Yoshifumi Kawai / Cysharp, Inc.
+
+
+{{W|MIT License}} {{c|- Texto completo (o texto legal da licença é mantido no original em inglês)}}
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.]]
+
+</topic>
+</help>

@@ -1,0 +1,282 @@
+{
+  "commonPhrases": {
+    "folks=": [
+      "gente",
+      "povo",
+      "seres"
+    ],
+    "protect=": [
+      "proteger",
+      "defender",
+      "resguardar",
+      "manter a salvo",
+      "preservar"
+    ],
+    "society=": [
+      "sociedade",
+      "cultura",
+      "vida cívica",
+      "ordem social"
+    ],
+    "bequeathed=": [
+      "legou",
+      "deu",
+      "concedeu",
+      "conferiu",
+      "confiou",
+      "outorgou"
+    ],
+    "laws=": [
+      "leis",
+      "doutrina",
+      "estatutos",
+      "éditos",
+      "ordenanças",
+      "injunções"
+    ],
+    "protection=": [
+      "protegem",
+      "apoiam",
+      "incentivam",
+      "fomentam",
+      "patrocinam"
+    ],
+    "prohibited=": [
+      "baniram",
+      "proibiram",
+      "puseram fora da lei"
+    ],
+    "honored=": [
+      "honrado",
+      "celebrado",
+      "louvado",
+      "elogiado",
+      "consagrado",
+      "exaltado",
+      "reverenciado",
+      "enaltecido"
+    ],
+    "mug=": [
+      "caneca",
+      "chope",
+      "odre",
+      "bexiga",
+      "jarra",
+      "jarro",
+      "cantil",
+      "copo",
+      "taça"
+    ],
+    "festival=": [
+      "festival",
+      "festim",
+      "carnaval",
+      "jubileu",
+      "feriado"
+    ],
+    "merrily=": [
+      "alegremente",
+      "jubilosamente",
+      "animadamente",
+      "felizmente"
+    ],
+    "artful=": [
+      "artístico",
+      "magistral",
+      "astuto",
+      "perspicaz",
+      "criativo",
+      "dramático",
+      "requintado",
+      "gracioso",
+      "poético",
+      "de bom gosto"
+    ],
+    "bludgeoned=": [
+      "espancado",
+      "esmagado",
+      "golpeado com porrete",
+      "surrado",
+      "massacrado",
+      "agredido",
+      "com a cabeça esmagada"
+    ],
+    "stabbed=": [
+      "apunhalado",
+      "esfaqueado",
+      "chifrado",
+      "empalado"
+    ],
+    "honoring=": [
+      "honrando",
+      "defendendo",
+      "amando"
+    ],
+    "sacked=": [
+      "saqueado",
+      "destruído",
+      "pilhado",
+      "devastado",
+      "reduzido a cinzas"
+    ],
+    "importance=": [
+      "importância",
+      "valor",
+      "significado",
+      "=^:sanctity.!random=",
+      "=^:sanctity.!random="
+    ],
+    "abandoned=": [
+      "abandonado",
+      "deserto",
+      "desocupado",
+      "abandonado"
+    ],
+    "embraced=": [
+      "acolhido",
+      "aceito",
+      "adotado",
+      "esquecido"
+    ],
+    "settle=": [
+      "estabelecer-se",
+      "visitar",
+      "habitar",
+      "alojar-se",
+      "criar raízes",
+      "fixar residência"
+    ],
+    "ship=": [
+      "navio",
+      "embarcação",
+      "arca",
+      "carga",
+      "barcaça",
+      "dirigível"
+    ],
+    "wagon=": [
+      "carroça",
+      "cabine",
+      "charrete",
+      "carruagem"
+    ],
+    "coalition=": [
+      "coalizão",
+      "aliança",
+      "confederação",
+      "liga",
+      "conspiração",
+      "federação",
+      "união",
+      "partido"
+    ],
+    "fate=": [
+      "destino",
+      "fado"
+    ],
+    "foes=": [
+      "inimigos",
+      "adversários"
+    ],
+    "thankful=": [
+      "gratos",
+      "agradecidos",
+      "muito agradecidos"
+    ],
+    "reputable=": [
+      "respeitável",
+      "eminente",
+      "estimado",
+      "célebre",
+      "proeminente",
+      "renomado",
+      "notável"
+    ],
+    "savior=": [
+      "salvador",
+      "libertador",
+      "defensor"
+    ],
+    "celebration=": [
+      "celebração",
+      "alegria",
+      "jubileu",
+      "folia",
+      "júbilo"
+    ],
+    "inauguration=": [
+      "inauguração",
+      "abertura",
+      "fundação"
+    ],
+    "vanquished=": [
+      "derrotou",
+      "conquistou",
+      "pôs em fuga",
+      "subjugou",
+      "triunfou sobre"
+    ],
+    "might=": [
+      "força",
+      "poder",
+      "proeza"
+    ],
+    "warning=": [
+      "aviso",
+      "lição",
+      "advertência",
+      "exemplo",
+      "presságio"
+    ],
+    "challenge=": [
+      "desafiar",
+      "provocar",
+      "ofender"
+    ],
+    "observe=": [
+      "observar",
+      "notar",
+      "considerar",
+      "contemplar",
+      "ler"
+    ],
+    "wonder=": [
+      "assombro",
+      "espanto",
+      "pasmo",
+      "reverência"
+    ],
+    "marvel=": [
+      "maravilhar-se",
+      "fitar",
+      "ficar boquiaberto",
+      "ficar em êxtase"
+    ],
+    "defied=": [
+      "desafiou",
+      "desdenhou",
+      "zombou de",
+      "rejeitou",
+      "frustrou",
+      "desprezou",
+      "escapou de"
+    ],
+    "emerged=": [
+      "emergiu",
+      "se materializou",
+      "surgiu"
+    ],
+    "celebrate=": [
+      "celebrar",
+      "lembrar",
+      "observar",
+      "exaltar",
+      "regozijar-se com"
+    ],
+    "whileExploringRegion=": [
+      "no coração de =region=",
+      "enquanto vagava por =region=",
+      "nos confins selvagens de =region="
+    ]
+  }
+}

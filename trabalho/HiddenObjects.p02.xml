@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objects Lang="pt-BR" Encoding="utf-8" ExcludeFromCorpusGeneration="true">
+  <object Name="Chiliad Creature Strangers" Load="Merge">
+    <part Name="Render" DisplayName="=creatureRegionNoun= misterioso" />
+    <part Name="Description" Short="A capa de borlas =pronouns.possessive= (trançada às margens de um rio esquecido) realça uma postura esguia de calma atenta." />
+  </object>
+  <object Name="Chiliad Creature Naphtaali" Load="Merge">
+    <part Name="Render" DisplayName="=creatureRegionNoun= Naphtaali" />
+    <part Name="Description" Short="O pelo de musgo =pronouns.possessive= cresce espesso (e até dá frutos), e olhos ciano brilhantes espiam pela mesma máscara do minyan =pronouns.possessive=." />
+  </object>
+  <object Name="Chiliad Creature Oozes" Load="Merge">
+    <part Name="Render" DisplayName="gosma =creatureRegionAdjective=" />
+    <part Name="Description" Short="Uma bolha fluente é mantida no ar por uma corrente viscosa presa numa membrana de vidro." />
+  </object>
+  <object Name="Chiliad Creature Templar" Load="Merge">
+    <part Name="Render" DisplayName="=creatureRegionNoun= Templar" />
+    <part Name="Description" Short="A cota batida e escovada em mil casacos curva o cavaleiro sob o fardo de anos cinéticos. O rombo desbotado que sigila o elmo =pronouns.possessive= prossegue com sua metafísica insistente." />
+  </object>
+  <object Name="Chiliad Creature Roots" Load="Merge">
+    <part Name="Render" DisplayName="raiz =creatureRegionAdjective=" />
+    <part Name="Description" Short="Espirais invertidas de tecido esponjoso provam o ar da superfície em busca de alguma planta subterrânea em flor." />
+  </object>
+  <object Name="Chiliad Creature Snapjaws" Load="Merge">
+    <part Name="Render" DisplayName="=creatureRegionNoun= estalaqueixo" />
+    <part Name="Description" Short="Bastão e ombreira espetada se alinham ao ângulo do focinho peludo =pronouns.possessive=, e as orelhas =pronouns.possessive= se agitam de uma alegria estranha e familiar." />
+  </object>
+  <object Name="Chiliad Creature Robots" Load="Merge">
+    <part Name="Render" DisplayName="=creatureRegionNoun= de máquina" />
+    <part Name="Description" Short="Radares de ombro se alargam e giram ao tempo-lua como dragonas animadas, e as botas-barril =pronouns.possessive= trotam um andar maquinal." />
+  </object>
+  <object Name="Chiliad Creature Succulents" Load="Merge">
+    <part Name="Render" DisplayName="cacto =creatureRegionAdjective=" />
+    <part Name="Description" Short="Braços canalizados balançam e sugam umidade do ar espesso, enquanto rachaduras no vaso de barro =pronouns.possessive= mostram fome de crescimento." />
+  </object>
+  <object Name="Chiliad Creature Svardym" Load="Merge">
+    <part Name="Render" DisplayName="=creatureRegionNoun= svardym" />
+    <part Name="Description" Short="O peso dos anos cansados afrouxou os tímpanos do povo-sapo e os prendeu à terra úmida de folhas." />
+  </object>
+  <object Name="Chiliad Creature Swine" Load="Merge">
+    <part Name="Render" DisplayName="porco =creatureRegionAdjective=" />
+    <part Name="Description" Short="A vida na vila inclinou o porco e gastou o pelo da traseira de presunto =pronouns.possessive=. Além disso, as patas dianteiras =pronouns.possessive= se abrem na marca do uso de ferramentas de metal." />
+  </object>
+  <object Name="Chiliad Creature Tortoises" Load="Merge">
+    <part Name="Render" DisplayName="tartaruga =creatureRegionAdjective=" />
+    <part Name="Description" Short="O torno ventoso dos éons raspou o plastrão até virar uma pedra velha e lisa, e deixou o amigo encouraçado com um sorriso azedo." />
+  </object>
+  <object Name="Chiliad Creature Trees" Load="Merge">
+    <part Name="Render" DisplayName="=creatureRegionNoun= de sombra" />
+    <part Name="Description" Short="=pronouns.Subjective= =verb:ter:afterpronoun= sido aparado e umedecido com cuidado devotado, o vaso =pronouns.possessive= reesmaltado à moda de Yawningmoon." />
+  </object>
+  <object Name="Chiliad Creature Trolls" Load="Merge">
+    <part Name="Render" DisplayName="=creatureRegionNoun= troll" />
+    <part Name="Description" Short="Um ser-penhasco de barro endurecido tem pelo e capim crescendo entre as rachaduras de pressão dos ombros e das costas =pronouns.possessive=." />
+  </object>
+  <object Name="Chiliad Creature Unshelled Reptiles" Load="Merge">
+    <part Name="Render" DisplayName="lagarto =creatureRegionAdjective=" />
+    <part Name="Description" Short="Um parente dos rastejantes se agacha para navegar pelos vales e fendas do pequeno mundo." />
+  </object>
+  <object Name="Chiliad Creature Urchins" Load="Merge">
+    <part Name="Render" DisplayName="=creatureRegionNoun= espinhoso" />
+    <part Name="Description" Short="Espinhos coloridos se abrem como dentes de engrenagem sobre um orbe pastoso e desbotado pelo sol." />
+  </object>
+  <object Name="Chiliad Creature Vines" Load="Merge">
+    <part Name="Render" DisplayName="vinha =creatureRegionAdjective=" />
+    <part Name="Description" Short="Dois bicos-de-folha cuspidores podam o pescoço um do outro e mastigam a matéria de erva até virar pacote de sementes." />
+  </object>
+  <object Name="Chiliad Creature Water" Load="Merge">
+    <part Name="Render" DisplayName="barão =creatureRegionAdjective=" />
+    <part Name="Description" Short="A arte de sentar é praticada com a sutileza da cromodinâmica quântica, entre a casta flutuante. Aqui =pronouns.subjective= =verb:empoleirar-se:afterpronoun= sobre o carregador de palanquim =pronouns.possessive= e =verb:beber:afterpronoun= no reino núbil." />
+  </object>
+  <object Name="Chiliad Creature Winged Mammals" Load="Merge">
+    <part Name="Render" DisplayName="morcego =creatureRegionAdjective=" />
+    <part Name="Description" Short="O morcego de olhos largos esvoaça, incômodo, no espaço escurecido por carcaças." />
+  </object>
+  <object Name="Chiliad Creature Worms" Load="Merge">
+    <part Name="Render" DisplayName="verme =creatureRegionAdjective=" />
+    <part Name="Description" Short="O tempo, de intenção rude, enrolou os anéis =pronouns.possessive= à forma mais magra e amassou seus segmentos num só. Uma corda de cuspe dissolvente liga o peristômio =pronouns.possessive= ao chão." />
+  </object>
+  <object Name="Chiliad Creature Seekers" Load="Merge">
+    <part Name="Render" DisplayName="=creatureRegionNoun= do Caminho Sem Olhos" />
+    <part Name="Description" Short="As fitas laterais da moda tardia dos Seekers giram no ar que se umedece, e com um hmmph sem gesto, =pronouns.subjective= =verb:sacudir:afterpronoun= a sujeira do capuz =pronouns.possessive=." />
+  </object>
+  <object Name="Chiliad Creature Pariahs" Load="Merge">
+    <part Name="Render" DisplayName="=creatureRegionNoun= e pária do povo =subject.possessive=" />
+  </object>
+  <object Name="Chiliad Creature Hoof" Load="Merge">
+    <part Name="Render" DisplayName="casco" />
+  </object>
+  <object Name="Chiliad Creature Fangs" Load="Merge">
+    <part Name="Render" DisplayName="presas" />
+  </object>
+  <object Name="Chiliad Creature Pincer" Load="Merge">
+    <part Name="Render" DisplayName="garra" />
+  </object>
+  <object Name="Chiliad Creature Claw" Load="Merge">
+    <part Name="Render" DisplayName="garra" />
+  </object>
+  <object Name="Chiliad Creature Spade" Load="Merge">
+    <part Name="Render" DisplayName="pá" />
+  </object>
+  <object Name="Chiliad Creature Peck" Load="Merge">
+    <part Name="Render" DisplayName="bicada" />
+  </object>
+  <object Name="Chiliad Creature Prism Point" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|ponta de prisma}}" />
+  </object>
+  <object Name="Chiliad Creature Pistil" Load="Merge">
+    <part Name="Render" DisplayName="pistilo" />
+  </object>
+  <object Name="Chiliad Creature Nodule" Load="Merge">
+    <part Name="Render" DisplayName="nódulo" />
+  </object>
+  <object Name="Chiliad Creature Horns" Load="Merge">
+    <part Name="Render" DisplayName="chifres" />
+  </object>
+  <object Name="Chiliad Creature Muscular Foot" Load="Merge">
+    <part Name="Render" DisplayName="pé musculoso" />
+  </object>
+  <object Name="Chiliad Creature Pseudopod" Load="Merge">
+    <part Name="Render" DisplayName="pseudópode" />
+  </object>
+  <object Name="Chiliad Creature Strangle" Load="Merge">
+    <part Name="Render" DisplayName="estrangulamento" />
+  </object>
+  <object Name="Chiliad Creature Spines" Load="Merge">
+    <part Name="Render" DisplayName="espinhos" />
+  </object>
+  <object Name="Chiliad Creature Bark" Load="Merge">
+    <part Name="Render" DisplayName="casca" />
+  </object>
+  <object Name="Chiliad Creature Bands" Load="Merge">
+    <part Name="Render" DisplayName="faixas esmagadoras" />
+  </object>
+</objects>

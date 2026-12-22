@@ -1,0 +1,902 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mutations Lang="pt-BR" Encoding="utf-8">
+  <category Name="Morphotypes" DisplayName="{{W|Morfotipos}}">
+    <mutation Name="Chimera" DisplayName="Quimera">
+      <description>
+                    <p>Você só manifesta mutações físicas, e todas as suas opções ao manifestar uma nova mutação são físicas.</p>
+                    <br />
+                    <p>Sempre que você manifesta uma nova mutação, uma das opções também faz crescer em você um membro novo ao acaso.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Esper" DisplayName="Esper">
+      <description>
+                    <p>Você só manifesta mutações mentais, e todas as suas opções ao manifestar uma nova mutação são mentais.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Unstable Genome" DisplayName="Genoma Instável">
+      <description>
+                    <p>Você ganha uma mutação extra cada vez que compra isto, mas as mutações não se manifestam de imediato.</p>
+                    <p>Sempre que você sobe de nível, há 33% de chance de seu genoma se desestabilizar e você poder escolher entre 3 mutações aleatórias.</p>
+                </description>
+      <leveltext />
+    </mutation>
+  </category>
+  <category Name="Physical" DisplayName="{{G|Mutações Físicas}}">
+    <mutation Name="Adrenal Control" DisplayName="Controle Adrenal" BearerDescription="os que controlam as próprias glândulas suprarrenais">
+      <description>
+                    <p>Você regula a liberação de adrenalina do seu corpo.</p>
+                </description>
+      <leveltext>
+                    <p>Você pode aumentar o fluxo de adrenalina do seu corpo por <stat Name="Duration" />.</p>
+                    <p>Enquanto ela flui, você ganha +<stat Name="QuicknessBonus" /> de Rapidez e as outras mutações físicas ganham +<stat Name="MutationBonus" Unit="posto" />.</p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Beak" DisplayName="Bico" BearerDescription="os que têm bico">
+      <description>
+                    <p>Seu rosto ostenta um vistoso <stat Name="BeakName" />.</p>
+                    <br />
+                    <p>+1 de Ego</p>
+                    <p>De vez em quando você bica os oponentes.</p>
+                    <p><gametext>+200 de reputação com {{w|=faction:Birds=}}</gametext></p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Burrowing Claws" DisplayName="Garras Escavadoras" BearerDescription="os escavadores">
+      <description>
+                    <!-- code will prefix this with "Burrowing Claws Claw" blueprints VariantDescription -->
+                    <p>Você tem garras em forma de pá que escavam a terra.</p>
+                </description>
+      <leveltext>
+                    <p><gametext>=weapon.Name=</gametext> penetração contra paredes: <stat Name="WallPenetration" /></p>
+                    <p><gametext>=weapon.Name|pluralize=</gametext> destroy walls after <stat Name="WallHits" Unit="impacto" />.</p>
+                    <switch Name="PrereleaseContent"><case Value="true"><p>Pode escavar passagens para cima ou para baixo fora de combate</p></case></switch>
+                    <p><gametext>=weapon.Name|pluralize= are also a =weaponClass.name= class natural weapon that deal <stat Name="Damage" /> base damage to non-walls.</gametext></p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Carapace" DisplayName="Carapaça" BearerDescription="os encouraçados">
+      <description>
+                    <!-- code will prefix this with blueprints VariantDescription -->
+                    <p>Você é protegido por uma carapaça resistente.</p>
+                </description>
+      <leveltext>
+                    <p><stat Name="AV" Filters="signed" /> AV</p>
+                    <p><stat Name="DV" Filters="signed" /> DV</p>
+                    <p><stat Name="HeatResist" Filters="signed" /> de Resistência ao Calor</p>
+                    <p><stat Name="ColdResist" Filters="signed" /> de Resistência ao Frio</p>
+                    <switch Name="AddsRep"><case Value="" /><default><p><stat Name="AddsRep" /></p></default></switch>
+                    <p>Você pode contrair seu(sua) <stat Name="CarapaceName" /> para receber o dobro do bônus de AV com -2 de penalidade no DV, enquanto ficar parado.</p>
+                    <p>Não pode usar armadura de corpo.</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Corrosive Gas Generation" DisplayName="Geração de Gás Corrosivo" BearerDescription="os que expelem gás corrosivo">
+      <description>
+                    <p>Você libera uma rajada de <stat Name="GasName" /> ao seu redor.</p>
+                </description>
+      <leveltext>
+                    <p>Libera gás por <stat Name="Duration" /></p>
+                    <switch Name="LevelMatch">
+                        <case Value="raise"><p>{{rules|Aumenta: <stat Name="LevelEffectDescription" />}}</p></case>
+                        <case Value="lower"><p>{{rules|Diminui: <stat Name="LevelEffectDescription" />}}</p></case>
+                    </switch>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Double-muscled" DisplayName="Musculatura Dupla" BearerDescription="os de musculatura dupla">
+      <description>
+                    <p>Você é dotado de uma força descomunal.</p>
+                </description>
+      <leveltext>
+                    <p>+<stat Name="Strength" /> de Força</p>
+                    <p><stat Name="DazeChance" />% de chance de deixar o oponente tonto por 2-3 rodadas num ataque corpo a corpo bem-sucedido</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Electrical Generation" DisplayName="Geração Elétrica" BearerDescription="os que geram eletricidade">
+      <description>
+                    <p>Você acumula carga elétrica que pode usar e descarregar para causar dano.</p>
+                </description>
+      <leveltext>
+                    <p>Carga máxima: <stat Name="MaxCharge" /></p>
+                    <p>Acumula <stat Name="BaseChargePerTurn" /> de carga base por turno</p>
+                    <p>Pode descarregar toda a carga acumulada para causar 1d4 de dano a cada <stat Name="DischargeChunk" /> de carga</p>
+                    <p>A descarga pode saltar para alvos adjacentes com dano reduzido, até 1 alvo a cada <stat Name="DischargeChunk" /> de carga</p>
+                    <p>PEM causa descarga involuntária (teste de Vontade, dificuldade 18)</p>
+                    <switch Name="CanDrinkTransient">
+                        <case Value="true"><p>Você pode beber carga de fontes de energia elétrica.</p></case>
+                        <default><p>Você pode beber carga de células de energia e capacitores.</p></default>
+                    </switch>
+                    <p>Você ganha <stat Name="DamageAbsorbFactor" /> de carga por ponto de dano elétrico sofrido.</p>
+                    <p>Você pode fornecer carga a dispositivos equipados que têm energia integrada.</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Electromagnetic Pulse" DisplayName="Pulso Eletromagnético" BearerDescription="os que emitem pulsos eletromagnéticos">
+      <description>
+                    <p>Você gera um pulso eletromagnético que desativa artefatos e máquinas próximos.</p>
+                </description>
+      <leveltext>
+                    <p>Área: <stat Name="Area" /> centrada em você</p>
+                    <statline Name="Duration" DisplayName="Duração" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Flaming Ray" DisplayName="Raio Flamejante" BearerDescription="os de mãos flamejantes">
+      <description>
+                    <p>Você emite um raio de chamas<switch Name="BodyPartName"><case Value="" /><default> a partir de <stat Name="BodyPartName" /></default></switch>.</p>
+                </description>
+      <leveltext>
+                    <p>Emite um raio de <stat Name="Range" /> quadrados de chamas na direção que você escolher.</p>
+                    <statline Name="Damage" DisplayName="Dano" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                    <p>Ataques corpo a corpo aquecem os oponentes em <stat Name="HeatOnHit" Unit="grau" /></p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Freezing Ray" DisplayName="Raio Congelante" BearerDescription="os de mãos congeladas">
+      <description>
+                    <p>Você emite um raio de gelo<switch Name="BodyPartName"><case Value="" /><default> a partir de <stat Name="BodyPartName" /></default></switch>.</p>
+                </description>
+      <leveltext>
+                    <p>Emite um raio de <stat Name="Range" /> quadrados de gelo na direção que você escolher.</p>
+                    <statline Name="Damage" DisplayName="Dano" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                    <p>Ataques corpo a corpo resfriam os oponentes em <stat Name="CoolOnHit" Unit="grau" /></p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Heightened Hearing" DisplayName="Audição Aguçada" BearerDescription="os de audição aguçada">
+      <description>
+                    <p>Você é dotado de uma audição anormalmente aguçada.</p>
+                </description>
+      <leveltext>
+                    <p>Você detecta a presença de criaturas num raio de <stat Name="Radius" />.</p>
+                    <switch Name="LevelMatch">
+                        <case Value="true"><p>Chance de identificar criaturas próximas detectadas</p></case>
+                        <default><p>{{rules|Maior chance de identificar criaturas próximas detectadas}}</p></default>
+                    </switch>
+                </leveltext>
+    </mutation>
+    <mutation Name="Heightened Quickness" DisplayName="Rapidez Aguçada" BearerDescription="os ligeiros">
+      <description>
+                    <p>Você é agraciado com uma velocidade tremenda.</p>
+                </description>
+      <leveltext>
+                    <p>+<stat Name="SpeedBonus" /> de Rapidez</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Horns" DisplayName="Chifres" BearerDescription="os chifrudos">
+      <description>
+                    <p><gametext>=horns.A.name.or.plural= =horns.verb:jut= out of your head.</gametext></p>
+                </description>
+      <leveltext>
+                    <p>20% de chance de chifrar o oponente num ataque corpo a corpo</p>
+                    <statline Name="Damage" DisplayName="Incremento de dano" />
+                    <statline Name="ToHitBonus" DisplayName="Bônus de acerto" />
+                    <switch Name="LevelMode">
+                        <case Value="BleedBonus"><p>{{rules|Maior dificuldade do teste contra sangramento e maior intensidade}}</p></case>
+                        <case Value="LevelUp"><p>{{rules|Maior dificuldade do teste contra sangramento}}</p></case>
+                        <default><p>As chifradas podem causar sangramento</p></default>
+                    </switch>
+                    <p><gametext>=horns.Name= =horns.verb:are= a short-blade class natural weapon.</gametext></p>
+                    <p>+<stat Name="AV" /> AV</p>
+                    <p>Não pode usar elmos</p>
+                    <p><gametext>+100 de reputação com {{w|=faction:Antelopes=}} e {{w|=faction:Goatfolk=}}</gametext></p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Metamorphosis" DisplayName="Metamorfose" BearerDescription="os metamorfos">
+      <description>
+                    <p>Você assume a forma de qualquer criatura que tocar.</p>
+                </description>
+      <leveltext>
+                    <p>Só pode assumir a forma de criaturas de nível <stat Name="MaxLevel" /> ou menor.</p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Multiple Arms" DisplayName="Braços Múltiplos" BearerDescription="os de muitos braços">
+      <description>
+                    <p>Você tem um par extra de braços.</p>
+                </description>
+      <leveltext>
+                    <p><stat Name="AttackChance" />% de chance de cada braço extra desferir um ataque corpo a corpo adicional sempre que você faz um ataque corpo a corpo</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Multiple Legs" DisplayName="Pernas Múltiplas" BearerDescription="os de muitas pernas">
+      <description>
+                    <p>Você tem um par extra de pernas.</p>
+                </description>
+      <leveltext>
+                    <p>+<stat Name="MoveSpeed" /> de velocidade de movimento</p>
+                    <p>+<stat Name="CarryCapacity" />% de capacidade de carga</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Night Vision" DisplayName="Visão Noturna" BearerDescription="os que veem no escuro">
+      <description>
+                    <p>Você enxerga no escuro.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Phasing" DisplayName="Defasagem" BearerDescription="os que saem de fase">
+      <description>
+                    <p>Você pode atravessar objetos sólidos, fora de fase, por breves períodos.</p>
+                </description>
+      <leveltext>
+                    <statline Name="Duration" DisplayName="Duração" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Photosynthetic Skin" DisplayName="Pele Fotossintética" BearerDescription="os de pele verde">
+      <description>
+                    <p>Você se revigora absorvendo a luz do sol pela sua robusta pele verde.</p>
+                </description>
+      <leveltext>
+                    <p>Você pode tomar sol em vez de fazer uma refeição para ganhar um efeito metabólico especial por <stat Name="DurationDay" Unit="dia" />: +<stat Name="BonusRegen" /> no ritmo de cura natural e +<stat Name="BonusQuickness" /> de Rapidez</p>
+                    <p>Sob o sol, você acumula amido e lignina que pode usar como ingredientes nas refeições que cozinha (máx. <stat Name="StarchServings" Unit="dose" /> de cada).</p>
+                    <p>+<stat Name="BonusCamoflage" /> de DV enquanto ocupar o mesmo espaço que folhagens</p>
+                    <p>+200 de reputação com {{w|raízes}}, {{w|árvores}}, {{w|trepadeiras}} e {{w|o Consortium of Phyta}}</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Quills" DisplayName="Espinhos" BearerDescription="os espinhosos">
+      <description>
+                    <!-- description will be replaced with the Quill Blueprint VariantDescription if it has one. -->
+                    <p>Centenas de espinhos pontiagudos como agulhas cobrem seu corpo.</p>
+                </description>
+      <leveltext>
+                    <switch Name="LevelMatch">
+                        <case Value="true"><p><stat Name="MaxQuills" /> <stat Name="Quills" /></p></case>
+                        <default><p>+{{rules|80-120}} <stat Name="Quills" /></p></default>
+                    </switch>
+                    <p>Pode expelir 10% dos seus <stat Name="Quills" /> numa rajada ao seu redor (<gametext>=pv=<stat Name="QuillPen" /> =damage=<stat Name="QuillDamage" /></gametext>)</p>
+                    <p>Regenera <stat Name="Quills" /> a um ritmo aproximado de <stat Name="RegenRate" /> por rodada</p>
+                    <p>+<stat Name="AV" /> de AV enquanto você mantiver metade dos seus <stat Name="Quills" /> (+<stat Name="AVWithPenalty" /> de AV caso contrário)</p>
+                    <p>Criaturas que o atacam corpo a corpo podem se empalar nos seus <stat Name="Quills" />, quebrando cerca de 1% deles e refletindo 3% do dano por <stat Name="Quill" /> quebrado.</p>
+                    <p>Não pode usar armadura de corpo</p>
+                    <p>Imune aos seguintes de outras criaturas: <stat Name="Quills" /></p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Regeneration" DisplayName="Regeneração" BearerDescription="os que se regeneram">
+      <description>
+                    <p>Suas feridas saram muito depressa.</p>
+                </description>
+      <leveltext>
+                    <p>Seu ritmo de cura natural vale integralmente em combate.</p>
+                    <p>+<stat Name="RegenBonus" />% de aumento no ritmo de cura natural</p>
+                    <p><stat Name="RegenChance" />% de chance por rodada de regenerar um membro perdido</p>
+                    <switch Name="NoDecapitate">
+                        <case Value="false" />
+                        <default><p>{{rules|Você não pode ser decapitado.}}</p></default>
+                    </switch>
+                    <switch Name="LevelBelow5">
+                        <case Value="true"><p><stat Name="DebuffChance" />% de chance por rodada de remover ao acaso um {{rules|efeito físico negativo menor}}</p></case>
+                        <default><p><stat Name="DebuffChance" />% de chance por rodada de remover ao acaso um {{rules|efeito físico negativo}}</p></default>
+                    </switch>
+                </leveltext>
+    </mutation>
+    <mutation Name="Sleep Gas Generation" DisplayName="Geração de Gás Sonífero" BearerDescription="os que expelem gás sonífero">
+      <description>
+                    <p>Você libera uma rajada de <stat Name="GasName" /> ao seu redor.</p>
+                </description>
+      <leveltext>
+                    <p>Libera gás por <stat Name="Duration" /></p>
+                    <switch Name="LevelMatch">
+                        <case Value="raise"><p>{{rules|Aumenta: <stat Name="LevelEffectDescription" />}}</p></case>
+                        <case Value="lower"><p>{{rules|Diminui: <stat Name="LevelEffectDescription" />}}</p></case>
+                        <default />
+                    </switch>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Slime Glands" DisplayName="Glândulas de Gosma" BearerDescription="os cuspidores de gosma">
+      <description>
+                    <p>Você produz uma gosma viscosa que pode cuspir nas coisas.</p>
+                    <br />
+                    <p>Cobre uma área de gosma</p>
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <statline Name="Area" DisplayName="Área" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                    <p>Você pode andar sobre gosma sem escorregar.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Spinnerets" DisplayName="Fiandeiras" BearerDescription="os tecelões de teias">
+      <description>
+                    <p>Você pode tecer teias de seda pegajosa.</p>
+                </description>
+      <leveltext>
+                    <p>Enquanto tece, você deixa teias pelo caminho ao se mover.</p>
+                    <switch Name="LevelMatch">
+                        <case Value="true" />
+                        <default><p>{{rules|Teias mais resistentes}}</p></default>
+                    </switch>
+                    <statline Name="SpinDuration" DisplayName="Duração" Unit="movimento" />
+                    <saveline Name="MoveSave" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                    <p>Você é imune a ficar preso.</p>
+                    <p>+300 de reputação com {{w|aracnídeos}}</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Stinger (Confusing Venom)" DisplayName="Ferrão (Veneno Confusor)" BearerDescription="os de ferrão com veneno confusor">
+      <description>
+                    <p>Você tem uma cauda com um ferrão que injeta veneno <stat Name="VenomType" /> nos inimigos.</p>
+                </description>
+      <leveltext>
+                    <p>20% de chance de ferroar o oponente num ataque corpo a corpo (<gametext>=pv=<stat Name="StingerPen" /> =damage=<stat Name="StingerDamage" /></gametext>)</p>
+                    <p>O ferrão é uma lâmina longa e só penetra uma vez.</p>
+                    <p>Sempre ferroa numa investida ou estocada.</p>
+                    <p>O ferrão aplica veneno ao causar dano (só 20% de chance se o ferrão for sua arma principal).</p>
+                    <p>Pode usar a habilidade ativada Ferroar para golpear com o ferrão e acertar e penetrar automaticamente.</p>
+                    <statline Name="Cooldown" DisplayName="Recarga da ferroada" />
+                    <p>O veneno confunde os oponentes por <stat Name="Duration" /></p>
+                    <p>+200 de reputação com {{w|aracnídeos}}</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Stinger (Paralyzing Venom)" DisplayName="Ferrão (Veneno Paralisante)" BearerDescription="os de ferrão com veneno paralisante">
+      <description>
+                    <p>Você tem uma cauda com um ferrão que injeta veneno <stat Name="VenomType" /> nos inimigos.</p>
+                </description>
+      <leveltext>
+                    <p>20% de chance de ferroar o oponente num ataque corpo a corpo (<gametext>=pv=<stat Name="StingerPen" /> =damage=<stat Name="StingerDamage" /></gametext>)</p>
+                    <p>O ferrão é uma lâmina longa e só penetra uma vez.</p>
+                    <p>Sempre ferroa numa investida ou estocada.</p>
+                    <p>O ferrão aplica veneno ao causar dano (só 20% de chance se o ferrão for sua arma principal).</p>
+                    <p>Pode usar a habilidade ativada Ferroar para golpear com o ferrão e acertar e penetrar automaticamente.</p>
+                    <statline Name="Cooldown" DisplayName="Recarga da ferroada" />
+                    <p>O veneno paralisa os oponentes por <stat Name="Duration" /></p>
+                    <p>+200 de reputação com {{w|aracnídeos}}</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Stinger (Poisoning Venom)" DisplayName="Ferrão (Veneno Tóxico)" BearerDescription="os de ferrão com veneno tóxico">
+      <description>
+                    <p>Você tem uma cauda com um ferrão que injeta veneno <stat Name="VenomType" /> nos inimigos.</p>
+                </description>
+      <leveltext>
+                    <p>20% de chance de ferroar o oponente num ataque corpo a corpo <gametext>(=pv=<stat Name="StingerPen" /> =damage=<stat Name="StingerDamage" /></gametext>)</p>
+                    <p>O ferrão é uma lâmina longa e só penetra uma vez.</p>
+                    <p>Sempre ferroa numa investida ou estocada.</p>
+                    <p>O ferrão aplica veneno ao causar dano (só 20% de chance se o ferrão for sua arma principal).</p>
+                    <p>Pode usar a habilidade ativada Ferroar para golpear com o ferrão e acertar e penetrar automaticamente.</p>
+                    <statline Name="Cooldown" DisplayName="Recarga da ferroada" />
+                    <p>O veneno envenena os oponentes por <stat Name="Duration" /> (incremento de dano <stat Name="PoisonDamage" />)</p>
+                    <p>+200 de reputação com {{w|aracnídeos}}</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Thick Fur" DisplayName="Pelagem Espessa" BearerDescription="os de pelagem espessa">
+      <description>
+                    <p>Você é coberto por uma pelagem espessa que o protege das intempéries.</p>
+                    <p />
+                    <p>+5 de Resistência ao Calor</p>
+                    <p>+5 de Resistência ao Frio</p>
+                    <p>+100 de reputação com {{w|macacos}}, {{w|babuínos}}, {{w|ursos}} e {{w|hedonistas pastadores}}</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Triple-jointed" DisplayName="Articulações Triplas" BearerDescription="os de articulações triplas">
+      <description>
+                    <p>Suas articulações se esticam muito mais que o normal.</p>
+                </description>
+      <leveltext>
+                    <p>+<stat Name="Agility" /> de Agilidade</p>
+                    <p><stat Name="Chance" />% de chance de Disparada e perícias com pré-requisito de Agilidade não entrarem em recarga após o uso</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Two-headed" DisplayName="Bicéfalo" BearerDescription="os bicéfalos">
+      <description>
+                    <p>Você tem duas cabeças.</p>
+                </description>
+      <leveltext>
+                    <p>Ações mentais têm <stat Name="MentalActionDiscount" />% a menos de custo de ação</p>
+                    <p><stat Name="ShakeOff" />% de chance, de início e a cada rodada, de se livrar de um efeito de estado mental negativo</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Two-hearted" DisplayName="Dois Corações" BearerDescription="os de dois corações">
+      <description>
+                    <p>Você tem dois corações.</p>
+                </description>
+      <leveltext>
+                    <p>+<stat Name="Toughness" /> de Vigor</p>
+                    <p>Você pode correr em disparada <stat Name="SprintBonus" />% mais tempo.</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Wings" DisplayName="Asas" BearerDescription="os alados">
+      <description>
+                    <!-- Will be replaced with blueprints VariantDescription if it exists. -->
+                    <p>Você voa.</p>
+                </description>
+      <leveltext>
+                    <p>Você viaja no mapa-múndi com <stat Name="WorldMapTravelSpeed" />x a velocidade normal.</p>
+                    <p><stat Name="LostSaveBonus" />% a menos de chance de se perder</p>
+                    <p>Ao ar livre, você pode voar. Enquanto voa, não pode ser atingido corpo a corpo por criaturas no chão.</p>
+                    <p><stat Name="CrashChance" />% de chance de cair desajeitadamente no chão</p>
+                    <p><stat Name="SprintingMoveSpeedBonus" Filters="signed" />% de velocidade de movimento em disparada</p>
+                    <p>Você pode saltar <stat Name="JumpDistanceBonus" Unit="quadrado" /> mais longe.</p>
+                    <p>Você pode fazer investidas <stat Name="ChargeDistanceBonus" Unit="quadrado" /> mais longe.</p>
+                    <p>+300 de reputação com {{w|aves}} e {{w|mamíferos alados}}</p>
+                </leveltext>
+    </mutation>
+  </category>
+  <category Name="PhysicalDefects" DisplayName="{{R|Defeitos Físicos}}">
+    <mutation Name="Albino" DisplayName="Albino" BearerDescription="os albinos">
+      <description>
+                    <p>Sua pele, cabelos e olhos não têm pigmento.</p>
+                    <br />
+                    <p>À luz do dia, você regenera pontos de vida a um quinto do ritmo normal.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Amphibious" DisplayName="Anfíbio" BearerDescription="os anfíbios">
+      <description>
+                    <p>Sua pele precisa ser mantida úmida com água fresca.</p>
+                    <br />
+                    <p>Para matar a sede, você derrama água sobre si em vez de bebê-la.</p>
+                    <p>Você precisa de cerca de dois terços a mais de água que o normal.</p>
+                    <p>+100 de reputação com {{w|sapos}}</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Brittle Bones" DisplayName="Ossos Frágeis" BearerDescription="os de ossos frágeis">
+      <description>
+                    <p>Seus ossos são frágeis.</p>
+                    <br />
+                    <p>Você sofre 50% mais dano de ataques de impacto, quedas e outras fontes de dano por concussão.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Nerve Poppy" DisplayName="Nervos de Papoula" BearerDescription="os que não sentem dor">
+      <description>
+                    <p>Falta a você um senso de dor desenvolvido.</p>
+                    <br />
+                    <p>Você só conhece seu estado geral de saúde, não o número exato de pontos de vida.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Carnivorous" DisplayName="Carnívoro" BearerDescription="os carnívoros">
+      <description>
+                    <p>Você come exclusivamente carne.</p>
+                    <br />
+                    <p>Alimentos que não são carne não o saciam.</p>
+                    <p>Se comer alimento cru que não seja carne, há 50% de chance de você adoecer por 2 horas.</p>
+                    <p>Você não pode cozinhar com ingredientes de plantas ou fungos.</p>
+                    <p>Você não adoece ao comer carne crua.</p>
+                    <p>Você pode comer carne crua sem estar faminto.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Cold-Blooded" DisplayName="Sangue-Frio" BearerDescription="os de sangue frio">
+      <description>
+                    <p>Sua vitalidade depende da sua temperatura: em temperaturas mais altas, você fica mais vivaz; em temperaturas mais baixas, mais entorpecido.</p>
+                    <br />
+                    <p>Sua Rapidez base é reduzida em 10.</p>
+                    <p>Sua Rapidez aumenta conforme sua temperatura sobe e diminui conforme ela cai.</p>
+                    <p>+100 de reputação com {{w|répteis sem casco}}</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Electromagnetic Impulse" DisplayName="Impulso Eletromagnético" BearerDescription="os que não controlam os próprios pulsos eletromagnéticos">
+      <description>
+                    <p>Você libera pulsos eletromagnéticos involuntariamente, desativando robôs e artefatos ao seu redor.</p>
+                    <br />
+                    <p>Pequena chance, a cada rodada em combate, de você liberar um pulso eletromagnético de raio 3, desativando robôs e artefatos (inclusive os que você carrega) por 11-20 rodadas.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Hooks for Feet" DisplayName="Pés de Gancho" BearerDescription="os de pés de gancho">
+      <description>
+                    <!-- will be replaced by blueprint's VariantDescription property if it exists. -->
+                    <p>Você tem <stat Name="BlueprintName" /> no lugar dos pés.</p>
+                    <br />
+                    <p>Você não pode usar calçados.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Irritable Genome" DisplayName="Genoma Irritável" BearerDescription="os de genoma irritável">
+      <description>
+                    <p>Seu genoma é irritável e imprevisível.</p>
+                    <br />
+                    <p>Sempre que você gasta um ponto de mutação, o próximo ponto de mutação que ganhar será gasto ao acaso.</p>
+                    <p>Sempre que compra uma nova mutação, você recebe uma aleatória em vez de escolher entre três.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Myopic" DisplayName="Míope" BearerDescription="os míopes">
+      <description>
+                    <p>Você é míope.</p>
+                    <br />
+                    <p>Você só enxerga até um raio de 10.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Spontaneous Combustion" DisplayName="Combustão Espontânea" BearerDescription="os que entram em combustão espontânea">
+      <description>
+                    <p>Você irrompe em chamas espontaneamente.</p>
+                    <br />
+                    <p>Pequena chance, a cada rodada em combate, de você irromper em chamas espontaneamente.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Tonic Allergy" DisplayName="Alergia a Tônicos" BearerDescription="os alérgicos">
+      <description>
+                    <p>Você é alérgico a tônicos.</p>
+                    <br />
+                    <p>A chance de sua fisiologia mutante reagir mal a um tônico sobe para 33%.</p>
+                    <p>Se você reagir mal assim a um tônico de unguento ou de ubernostrum, o efeito adverso é sorteado entre os efeitos de outros tônicos. Você ainda se cura.</p>
+                </description>
+      <leveltext />
+    </mutation>
+  </category>
+  <category Name="Mental" DisplayName="{{G|Mutações Mentais}}">
+    <mutation Name="Beguiling" DisplayName="Sedução" BearerDescription="os sedutores" BiomeEpithet="encômio">
+      <description>
+                    <p>Você seduz uma criatura próxima para que o sirva com lealdade.</p>
+                </description>
+      <leveltext>
+                    <p>Ataque mental contra uma criatura com mente</p>
+                    <p>Rolagem de sucesso: {{rules|posto da mutação}} ou modificador de Ego (o que for maior) + nível do personagem + 1d8 contra MA do defensor + nível do personagem</p>
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <p>Criatura seduzida: +<stat Name="BonusHP" /> pontos de vida bônus</p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Burgeoning" DisplayName="Germinação" BearerDescription="os jardineiros psíquicos" BiomeAdjective="germinante">
+      <description>
+                    <p>Você faz plantas brotarem espontaneamente numa área próxima, atrapalhando seus inimigos.</p>
+                </description>
+      <leveltext>
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <p>Área: <stat Name="Area" /> + crescimento nos quadrados adjacentes</p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                    <switch Name="LevelMatch">
+                        <case Value="true" />
+                        <default><p>{{rules|Plantas invocadas mais poderosas}}</p></default>
+                    </switch>
+                    <p>+200 de reputação com {{w|o Consortium of Phyta}}</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Clairvoyance" DisplayName="Clarividência" BearerDescription="os clarividentes" BiomeEpithet="panóptico">
+      <description>Você enxerga por um instante uma área próxima.</description>
+      <leveltext>
+                    <statline Name="VisionRadius" DisplayName="Raio de visão" />
+                    <statline Name="VisionDuration" DisplayName="Duração da visão" Unit="rodada" />
+                    <statline Name="Cooldown" Unit="rodada" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Confusion" DisplayName="Confusão" BearerDescription="os enigmistas" BiomeEpithet="labirinto psíquico">
+      <description>Você confunde inimigos próximos.</description>
+      <leveltext>
+                    <p>As criaturas afetadas agem de modo semialeatório e recebem -<stat Name="Penalty" /> de penalidade nas habilidades mentais.</p>
+                    <statline Name="ConeAngle" DisplayName="Ângulo do cone" Unit="grau" />
+                    <statline Name="ConeLength" DisplayName="Comprimento do cone" />
+                    <statline Name="Duration" DisplayName="Duração" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Cryokinesis" DisplayName="Criocinese" BearerDescription="os criomantes" BiomeEpithet="prado de geada">
+      <description>Você resfria uma área próxima com a mente.</description>
+      <leveltext>
+                    <switch Name="LevelMatch">
+                        <case Value="true"><p>Resfria a área afetada ao longo de <stat Name="Duration" />, causando dano e congelando as coisas</p></case>
+                        <case Value="raise"><p>{{rules|Maior intensidade do resfriamento}}</p></case>
+                        <default><p>{{rules|Menor intensidade do resfriamento}}</p></default>
+                    </switch>
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <statline Name="Area" DisplayName="Área" />
+                    <statline Name="DamageRound1" DisplayName="Dano na rodada 1" />
+                    <statline Name="DamageRound2" DisplayName="Dano na rodada 2" />
+                    <statline Name="DamageRound3" DisplayName="Dano na rodada 3" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Disintegration" DisplayName="Desintegração" BearerDescription="os desintegradores" BiomeAdjective="em ressonância veloz">
+      <description>Você desintegra a matéria próxima.</description>
+      <leveltext>
+                    <statline Name="Area" DisplayName="Área" />
+                    <statline Name="DamageNonStructural" DisplayName="Dano a objetos não estruturais" />
+                    <statline Name="DamageStructural" DisplayName="Dano a objetos estruturais" />
+                    <p>Você fica exausto por 3 rodadas depois de usar este poder.</p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Domination" DisplayName="Dominação" BearerDescription="os que dominam a vontade alheia" BiomeEpithet="teatro de vontades">
+      <description>
+                    <p>Você garroteia a mente de uma criatura adjacente e controla as ações dela enquanto seu próprio corpo jaz adormecido.</p>
+                </description>
+      <leveltext>
+                    <p>Ataque mental contra criatura com mente</p>
+                    <p>Rolagem de sucesso: {{rules|posto da mutação}} ou modificador de Ego (o que for maior) + nível do personagem + 1d8 contra MA do defensor + nível do personagem</p>
+                    <p>Alcance: 1</p>
+                    <statline Name="Duration" DisplayName="Duração" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Ego Projection" DisplayName="Projeção do Ego" BearerDescription="os que projetam o ego no mundo físico" BiomeAdjective="psiquicamente refrativo">
+      <description>Pela pura força de vontade, você realiza proezas físicas assombrosas.</description>
+      <leveltext>
+                    <p>Aumenta um atributo físico numa quantidade igual ao dobro do seu bônus de Ego</p>
+                    <statline Name="Duration" DisplayName="Duração" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Force Bubble" DisplayName="Bolha de Força" BearerDescription="o povo-bolha" BiomeAdjective="borbulhante">
+      <description>Você gera um campo de força ao seu redor.</description>
+      <leveltext>
+                    <p>Cria um campo de força 3x3 centrado em você</p>
+                    <statline Name="Duration" DisplayName="Duração" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                    <p>Você pode disparar armas de projéteis através do campo de força.</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Force Wall" DisplayName="Muralha de Força" BearerDescription="os arquitetos de muralhas de força" BiomeEpithet="bastião de força">
+      <description>Você gera uma muralha de força que o protege dos inimigos.</description>
+      <leveltext>
+                    <p>Cria 9 quadrados contíguos de campo de força imóvel.</p>
+                    <statline Name="Duration" DisplayName="Duração" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                    <p>Você pode disparar armas de projéteis através do campo de força.</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Kindle" DisplayName="Atear" BearerDescription="os incendiários" BiomeAdjective="inflamado">
+      <description>
+                    <p>Você ateia um pequeno fogo com a mente.</p>
+                    <br />
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Light Manipulation" DisplayName="Manipulação da Luz" BearerDescription="os manipuladores da luz" BiomeAdjective="iluminado">
+      <description>
+                    <p>Você manipula a luz a seu favor.</p>
+                </description>
+      <leveltext>
+                    <p>Você produz luz ambiente num raio de <stat Name="Radius" />.</p>
+                    <p>Você pode concentrar a luz num feixe de laser, reduzindo temporariamente em 1 o raio da sua luz ambiente.</p>
+                    <statline Name="LaserDamageInc" DisplayName="Incremento de dano do laser" />
+                    <statline Name="LaserPen" DisplayName="Penetração do laser" />
+                    <p>A luz ambiente se recarrega à razão de 1 unidade a cada <stat Name="AmbientRegrowthDuration" Unit="rodada" /> até atingir o valor máximo.</p>
+                    <p><stat Name="ReflectChance" />% de chance de refletir dano baseado em luz</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Mass Mind" DisplayName="Mente Coletiva" BearerDescription="os que bebem da Mente Coletiva" BiomeEpithet="concílio das mentes">
+      <description>
+                    <p>Você bebe da mente agregada e rouba poder de outros espers.</p>
+                </description>
+      <leveltext>
+                    <p>Renova todas as mutações mentais</p>
+                    <statline Name="CooldownNoWillpower" DisplayName="Recarga" Unit="rodada" />
+                    <p>A recarga não é afetada pela Vontade.</p>
+                    <p>Cada uso atrai um pouco mais a atenção de intrusos psíquicos.</p>
+                    <switch Name="LevelMatch">
+                        <case Value="true"><p>Pequena chance, a cada rodada, de outro esper roubar seus poderes</p></case>
+                        <default><p>{{rules|Menor chance de outro esper roubar seus poderes}}</p></default>
+                    </switch>
+                    <p>-200 de reputação com {{w|os Buscadores do Caminho Cego}}</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Mental Mirror" DisplayName="Espelho Mental" BearerDescription="os de mente refletora" BiomeEpithet="estepe-espelho">
+      <description>
+                    <p>Você devolve ataques mentais a quem os lançou.</p>
+                </description>
+      <leveltext>
+                    <p>Quando você sofre um ataque mental com Espelho Mental fora de recarga, ganha +<stat Name="BonusMA" /> de Armadura Mental (MA).</p>
+                    <p>Se o ataque então não penetrar sua MA, ele é refletido de volta para o atacante.</p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Precognition" DisplayName="Precognição" BearerDescription="os prescientes" BiomeEpithet="sítio futuro">
+      <description>
+                    <p>Você espia seu futuro próximo.</p>
+                </description>
+      <leveltext>
+                    <p>Você pode ativar este poder e depois reverter ao momento em que o ativou.</p>
+                    <p>Duração entre o uso e a reversão: <stat Name="Duration" /></p>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Psychometry" DisplayName="Psicometria" BearerDescription="os psicometricamente sensíveis" BiomeAdjective="retrocognato">
+      <description>
+                    <p>Você lê a história dos artefatos tocando-os, aprendendo o que fazem e como foram feitos.</p>
+                </description>
+      <leveltext>
+                    <p>Identifica sem erro artefatos até o nível de complexidade <stat Name="IdentifyComplexity" />.</p>
+                    <p>Aprende a construir artefatos identificados até o nível de complexidade <stat Name="ConstructComplexity" /> (é preciso ter a técnica de Funileiro adequada).</p>
+                    <p>Você pode abrir portas de segurança e usar alguns dispositivos protegidos tocando-os.</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Pyrokinesis" DisplayName="Pirocinese" BearerDescription="os piromantes" BiomeEpithet="prado de chamas">
+      <description>
+                    <p>Você aquece uma área próxima com a mente.</p>
+                </description>
+      <leveltext>
+                    <switch Name="LevelMatch">
+                        <case Value="true"><p>Torra a área afetada ao longo de 3 rodadas</p></case>
+                        <case Value="raise"><p>{{rules|Maior intensidade do aquecimento}}</p></case>
+                        <default><p>{{rules|Menor intensidade do aquecimento}}</p></default>
+                    </switch>
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <statline Name="Area" DisplayName="Área" />
+                    <statline Name="DamageRound1" DisplayName="Dano na rodada 1" />
+                    <statline Name="DamageRound2" DisplayName="Dano na rodada 2" />
+                    <statline Name="DamageRound3" DisplayName="Dano na rodada 3" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Sense Psychic" DisplayName="Sentir Psíquicos" BearerDescription="os psiquicamente sensíveis" BiomeAdjective="desnudo">
+      <description>
+                    <p>Você sente outros mutantes mentais através do éter psíquico.</p>
+                    <br />
+                    <p>Você detecta a presença de inimigos psíquicos num raio de <stat Name="Radius" />.</p>
+                    <p>Há uma chance de você identificar os inimigos detectados.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Spacetime Vortex" DisplayName="Vórtice Espaço-Temporal" BearerDescription="os dobradores do espaço" BiomeAdjective="distorcido">
+      <description>
+                    <p>Você rasga o espaço-tempo, lançando as coisas próximas a toda velocidade por um rombo no tecido cósmico.</p>
+                </description>
+      <leveltext>
+                    <p>Invoca um vórtice que engole tudo em seu caminho.</p>
+                    <statline Name="BonusDuration" DisplayName="Duração bônus" Unit="rodada" HideValue="0" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                    <p>Você pode entrar no vórtice para se teletransportar a um local aleatório de Qud.</p>
+                    <p>+200 de reputação com {{w|seres altamente entrópicos}}</p>
+                </leveltext>
+    </mutation>
+    <mutation Name="Stunning Force" DisplayName="Força Atordoante" BearerDescription="os telecinéticos" BiomeAdjective="telecinético">
+      <description>
+                    <p>Você invoca uma força concussiva numa área próxima, arremessando os inimigos para trás e atordoando-os.</p>
+                </description>
+      <leveltext>
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <statline Name="Area" DisplayName="Área" />
+                    <switch Name="LevelMatch">
+                        <case Value="true"><p>As criaturas são empurradas para longe do centro da explosão, atordoadas e sofrem dano de esmagamento em até 3 incrementos.</p></case>
+                        <default><p>{{rules|Maior dificuldade do teste contra atordoamento}}</p></default>
+                    </switch>
+                    <statline Name="DamageIncrement" DisplayName="Incremento de dano" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Sunder Mind" DisplayName="Estilhaçar Mente" BearerDescription="os estilhaçadores de mentes" BiomeEpithet="cemitério psíquico">
+      <description>
+                    <p>Você estilhaça a mente de um inimigo, deixando-o cambaleante de dor.</p>
+                </description>
+      <leveltext>
+                    <p>Por até 10 rodadas, você trava combate psíquico com um oponente, causando dano a cada rodada.</p>
+                    <p>Qualquer ação que não seja passar o turno rompe a conexão.</p>
+                    <p>A cada rodada você faz um ataque mental contra a Armadura Mental (MA).</p>
+                    <statline Name="DamageIncrement" DisplayName="Incremento de dano" />
+                    <p>Após a décima rodada, você causa dano bônus igual ao total de dano causado até então.</p>
+                    <statline Name="Range" DisplayName="Alcance" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Syphon Vim" DisplayName="Sifonar Vitalidade" BearerDescription="as sanguessugas de vida" BiomeEpithet="campo de matança">
+      <description>
+                    <p>Você se liga a uma criatura orgânica próxima e suga a força vital dela.</p>
+                </description>
+      <leveltext>
+                    <p>Ataque mental contra uma criatura orgânica</p>
+                    <p>Drena <stat Name="HP" Unit="HP" /> por rodada</p>
+                    <p>O alvo faz um teste mental a cada rodada para resistir ao dano</p>
+                    <statline Name="Duration" DisplayName="Duração" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Telepathy" DisplayName="Telepatia" BearerDescription="os telepatas" BiomeAdjective="telepático">
+      <description>
+                    <p>Você pode se comunicar com os outros através do éter psíquico.</p>
+                    <br />
+                    <p>Converse com qualquer um à vista</p>
+                    <p>Você leva bem menos tempo para dar ordens aos companheiros</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Teleportation" DisplayName="Teletransporte" BearerDescription="os teletransportadores" BiomeEpithet="carste espaço-temporal">
+      <description>
+                    <p>Você se teletransporta para um local próximo.</p>
+                </description>
+      <leveltext>
+                    <p>Teletransporta-se para um local aleatório dentro de uma área designada.</p>
+                    <statline Name="UncertaintyRadius" DisplayName="Raio de incerteza" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Teleport Other" DisplayName="Teletransportar Outro" BearerDescription="os que teletransportam os outros" BiomeEpithet="ermida">
+      <description>
+                    <p>Você teletransporta uma criatura adjacente para um local próximo aleatório.</p>
+                </description>
+      <leveltext>
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Time Dilation" DisplayName="Dilatação Temporal" BearerDescription="os dilatadores do tempo" BiomeEpithet="prisma temporal">
+      <description>
+                    <p>Você distorce o tempo ao seu redor para retardar os inimigos.</p>
+                </description>
+      <leveltext>
+                    <p>Criaturas a até <stat Name="Range" /> quadrados ficam mais lentas conforme a proximidade de você.</p>
+                    <p>Distância 1: as criaturas recebem <stat Name="QuicknessPenalty1" />% de penalidade de Rapidez</p>
+                    <p>Distância 4: as criaturas recebem <stat Name="QuicknessPenalty4" />% de penalidade de Rapidez</p>
+                    <p>Distância 7: as criaturas recebem <stat Name="QuicknessPenalty7" />% de penalidade de Rapidez</p>
+                    <statline Name="Duration" DisplayName="Duração" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+    <mutation Name="Temporal Fugue" DisplayName="Fuga Temporal" BearerDescription="os fugitivos temporais" BiomeEpithet="núcleo espaço-temporal">
+      <description>
+                    <p>Você vai e volta rapidamente no tempo, criando várias cópias de si mesmo.</p>
+                </description>
+      <leveltext>
+                    <statline Name="Duration" DisplayName="Duração" />
+                    <statline Name="Copies" DisplayName="Cópias" />
+                    <statline Name="Cooldown" DisplayName="Recarga" />
+                </leveltext>
+    </mutation>
+  </category>
+  <category Name="MentalDefects" DisplayName="{{R|Defeitos Mentais}}">
+    <mutation Name="Amnesia" DisplayName="Amnésia" BearerDescription="os que não conseguem se lembrar" BiomeAdjective="sem passado">
+      <description>
+                    <p>Você esquece coisas e lugares.</p>
+                    <br />
+                    <p>Sempre que você descobre um segredo novo, há uma pequena chance de esquecer um segredo.</p>
+                    <p>Sempre que volta a um mapa já visitado, há uma pequena chance de esquecer a disposição dele.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Blinking Tic" DisplayName="Tique de Piscar" BearerDescription="os teletransportadores compulsivos" BiomeAdjective="piscante">
+      <description>
+                    <p>Você se teletransporta de um lado para outro sem controle.</p>
+                    <br />
+                    <p>Pequena chance, a cada rodada em combate, de você se teletransportar ao acaso para um local próximo.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Dystechnia" DisplayName="Distecnia" BearerDescription="os que se atrapalham com a complexidade tecnológica" BiomeAdjective="regressivo">
+      <description>
+                    <p>Você se atrapalha com a complexidade tecnológica.</p>
+                    <br />
+                    <p>Você é muito pior ao examinar artefatos.</p>
+                    <p>Ninguém pode identificar artefatos para você, porque você não entende as explicações.</p>
+                    <p>Quando você falha feio ao examinar um artefato, ele explode.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Evil Twin" DisplayName="Gêmeo Maligno" BearerDescription="os que têm sósias" BiomeEpithet="concílio de si">
+      <description>
+                    <p>Movida por algum impulso insondável, uma versão paralela de você viaja pelo espaço e pelo tempo para destruí-lo.</p>
+                    <br />
+                    <p>Cada vez que você chega a um local novo, há uma pequena chance de seu gêmeo maligno tê-lo rastreado até ali e tentar matá-lo.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Narcolepsy" DisplayName="Narcolepsia" BearerDescription="os narcolépticos" BiomeAdjective="sonolento">
+      <description>
+                    <p>Você adormece involuntariamente de vez em quando.</p>
+                    <br />
+                    <p>Pequena chance, a cada rodada em combate, de você adormecer por 20-29 rodadas.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Psionic Migraines" DisplayName="Enxaquecas Psiônicas" BearerDescription="os que sofrem de enxaquecas psiônicas" BiomeAdjective="estridente">
+      <description>
+                    <p>Você sofre de fortes enxaquecas psiônicas que deixam sua cabeça extremamente sensível.</p>
+                    <br />
+                    <p>Você não pode usar chapéus nem elmos.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Quantum Jitters" DisplayName="Tremedeira Quântica" BearerDescription="os quanticamente incertos" BiomeAdjective="trêmulo">
+      <description>
+                    <p>Seus atos de vontade às vezes amassam o espaço-tempo.</p>
+                    <br />
+                    <p>Sempre que você usa uma habilidade ativada, há uma pequena chance de seu foco escapar e você amassar o espaço-tempo na região, fazendo surgir 1-2 vórtices espaço-temporais. Essa chance aumenta quanto mais tempo você passa sem usar uma habilidade ativada.</p>
+                </description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Socially Repugnant" DisplayName="Socialmente Repugnante" BearerDescription="os socialmente repugnantes" BiomeEpithet="concílio dos desgraçados">
+      <description>
+                    <p>Os outros têm dificuldade em tolerá-lo em situações sociais.</p>
+                    <br />
+                    <p>-50 de reputação com todas as facções</p>
+                </description>
+      <leveltext />
+    </mutation>
+  </category>
+</mutations>

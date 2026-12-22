@@ -1,0 +1,1159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings Lang="pt-BR" Encoding="utf-8">
+  <string Context="Conversation Argyve.WhoBarathrumites.EndChoice.Text" ID="I must think on this.">
+Preciso pensar nisso.
+  </string>
+  <string Context="Conversation Argyve.WhoBarathrumites.EndChoice2.Text" ID="Farewell, Argyve.">
+Adeus, Argyve.
+  </string>
+  <string Context="Conversation Argyve.CanticleAccept1.Text" ID="Splendid! Perfect! Let me record the signal to disk, which you'll need to guard with your life, I'm afraid.&#10;&#10;I'll rig up a droid scrambler for you, too. You see, the Barathrumites have programmed a troupe of waydroids to guard the approach to Grit Gate. With the scrambler, you'll needn't worry about them. Wait there.">
+Esplêndido! Perfeito! Deixe-me gravar o sinal em disco, que você terá de guardar com a própria vida, receio.
+
+Também vou montar um embaralhador de droides para você. Veja, os Barathrumites programaram uma trupe de viadroides para vigiar a aproximação de Grit Gate. Com o embaralhador, você não precisará se preocupar com eles. Espere aí.
+  </string>
+  <string Context="Conversation Argyve.CanticleAccept2.Text" ID="{{emote|*Argyve mumbles to himself for several minutes.*}}">
+{{emote|*Argyve resmunga sozinho por vários minutos.*}}
+  </string>
+  <string Context="Conversation Argyve.CanticleAccept3.Text" ID="Here you are. Now, go! Off with you! May you live long enough to do my bidding. Away, away!">
+Aqui está. Agora, vá! Fora daqui! Que você viva o bastante para cumprir minhas ordens. Andando, andando!
+  </string>
+  <string Context="Conversation Argyve.CanticleAccept3.EndChoice.Text" ID="Farewell, Argyve.">
+Adeus, Argyve.
+  </string>
+  <string Context="Conversation Argyve.StartFinishedCanticle.Text" ID="{{emote|*Argyve gives a curt nod and extended cock of an eyebrow.*}}&#10;&#10;Apprentice.&#10;&#10;{{emote|*Argyve returns to his tasks.*}}">
+{{emote|*Argyve dá um aceno seco e ergue demoradamente uma sobrancelha.*}}
+
+Aprendiz.
+
+{{emote|*Argyve volta às suas tarefas.*}}
+  </string>
+  <string Context="Conversation Argyve.StartFinishedCanticle.GolgothaChoice.Text" ID="The Barathrumites say I must plumb a cave called Golgotha before joining them.">
+Os Barathrumites dizem que preciso explorar uma caverna chamada Golgotha antes de me juntar a eles.
+  </string>
+  <string Context="Conversation Argyve.StartFinishedCanticle.RankUpChoice.Text" ID="Argyve, I am no apprentice. The Barathrumites call me =factionaddress:Barathrumites= now.">
+Argyve, não sou aprendiz. Os Barathrumites agora me chamam de =factionaddress:Barathrumites=.
+  </string>
+  <string Context="Conversation Argyve.StartFinishedCanticle.AskAfterChoice.Text" ID="Need anything, Argyve?">
+Precisa de algo, Argyve?
+  </string>
+  <string Context="Conversation Argyve.StartFinishedCanticle.EndChoice.Text" ID="Farewell, Argyve.">
+Adeus, Argyve.
+  </string>
+  <string Context="Conversation Argyve.StartCanticleActive.Text" ID="My apprentice! What?">
+Meu aprendiz! O quê?
+  </string>
+  <string Context="Conversation Argyve.StartCanticleActive.WhoBarathrumitesChoice.Text" ID="Who are the Barathrumites again?">
+Quem são mesmo os Barathrumites?
+  </string>
+  <string Context="Conversation Argyve.Golgotha.Text" ID="Do they? Yes, yes, Otho might. Hmm.&#10;&#10;{{emote|*Argyve pauses for an uncomfortably long time.*}}&#10;&#10;Well.&#10;&#10;{{emote|*Another pause, this one even more long and uncomfortable than the last*}}&#10;&#10;Good luck!">
+Dizem? Sim, sim, o Otho diria. Hmm.
+
+{{emote|*Argyve faz uma pausa desconfortavelmente longa.*}}
+
+Bem.
+
+{{emote|*Outra pausa, esta ainda mais longa e desconfortável que a anterior*}}
+
+Boa sorte!
+  </string>
+  <string Context="Conversation Argyve.RankUp.Text" ID="Did they, now? Well you're not MY =factionaddress:Barathrumites=!&#10;&#10;Grit Gate is not Joppa, you pridesome solder-nail, and in this house you are apprentice still.&#10;&#10;Now, what did you want? Be quick!">
+Chamam, é? Pois você não é MEU =factionaddress:Barathrumites=!
+
+Grit Gate não é Joppa, seu prego de solda presunçoso, e nesta casa você ainda é aprendiz.
+
+Agora, o que queria? Seja rápido!
+  </string>
+  <string Context="Conversation Argyve.AskAfter.Text" ID="-what?&#10;&#10;No, no, I'm far too engrossed to see to your curiosity. I'm sure the Barathrumites have something for you to do.">
+-o quê?
+
+Não, não, estou absorto demais para atender à sua curiosidade. Tenho certeza de que os Barathrumites têm algo para você fazer.
+  </string>
+  <string Context="Conversation Otho.Start.Text" ID="Welcome to Grit Gate. I am Otho, Barathrum's steward. I apologize for the manner of our introduction, but we must take precautions. Qud is a very unforgiving place.&#10;&#10;You demonstrate tremendous promise to have returned from Golgotha with such inexperience. Take this firearm as your reward. It bears the mark of our finest gunsmith, Sparafucile. Take this bracelet, as well.&#10;&#10;Return when you are ready to discuss the signal.">
+Bem-vindo a Grit Gate. Sou Otho, o intendente de Barathrum. Peço desculpas pela forma da nossa apresentação, mas precisamos tomar precauções. Qud é um lugar muito implacável.
+
+Você demonstra uma promessa tremenda por ter voltado de Golgotha com tão pouca experiência. Tome esta arma de fogo como recompensa. Ela traz a marca do nosso melhor armeiro, Sparafucile. Tome também este bracelete.
+
+Volte quando estiver pronto para discutir o sinal.
+  </string>
+  <string Context="Conversation Otho.Start.EndChoice2.Text" ID="Thank you. I will return.">
+Obrigado. Voltarei.
+  </string>
+  <string Context="Conversation Otho.Start2.Text" ID="Welcome to Grit Gate. I am Otho, Barathrum's steward. I apologize for the manner of our introduction, but we must take precautions. Qud is a very unforgiving place.&#10;&#10;I am pleased to see that you've returned with the waydroid, though you still know little of the dangers you bear. Take this firearm as your reward. It bears the mark of our finest gunsmith, Sparafucile.&#10;&#10;Return when you are ready to discuss the signal.">
+Bem-vindo a Grit Gate. Sou Otho, o intendente de Barathrum. Peço desculpas pela forma da nossa apresentação, mas precisamos tomar precauções. Qud é um lugar muito implacável.
+
+Fico satisfeito de ver que você voltou com o viadroide, embora ainda saiba pouco dos perigos que carrega. Tome esta arma de fogo como recompensa. Ela traz a marca do nosso melhor armeiro, Sparafucile.
+
+Volte quando estiver pronto para discutir o sinal.
+  </string>
+  <string Context="Conversation Otho.Start2.EndChoice.Text" ID="Thank you. I will return.">
+Obrigado. Voltarei.
+  </string>
+  <string Context="Conversation Otho.Start3.Text" ID="Welcome to Grit Gate. I am Otho, Barathrum's steward. I apologize for the manner of our introduction, but we must take precautions. Qud is a very unforgiving place.&#10;&#10;You are worthy to study with us. Take these.&#10;&#10;Return when you are ready to discuss the signal.">
+Bem-vindo a Grit Gate. Sou Otho, o intendente de Barathrum. Peço desculpas pela forma da nossa apresentação, mas precisamos tomar precauções. Qud é um lugar muito implacável.
+
+Você é digno de estudar conosco. Tome isto.
+
+Volte quando estiver pronto para discutir o sinal.
+  </string>
+  <string Context="Conversation Otho.Start3.EndChoice.Text" ID="Thank you. I will return.">
+Obrigado. Voltarei.
+  </string>
+  <string Context="Conversation Otho.Start4.Text" ID="It takes more than a willing spirit to be trusted here, wayfarer.&#10;&#10;Prove your worth and bring us a waydroid, and we will have more to speak of.">
+É preciso mais que um espírito disposto para merecer confiança aqui, viajante.
+
+Prove seu valor e nos traga um viadroide, e teremos mais o que conversar.
+  </string>
+  <string Context="Conversation Otho.Start5.Text" ID="Are you ready to discuss the signal?">
+Está pronto para discutir o sinal?
+  </string>
+  <string Context="Conversation Otho.Start5.SignalChoice.Text" ID="Yes.">
+Sim.
+  </string>
+  <string Context="Conversation Otho.Start5.EndChoice.Text" ID="No.">
+Não.
+  </string>
+  <string Context="Conversation Otho.Signal.Text" ID="The signal is a repeat transmission being broadcast from an unknown source. =V0tinkeraddendum= One of our tinkers, {{m|Q Girl}}, discovered it while rigging a long wave detector. Unfortunately, it's encrypted, and we do not have the means here to decrypt it. You may be of some help in this matter, however.&#10;&#10;We've long known the location of a fully functioning {{W|baetyl}} within the bowels of the great hall {{C|Bethesda Susa}}. The Mechanimists have consecrated the site around it and built a temple there. Q Girl claims to have developed a means to decrypt the signal, but she needs the computing power of the baetyl. If you can infiltrate the Mechanimist compound, you may be able to engage the baetyl and decode the signal.">
+O sinal é uma transmissão repetida, emitida de uma fonte desconhecida. =V0tinkeraddendum= Uma das nossas funileiras, {{m|Q Girl}}, o descobriu enquanto montava um detector de ondas longas. Infelizmente, está criptografado, e não temos aqui os meios para decifrá-lo. Você talvez possa ajudar nisso, porém.
+
+Há muito sabemos da localização de um {{W|betilo}} em pleno funcionamento nas entranhas do grande salão {{C|Bethesda Susa}}. Os Mecanimistas consagraram o local à sua volta e ergueram ali um templo. Q Girl afirma ter desenvolvido um meio de decifrar o sinal, mas precisa do poder de computação do betilo. Se você conseguir se infiltrar no complexo dos Mecanimistas, talvez consiga acionar o betilo e decodificar o sinal.
+  </string>
+  <string Context="Conversation Otho.Signal.Baetyl?Choice.Text" ID="What is a baetyl?">
+O que é um betilo?
+  </string>
+  <string Context="Conversation Otho.Baetyl?.Text" ID="They are antique stones located in certain places deep within the caverns of Qud. We believe they are some sort of hyper-advanced machines built by the Eaters. Often one claims to possess a sentience of its own. However, most of them have gone haywire in the eons since their creation; it is rare indeed to discover one whose circuitry is wholly uncorroded.&#10;&#10;The Mechanimists worship this one as an idol, and they will protect it at all costs. You will need to find a way through their host to the baetyl itself.&#10;&#10;Do you believe you can accomplish this task?">
+São pedras antigas situadas em certos lugares no fundo das cavernas de Qud. Cremos que sejam algum tipo de máquina hiperavançada construída pelos Devoradores. Muitas vezes uma delas afirma possuir senciência própria. Porém, a maioria enlouqueceu nos éons desde sua criação; é raro de fato achar uma cujos circuitos estejam inteiramente sem corrosão.
+
+Os Mecanimistas adoram esta como um ídolo, e a protegerão a qualquer custo. Você precisará achar um caminho através da hoste deles até o próprio betilo.
+
+Acredita que pode cumprir esta tarefa?
+  </string>
+  <string Context="Conversation Otho.Baetyl?.Bethesda1Choice.Text" ID="Yes, I do.">
+Sim, acredito.
+  </string>
+  <string Context="Conversation Otho.Baetyl?.EndChoice.Text" ID="I must think on this task.">
+Preciso pensar nesta tarefa.
+  </string>
+  <string Context="Conversation Otho.Bethesda1.Text" ID="Good, =factionaddress:Barathrumites=. Speak to {{m|Q Girl}} in the workshop. She'll encode her instructions for the baetyl onto a copy of the disk.&#10;&#10;There's one more thing. The baetyl is located beneath the ancient cryobarrios of the Eaters. Time has worked to erode the mechanisms that contain their cryogenic mist. That freezing vapor billows out of the chambers freely now, cooling the entire cavern. You will want to procure warm clothing to protect =player.reflexive=.&#10;&#10;The spoils of the Mechanimists are yours to keep. Remember, =factionaddress:Barathrumites=, Barathrum will look kindly upon your service.">
+Bom, =factionaddress:Barathrumites=. Fale com {{m|Q Girl}} na oficina. Ela gravará as instruções para o betilo numa cópia do disco.
+
+Há mais uma coisa. O betilo fica sob os antigos criobairros dos Devoradores. O tempo corroeu os mecanismos que continham a névoa criogênica deles. Esse vapor congelante agora escorre livremente das câmaras e resfria toda a caverna. Convém conseguir roupas quentes para proteger =player.reflexive=.
+
+Os despojos dos Mecanimistas são seus. Lembre-se, =factionaddress:Barathrumites=, Barathrum verá seu serviço com bons olhos.
+  </string>
+  <string Context="Conversation Otho.Bethesda1.EndChoice.Text" ID="I will return with the data, Steward.">
+Voltarei com os dados, Intendente.
+  </string>
+  <string Context="Conversation Otho.Start6.Text" ID="Luck be with you in the lair of Bethsaida, =factionaddress:Barathrumites=.">
+Que a sorte o acompanhe no covil de Bethsaida, =factionaddress:Barathrumites=.
+  </string>
+  <string Context="Conversation Otho.Start6.EndChoice.Text" ID="I will return with the data, Steward.">
+Voltarei com os dados, Intendente.
+  </string>
+  <string Context="Conversation Otho.Start7.Text" ID="You return. Have you succeeded in decoding the signal?">
+Você voltou. Conseguiu decodificar o sinal?
+  </string>
+  <string Context="Conversation Otho.Start7.PresentTheDiskChoice.Text" ID="Yes.">
+Sim.
+  </string>
+  <string Context="Conversation Otho.PresentTheDisk.Text" ID="Well done, =factionaddress:Barathrumites=. Present the disk.">
+Muito bem, =factionaddress:Barathrumites=. Apresente o disco.
+  </string>
+  <string Context="Conversation Otho.PresentTheDisk.InterpretSignalChoice.Text" ID="[Give Otho the disk]">
+[Entregar o disco a Otho]
+  </string>
+  <string Context="Conversation Otho.InterpretSignal.Text" ID="I must bring the decoded signal to Barathrum immediately. Return in a few hours. By then I'll have discussed our next course of action with Barathrum and will have further instructions for you.">
+Preciso levar o sinal decodificado a Barathrum imediatamente. Volte em algumas horas. Até lá terei discutido com Barathrum nosso próximo passo e terei mais instruções para você.
+  </string>
+  <string Context="Conversation Otho.InterpretSignal.EndChoice.Text" ID="As you say, steward.">
+Como quiser, intendente.
+  </string>
+  <string Context="Conversation Otho.Start8.Text" ID="=factionaddress:Barathrumites|capitalize=, I have no further instructions for you yet. Return soon.">
+=factionaddress:Barathrumites|capitalize=, ainda não tenho mais instruções para você. Volte logo.
+  </string>
+  <string Context="Conversation Otho.Start8.EndChoice.Text" ID="As you say, steward.">
+Como quiser, intendente.
+  </string>
+  <string Context="Conversation Otho.Start9.Text" ID="=name=, I've brought the decoded signal to Barathrum, and he's finished musing on it. We have fresh instructions for you, =factionaddress:Barathrumites=. Are you ready to hear them?">
+=name=, levei o sinal decodificado a Barathrum, e ele terminou de meditar sobre ele. Temos instruções novas para você, =factionaddress:Barathrumites=. Está pronto para ouvi-las?
+  </string>
+  <string Context="Conversation Otho.Start9.OverripeChoice.Text" ID="Yes.">
+Sim.
+  </string>
+  <string Context="Conversation Otho.Overripe.Text" ID="Barathrum needs you for an undertaking of great importance. You must journey to {{C|Omonporch}} far to the north. There the Spindle stretches from earth to sky. Unfortunately, a troublesome merchant from the Consortium of Phyta has relocated there and declared xerself Earl of Omonporch. We need you to broker a deal so that we may lease control of the Spindle. Failing that, you'll need to dispose of the self-appointed Earl.&#10;&#10;Be careful on your approach to Omonporch, =factionaddress:Barathrumites=. So far east into the reaches of Qud, the Putus Templar lie in wait.">
+Barathrum precisa de você para um empreendimento de grande importância. Você deve viajar até {{C|Omonporch}}, bem ao norte. Lá o Fuso se estende da terra ao céu. Infelizmente, um mercador problemático do Consórcio de Phyta se mudou para lá e se autoproclamou Conde de Omonporch. Precisamos que você negocie um acordo para que possamos arrendar o controle do Fuso. Não sendo possível, você terá de se livrar do Conde autonomeado.
+
+Tenha cuidado na aproximação de Omonporch, =factionaddress:Barathrumites=. Tão a leste nos confins de Qud, os Putus Templar estão à espreita.
+  </string>
+  <string Context="Conversation Otho.Overripe.Ripe1Choice.Text" ID="Who are the Putus Templar?">
+Quem são os Putus Templar?
+  </string>
+  <string Context="Conversation Otho.Overripe.Ripe2Choice.Text" ID="What is the purpose of this?">
+Qual é o propósito disto?
+  </string>
+  <string Context="Conversation Otho.Overripe.EndChoice.Text" ID="I will secure the Spindle for Barathrum.">
+Garantirei o Fuso para Barathrum.
+  </string>
+  <string Context="Conversation Otho.Overripe.EndChoice2.Text" ID="I must think on this task.">
+Preciso pensar nesta tarefa.
+  </string>
+  <string Context="Conversation Otho.Ripe1.Text" ID="The Putus Templar, or the Sons and Daughters, as they call themselves, are an order of knights who claim descendancy from the Eaters, the ancient folk who wrought the chrome halls of Qud. Beware them, for while they despise all mutants, they harbor a special malice for Barathrum.&#10;&#10;Take care that you do not find =player.reflexive= inside one of their slave pens.">
+Os Putus Templar, ou os Filhos e Filhas, como eles se chamam, são uma ordem de cavaleiros que afirmam descender dos Devoradores, o povo antigo que forjou os salões de cromo de Qud. Cuidado com eles: embora desprezem todos os mutantes, nutrem uma malícia especial por Barathrum.
+
+Cuide para não se encontrar =player.reflexive= num dos currais de escravos deles.
+  </string>
+  <string Context="Conversation Otho.Ripe1.Ripe2Choice.Text" ID="What is the purpose of this?">
+Qual é o propósito disto?
+  </string>
+  <string Context="Conversation Otho.Ripe1.EndChoice.Text" ID="I will secure the Spindle for Barathrum.">
+Garantirei o Fuso para Barathrum.
+  </string>
+  <string Context="Conversation Otho.Ripe1.EndChoice2.Text" ID="I must think on this task.">
+Preciso pensar nesta tarefa.
+  </string>
+  <string Context="Conversation Otho.Ripe2.Text" ID="That will be revealed to you in due time.&#10;&#10;Do not forget your place, =factionaddress:Barathrumites=.">
+Isso lhe será revelado no devido tempo.
+
+Não se esqueça do seu lugar, =factionaddress:Barathrumites=.
+  </string>
+  <string Context="Conversation Otho.Ripe2.Ripe1Choice.Text" ID="Who are the Putus Templar?">
+Quem são os Putus Templar?
+  </string>
+  <string Context="Conversation Otho.Ripe2.EndChoice.Text" ID="I will secure the Spindle for Barathrum.">
+Garantirei o Fuso para Barathrum.
+  </string>
+  <string Context="Conversation Otho.Ripe2.EndChoice2.Text" ID="I must think on this task.">
+Preciso pensar nesta tarefa.
+  </string>
+  <string Context="Conversation Otho.Start10.Text" ID="It's as I feared, =name=. Grit Gate is being assailed. The Putus Templar must have followed you back from Omonporch.&#10;&#10;Let us use the precious little time we have before they arrive to prepare our defenses.">
+É como eu temia, =name=. Grit Gate está sendo atacada. Os Putus Templar devem ter seguido você desde Omonporch.
+
+Usemos o pouco e precioso tempo que temos antes que cheguem para preparar nossas defesas.
+  </string>
+  <string Context="Conversation Otho.Start10.BeginCallToArmsChoice.Text" ID="What can I do?">
+O que posso fazer?
+  </string>
+  <string Context="Conversation Otho.Start11.Text" ID="Go to the mainframe room and scan the shale surrounding Grit Gate for anomalies. Now, =name=!">
+Vá à sala do mainframe e escaneie o xisto em volta de Grit Gate em busca de anomalias. Agora, =name=!
+  </string>
+  <string Context="Conversation Otho.Start11.EndChoice.Text" ID="I'll go now.">
+Vou agora.
+  </string>
+  <string Context="Conversation Otho.BeginCallToArms.Text" ID="With the chrome key card I gave you, you now have access to our power grid. There are chain laser emplacements and force projectors across the enclave. Use Ereshkigal's reconnaissance to decide which defenses to enable. You can also broadcast an overclock command or activate Rodanis Y by interfacing with Ereshkigal.&#10;&#10;Be mindful of the amperage draw, though. If you overdraw the grid, you could cause brownouts.&#10;&#10;Act quickly, =name=! The Templar near us even as we speak.">
+Com o cartão-chave cromado que lhe dei, você agora tem acesso à nossa rede elétrica. Há posições de lasers em cadeia e projetores de força por todo o enclave. Use o reconhecimento de Ereshkigal para decidir quais defesas ativar. Você também pode transmitir um comando de sobrecarga ou ativar Rodanis Y interagindo com Ereshkigal.
+
+Mas atenção ao consumo de amperagem. Se sobrecarregar a rede, pode causar quedas de energia.
+
+Aja depressa, =name=! Os Templar se aproximam enquanto falamos.
+  </string>
+  <string Context="Conversation Otho.BeginCallToArms.EndChoice.Text" ID="I'll do my best to defend Grit Gate.">
+Farei o possível para defender Grit Gate.
+  </string>
+  <string Context="Conversation Otho.Start12.Text" ID="That rumbling... what was it? An explosion? Hmm...">
+Esse estrondo... o que foi? Uma explosão? Hmm...
+  </string>
+  <string Context="Conversation Otho.Start12.BeginGraveTidingsChoice.Text" ID="What are you thinking, Otho?">
+No que está pensando, Otho?
+  </string>
+  <string Context="Conversation Otho.BeginGraveTidings.Text" ID="Grave thoughts, =name=. Listen to me now. Take this key card, go to Ereshkigal's room, and-- oh, that's the mainframe. It's what she prefers to be called.&#10;&#10;Go to her room, access Ereshkigal, and scan the shale surrounding the enclave for anomalies. I've asked her to ready her sensors.&#10;&#10;Update me with what you learn. You may use the intercom in the northeast corner of Ereshkigal's room to deliver your update.&#10;&#10;Go, quickly! I'd soon be disabused of my fears.">
+Pensamentos graves, =name=. Ouça-me agora. Tome este cartão-chave, vá à sala de Ereshkigal e... ah, é o mainframe. É como ela prefere ser chamada.
+
+Vá à sala dela, acesse Ereshkigal e escaneie o xisto em volta do enclave em busca de anomalias. Pedi a ela que preparasse os sensores.
+
+Mantenha-me informado do que descobrir. Pode usar o intercomunicador no canto nordeste da sala de Ereshkigal para me passar as notícias.
+
+Vá, depressa! Quero logo ser desenganado dos meus temores.
+  </string>
+  <string Context="Conversation Otho.BeginGraveTidings.EndChoice.Text" ID="I'll go now.">
+Vou agora.
+  </string>
+  <string Context="Conversation Otho.Start13.Text" ID="You can still activate our defenses, =name=. There are chain laser emplacements and force projectors across the enclave. Use Ereshkigal's reconnaissance to decide which defenses to enable. You can also broadcast an overclock command or activate Rodanis Y by interfacing with Ereshkigal.&#10;&#10;Be mindful of the amperage draw, though. If you overdraw the grid, you could cause brownouts.">
+Você ainda pode ativar nossas defesas, =name=. Há posições de lasers em cadeia e projetores de força por todo o enclave. Use o reconhecimento de Ereshkigal para decidir quais defesas ativar. Você também pode transmitir um comando de sobrecarga ou ativar Rodanis Y interagindo com Ereshkigal.
+
+Mas atenção ao consumo de amperagem. Se sobrecarregar a rede, pode causar quedas de energia.
+  </string>
+  <string Context="Conversation Otho.Start13.EndChoice.Text" ID="I'll do my best to defend Grit Gate.">
+Farei o possível para defender Grit Gate.
+  </string>
+  <string Context="Conversation Otho.Start14.Text" ID="Have you secured the Spindle yet?">
+Já garantiu o Fuso?
+  </string>
+  <string Context="Conversation Otho.Start14.CompleteSpindleChoice.Text" ID="Yes, the Spindle is ours.">
+Sim, o Fuso é nosso.
+  </string>
+  <string Context="Conversation Otho.Start14.EndChoice.Text" ID="No, not yet.">
+Não, ainda não.
+  </string>
+  <string Context="Conversation Otho.Start15.Text" ID="Leave me alone for a moment, =factionaddress:Barathrumites=. I have duties to attend.">
+Deixe-me a sós por um momento, =factionaddress:Barathrumites=. Tenho deveres a cumprir.
+  </string>
+  <string Context="Conversation Otho.Start15.EndChoice.Text" ID="I will return later, Otho.">
+Volto mais tarde, Otho.
+  </string>
+  <string Context="Conversation Otho.CompleteSpindle.Text" ID="That is sterling news, =factionaddress:Barathrumites=. I'll go inform Barathrum straightaway.">
+Que notícia excelente, =factionaddress:Barathrumites=. Vou informar Barathrum imediatamente.
+  </string>
+  <string Context="Conversation Otho.IntroduceBarathrum.Text" ID="Furthermore, I spoke with Barathrum. He praised your handling of the Earl of Omonporch, and he thanks you for the bravery you exhibited in defending Grit Gate.&#10;&#10;The attack today reminds us: for too long have we put our faith in the isolation of our guild and the preoccupations of the Putus Templar. The looming threat of another attack impels Barathrum to accelerate his plans, and with them, your position in our guild.&#10;&#10;You are raised to Disciple, =player.formalAddressTerm=. Barathrum wishes to speak with you immediately.">
+Além disso, falei com Barathrum. Ele elogiou o modo como você lidou com o Conde de Omonporch e agradece a bravura que você demonstrou na defesa de Grit Gate.
+
+O ataque de hoje nos lembra: por tempo demais pusemos nossa fé no isolamento da nossa guilda e nas preocupações dos Putus Templar. A ameaça iminente de outro ataque impele Barathrum a acelerar seus planos e, com eles, sua posição na nossa guilda.
+
+Você é elevado a Discípulo, =player.formalAddressTerm=. Barathrum deseja falar com você imediatamente.
+  </string>
+  <string Context="Conversation Otho.IntroduceBarathrum.BarathrumChoice.Text" ID="He wishes to speak to me? Barathrum himself?">
+Ele deseja falar comigo? O próprio Barathrum?
+  </string>
+  <string Context="Conversation Otho.Start16.Text" ID="I spoke with Barathrum. He praised your handling of the Earl of Omonporch, and he thanks you for the bravery you exhibited in defending Grit Gate.&#10;&#10;The attack today reminds us: for too long have we put our faith in the isolation of our guild and the preoccupations of the Putus Templar. The looming threat of another attack impels Barathrum to accelerate his plans, and with them, your position in our guild.&#10;&#10;You are raised to Disciple, =player.formalAddressTerm=. Barathrum wishes to speak with you immediately.">
+Falei com Barathrum. Ele elogiou o modo como você lidou com o Conde de Omonporch e agradece a bravura que você demonstrou na defesa de Grit Gate.
+
+O ataque de hoje nos lembra: por tempo demais pusemos nossa fé no isolamento da nossa guilda e nas preocupações dos Putus Templar. A ameaça iminente de outro ataque impele Barathrum a acelerar seus planos e, com eles, sua posição na nossa guilda.
+
+Você é elevado a Discípulo, =player.formalAddressTerm=. Barathrum deseja falar com você imediatamente.
+  </string>
+  <string Context="Conversation Otho.Start16.BarathrumHaveKeyChoice.Text" ID="He wishes to speak to me? Barathrum himself?">
+Ele deseja falar comigo? O próprio Barathrum?
+  </string>
+  <string Context="Conversation Otho.Start16.BarathrumChoice.Text" ID="He wishes to speak to me? Barathrum himself?">
+Ele deseja falar comigo? O próprio Barathrum?
+  </string>
+  <string Context="Conversation Otho.Barathrum.Text" ID="Yes, =factionaddress:Barathrumites=. Take this key and follow the stairs down to his study. He awaits.">
+Sim, =factionaddress:Barathrumites=. Tome esta chave e desça as escadas até o escritório dele. Ele o aguarda.
+  </string>
+  <string Context="Conversation Otho.Barathrum.EndChoice.Text" ID="Thank you, Otho.">
+Obrigado, Otho.
+  </string>
+  <string Context="Conversation Otho.BarathrumHaveKey.Text" ID="Yes, =factionaddress:Barathrumites=. Follow the stairs down to his study. He awaits.">
+Sim, =factionaddress:Barathrumites=. Desça as escadas até o escritório dele. Ele o aguarda.
+  </string>
+  <string Context="Conversation Otho.BarathrumHaveKey.EndChoice.Text" ID="Thank you, Otho.">
+Obrigado, Otho.
+  </string>
+  <string Context="Conversation Otho.Start17.Text" ID="I am busy, wayfarer. Please talk to Mafeo in the trade square if you need something.">
+Estou ocupado, viajante. Por favor, fale com Mafeo na praça de comércio se precisar de algo.
+  </string>
+  <string Context="Conversation Otho.Start18.Text" ID="=factionaddress:Barathrumites|capitalize=! You have my deepest gratitude. Few =player.personTerm|pluralize= could have defended Grit Gate so deftly.&#10;&#10;Now, give me time to assess our losses and consult with Barathrum. Return soon.">
+=factionaddress:Barathrumites|capitalize=! Tem minha mais profunda gratidão. Poucos =player.personTerm|pluralize= teriam defendido Grit Gate com tanta destreza.
+
+Agora, dê-me tempo para avaliar nossas perdas e consultar Barathrum. Volte logo.
+  </string>
+  <string Context="Conversation Otho.Start18.EndChoice.Text" ID="Live and drink, Otho.">
+Viva e beba, Otho.
+  </string>
+  <string Context="Conversation Otho.Start19.Text" ID="Given the circumstances, this is a remarkable lack of destruction. Your defense of Grit Gate was first-class, =name=.">
+Dadas as circunstâncias, é uma falta de destruição notável. Sua defesa de Grit Gate foi de primeira, =name=.
+  </string>
+  <string Context="Conversation Otho.Start19.IntroduceBarathrumChoice.Text" ID="Thank you for the update, Otho.">
+Obrigado pelas notícias, Otho.
+  </string>
+  <string Context="Conversation Otho.Start20.Text" ID="Much was lost, but such is what I expected. Once again, thank you for efforts, =name=.">
+Muito se perdeu, mas é o que eu esperava. Mais uma vez, obrigado pelos esforços, =name=.
+  </string>
+  <string Context="Conversation Otho.Start20.IntroduceBarathrumChoice.Text" ID="Thank you for the update, Otho.">
+Obrigado pelas notícias, Otho.
+  </string>
+  <string Context="Conversation Otho.Start21.Text" ID="Such tremendous loss. I wonder if more could have been done to prevent it.">
+Que perda tremenda. Pergunto-me se mais poderia ter sido feito para evitá-la.
+  </string>
+  <string Context="Conversation Otho.Start21.IntroduceBarathrumChoice.Text" ID="Thank you for the update, Otho.">
+Obrigado pelas notícias, Otho.
+  </string>
+  <string Context="Conversation Otho.Start22.Text" ID="Yes, =name=?">
+Sim, =name=?
+  </string>
+  <string Context="Conversation Otho.Start22.EndChoice.Text" ID="Live and drink, steward.">
+Viva e beba, intendente.
+  </string>
+  <string Context="Conversation Otho.SlynthRequest.Text" ID="Be straightforward, disciple. You mean to ask if we will house them.">
+Seja direto, discípulo. Você quer perguntar se os abrigaremos.
+  </string>
+  <string Context="Conversation Otho.SlynthRequestAccept.Text" ID="I am uncertain that you know the enormity of what you ask me, =name=. Nonetheless, I cannot deny what you have done for our order. These slynth must be tested as you were, but should they show the mettle and drive set by your example, we will accept them as apprentices.">
+Não estou certo de que você saiba a enormidade do que me pede, =name=. Ainda assim, não posso negar o que você fez pela nossa ordem. Esses slynth precisarão ser testados como você foi, mas, se mostrarem a fibra e o empenho do seu exemplo, nós os aceitaremos como aprendizes.
+  </string>
+  <string Context="Conversation Otho.SlynthRequestAccept.EndChoice.Text" ID="You have my thanks, Otho.">
+Você tem meus agradecimentos, Otho.
+  </string>
+  <string Context="Conversation Otho.SlynthRequestReject.Text" ID="You have grown bold beyond your station. What you have asked of us you have not earned. If you must ask again, become worthier first.">
+Você ficou ousado além da sua posição. O que nos pediu você não mereceu. Se precisar pedir de novo, torne-se mais digno antes.
+  </string>
+  <string Context="Conversation Otho.SlynthAbout.Text" ID="Has this slynth situation been settled yet?">
+Essa situação dos slynth já foi resolvida?
+  </string>
+  <string Context="Conversation Otho.SlynthArrived.Text" ID="I did not expect to admit this, disciple, but the refugees have met my expectations. Like you, they have shown more than a willing spirit in work and curiosity both.&#10;&#10;The slynth have promise, and you may have been right to bring them to us.">
+Não esperava admitir isto, discípulo, mas os refugiados atenderam às minhas expectativas. Como você, mostraram mais que um espírito disposto, no trabalho e na curiosidade.
+
+Os slynth são promissores, e talvez você tenha tido razão em trazê-los até nós.
+  </string>
+  <string Context="Conversation Otho.SlynthArrived.StartChoice.Text" ID="My thanks, Otho.">
+Meus agradecimentos, Otho.
+  </string>
+  <string Context="Conversation Otho.SlynthSettled.Text" ID="Live and drink, disciple.&#10;&#10;You will be pleased to know that the slynth have proven themselves worthy of apprentice status. They will reside here for as long as they uphold and serve the tenets of our order.">
+Viva e beba, discípulo.
+
+Ficará contente em saber que os slynth se mostraram dignos da condição de aprendizes. Residirão aqui enquanto sustentarem e servirem os preceitos da nossa ordem.
+  </string>
+  <string Context="Conversation Otho.SlynthSettled.StartChoice.Text" ID="My thanks again, Otho.">
+Meus agradecimentos mais uma vez, Otho.
+  </string>
+  <string Context="Conversation Gritgate Mainframe Intercom.Start.Text" ID="It's as I feared, =name=. Grit Gate is being assailed. The Putus Templar must have followed you back from Omonporch.&#10;&#10;Let us use the precious little time we have before they arrive to prepare our defenses.">
+É como eu temia, =name=. Grit Gate está sendo atacada. Os Putus Templar devem ter seguido você desde Omonporch.
+
+Usemos o pouco e precioso tempo que temos antes que cheguem para preparar nossas defesas.
+  </string>
+  <string Context="Conversation Gritgate Mainframe Intercom.Start.BeginCallToArmsChoice.Text" ID="What can I do?">
+O que posso fazer?
+  </string>
+  <string Context="Conversation Gritgate Mainframe Intercom.BeginCallToArms.Text" ID="With the chrome key card I gave you, you now have access to our power grid. There are chain laser emplacements and force projectors across the enclave. Use Ereshkigal's reconnaissance to decide which defenses to enable. You can also broadcast an overclock command or activate Rodanis Y by interfacing with Ereshkigal.&#10;&#10;Be mindful of the amperage draw, though. If you overdraw the grid, you could cause brownouts.&#10;&#10;Act quickly, =name=! The Templar near us even as we speak.">
+Com o cartão-chave cromado que lhe dei, você agora tem acesso à nossa rede elétrica. Há posições de lasers em cadeia e projetores de força por todo o enclave. Use o reconhecimento de Ereshkigal para decidir quais defesas ativar. Você também pode transmitir um comando de sobrecarga ou ativar Rodanis Y interagindo com Ereshkigal.
+
+Mas atenção ao consumo de amperagem. Se sobrecarregar a rede, pode causar quedas de energia.
+
+Aja depressa, =name=! Os Templar se aproximam enquanto falamos.
+  </string>
+  <string Context="Conversation Gritgate Mainframe Intercom.BeginCallToArms.EndChoice.Text" ID="I'll do my best to defend Grit Gate.">
+Farei o possível para defender Grit Gate.
+  </string>
+  <string Context="Conversation Gritgate Mainframe Intercom.Start2.Text" ID="{{emote|*loud static*}}">
+{{emote|*estática alta*}}
+  </string>
+  <string Context="Conversation Q Girl.Start.Text" ID="Quetzal! Who are you, stranger?">
+Quetzal! Quem é você, forasteiro?
+  </string>
+  <string Context="Conversation Q Girl.Start.EndChoice.Text" ID="I must be going.">
+Preciso ir.
+  </string>
+  <string Context="Conversation Q Girl.Start2.Text" ID="It's time to fight, =name=. Are you with me?">
+É hora de lutar, =name=. Está comigo?
+  </string>
+  <string Context="Conversation Q Girl.Start2.EndChoice.Text" ID="I am.">
+Sou.
+  </string>
+  <string Context="Conversation Q Girl.Start3.Text" ID="Quetzal, quetzal, quetzal! Welcome to the workshop, =player.formalAddressTerm=.">
+Quetzal, quetzal, quetzal! Bem-vindo à oficina, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation Q Girl.Start3.ClimberChoice.Text" ID="Barathrum asked me to deliver your blueprints to Pax Klanq.">
+Barathrum me pediu que entregasse suas plantas a Pax Klanq.
+  </string>
+  <string Context="Conversation Q Girl.Start3.RumblingChoice.Text" ID="Did you feel that rumbling, Q Girl?">
+Sentiu aquele estrondo, Q Girl?
+  </string>
+  <string Context="Conversation Q Girl.Start3.QuetzalChoice.Text" ID="What does 'quetzal' mean?">
+O que quer dizer 'quetzal'?
+  </string>
+  <string Context="Conversation Q Girl.Start3.HairChoice.Text" ID="Your hair is a quasar of red ochre and indigo.">
+Seu cabelo é um quasar de ocre vermelho e anil.
+  </string>
+  <string Context="Conversation Q Girl.Start3.GogglesChoice.Text" ID="Do you like my goggles?">
+Gostou dos meus óculos de proteção?
+  </string>
+  <string Context="Conversation Q Girl.Start3.TinkerChoice.Text" ID="There must be a hundred gadgets here. What are you working on?">
+Deve haver uma centena de engenhocas aqui. Em que está trabalhando?
+  </string>
+  <string Context="Conversation Q Girl.Start3.DiskChoice.Text" ID="Otho informs me that you have a method for decoding the signal. Can you encode your instructions for the baetyl onto this disk?">
+Otho me informa que você tem um método para decodificar o sinal. Pode gravar neste disco as instruções para o betilo?
+  </string>
+  <string Context="Conversation Q Girl.Start3.EndChoice.Text" ID="Live and drink, tinker.">
+Viva e beba, funileira.
+  </string>
+  <string Context="Conversation Q Girl.Rumbling.Text" ID="Yikes! Yes! The intensity was too great to be the result of one of my experiments. What was it, I wonder?">
+Nossa! Sim! A intensidade foi grande demais para ser resultado de um dos meus experimentos. O que terá sido, será?
+  </string>
+  <string Context="Conversation Q Girl.Rumbling.EndChoice.Text" ID="Live and drink, tinker.">
+Viva e beba, funileira.
+  </string>
+  <string Context="Conversation Q Girl.Quetzal.Text" ID="It's a word I say out of excitement. Sort of a semantic extension of the feeling I get when I see a quetzal. Oh, a quetzal is a pretty bird in the trogon family. I tend to incorporate things I like into my idiolect.">
+É uma palavra que digo de empolgação. Uma espécie de extensão semântica da sensação que tenho ao ver um quetzal. Ah, quetzal é uma ave bonita da família dos trogões. Costumo incorporar coisas de que gosto ao meu idioleto.
+  </string>
+  <string Context="Conversation Q Girl.Quetzal.EndChoice.Text" ID="Live and drink, tinker.">
+Viva e beba, funileira.
+  </string>
+  <string Context="Conversation Q Girl.Hair.Text" ID="Quetzal! Thank you, thank you. What a poetic metaphor! You're a regular Shakesprig, aren't you?">
+Quetzal! Obrigada, obrigada. Que metáfora poética! Você é um verdadeiro Shakesprig, não é?
+  </string>
+  <string Context="Conversation Q Girl.Hair.EndChoice.Text" ID="Live and drink, tinker.">
+Viva e beba, funileira.
+  </string>
+  <string Context="Conversation Q Girl.Goggles.Text" ID="Yes, yes, yes. They are so quetzal!">
+Sim, sim, sim. São tão quetzal!
+  </string>
+  <string Context="Conversation Q Girl.Goggles.EndChoice.Text" ID="Live and drink, tinker.">
+Viva e beba, funileira.
+  </string>
+  <string Context="Conversation Q Girl.Tinker.Text" ID="Oh, oh! Quetzal! A wave shortener for the short wave detector, a frustum pully for the ion lathe, a thrice-retrothreaded M-band, a...&#10;&#10;{{emote|*She continues.*}}&#10;&#10;...and a dissertation on the illegitimacy of power. Quetzal!">
+Ah, ah! Quetzal! Um encurtador de ondas para o detector de ondas curtas, uma polia troncocônica para o torno iônico, uma banda M triplamente retrorroscada, uma...
+
+{{emote|*Ela continua.*}}
+
+...e uma dissertação sobre a ilegitimidade do poder. Quetzal!
+  </string>
+  <string Context="Conversation Q Girl.Tinker.EndChoice.Text" ID="Live and drink, tinker.">
+Viva e beba, funileira.
+  </string>
+  <string Context="Conversation Q Girl.Disk.Text" ID="I do, brave friend. I'll imprint them now.">
+Tenho, bravo amigo. Vou gravá-las agora.
+  </string>
+  <string Context="Conversation Q Girl.Disk.EndChoice.Text" ID="Thank you, Q Girl.">
+Obrigado, Q Girl.
+  </string>
+  <string Context="Conversation Q Girl.Climber.Text" ID="Here they are, brave friend. Good luck!">
+Aqui estão, bravo amigo. Boa sorte!
+  </string>
+  <string Context="Conversation Q Girl.Climber.EndChoice.Text" ID="Thank you, Q Girl.">
+Obrigado, Q Girl.
+  </string>
+  <string Context="Conversation Sparafucile.Start.Text" ID="{{emote|*Sparafucile lifts one brow, giving you a wary look.*}}">
+{{emote|*Sparafucile ergue uma sobrancelha e lhe lança um olhar desconfiado.*}}
+  </string>
+  <string Context="Conversation Sparafucile.Start.EndChoice.Text" ID="I'll be going.">
+Já vou indo.
+  </string>
+  <string Context="Conversation Sparafucile.Start2.Text" ID="{{emote|*Sparafucile gives =pronouns.possessive= carbine a once-over and gives you a resolute nod.*}}">
+{{emote|*Sparafucile examina a carabina =pronouns.possessive= e lhe dá um aceno resoluto.*}}
+  </string>
+  <string Context="Conversation Sparafucile.Start2.EndChoice.Text" ID="*nod back*">
+*acenar de volta*
+  </string>
+  <string Context="Conversation Sparafucile.Start3.Text" ID="{{emote|*Sparafucile gives you a resolute nod.*}}">
+{{emote|*Sparafucile lhe faz um aceno resoluto.*}}
+  </string>
+  <string Context="Conversation Sparafucile.Start3.EndChoice.Text" ID="*nod back*">
+*acenar de volta*
+  </string>
+  <string Context="Conversation Sparafucile.Start4.Text" ID="{{emote|*Sparafucile nods.*}}">
+{{emote|*Sparafucile acena.*}}
+  </string>
+  <string Context="Conversation Sparafucile.Start4.GreetSpara.Text" ID="Greetings, Sparafucile.">
+Saudações, Sparafucile.
+  </string>
+  <string Context="Conversation Sparafucile.Start4.EndChoice.Text" ID="*nod back*">
+*acenar de volta*
+  </string>
+  <string Context="Conversation Sparafucile.SilentGreeting.Text" ID="{{emote|*Sparafucile raises one long-fingered hand in greeting.*}}">
+{{emote|*Sparafucile ergue uma mão de dedos longos em saudação.*}}
+  </string>
+  <string Context="Conversation Sparafucile.SilentGreeting.BethesdaSpara.Text" ID="Do you know anything about Bethesda Susa?">
+Sabe algo sobre Bethesda Susa?
+  </string>
+  <string Context="Conversation Sparafucile.SilentGreeting.RumbleSpara.Text" ID="Did you feel that rumbling, Sparafucile?">
+Sentiu aquele estrondo, Sparafucile?
+  </string>
+  <string Context="Conversation Sparafucile.SilentGreeting.KlanqSpara.Text" ID="Have you ever met Pax Klanq?">
+Já conheceu Pax Klanq?
+  </string>
+  <string Context="Conversation Sparafucile.SilentGreeting.TombSpara.Text" ID="I must enter Brightsheol through the Tomb of the Eaters.">
+Preciso entrar em Brightsheol pela Tumba dos Devoradores.
+  </string>
+  <string Context="Conversation Sparafucile.SilentGreeting.GolemSpara.Text" ID="What do you think of Klanq's presence?">
+O que acha da presença de Klanq?
+  </string>
+  <string Context="Conversation Sparafucile.SilentGreeting.CarbineSpara.Text" ID="Your carbine is as fine an instrument as I have ever wielded.">
+Sua carabina é um dos melhores instrumentos que já empunhei.
+  </string>
+  <string Context="Conversation Sparafucile.SilentGreeting.PistolSpara.Text" ID="Your pistol is as fine an instrument as I have ever wielded.">
+Sua pistola é um dos melhores instrumentos que já empunhei.
+  </string>
+  <string Context="Conversation Sparafucile.SilentGreeting.FewWordsSpara.Text" ID="You are a bear of few words.">
+Você é um urso de poucas palavras.
+  </string>
+  <string Context="Conversation Sparafucile.SilentGreeting.GritGateSpara.Text" ID="Are you happy living in this cave, away from the sun and open sky?">
+Você é feliz vivendo nesta caverna, longe do sol e do céu aberto?
+  </string>
+  <string Context="Conversation Sparafucile.SilentGreeting.FarewellSpara.Text" ID="Live and drink, harm-artisan.">
+Viva e beba, artesão do dano.
+  </string>
+  <string Context="Conversation Sparafucile.Sparagon.Text" ID="{{emote|*Sparafucile frowns. After several moments of paper-shuffling, he presents you with a charcoal drawing depicting a gelatinous creature in the shape of a gumdrop. Sketches below depict the ooze enveloping a bipedal figure, then falling through the floor.*}}">
+{{emote|*Sparafucile franze o cenho. Depois de alguns instantes remexendo papéis, ele lhe apresenta um desenho a carvão de uma criatura gelatinosa em forma de gomixa. Esboços abaixo mostram a gosma envolvendo uma figura bípede e depois caindo pelo chão.*}}
+  </string>
+  <string Context="Conversation Sparafucile.Sparagon.SparaNodChoice.Text" ID="An ooze that can melt through the floor...">
+Uma gosma que derrete o chão...
+  </string>
+  <string Context="Conversation Sparafucile.SparaStumped.Text" ID="{{emote|*Sparafucile furrows his brow for a few moments, then shakes his head, sighs, and offers you a shrug. He puts a paw on your shoulder and squeezes.*}}">
+{{emote|*Sparafucile franze a testa por alguns instantes, depois balança a cabeça, suspira e dá de ombros. Põe uma pata no seu ombro e aperta.*}}
+  </string>
+  <string Context="Conversation Sparafucile.SparaStumped.SparaNodChoice.Text" ID="Fair enough, friend.">
+Justo, amigo.
+  </string>
+  <string Context="Conversation Sparafucile.SparaSusa.Text" ID="{{emote|*Sparafucile instructs you to wait, and spends a minute or so rifling through the papers and scraps scattered across =pronouns.possessive= workbench. At last =pronouns.subjective= produces a graphite sketch of a cylinder, an expertly-rendered specular revealing its surface to be shiny like glass. The detail of the cylinder's contents are indistinct and dark, but somehow menacing.*}}&#10;&#10;{{emote|*Sparafucile points to the glass and makes a breaking motion, then draws a thumb across =pronouns.possessive= throat.*}}">
+{{emote|*Sparafucile manda você esperar e passa cerca de um minuto revirando os papéis e restos espalhados pela bancada =pronouns.possessive=. Por fim, =pronouns.subjective= apresenta um esboço a grafite de um cilindro, desenhado com perícia, cujo reflexo revela uma superfície brilhante como vidro. Os detalhes do conteúdo do cilindro são indistintos e escuros, mas de algum modo ameaçadores.*}}
+
+{{emote|*Sparafucile aponta para o vidro e faz um gesto de quebrar, depois passa o polegar pela garganta =pronouns.possessive=.*}}
+  </string>
+  <string Context="Conversation Sparafucile.SparaSusa.SparaNodChoice.Text" ID="I'll have to be careful of... glass tubes?">
+Vou ter de tomar cuidado com... tubos de vidro?
+  </string>
+  <string Context="Conversation Sparafucile.SparaFam.Text" ID="{{emote|*Sparafucile gives you a warm smile and a firm nod. Pressing both pointers to their respective thumbs, =pronouns.subjective= taps these finger-circles together before =pronouns.possessive= chest and rotates both hands in place until the smallest of =pronouns.possessive= long fingers touch. Finally, =pronouns.subjective= gestures toward the other Barathrumites working at their stations.*}}">
+{{emote|*Sparafucile lhe dá um sorriso caloroso e um aceno firme. Pressionando os dois indicadores contra os respectivos polegares, =pronouns.subjective= bate esses círculos de dedos um no outro diante do peito =pronouns.possessive= e gira ambas as mãos no lugar até que o menor dos dedos longos =pronouns.possessive= se toquem. Por fim, =pronouns.subjective= gesticula em direção aos outros Barathrumites que trabalham em seus postos.*}}
+  </string>
+  <string Context="Conversation Sparafucile.SparaFam.idkSpara.Text" ID="I don't understand. Can you explain aloud?">
+Não entendo. Pode explicar em voz alta?
+  </string>
+  <string Context="Conversation Sparafucile.SparaFam.FamilySpara.Text" ID="You are happy because you are with your family?">
+Você é feliz porque está com sua família?
+  </string>
+  <string Context="Conversation Sparafucile.SparaFam.SubjectChange.Text" ID="If I might change the subject...">
+Se me permite mudar de assunto...
+  </string>
+  <string Context="Conversation Sparafucile.PraiseCarbine.Text" ID="{{emote|*Sparafucile smiles. =pronouns.Subjective= raises a flat hand to =pronouns.possessive= chin and lowers it in your direction.*}}">
+{{emote|*Sparafucile sorri. =pronouns.Subjective= leva uma mão espalmada ao queixo =pronouns.possessive= e a abaixa em sua direção.*}}
+  </string>
+  <string Context="Conversation Sparafucile.PraiseCarbine.WelcomeSpara.Text" ID="You are welcome.">
+De nada.
+  </string>
+  <string Context="Conversation Sparafucile.Sparatopics.Text" ID="{{emote|*With a nod, Sparafucile waits for you to continue, keeping =pronouns.possessive= eyes focused on your lips.*}}">
+{{emote|*Com um aceno, Sparafucile espera que você continue, mantendo os olhos =pronouns.possessive= fixos em seus lábios.*}}
+  </string>
+  <string Context="Conversation Sparafucile.Sparatopics.MoufSpara.Text" ID="Why are you staring at my mouth?">
+Por que está olhando para a minha boca?
+  </string>
+  <string Context="Conversation Sparafucile.QuietBear.Text" ID="{{emote|*Sparafucile places a closed fist over =pronouns.possessive= mouth, then taps =pronouns.possessive= ear, then muzzle with one long finger.*}}">
+{{emote|*Sparafucile coloca um punho fechado sobre a boca =pronouns.possessive=, depois toca a orelha =pronouns.possessive=, depois o focinho com um dedo longo.*}}
+  </string>
+  <string Context="Conversation Sparafucile.QuietBear.oicSpara.Text" ID="You are... unable to hear or speak.">
+Você é... incapaz de ouvir ou falar.
+  </string>
+  <string Context="Conversation Sparafucile.Disabearlity.Text" ID="{{emote|*Smiling a bit, Sparafucile nods.*}}">
+{{emote|*Sorrindo um pouco, Sparafucile acena.*}}
+  </string>
+  <string Context="Conversation Sparafucile.Disabearlity.AccidentSpara.Text" ID="Is your condition a result of your work?">
+Sua condição é resultado do seu trabalho?
+  </string>
+  <string Context="Conversation Sparafucile.Disabearlity.PatronizeSpara.Text" ID="Yet you are an expert in your field? How inspiring!">
+E mesmo assim você é perito na sua área? Que inspirador!
+  </string>
+  <string Context="Conversation Sparafucile.Miscongenitality.Text" ID="{{emote|*Sparafucile shakes =pronouns.possessive= head.*}}">
+{{emote|*Sparafucile balança a cabeça =pronouns.possessive=.*}}
+  </string>
+  <string Context="Conversation Sparafucile.Miscongenitality.ConfirmSpara.Text" ID="Your condition is lifelong?">
+Sua condição é de nascença?
+  </string>
+  <string Context="Conversation Sparafucile.Miscongenitality.ThankSpara.Text" ID="Thank you for your clarity and patience, tinkerfriend.">
+Obrigado pela clareza e paciência, amigo funileiro.
+  </string>
+  <string Context="Conversation Sparafucile.SparaNod.Text" ID="{{emote|*Sparafucile nods.*}}">
+{{emote|*Sparafucile acena.*}}
+  </string>
+  <string Context="Conversation Sparafucile.GrimNod.Text" ID="{{emote|*Sparafucile nods grimly.*}}">
+{{emote|*Sparafucile acena, sombrio.*}}
+  </string>
+  <string Context="Conversation Sparafucile.SparaThank.Text" ID="{{emote|*With a small smile of gratitude, Sparafucile taps his chin with a flat hand and lowers it toward you like a drawbridge.*}}">
+{{emote|*Com um pequeno sorriso de gratidão, Sparafucile bate o queixo com a mão espalmada e a abaixa em sua direção como uma ponte levadiça.*}}
+  </string>
+  <string Context="Conversation Sparafucile.SparaSigh.Text" ID="{{emote|*Sparafucile averts =pronouns.possessive= gaze and heaves a tired sigh.*}}">
+{{emote|*Sparafucile desvia o olhar =pronouns.possessive= e solta um suspiro cansado.*}}
+  </string>
+  <string Context="Conversation Sparafucile.SparaSigh.CluelessSpara.Text" ID="I merely asked...">
+Eu apenas perguntei...
+  </string>
+  <string Context="Conversation Sparafucile.SparaSigh.ApologizeSpara.Text" ID="I apologize for my carelessness.">
+Peço desculpas pelo meu descuido.
+  </string>
+  <string Context="Conversation Sparafucile.BearySorry.Text" ID="{{emote|*Sparafucile gives you a wan smile and a thumbs-up.*}}">
+{{emote|*Sparafucile lhe dá um sorriso fraco e um joinha.*}}
+  </string>
+  <string Context="Conversation Sparafucile.ShroomPal.Text" ID="{{emote|*=pronouns.Subjective= nods slowly, smirking.*}}">
+{{emote|*=pronouns.Subjective= assente devagar, com um sorriso irônico.*}}
+  </string>
+  <string Context="Conversation Sparafucile.ShroomPal.ShroomPal2Choice.Text" ID="Is... there any advice you can give me about going to meet him?">
+Será que... tem algum conselho para eu ir encontrá-lo?
+  </string>
+  <string Context="Conversation Sparafucile.ShroomPal.SparatopicsChoice.Text" ID="So anyway...">
+Enfim...
+  </string>
+  <string Context="Conversation Sparafucile.ShroomPal2.Text" ID="{{emote|*Sparafucile shrugs, still smirking.*}}">
+{{emote|*Sparafucile dá de ombros, ainda com um sorriso maroto.*}}
+  </string>
+  <string Context="Conversation Sparafucile.ShroomPal2.SparatopicsChoice.Text" ID="Let us speak of other things.">
+Falemos de outras coisas.
+  </string>
+  <string Context="Conversation Sparafucile.SparaStare.Text" ID="{{emote|*Sparafucile stares at you as if you have grown an additional, substantially uglier head, which you have not.*}}">
+{{emote|*Sparafucile o encara como se você tivesse ganhado uma cabeça a mais, bem mais feia, o que não aconteceu.*}}
+  </string>
+  <string Context="Conversation Sparafucile.SparaStare.EndChoice.Text" ID="I'll... be going then.">
+Vou... indo, então.
+  </string>
+  <string Context="Conversation Sparafucile.LiveDrinkSign.Text" ID="{{emote|*Sparafucile makes an 'L' shape with both hands, thumbs facing down and fingers pointed toward one another, before flipping both hands so =pronouns.possessive= thumbs face up. =pronouns.Subjective= then raises a closed fist to =pronouns.possessive= mouth, thumb out, and mimes drinking from it.*}}&#10;&#10;{{emote|*This done, =pronouns.subjective= nods once more and turns back to =pronouns.possessive= work.*}}">
+{{emote|*Sparafucile faz um 'L' com as duas mãos, polegares para baixo e dedos apontando um para o outro, e então vira ambas as mãos de modo que os polegares =pronouns.possessive= fiquem para cima. =pronouns.Subjective= então leva um punho fechado à boca =pronouns.possessive=, com o polegar de fora, e imita beber por ele.*}}
+
+{{emote|*Feito isso, =pronouns.subjective= assente mais uma vez e volta ao trabalho =pronouns.possessive=.*}}
+  </string>
+  <string Context="Conversation Iseppa.Start.Text" ID="Oh. Are you lost, =player.formalAddressTerm=?&#10;&#10;I don't mind that you're here, but I was not expecting anyone.">
+Ah. Está perdido, =player.formalAddressTerm=?
+
+Não me importo que esteja aqui, mas não esperava ninguém.
+  </string>
+  <string Context="Conversation Iseppa.Start2.Text" ID="Is this it, I wonder?">
+Será que é isto?
+  </string>
+  <string Context="Conversation Iseppa.Start2.EndChoice.Text" ID="Not today.">
+Hoje não.
+  </string>
+  <string Context="Conversation Iseppa.Recame.Text" ID="You're back, I see.&#10;&#10;Brightsheol must not have been that interesting, I suppose? Or perhaps you missed me.&#10;&#10;{{emote|*Iseppa winks*}}">
+Voltou, vejo.
+
+Brightsheol não deve ter sido tão interessante, suponho? Ou talvez tenha sentido minha falta.
+
+{{emote|*Iseppa pisca*}}
+  </string>
+  <string Context="Conversation Iseppa.Recame.GuestKlanqChoice.Text" ID="What do you think of Klanq's visit?">
+O que acha da visita de Klanq?
+  </string>
+  <string Context="Conversation Iseppa.Recame.GreetingsChoice.Text" ID="Good to see you, Iseppa. Let's chat.">
+Bom ver você, Iseppa. Vamos conversar.
+  </string>
+  <string Context="Conversation Iseppa.GuestKlanq.Text" ID="I don't know.&#10;&#10;Klanq's opacity is alluring, frustrating, and dangerous. Like Klanq, my thoughts on Klanq evade easy explanation.&#10;&#10;What you build together will be amazing. Craft well.">
+Não sei.
+
+A opacidade de Klanq é sedutora, frustrante e perigosa. Como Klanq, meus pensamentos sobre Klanq escapam a uma explicação fácil.
+
+O que vocês construírem juntos será incrível. Construa bem.
+  </string>
+  <string Context="Conversation Iseppa.GuestKlanq.EndChoice.Text" ID="Well, I should go. Live and drink.">
+Bem, preciso ir. Viva e beba.
+  </string>
+  <string Context="Conversation Iseppa.Post Arms.Text" ID="These are the final chapters of this story, =name=, and likely of many stories more too.&#10;&#10;It will be well to see the other side of all this, one way or another.">
+Estes são os capítulos finais desta história, =name=, e provavelmente de muitas outras também.
+
+Será bom ver o outro lado de tudo isto, de um jeito ou de outro.
+  </string>
+  <string Context="Conversation Iseppa.Post Arms.TombQuestChoice.Text" ID="I must enter Brightsheol through the Tomb of the Eaters.">
+Preciso entrar em Brightsheol pela Tumba dos Devoradores.
+  </string>
+  <string Context="Conversation Iseppa.Post Arms.GreetingsChoice.Text" ID="Let's talk, Iseppa.">
+Vamos conversar, Iseppa.
+  </string>
+  <string Context="Conversation Iseppa.Post Arms.EndChoice.Text" ID="It will. Live and drink.">
+Será. Viva e beba.
+  </string>
+  <string Context="Conversation Iseppa.TombQuest.Text" ID="You're going to the Thin World? I confess to some measure of envy.&#10;&#10;I have dreamt many times of disappearing into a cool ocean of information, shaking the cruft of my physical form from newly-freed quills. If that came of my waking life, would I then dream as chore-doing Iseppa in her chambers? Perhaps it's best I don't know.">
+Vai ao Mundo Tênue? Confesso certa inveja.
+
+Sonhei muitas vezes em desaparecer num oceano fresco de informação, sacudindo o entulho da minha forma física de espinhos recém-libertos. Se isso viesse a ser minha vida desperta, eu então sonharia como Iseppa fazendo tarefas em seus aposentos? Talvez seja melhor não saber.
+  </string>
+  <string Context="Conversation Iseppa.TombQuest.EndChoice.Text" ID="Very well, Iseppa. Live and drink.">
+Muito bem, Iseppa. Viva e beba.
+  </string>
+  <string Context="Conversation Iseppa.Greetings.Text" ID="Ah, it is our new short-fingered friend. Set a spell, if you like setting.&#10;&#10;{{emote|*Iseppa yawns*}}&#10;&#10;Or spells. Or Iseppa. If you like Iseppa, this is a very good place to be.">
+Ah, é o nosso novo amigo de dedos curtos. Sente um pouco, se gosta de sentar.
+
+{{emote|*Iseppa boceja*}}
+
+Ou de feitiços. Ou de Iseppa. Se gosta de Iseppa, este é um ótimo lugar para estar.
+  </string>
+  <string Context="Conversation Iseppa.Greetings.IseppaSusa.Text" ID="Do you know anything about Bethesda Susa?">
+Sabe algo sobre Bethesda Susa?
+  </string>
+  <string Context="Conversation Iseppa.Greetings.Isepporch.Text" ID="What do you know about Omonporch and the self-appointed Earl?">
+O que sabe sobre Omonporch e o Conde autonomeado?
+  </string>
+  <string Context="Conversation Iseppa.Greetings.Isepquake.Text" ID="Did you feel that rumbling, Iseppa?">
+Sentiu aquele estrondo, Iseppa?
+  </string>
+  <string Context="Conversation Iseppa.Greetings.Isepshroom.Text" ID="Have you ever met Pax Klanq?">
+Já conheceu Pax Klanq?
+  </string>
+  <string Context="Conversation Iseppa.Greetings.Iseproject.Text" ID="What are you working on, Iseppa?">
+Em que está trabalhando, Iseppa?
+  </string>
+  <string Context="Conversation Iseppa.Greetings.Isleepy.Text" ID="Are you tired?">
+Está cansada?
+  </string>
+  <string Context="Conversation Iseppa.Greetings.Bioseppa.Text" ID="I wish to know more about you.">
+Quero saber mais sobre você.
+  </string>
+  <string Context="Conversation Iseppa.Greetings.LikeChoice.Text" ID="I do like you, Iseppa.">
+Eu gosto de você, Iseppa.
+  </string>
+  <string Context="Conversation Iseppa.Like.Text" ID="Thank you, =name=. I like you too.">
+Obrigada, =name=. Eu também gosto de você.
+  </string>
+  <string Context="Conversation Iseppa.Like.Gosseppa.Text" ID="What can you tell me about the other Barathrumites?">
+O que pode me contar sobre os outros Barathrumites?
+  </string>
+  <string Context="Conversation Iseppa.Bethesda.Text" ID="Bethesda Susa is an antipodal place, a gallery of life and death and the stages between. Its depths prolong life and end it early, remove life from the flow of days or return it.&#10;&#10;It will seek to make you late. Take care you come back on time.">
+Bethesda Susa é um lugar antipodal, uma galeria de vida e morte e dos estágios entre elas. Suas profundezas prolongam a vida e a encerram cedo, retiram a vida do fluxo dos dias ou a devolvem.
+
+Ela buscará fazer você se atrasar. Cuide de voltar a tempo.
+  </string>
+  <string Context="Conversation Iseppa.Omonporch.Text" ID="Though I adore the sights and smells of Omonporch, its bug problem becomes distracting.&#10;&#10;If I'm to travel there, I always bring something they cannot zip away from.">
+Embora eu adore as vistas e os cheiros de Omonporch, o problema de insetos se torna uma distração.
+
+Se vou para lá, sempre levo algo de que eles não consigam fugir zunindo.
+  </string>
+  <string Context="Conversation Iseppa.Rumbling.Text" ID="Yes. That was not the voice of the caverns.&#10;&#10;It feels like one of my nightmares come to life at last.">
+Sim. Aquela não foi a voz das cavernas.
+
+Parece um dos meus pesadelos que enfim ganhou vida.
+  </string>
+  <string Context="Conversation Iseppa.Klanq.Text" ID="I have not.&#10;&#10;I would, however, love to meet him. He seems a fun fungus.&#10;&#10;But I daren't go. I fear the sludges.">
+Não conheci.
+
+Adoraria, porém, conhecê-lo. Parece um fungo divertido.
+
+Mas não ouso ir. Temo os lodos.
+  </string>
+  <string Context="Conversation Iseppa.Klanq.SludgesChoice.Text" ID="You fear sludge?">
+Teme lodo?
+  </string>
+  <string Context="Conversation Iseppa.Klanq.MmHmmChoice.Text" ID="I see.">
+Entendo.
+  </string>
+  <string Context="Conversation Iseppa.Sludges.Text" ID="I fear sludges, the kind you may no longer describe with 'some'. Born of the ancient stuff of existence, possessed of malice and wanting nothing more than to eat whatever they can, and they can eat whatever. It is even worse when they drink.&#10;&#10;Take care with them.">
+Temo os lodos, daqueles que já não se descrevem com 'uns'. Nascidos da matéria antiga da existência, dotados de malícia e sem querer nada além de comer o que puderem, e podem comer qualquer coisa. É ainda pior quando bebem.
+
+Tenha cuidado com eles.
+  </string>
+  <string Context="Conversation Iseppa.Tired.Text" ID="I am always tired, =player.formalAddressTerm=.&#10;&#10;My sleep comes in fits and starts, and always with ghastly visions. Sometimes my rest must be coaxed along with medicine.">
+Estou sempre cansada, =player.formalAddressTerm=.
+
+Meu sono vem aos trancos e barrancos, e sempre com visões medonhas. Às vezes meu descanso precisa ser induzido com remédio.
+  </string>
+  <string Context="Conversation Iseppa.Tired.DreamsChoice.Text" ID="You have prophetic visions in your sleep?">
+Você tem visões proféticas ao dormir?
+  </string>
+  <string Context="Conversation Iseppa.Tired.MmHmmChoice.Text" ID="I see. That seems difficult.">
+Entendo. Deve ser difícil.
+  </string>
+  <string Context="Conversation Iseppa.Dreams.Text" ID="No. My nightmares are a concoction of my disordered mind, nothing more. The fumes from this cauldron have nothing to do with the future, save how they affect it.&#10;&#10;{{emote|*Iseppa sighs.*}}&#10;&#10;I'd rather speak of something else, =player.formalAddressTerm=.">
+Não. Meus pesadelos são uma mistura da minha mente desordenada, nada mais. Os vapores deste caldeirão nada têm a ver com o futuro, exceto no modo como o afetam.
+
+{{emote|*Iseppa suspira.*}}
+
+Prefiro falar de outra coisa, =player.formalAddressTerm=.
+  </string>
+  <string Context="Conversation Iseppa.Dreams.MmHmmChoice.Text" ID="Oh.">
+Ah.
+  </string>
+  <string Context="Conversation Iseppa.MmHmm.Text" ID="Mm-hmm.&#10;&#10;{{emote|*Iseppa yawns.*}}">
+Hum-hum.
+
+{{emote|*Iseppa boceja.*}}
+  </string>
+  <string Context="Conversation Iseppa.Gossip.Text" ID="I would never think to steal from you the delight of forming opinions of my enclave on your own.&#10;&#10;{{emote|*Iseppa yawns.*}}&#10;&#10;Besides, that sounds like rather a lot of talking.">
+Jamais pensaria em lhe roubar o prazer de formar suas próprias opiniões sobre o meu enclave.
+
+{{emote|*Iseppa boceja.*}}
+
+Além disso, isso soa como muita conversa.
+  </string>
+  <string Context="Conversation Iseppa.AboutMe.Text" ID="I am Iseppa, and she is me.&#10;&#10;I've given thought to being someone else, but never enough to try.">
+Sou Iseppa, e ela sou eu.
+
+Já pensei em ser outra pessoa, mas nunca o bastante para tentar.
+  </string>
+  <string Context="Conversation Iseppa.Project.Text.Text" ID="I am contemplating the distinction between animal and rock. Why are they different? How much like a rock must an animal be when it ceases to be an animal?">
+Estou contemplando a distinção entre animal e pedra. Por que são diferentes? Quanto de pedra um animal precisa ter quando deixa de ser animal?
+  </string>
+  <string Context="Conversation Iseppa.Project.Text.Text2" ID="I am considering the window of consciousness through which each of us views the universe. What happens to it when we die?">
+Estou considerando a janela de consciência pela qual cada um de nós vê o universo. O que acontece com ela quando morremos?
+  </string>
+  <string Context="Conversation Iseppa.Project.Text.Text3" ID="I am taking inventory of my faculties, and looking for any that I might not previously have considered.">
+Estou fazendo o inventário das minhas faculdades e procurando alguma que eu talvez não tenha considerado antes.
+  </string>
+  <string Context="Conversation Iseppa.Project.Text.Text4" ID="I am considering the thought as a discrete object. I wish to determine whether I am able to think a single thought only, and to determine how to distinguish it from another thought in the same vein.">
+Estou considerando o pensamento como objeto discreto. Quero determinar se sou capaz de pensar um único pensamento apenas e como distingui-lo de outro pensamento da mesma linha.
+  </string>
+  <string Context="Conversation Iseppa.Project.Text.Text5" ID="I am considering the determination of goodness and badness in a thing, and how it is determined. The interaction between data and subjective evaluation, and the values that guide us that we cannot put to words.">
+Estou considerando a determinação do bom e do mau numa coisa, e como ela se determina. A interação entre dados e avaliação subjetiva, e os valores que nos guiam e que não conseguimos pôr em palavras.
+  </string>
+  <string Context="Conversation Iseppa.Project.Text.Text6" ID="I am contemplating the Spindle's place in Qud, its position as a conceptual focal point. How much of what we know of the Spindle is the craft of those before us, carried forward?">
+Estou contemplando o lugar do Fuso em Qud, sua posição como ponto focal conceitual. Quanto do que sabemos do Fuso é obra dos que vieram antes de nós, levada adiante?
+  </string>
+  <string Context="Conversation Iseppa.Project.Text.Text7" ID="I am considering narrative inheritances. The stories we were told when our minds were more putty-like, the follies that shaped who we are, that shape the whole of Qud.">
+Estou considerando as heranças narrativas. As histórias que nos contaram quando nossa mente era mais massa de modelar, as tolices que moldaram quem somos, que moldam todo Qud.
+  </string>
+  <string Context="Conversation Iseppa.Project.Project2Choice.Text" ID="Oh. It looks like you are sorting screws and fasteners.">
+Ah. Parece que você está separando parafusos e fixadores.
+  </string>
+  <string Context="Conversation Iseppa.Project.Project3Choice.Text" ID="Have you come to any conclusions?">
+Chegou a alguma conclusão?
+  </string>
+  <string Context="Conversation Iseppa.Project.EndChoice.Text" ID="I shall leave you to it. Live and drink, contemplatrix.">
+Vou deixá-la com isso. Viva e beba, contempladora.
+  </string>
+  <string Context="Conversation Iseppa.Project2.Text" ID="Yes.">
+Sim.
+  </string>
+  <string Context="Conversation Iseppa.Project2.MmHmmChoice.Text" ID="But you're also doing the other thing.">
+Mas também está fazendo a outra coisa.
+  </string>
+  <string Context="Conversation Iseppa.Project2.EndChoice.Text" ID="I'll leave you to it.">
+Vou deixá-la com isso.
+  </string>
+  <string Context="Conversation Iseppa.Project3.Text" ID="Not yet, but that's not the point.">
+Ainda não, mas esse não é o ponto.
+  </string>
+  <string Context="Conversation Iseppa.Project3.MmHmmChoice.Text" ID="Oh, I see.">
+Ah, entendo.
+  </string>
+  <string Context="Conversation Iseppa.Project3.EndChoice.Text" ID="I'll leave you to it, then.">
+Vou deixá-la com isso, então.
+  </string>
+  <string Context="Conversation Dardi.Start.Text" ID="Who are you? Get out of my work space!">
+Quem é você? Fora do meu espaço de trabalho!
+  </string>
+  <string Context="Conversation Dardi.Start.EndChoice.Text" ID="Sorry! I'm going!">
+Desculpe! Já vou!
+  </string>
+  <string Context="Conversation Dardi.Start2.Text" ID="Innovation's sworn enemies have come knocking, =name=. Let us answer them.">
+Os inimigos jurados da inovação vieram bater à porta, =name=. Respondamos a eles.
+  </string>
+  <string Context="Conversation Dardi.Start2.EndChoice.Text" ID="Take care.">
+Cuide-se.
+  </string>
+  <string Context="Conversation Dardi.Recame.Text" ID="=name=. Come in. Eat.">
+=name=. Entre. Coma.
+  </string>
+  <string Context="Conversation Dardi.Recame.GuestKlanqChoice.Text" ID="You seem more irritated than usual.">
+Você parece mais irritado que de costume.
+  </string>
+  <string Context="Conversation Dardi.Recame.GreetingsChoice.Text" ID="About your workshop...">
+Sobre a sua oficina...
+  </string>
+  <string Context="Conversation Dardi.GuestKlanq.Text" ID="Otho has forbidden me from requesting a sample of Klanq. I am to refrain from being puffed on, to cultivate my own!&#10;&#10;Are we yet researchers? Is subject consent no longer adequate ethical rigor? Let Klanq puff on Dardi!">
+Otho me proibiu de pedir uma amostra de Klanq. Devo me abster de ser soprado, para cultivar a minha própria!
+
+Somos ainda pesquisadores? O consentimento do sujeito já não é rigor ético suficiente? Que Klanq sopre em Dardi!
+  </string>
+  <string Context="Conversation Dardi.GuestKlanq.EndChoice.Text" ID="Well, I should go. Live and drink.">
+Bem, preciso ir. Viva e beba.
+  </string>
+  <string Context="Conversation Dardi.Post Arms.Text" ID="Death to all subjugators who dare face us.">
+Morte a todos os subjugadores que ousarem nos enfrentar.
+  </string>
+  <string Context="Conversation Dardi.Post Arms.TombQuestChoice.Text" ID="I must enter Brightsheol through the Tomb of the Eaters.">
+Preciso entrar em Brightsheol pela Tumba dos Devoradores.
+  </string>
+  <string Context="Conversation Dardi.Post Arms.GreetingsChoice.Text" ID="About your workshop...">
+Sobre a sua oficina...
+  </string>
+  <string Context="Conversation Dardi.TombQuest.Text" ID="Oh? Oh! Do pick up the mopango recipe for bone babka while you're there, won't you? I must know how they make it so dense.">
+Ah? Ah! Aproveite e pegue a receita mopango de babka de osso lá, está bem? Preciso saber como a deixam tão densa.
+  </string>
+  <string Context="Conversation Dardi.Greetings.Text" ID="{{emote|*Dardi addresses you without looking up from =pronouns.possessive= many workspaces, many of which billow smoke, steam, or some unknown miasma.*}}&#10;&#10;Welcome to my laboratory, =name=. Rest and sustain =player.reflexive= before returning to your travels.">
+{{emote|*Dardi se dirige a você sem tirar os olhos das muitas bancadas de trabalho =pronouns.possessive=, várias das quais expelem fumaça, vapor ou algum miasma desconhecido.*}}
+
+Bem-vindo ao meu laboratório, =name=. Descanse e restabeleça-se =player.reflexive= antes de voltar às suas viagens.
+  </string>
+  <string Context="Conversation Dardi.Greetings.BajaBlast.Text" ID="Do you know anything about Bethesda Susa?">
+Sabe algo sobre Bethesda Susa?
+  </string>
+  <string Context="Conversation Dardi.Greetings.BananasFoster.Text" ID="What do you know about Omonporch and the self-appointed Earl?">
+O que sabe sobre Omonporch e o Conde autonomeado?
+  </string>
+  <string Context="Conversation Dardi.Greetings.VanillaShake.Text" ID="Did you feel that rumbling, Dardi?">
+Sentiu aquele estrondo, Dardi?
+  </string>
+  <string Context="Conversation Dardi.Greetings.MushroomRisotto.Text" ID="Have you ever met Pax Klanq?">
+Já conheceu Pax Klanq?
+  </string>
+  <string Context="Conversation Dardi.Greetings.ThePorridge.Text" ID="That smell from the oven is... indescribable.">
+Esse cheiro do forno é... indescritível.
+  </string>
+  <string Context="Conversation Dardi.Greetings.Platespinning.Text" ID="What are you working on?">
+Em que está trabalhando?
+  </string>
+  <string Context="Conversation Dardi.Greetings.KitchenChoice.Text" ID="Laboratory? You work in a kitchen.">
+Laboratório? Você trabalha numa cozinha.
+  </string>
+  <string Context="Conversation Dardi.Greetings.EndChoice.Text" ID="Live and drink, food-tinkerer.">
+Viva e beba, funileiro de comida.
+  </string>
+  <string Context="Conversation Dardi.Bethesda.Text" ID="Yes! I have braved its wharf in the past, to gather precious convalessence for my experiments.&#10;&#10;Are you going? Dress warmly and mind the trolls.">
+Sim! Já enfrentei seu cais, no passado, para colher convalescência preciosa para meus experimentos.
+
+Vai para lá? Vista-se bem quente e cuidado com os trolls.
+  </string>
+  <string Context="Conversation Dardi.Bethesda.KitchenNightmare.Text" ID="Did you call this kitchen your laboratory?">
+Chamou esta cozinha de laboratório?
+  </string>
+  <string Context="Conversation Dardi.Bethesda.EndChoice.Text" ID="Live and drink, food-tinkerer.">
+Viva e beba, funileiro de comida.
+  </string>
+  <string Context="Conversation Dardi.Omonporch.Text" ID="Omonporch is a fine source of bananas, but I have little to say about self-appointed nobility.&#10;&#10;Claimed authority has a heady aroma, but no broth beneath it. Let us simply appease Asphodel and leave xem to xyr fantasies.">
+Omonporch é uma boa fonte de bananas, mas tenho pouco a dizer sobre nobreza autonomeada.
+
+Autoridade proclamada tem aroma inebriante, mas nenhum caldo por baixo. Apaziguemos simplesmente Asphodel e deixemos xem com as fantasias de xyr.
+  </string>
+  <string Context="Conversation Dardi.Omonporch.EndChoice.Text" ID="Live and drink, food-tinkerer.">
+Viva e beba, funileiro de comida.
+  </string>
+  <string Context="Conversation Dardi.Rumbling.Text" ID="My air-puffed pastry experiment collapsed thanks to that disturbance.&#10;&#10;Whoever is responsible will pay dearly.">
+Meu experimento de massa folhada aerada desabou por causa daquele distúrbio.
+
+Quem for o responsável pagará caro.
+  </string>
+  <string Context="Conversation Dardi.Rumbling.EndChoice.Text" ID="Live and drink, food-tinkerer.">
+Viva e beba, funileiro de comida.
+  </string>
+  <string Context="Conversation Dardi.Klanq.Text" ID="I have visited the rainbow wood but once, and there I sampled an array of strange foods, one of which allowed me an unusual lens through which to view the world. It was nothing like I had ever experienced, and I imagined such wondrous recipes. I wrote them all down as best I could, of course.&#10;&#10;Sadly, once I returned to my ordinary frame of reference, my scribblings proved impossible to read. So it goes.">
+Visitei o rainbow wood uma única vez, e lá provei uma gama de comidas estranhas, uma das quais me deu uma lente incomum para ver o mundo. Foi como nada que eu já tivesse vivido, e imaginei receitas maravilhosas. Anotei todas, claro, o melhor que pude.
+
+Infelizmente, quando voltei ao meu quadro de referência comum, meus rabiscos se mostraram impossíveis de ler. Fazer o quê.
+  </string>
+  <string Context="Conversation Dardi.Klanq.EndChoice.Text" ID="Live and drink, food-tinkerer.">
+Viva e beba, funileiro de comida.
+  </string>
+  <string Context="Conversation Dardi.Porridge.Text" ID="What you smell is Grit Gate's signature dish. The Porridge is a recipe passed down through generations of Barathrumites, and it is the food that inspired me to pursue my craft. Yes, outsiders quail at the intensity of the scent, for its flavor is as bold as its effects!&#10;&#10;We use cuisine to channel lightning from our bodies! Other recipes may let us breathe fire, or learn the secrets of the Eaters. The Porridge is as precious a part of our legacy as the Barathrum Clock or the foaminator.">
+O que você sente no ar é o prato típico de Grit Gate. O Mingau é uma receita passada por gerações de Barathrumites, e foi a comida que me inspirou a seguir meu ofício. Sim, forasteiros se acovardam diante da intensidade do cheiro, pois seu sabor é tão ousado quanto seus efeitos!
+
+Usamos a culinária para canalizar raios do nosso corpo! Outras receitas talvez nos deixem cuspir fogo, ou aprender os segredos dos Devoradores. O Mingau é parte tão preciosa do nosso legado quanto o Relógio de Barathrum ou o espumador.
+  </string>
+  <string Context="Conversation Dardi.Porridge.EndChoice.Text" ID="Live and drink, food-tinkerer.">
+Viva e beba, funileiro de comida.
+  </string>
+  <string Context="Conversation Dardi.FoodNetwork.Text" ID="Oh, it changes by the hour, sometimes the minute. Preserve this, observe that, add anything, taste everything.&#10;&#10;But the starapple of my eye, the Spindle up which I cast my ambitious gaze... is edible vapor. Food that you eat, food that you breathe. Sadly, to date the most I have managed is an herbed saline suspension. Salty air, if you will.">
+Ah, muda de hora em hora, às vezes de minuto em minuto. Conservar isto, observar aquilo, acrescentar qualquer coisa, provar tudo.
+
+Mas a maçã-estrela dos meus olhos, o Fuso ao qual lanço meu olhar ambicioso... é vapor comestível. Comida que se come, comida que se respira. Infelizmente, até hoje o máximo que consegui foi uma suspensão salina com ervas. Ar salgado, se preferir.
+  </string>
+  <string Context="Conversation Dardi.FoodNetwork.VaporAndSaltChoice.Text" ID="Vapor... and salt?">
+Vapor... e sal?
+  </string>
+  <string Context="Conversation Dardi.FoodNetwork.LuckyPlateChoice.Text" ID="Good luck with your experiments, then.">
+Boa sorte com seus experimentos, então.
+  </string>
+  <string Context="Conversation Dardi.FoodNetwork.EndChoice.Text" ID="Well, I should be going.">
+Bem, preciso ir.
+  </string>
+  <string Context="Conversation Dardi.VaporAndSalt.Text" ID="Yes. The flavor, the breathability, all successful, but the barrier between flavor and food is in the calories, and they have yet eluded me. But it is only a matter of time. I am patient, and I am relentless.">
+Sim. O sabor, a respirabilidade, tudo bem-sucedido, mas a barreira entre sabor e comida está nas calorias, que ainda me escapam. Mas é só questão de tempo. Sou paciente e sou implacável.
+  </string>
+  <string Context="Conversation Dardi.VaporAndSalt.LuckyPlateChoice.Text" ID="Good luck, then.">
+Boa sorte, então.
+  </string>
+  <string Context="Conversation Dardi.VaporAndSalt.EndChoice.Text" ID="I will leave you to it. Live and drink.">
+Vou deixá-lo com isso. Viva e beba.
+  </string>
+  <string Context="Conversation Dardi.LuckyPlate.Text" ID="I have no need for luck, but I appreciate your well-wishes nonetheless.&#10;&#10;May your own endeavors drive you as mine drive me. Did you wish to speak of anything else?">
+Não preciso de sorte, mas agradeço seus bons votos mesmo assim.
+
+Que seus próprios empreendimentos o movam como os meus me movem. Queria falar de mais alguma coisa?
+  </string>
+  <string Context="Conversation Dardi.LuckyPlate.EndChoice.Text" ID="Live and drink, food-tinkerer.">
+Viva e beba, funileiro de comida.
+  </string>
+  <string Context="Conversation Dardi.Kitchen.Text" ID="Kitchen? You think this a mere kitchen?">
+Cozinha? Você acha que isto é uma mera cozinha?
+  </string>
+  <string Context="Conversation Dardi.Kitchen.Kitchen2Choice.Text" ID="It certainly looks like a kitchen.">
+Certamente parece uma cozinha.
+  </string>
+  <string Context="Conversation Dardi.Kitchen.Kitchen3Choice.Text" ID="No, of course it's a laboratory, I wasn't thinking.">
+Não, claro que é um laboratório, eu não estava pensando.
+  </string>
+  <string Context="Conversation Dardi.Kitchen.EndChoice.Text" ID="Why don't I see myself out?">
+Que tal eu me retirar?
+  </string>
+  <string Context="Conversation Dardi.Kitchen2.Text" ID="And I suppose the Stilt is a modest church, its great bazaar a junk sale?&#10;&#10;Look about you. Every instrument you see is precision-calibrated, every tool handcrafted and built to last. In this room, sustenance and ingenuity come together to evolve cuisine itself, to shape not this culture alone but, over time, every culture. Is that kind of influence the product of a kitchen? Can a simple clay oven in the flower fields do what we do here? Has every kitchen an indelible influence over Qud?&#10;&#10;{{emote|*He frowns.*}}&#10;&#10;Should they? Should we not all?">
+E suponho que a Palafita seja uma igrejinha modesta, e seu grande bazar, uma venda de quinquilharias?
+
+Olhe à sua volta. Cada instrumento que vê é calibrado com precisão, cada ferramenta feita à mão e construída para durar. Nesta sala, sustento e engenho se unem para evoluir a própria culinária, para moldar não só esta cultura mas, com o tempo, todas as culturas. Esse tipo de influência é produto de uma cozinha? Um simples forno de barro nos campos de flores pode fazer o que fazemos aqui? Toda cozinha tem influência indelével sobre Qud?
+
+{{emote|*Ele franze o cenho.*}}
+
+Deveriam ter? Não deveríamos todos?
+  </string>
+  <string Context="Conversation Dardi.Kitchen2.Kitchen3Choice.Text" ID="Yes?">
+Sim?
+  </string>
+  <string Context="Conversation Dardi.Kitchen2.Kitchen3Choice2.Text" ID="No?">
+Não?
+  </string>
+  <string Context="Conversation Dardi.Kitchen2.Kitchen3Choice3.Text" ID="I'm lost.">
+Estou perdido.
+  </string>
+  <string Context="Conversation Dardi.Kitchen2.EndChoice.Text" ID="*mutter 'live and drink' while backing away*">
+*murmurar 'viva e beba' enquanto recua*
+  </string>
+  <string Context="Conversation Dardi.Kitchen3.Text" ID="But perhaps you are right, =player.formalAddressTerm=. Think for a moment.&#10;&#10;Every ingredient in the soup of collective knowledge is a valuable one, and who am I to elevate myself over more humble pioneers? But! All the more reason for us to regard cuisine (and by extension, culture itself) to be a scientific endeavor, an ongoing trial-and-error, a blending of what we know and what we don't know, calling upon reality itself to be our guide.&#10;&#10;You are more insightful than I realized, =name=. Thank you for this discussion. Did you need aught else?">
+Mas talvez você tenha razão, =player.formalAddressTerm=. Pense por um instante.
+
+Cada ingrediente na sopa do conhecimento coletivo é valioso, e quem sou eu para me elevar acima de pioneiros mais humildes? Mas! Razão a mais para considerarmos a culinária (e, por extensão, a própria cultura) um empreendimento científico, uma constante tentativa e erro, uma mistura do que sabemos e do que não sabemos, chamando a própria realidade para nos guiar.
+
+Você é mais perspicaz do que eu supunha, =name=. Obrigado por esta conversa. Precisava de mais alguma coisa?
+  </string>
+  <string Context="Conversation Dardi.Kitchen3.EndChoice.Text" ID="Live and drink, food-tinkerer.">
+Viva e beba, funileiro de comida.
+  </string>
+  <string Context="Conversation Aloysius.Start.Text" ID="I propose an accord, =factionaddress:Barathrumites=: You remove =player.reflexive= from my sight immediately, and I will refrain from asking that Ereshkigal reduce you to your component atoms.">
+Proponho um acordo, =factionaddress:Barathrumites=: você retira =player.reflexive= da minha vista imediatamente, e eu me absterei de pedir que Ereshkigal reduza você aos seus átomos componentes.
+  </string>
+  <string Context="Conversation Aloysius.Start.EndChoice.Text" ID="I'm going, I'm going.">
+Estou indo, estou indo.
+  </string>
+  <string Context="Conversation Aloysius.Start2.Text" ID="Not like this. After all we've accomplished...">
+Assim não. Depois de tudo o que realizamos...
+  </string>
+  <string Context="Conversation Aloysius.Start2.EndChoice.Text" ID="Don't lose hope.">
+Não perca a esperança.
+  </string>
+  <string Context="Conversation Aloysius.Recame.Text" ID="Ah. It's you again, returning from ever more unreturnable locales. Alive and come to bother the disagreeable urshiib.">
+Ah. É você de novo, voltando de lugares cada vez mais sem volta. Vivo e vindo importunar o urshiib desagradável.
+  </string>
+  <string Context="Conversation Aloysius.Recame.GuestKlanqChoice.Text" ID="What do you think of Klanq's visit?">
+O que acha da visita de Klanq?
+  </string>
+  <string Context="Conversation Aloysius.Recame.GreetingsChoice.Text" ID="Can we talk, Aloysius?">
+Podemos conversar, Aloysius?
+  </string>
+  <string Context="Conversation Aloysius.GuestKlanq.Text" ID="I did not consider that my life could be further upturned. Truly, I have learned much and I hate it all.&#10;&#10;Once you lot reach the spindle's apex, perhaps you could be convinced to stay there? Or perhaps I could go in your stead.">
+Não considerei que minha vida pudesse ser ainda mais revirada. De fato, aprendi muito e odeio tudo.
+
+Quando vocês chegarem ao ápice do spindle, talvez possam ser convencidos a ficar por lá? Ou talvez eu possa ir no seu lugar.
+  </string>
+  <string Context="Conversation Aloysius.GuestKlanq.EndChoice.Text" ID="We will miss you too, Aloysius. Live and drink.">
+Também sentiremos sua falta, Aloysius. Viva e beba.
+  </string>
+  <string Context="Conversation Aloysius.Post Arms.Text" ID="I spent so long preparing for the eventuality that my home might be breached.&#10;&#10;I was not ready. This sense of violation burns like electrocautery.">
+Passei tanto tempo me preparando para a eventualidade de meu lar ser violado.
+
+Não estava pronto. Esta sensação de violação queima como eletrocauterização.
+  </string>
+  <string Context="Conversation Aloysius.Post Arms.TombQuestChoice.Text" ID="I must enter Brightsheol through the Tomb of the Eaters.">
+Preciso entrar em Brightsheol pela Tumba dos Devoradores.
+  </string>
+  <string Context="Conversation Aloysius.Post Arms.GreetingsChoice.Text" ID="Can we talk, Aloysius?">
+Podemos conversar, Aloysius?
+  </string>
+  <string Context="Conversation Aloysius.TombQuest.Text" ID="Good. Shut the sarcophagus door behind you.">
+Bom. Feche a porta do sarcófago ao sair.
+  </string>
+  <string Context="Conversation Aloysius.TombQuest.EndChoice.Text" ID="Perhaps I will.">
+Talvez eu feche.
+  </string>
+  <string Context="Conversation Aloysius.Greetings.Text" ID="Of course it was only a matter of time before you came to speak to me.&#10;&#10;I don't suppose I can convince you to let me tend to my duties in peace? I know nothing of interest to a wayfarer. Each of my days is like the others; I maintain and protect my children, and this is enough. If I desire conversation, there is Ereshkigal.">
+Claro que era só questão de tempo até você vir falar comigo.
+
+Suponho que não consiga convencê-lo a me deixar cuidar dos meus deveres em paz. Nada sei de interessante para um viajante. Cada um dos meus dias é igual aos outros; cuido e protejo meus filhos, e isso basta. Se desejo conversa, há Ereshkigal.
+  </string>
+  <string Context="Conversation Aloysius.Greetings.Aloysusa.Text" ID="Do you know anything about Bethesda Susa?">
+Sabe algo sobre Bethesda Susa?
+  </string>
+  <string Context="Conversation Aloysius.Greetings.Aloyporch.Text" ID="What do you know about Omonporch and the self-appointed Earl?">
+O que sabe sobre Omonporch e o Conde autonomeado?
+  </string>
+  <string Context="Conversation Aloysius.Greetings.Aloyrumbling.Text" ID="Did you feel that rumbling, Aloysius?">
+Sentiu aquele estrondo, Aloysius?
+  </string>
+  <string Context="Conversation Aloysius.Greetings.Aloyklanq.Text" ID="Have you ever met Pax Klanq?">
+Já conheceu Pax Klanq?
+  </string>
+  <string Context="Conversation Aloysius.Greetings.Kids.Text" ID="You have children?">
+Você tem filhos?
+  </string>
+  <string Context="Conversation Aloysius.Greetings.Introvert.Text" ID="You don't care for conversation?">
+Não gosta de conversar?
+  </string>
+  <string Context="Conversation Aloysius.Greetings.Eresius.Text" ID="Who is Ereshkigal?">
+Quem é Ereshkigal?
+  </string>
+  <string Context="Conversation Aloysius.Greetings.EndChoice.Text" ID="Live and drink in peace, Aloysius.">
+Viva e beba em paz, Aloysius.
+  </string>
+  <string Context="Conversation Aloysius.Bethesda.Text" ID="Bethesda Susa is a vibrant and thriving ecosystem in which we have no place. That said, I certainly would not complain if someone were to clear out its Mechanimist infestation.&#10;&#10;Should you travel there, watch your step. The fronds of a lurking beth can rapidly exsanguinate fleshy creatures such as we.">
+Bethesda Susa é um ecossistema vibrante e próspero no qual não temos lugar. Dito isso, certamente não me queixaria se alguém limpasse sua infestação de Mecanimistas.
+
+Se for até lá, cuidado onde pisa. As frondes de um beth à espreita podem exsanguinar rapidamente criaturas carnudas como nós.
+  </string>
+  <string Context="Conversation Aloysius.Bethesda.EndChoice.Text" ID="Live and drink in peace, Aloysius.">
+Viva e beba em paz, Aloysius.
+  </string>
+  </strings>

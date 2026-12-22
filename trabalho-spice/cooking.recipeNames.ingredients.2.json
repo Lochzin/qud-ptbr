@@ -1,0 +1,731 @@
+{
+  "cooking": {
+    "recipeNames": {
+      "ingredients": {
+        "Pickles=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "em conserva",
+            "de água",
+            "de salmoura"
+          ],
+          "adj2": [
+            "em conserva",
+            "em salmoura",
+            "com sal a mais",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "picles",
+            "água de picles",
+            "salmoura",
+            "água"
+          ],
+          "noun": [
+            "pepino",
+            "picles",
+            "água"
+          ]
+        },
+        "Fermented Yondercane=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de teletransporte",
+            "de teleporte",
+            "de longe",
+            "de lá"
+          ],
+          "adj2": [
+            "de teletransporte",
+            "piscante",
+            "teletransportante",
+            "de fermentação",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "cana-do-além",
+            "cana-do-além fermentada",
+            "cana-do-além",
+            "cana-do-além fermentada",
+            "ar"
+          ],
+          "noun": [
+            "cana-do-além",
+            "cana",
+            "cana-do-além",
+            "cana",
+            "ar"
+          ]
+        },
+        "Voider Gland Paste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de teletransporte",
+            "de teleporte",
+            "de longe",
+            "de lá",
+            "em pasta"
+          ],
+          "adj2": [
+            "de teletransporte",
+            "piscante",
+            "teletransportante",
+            "em pasta",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "pasta de glândula de esvaziador",
+            "glândula de esvaziador",
+            "esvaziador",
+            "ar"
+          ],
+          "noun": [
+            "esvaziador",
+            "pasta",
+            "ar"
+          ]
+        },
+        "Spark Tick Plasma=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de faísca",
+            "de voltagem",
+            "de choque",
+            "de eletricidade"
+          ],
+          "adj2": [
+            "de alta tensão",
+            "crepitante",
+            "faiscante",
+            "de voltagem",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "plasma de carrapato-faísca",
+            "faíscas",
+            "corrente elétrica",
+            "plasma",
+            "eletricidade",
+            "relâmpago"
+          ],
+          "noun": [
+            "plasma",
+            "faísca",
+            "elétron",
+            "volt",
+            "choque"
+          ]
+        },
+        "Canned Have-It-All=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de tudo"
+          ],
+          "adj2": [
+            "de tudo",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "tudo"
+          ],
+          "noun": [
+            "tudo"
+          ]
+        },
+        "Wild Rice=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "selvagem"
+          ],
+          "adj2": [
+            "selvagem",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "arroz selvagem"
+          ],
+          "noun": [
+            "arroz"
+          ]
+        },
+        "Dream Smoke=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de sonho",
+            "de ar sonhador"
+          ],
+          "adj2": [
+            "de sonho",
+            "de ar sonhador",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "fumaça de sonho",
+            "sonhos",
+            "devaneios"
+          ],
+          "noun": [
+            "sonho",
+            "devaneio"
+          ]
+        },
+        "Fermented Yuckwheat Stem=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de eca",
+            "de trigo-eca",
+            "de amargor"
+          ],
+          "adj2": [
+            "herbal",
+            "repugnante",
+            "de trigo-eca",
+            "medicinal",
+            "de amargor",
+            "acre",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "trigo-eca fermentado",
+            "trigo-eca",
+            "remédio",
+            "trigo-eca"
+          ],
+          "noun": [
+            "trigo-eca",
+            "caule"
+          ]
+        },
+        "Mashed Lag=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de lag"
+          ],
+          "adj2": [
+            "rico em amido",
+            "de lag",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "raiz-lag",
+            "lag"
+          ],
+          "noun": [
+            "raiz-lag",
+            "purê de lag"
+          ]
+        },
+        "Dried Lah Petals=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de fobia",
+            "de lah",
+            "de assombração"
+          ],
+          "adj2": [
+            "aterrorizante",
+            "de lah",
+            "com tempero de lah",
+            "arrepiante",
+            "floral",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "lah",
+            "pétalas",
+            "flor"
+          ],
+          "noun": [
+            "lah",
+            "pétala",
+            "flores"
+          ]
+        },
+        "Dried Vanta Petals=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de vazio",
+            "de crepúsculo",
+            "de negrume"
+          ],
+          "adj2": [
+            "à sombra",
+            "crepuscular",
+            "abissal",
+            "das trevas",
+            "de aspecto estígio",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "vanta",
+            "pétalas",
+            "flor"
+          ],
+          "noun": [
+            "vanta",
+            "pétala",
+            "flores"
+          ]
+        },
+        "Compacted Bone Meal=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de osso"
+          ],
+          "adj2": [
+            "de aparência óssea",
+            "com cálcio",
+            "de ossificação",
+            "de esqueleto",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "ossos",
+            "farinha de osso"
+          ],
+          "noun": [
+            "osso",
+            "farinha de osso"
+          ]
+        },
+        "Crushed Grave Moss=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de musgo"
+          ],
+          "adj2": [
+            "com musgo",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "musgo de sepultura",
+            "musgo"
+          ],
+          "noun": [
+            "musgo de sepultura",
+            "musgo"
+          ]
+        },
+        "Sun-Dried Banana=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de fruta",
+            "doce"
+          ],
+          "adj2": [
+            "frutal",
+            "doce",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "bananas"
+          ],
+          "noun": [
+            "banana"
+          ]
+        },
+        "Psychal Gland Paste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de pensamento",
+            "de mente"
+          ],
+          "adj2": [
+            "da memória",
+            "cheio de nostalgia",
+            "da psique",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "pasta de glândula psíquica",
+            "glândula psíquica",
+            "memórias"
+          ],
+          "noun": [
+            "psique",
+            "pasta",
+            "memória"
+          ]
+        },
+        "Mirror Dust=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de espelho",
+            "de pó",
+            "de imitação"
+          ],
+          "adj2": [
+            "especular",
+            "de brilho espelhado",
+            "de aspecto vítreo",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "pó de espelho",
+            "pó"
+          ],
+          "noun": [
+            "pó",
+            "pó de espelho"
+          ]
+        },
+        "Sliced Bop Cheek=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de borracha",
+            "de quique",
+            "de pulo",
+            "de pulinho",
+            "de mola",
+            "de esponja"
+          ],
+          "adj2": [
+            "de borracha",
+            "saltitante",
+            "flexível",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "esponja",
+            "esponja de bop",
+            "bochecha de bop"
+          ],
+          "noun": [
+            "esponja",
+            "bop",
+            "bochecha"
+          ]
+        },
+        "Fermented Tongue=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de língua",
+            "de glota",
+            "de conversa"
+          ],
+          "adj2": [
+            "falante",
+            "de língua",
+            "de glota",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "língua",
+            "glota"
+          ],
+          "noun": [
+            "língua",
+            "glota"
+          ]
+        },
+        "FireBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de brasa",
+            "flamejante",
+            "na chapa",
+            "na brasa",
+            "em pasta",
+            "quente"
+          ],
+          "adj2": [
+            "de brasa",
+            "flamejante",
+            "na chapa",
+            "na brasa",
+            "em pasta",
+            "de crosta torrada",
+            "picante",
+            "quente"
+          ],
+          "nounPlural": [
+            "pasta de glândula de barba-de-chama",
+            "chama aberta",
+            "carvão",
+            "fumaça",
+            "barba-de-chama"
+          ],
+          "noun": [
+            "barba-de-chama",
+            "carvão",
+            "fumaça"
+          ]
+        },
+        "ElderFireBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de brasa",
+            "flamejante",
+            "na chapa",
+            "na brasa",
+            "em pasta",
+            "quente"
+          ],
+          "adj2": [
+            "de brasa",
+            "flamejante",
+            "na chapa",
+            "na brasa",
+            "em pasta",
+            "de crosta torrada",
+            "picante",
+            "quente"
+          ],
+          "nounPlural": [
+            "pasta concentrada de glândula de barba-de-chama",
+            "chama aberta",
+            "carvão",
+            "fumaça",
+            "barba-de-chama anciã"
+          ],
+          "noun": [
+            "barba-de-chama anciã",
+            "carvão",
+            "fumaça"
+          ]
+        },
+        "IceBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de gelo",
+            "de gelo",
+            "de granizo"
+          ],
+          "adj2": [
+            "glacial",
+            "de gelo",
+            "de granizo",
+            "congelante",
+            "de congelamento"
+          ],
+          "nounPlural": [
+            "pasta de glândula de barba-de-granizo",
+            "gelo",
+            "granizo",
+            "barba-de-granizo"
+          ],
+          "noun": [
+            "barba-de-granizo",
+            "gelo",
+            "granizo"
+          ]
+        },
+        "ElderIceBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de gelo",
+            "de gelo",
+            "de granizo"
+          ],
+          "adj2": [
+            "glacial",
+            "de gelo",
+            "de granizo",
+            "congelante",
+            "de congelamento"
+          ],
+          "nounPlural": [
+            "pasta concentrada de glândula de barba-de-granizo",
+            "gelo",
+            "granizo",
+            "barba-de-granizo anciã"
+          ],
+          "noun": [
+            "barba-de-granizo anciã",
+            "gelo",
+            "granizo"
+          ]
+        },
+        "CorrosiveBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de ácido"
+          ],
+          "adj2": [
+            "de acidez",
+            "dissolvente",
+            "de efeito corrosivo",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "ácido",
+            "pasta de glândula de barba-azeda",
+            "barba-azeda"
+          ],
+          "noun": [
+            "ácido",
+            "barba-azeda"
+          ]
+        },
+        "ElderCorrosiveBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de ácido"
+          ],
+          "adj2": [
+            "de acidez",
+            "dissolvente",
+            "de efeito corrosivo",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "ácido",
+            "pasta concentrada de glândula de barba-azeda",
+            "barba-azeda anciã"
+          ],
+          "noun": [
+            "ácido",
+            "barba-azeda anciã"
+          ]
+        },
+        "NormalityBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de nulidade"
+          ],
+          "adj2": [
+            "de nulidade",
+            "de nada",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "nulidade",
+            "nada",
+            "pasta de glândula de barba-nula",
+            "barba-nula"
+          ],
+          "noun": [
+            "nulidade",
+            "nada",
+            "barba-nula"
+          ]
+        },
+        "ElderNormalityBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de nulidade"
+          ],
+          "adj2": [
+            "de nulidade",
+            "de nada",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "nulidade",
+            "nada",
+            "pasta concentrada de glândula de barba-nula",
+            "barba-nula anciã"
+          ],
+          "noun": [
+            "nulidade",
+            "nada",
+            "barba-nula anciã"
+          ]
+        },
+        "PoisonBreatherGlandPaste=": {
+          "adj": [
+            "=^:adj1.!random=",
+            "=^:adj2.!random="
+          ],
+          "adj1": [
+            "de veneno",
+            "de toxina"
+          ],
+          "adj2": [
+            "letal",
+            "intoxicante",
+            "=spice:cooking.recipeNames.suffix.!random= =^:noun.!random="
+          ],
+          "nounPlural": [
+            "veneno",
+            "pasta de glândula de barba-de-fel",
+            "barba-de-fel"
+          ],
+          "noun": [
+            "veneno",
+            "toxina",
+            "barba-de-fel"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1291 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="GritGateCommPanel" Load="Merge">
+    <part Name="Render" DisplayName="painel de comunicações" />
+    <part Name="Description" Short="Ripas de metal difundem o volume de um alto-falante bidirecional. Um pequeno botão desponta do canto inferior." />
+    <part Name="ChargeSink" NameForStatus="Intercom" />
+  </object>
+  <object Name="GritGateMainframeRoomCommPanel" Load="Merge">
+    <part Name="Render" DisplayName="painel de comunicações" />
+    <part Name="Description" Short="Ripas de metal difundem o volume de um alto-falante bidirecional. Um pequeno botão desponta do canto inferior." />
+    <part Name="ChargeSink" NameForStatus="Intercom" />
+  </object>
+  <object Name="Bell of Rest" Load="Merge">
+    <part Name="Render" DisplayName="Sino do Repouso" />
+  </object>
+  <object Name="Switch" Load="Merge">
+    <part Name="Render" DisplayName="interruptor" />
+  </object>
+  <object Name="DoorSwitch" Load="Merge">
+    <part Name="Render" DisplayName="interruptor de controle" />
+    <part Name="Description" Short="Botões estão dispostos em par vertical sobre um retângulo de metal rabiscado." />
+  </object>
+  <object Name="ElevatorSwitch" Load="Merge">
+    <part Name="Render" DisplayName="interruptor de controle" />
+    <part Name="Description" Short="Botões estão dispostos em par vertical sobre um retângulo de metal rabiscado." />
+  </object>
+  <object Name="TempleSwitch" Load="Merge">
+    <part Name="Render" DisplayName="interruptor de controle" />
+    <part Name="Description" Short="Um botão solitário está encravado no centro de um retângulo de metal rabiscado." />
+  </object>
+  <object Name="Platform" Load="Merge">
+    <part Name="Render" DisplayName="plataforma de cromo" />
+    <part Name="Description" Short="Uma plataforma de metal negro e gradeado está coberta pela poeira do tempo. É cruzada por rastros de minúsculos seres vivos." />
+  </object>
+  <object Name="StiltWell" Load="Merge">
+    <part Name="Description" Short="Cenas de esfinge do esplendor pós-Edificação estão dispostas em ouro e relevo rebaixado em torno da borda da fonte de mármore negro. O rendilhado de suas veias brilhantes fere o olho mas, poço abaixo, recua para uma profundeza sem estrelas." />
+    <part Name="Render" DisplayName="poço sagrado" />
+  </object>
+  <object Name="Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+    <part Name="Description" Short="O mármore cerúleo liso parece luz holográfica recozida em rocha sólida. Tem bordas e cantos de ouro." />
+  </object>
+  <object Name="NW Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="N Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="NE Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="W Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="W1 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="W2 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="W3 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="E1 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="E2 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="E3 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="S1 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="S2 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="E Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="SW Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="SE Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="tablado de mármore" />
+  </object>
+  <object Name="Archway" Load="Merge">
+    <part Name="Render" DisplayName="arco" />
+    <part Name="Description" Short="É um portal aberto de pedra empilhada." />
+  </object>
+  <object Name="Door" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="A ardósia está marcada por anos de impressões de mãos, e um anel de ferrugem se solta do alto das dobradiças. A porta continua, porém, sua teimosa afirmação de 'dentro' e 'fora'." />
+    <tag Name="HeroNameTitleDescriptor" Value="Entreaberta,Fechada,Trancada,Batida Uma Vez,Aberta,Batida Três Vezes,Batida Duas Vezes,Inabatível,Não Batida,Destrancada" />
+    <xtagTextFragments Skin="painel" PoeticFeatures="moldura charmosa,dobradiças lubrificadas,maçaneta convidativa" />
+    <tag Name="QuestableVerb" Value="abrir,fechar" />
+  </object>
+  <object Name="Windowed Door" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="Em algum momento do passado da porta, um morador desenrolou sua vontade em curiosidade e abriu uma fresta para a visão através da fronteira." />
+  </object>
+  <object Name="Striped Door" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="Painéis de trilho a trilho são escorados por uma travessa para reforçar a margem do dentro e do fora." />
+  </object>
+  <object Name="Wavy Door" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="Metais cortados pela serra de cosseno foram soldados sob medida e postos num batente de aço. O montante da fechadura é revestido de cromo." />
+  </object>
+  <object Name="Metal Door" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="Uma placa de metal sulcada se encaixa no arco do vão, e um painel deslizante é recortado em seu centro." />
+  </object>
+  <object Name="Double Door" Load="Merge">
+    <part Name="Description" Short="As duas ardósias estão marcadas por anos de impressões de mãos, e um anel de ferrugem se solta do alto de todas as dobradiças. As portas continuam, porém, sua teimosa afirmação de 'dentro' e 'fora'." />
+  </object>
+  <object Name="Double Windowed Door" Load="Merge">
+    <part Name="Description" Short="Em algum momento do passado da porta dupla, um morador desenrolou sua vontade em curiosidade e abriu uma fresta para a visão através da fronteira." />
+  </object>
+  <object Name="Double Striped Door N" Load="Merge">
+    <part Name="Description" Short="Painéis de trilho a trilho são escorados por uma travessa para reforçar a margem do dentro e do fora." />
+  </object>
+  <object Name="Double Striped Door S" Load="Merge">
+    <part Name="Description" Short="Painéis de trilho a trilho são escorados por uma travessa para reforçar a margem do dentro e do fora." />
+  </object>
+  <object Name="Double Striped Door E" Load="Merge">
+    <part Name="Description" Short="Painéis de trilho a trilho são escorados por uma travessa para reforçar a margem do dentro e do fora." />
+  </object>
+  <object Name="Double Striped Door W" Load="Merge">
+    <part Name="Description" Short="Painéis de trilho a trilho são escorados por uma travessa para reforçar a margem do dentro e do fora." />
+  </object>
+  <object Name="BaseDoubleWavyDoor" Load="Merge">
+    <part Name="Description" Short="Metais cortados pela serra de cosseno foram soldados sob medida e postos num batente de aço de largura dupla. Os montantes da fechadura são revestidos de cromo." />
+  </object>
+  <object Name="BaseDoubleMetalDoor" Load="Merge">
+    <part Name="Description" Short="Um par de placas de metal sulcadas se encaixa no arco do vão duplo, e um painel deslizante é recortado em seus centros." />
+  </object>
+  <object Name="Glass Door" Load="Merge">
+    <part Name="Render" DisplayName="porta de vidro" />
+    <part Name="Description" Short="Painéis de vidro transparente e polido se encaixam num trilho deslizante." />
+  </object>
+  <object Name="Tinted Glass Door W" Load="Merge">
+    <part Name="Render" DisplayName="porta de vidro fumê" />
+    <part Name="Description" Short="Um painel de vidro transparente." />
+  </object>
+  <object Name="Tinted Glass Door E" Load="Merge">
+    <part Name="Render" DisplayName="porta de vidro fumê" />
+    <part Name="Description" Short="Painéis de vidro polido foram escurecidos e se encaixam num trilho deslizante." />
+  </object>
+  <object Name="Security Door" Load="Merge">
+    <part Name="Render" DisplayName="porta de segurança" />
+    <part Name="Description" Short="Uma placa de metal sulcada se encaixa no arco do vão, e um painel deslizante repousa embutido no centro. O painel traz impresso o molde de um cartão-chave." />
+  </object>
+  <object Name="Fused Security Door" Load="Merge">
+    <part Name="Render" DisplayName="porta de segurança fundida" />
+    <part Name="Description" Short="Uma placa de metal sulcada se encaixa no arco do vão. Suas dobradiças e trilhos foram derretidos e fundidos ao batente da parede." />
+  </object>
+  <object Name="Troll Door" Load="Merge">
+    <part Name="Render" DisplayName="porta de metal arriada" />
+  </object>
+  <object Name="Troll Door 1" Load="Merge">
+    <part Name="Description" Short="Uma laje elefantina de metal pintado de cobre arria para fora de seu antigo batente. A maçaneta é mantida imóvel por uma trava mecânica ornamentada." />
+  </object>
+  <object Name="Troll Door 2" Load="Merge">
+    <part Name="Description" Short="Uma laje elefantina de metal pintado de prata arria para fora de seu antigo batente. A maçaneta é mantida imóvel por uma trava mecânica ornamentada." />
+  </object>
+  <object Name="Troll Door 3" Load="Merge">
+    <part Name="Description" Short="Uma laje elefantina de metal pintado de ouro arria para fora de seu antigo batente. A maçaneta é mantida imóvel por uma trava mecânica ornamentada." />
+  </object>
+  <object Name="Door_GritGateRank1" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+  </object>
+  <object Name="Door_GritGateRank2" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+  </object>
+  <object Name="Death Gate W" Load="Merge">
+    <part Name="Render" DisplayName="Portão da Morte" />
+    <part Name="Description" Short="Pátinas transformaram as portas ciclópicas de bronze em grandes prateleiras de espuma-do-mar e coral. A morte lírica é retratada nos painéis em alto-relevo: cabos acorrentados erguem pirâmides invertidas por uma vila calcificada, fogo gasoso e abóbadas de salmoura. Harpistas esqueléticos perambulam pelo friso, e cabras mastigam ossos de cobre nas cornijas." />
+    <xtagGrammar iArticle="o" />
+  </object>
+  <object Name="Death Gate E" Load="Merge">
+    <part Name="Render" DisplayName="Portão da Morte" />
+    <part Name="Description" Short="Pátinas transformaram as portas ciclópicas de bronze em grandes prateleiras de espuma-do-mar e coral. A morte lírica é retratada nos painéis em alto-relevo: cabos acorrentados erguem pirâmides invertidas por uma vila calcificada, fogo gasoso e abóbadas de salmoura. Harpistas esqueléticos perambulam pelo friso, e cabras mastigam ossos de cobre nas cornijas." />
+    <xtagGrammar iArticle="o" />
+  </object>
+  <object Name="Life Gate W" Load="Merge">
+    <part Name="Render" DisplayName="Portão da Vida" />
+    <part Name="Description" Short="Pátinas transformaram as portas ciclópicas de bronze em grandes prateleiras de espuma-do-mar e coral. O teatro da vida é retratado nos painéis em alto-relevo: folhas de palmeira erguem pirâmides ao céu fitado de estrelas, e a água jorra sobre o bico de uma oinocoé. Amantes se atrelam pelo friso, e cabras ruminam cobre nas cornijas." />
+    <xtagGrammar iArticle="o" />
+  </object>
+  <object Name="Life Gate E" Load="Merge">
+    <part Name="Render" DisplayName="Portão da Vida" />
+    <part Name="Description" Short="Pátinas transformaram as portas ciclópicas de bronze em grandes prateleiras de espuma-do-mar e coral. O teatro da vida é retratado nos painéis em alto-relevo: folhas de palmeira erguem pirâmides ao céu fitado de estrelas, e a água jorra sobre o bico de uma oinocoé. Amantes se atrelam pelo friso, e cabras ruminam cobre nas cornijas." />
+    <xtagGrammar iArticle="o" />
+  </object>
+  <object Name="Crypt Door" Load="Merge">
+    <part Name="Render" DisplayName="porta de mármore ricamente gravada com placa" />
+    <part Name="Description" Short="Um rendilhado brilhante traça uma vida inteira de significado pelo vazio de mármore negro da superfície da porta. Um sobrenome está inscrito numa placa memorial." />
+  </object>
+  <object Name="Crypt Double Door N" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="Um rendilhado brilhante traça uma vida inteira de significado pelo vazio de mármore negro da superfície da porta. Um sobrenome está inscrito numa placa memorial." />
+  </object>
+  <object Name="Crypt Double Door S" Load="Merge">
+    <part Name="Render" DisplayName="porta" />
+    <part Name="Description" Short="Um rendilhado brilhante traça uma vida inteira de significado pelo vazio de mármore negro da superfície da porta. Um sobrenome está inscrito numa placa memorial." />
+  </object>
+  <object Name="Brightsheol Gate W" Load="Merge">
+    <part Name="Render" DisplayName="Portão para Brightsheol" />
+  </object>
+  <object Name="Brightsheol Gate E" Load="Merge">
+    <part Name="Render" DisplayName="Portão para Brightsheol" />
+  </object>
+  <object Name="Recoming Nook Door" Load="Merge">
+    <part Name="Render" DisplayName="porta de mármore ricamente gravada com placa" />
+    <part Name="Description" Short="Um rendilhado brilhante traça uma vida inteira de significado pelo vazio de mármore negro da superfície da porta. Um sobrenome está inscrito numa placa memorial." />
+  </object>
+  <object Name="Brinestalk Gate" Load="Merge">
+    <part Name="Render" DisplayName="portão de canossalgue" />
+    <part Name="Description" Short="Canossalgue é raspado em estacas e posto sobre um trilho com trinco de ferro." />
+  </object>
+  <object Name="Iron Gate" Load="Merge">
+    <part Name="Render" DisplayName="portão de ferro" />
+    <part Name="Description" Short="Estacas de ferro são postas sobre um trilho com trinco." />
+  </object>
+  <object Name="PowerLine" Load="Merge">
+    <part Name="Render" DisplayName="linha de energia" />
+    <part Name="Description" Short="Cobre, alumínio e fibra de vidro foram arredondados num conduíte elétrico." />
+  </object>
+  <object Name="HeavyPowerLine" Load="Merge">
+    <part Name="Render" DisplayName="linha de energia de alta tensão" />
+    <part Name="Description" Short="Cobre, carbono e fibra de vidro foram arredondados num robusto conduíte elétrico." />
+  </object>
+  <object Name="GlassHydraulicPipe" Load="Merge">
+    <part Name="Render" DisplayName="cano hidráulico de vidro" />
+    <part Name="Description" Short="O vidro foi soprado numa artéria de máquina." />
+  </object>
+  <object Name="YdFreeholdGlassHydraulicPipe1" Load="Merge">
+    <part Name="Description" Short="O vidro foi soprado numa artéria de máquina e colorido por íons em verde-amarelo fluorescente com urânio." />
+  </object>
+  <object Name="WoodenMechanicalTransmission" Load="Merge">
+    <part Name="Render" DisplayName="maquinário de madeira" />
+    <part Name="Description" Short="A madeira foi raspada, cortada em eixos de volume liso e encaixada em caixas de engrenagens para transmitir movimento em continuidade." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="HighTechInstallation" Load="Merge">
+    <xtagTextFragments Skin="maquinário" PoeticFeatures="estatura imponente,pose maquínica,encanamento rítmico" />
+  </object>
+  <object Name="Wooden Wind Turbine" Load="Merge">
+    <part Name="Render" DisplayName="turbina eólica {{w|de madeira}}" />
+    <part Name="Description" Short="Lona de vela é presa a braços de madeira salgada que giram ao canto do vento e movem o eixo central." />
+    <part Name="Circuitry" NameForStatus="Gearbox" />
+    <tag Name="HeroNameTitleDescriptor" Value="Cíclico,Generoso,Giratório,Aletado" />
+    <tag Name="HeroNameTitleClientele" Value="moleiros" />
+  </object>
+  <object Name="Millstone" Load="Merge">
+    <part Name="Render" DisplayName="mó" />
+    <part Name="Description" Short="Círculos de calcário, porosos e cinza-ostra com as conchas de coisas antigas, são dispostos em lajes verticais e girados um contra o outro para moer grãos fibrosos em farinhas." />
+    <tag Name="HeroNameTitleDescriptor" Value="Moleiro,Moedor,Provedor" />
+    <tag Name="HeroNameTitleClientele" Value="Chefs,Cozinheiros,Grãos,os Famintos" />
+  </object>
+  <object Name="Wooden Water Wheel" Load="Merge">
+    <part Name="Render" DisplayName="roda d'água {{w|de madeira}}" />
+    <part Name="Description" Short="Pás de madeira negras de podridão úmida captam a força do riacho murmurante e põem a roda no lento movimento dos séculos." />
+    <part Name="Circuitry" NameForStatus="Gearbox" />
+    <tag Name="HeroNameTitleDescriptor" Value="Cíclico,Generoso,Hidrológico,Pródigo,Esbanjador,Reabastecedor,Rotador" />
+    <tag Name="HeroNameTitleClientele" Value="Mecanismos,Engenheiros,Moleiros" />
+  </object>
+  <object Name="Powered Orrery" Load="Merge">
+    <part Name="Render" DisplayName="esfera armilar motorizada" />
+    <part Name="ChargeSink" NameForStatus="ServoMotors" />
+  </object>
+  <object Name="Kiln" Load="Merge">
+    <part Name="Render" DisplayName="forno de cerâmica" />
+    <part Name="Description" Short="Uma camisa de aço brunido abraça uma fogueira em brasa. Marcas de chamuscados de muitos materiais incrustam suas laterais." />
+    <part Name="ChargeSink" NameForStatus="Heating" />
+  </object>
+  <object Name="Electric Generator" Load="Merge">
+    <part Name="Render" DisplayName="gerador elétrico" />
+    <part Name="Description" Short="Um rotor encapsulado recebe carga por uma manivela e é complementado pelo calor solar. Suas superfícies de metal riscadas vibram em frequência de terra." />
+    <tag Name="HeroNameTitleDescriptor" Value="Generoso,Pródigo,Microestrela,Abundante,Potente,Esbanjador,Reabastecedor" />
+    <tag Name="HeroNameTitleClientele" Value="Eletrodomésticos,Células de Energia,Redes Elétricas,os Esgotados,os Ligados,os Famintos de Energia,Funileiros" />
+  </object>
+  <object Name="Induction Charging Station" Load="Merge">
+    <part Name="Render" DisplayName="estação de recarga por indução" />
+    <part Name="Description" Short="Bobinas de indução estão enraizadas sob uma almofada de cortiça, onde o suco elétrico é transferido para células de bateria." />
+    <part Name="Container" Preposition="em" />
+    <tag Name="HeroNameTitleDescriptor" Value="Gaussiano,Indutor,Potente,Reabastecedor,Restaurador" />
+    <tag Name="HeroNameTitleClientele" Value="Células de Energia,os Esgotados,os de Cérebro Laser,os Famintos de Energia,Funileiros" />
+  </object>
+  <object Name="Hydraulic Irrigator" Load="Merge">
+    <part Name="Render" DisplayName="irrigador {{B|hidráulico}}" />
+    <part Name="Description" Short="Aço magnetizado impulsiona um diafragma para cima e a água da vida é propelida por canos de cromo até plantas sedentas." />
+    <part Name="RadiusEventSender" NameForStatus="IrrigationSystem" />
+    <part Name="ChargeSink" NameForStatus="ServoMotors" />
+    <tag Name="HeroNameTitleDescriptor" Value="Aquoso,Generoso,Pródigo,Nutridor,Abundante,Trazedor de Água" />
+    <tag Name="HeroNameTitleClientele" Value="colheitas,fazendeiros,plantas,a fazenda" />
+  </object>
+  <object Name="Clockthing_QGirl" Load="Merge">
+    <part Name="Render" DisplayName="relógio de Barathrum com {{Y|pêndulo}} de {{M|Q Girl}}" />
+    <part Name="Description" Short="Q Girl substituiu o antigo oscilador deste relógio de Barathrum por um pêndulo oscilante. Agora as várias horas por dia que o Tempo furta de seus observadores se reduzem a meros minutos." />
+    <part Name="ChargeSink" NameForStatus="ServoMotors" />
+  </object>
+  <object Name="Hydraulic Bubblething" Load="Merge">
+    <part Name="Render" DisplayName="espumador hidráulico de latão" />
+    <part Name="Description" Short="Durante a empreitada da invenção, às vezes é preciso usar uma espuma cinza sem forma. Ou, pelo menos, talvez seja preciso um dia, e assim algum funileiro prudentemente se antecipou ao problema e inventou o espumador de latão. Inscrito na base: 'Toda a espuma, nada da tristeza de talvez um dia precisar de espuma e não tê-la'." />
+    <part Name="ChargeSink" NameForStatus="FoamSystems" />
+  </object>
+  <object Name="Gas Burner" Load="Merge">
+    <part Name="Render" DisplayName="queimador a gás" />
+    <part Name="Description" Short="O gás é empurrado por uma mangueira e inflamado em chama. O orvalho dá textura às farpas da mangueira." />
+    <part Name="ChargeSink" NameForStatus="PilotLight" />
+  </object>
+  <object Name="Powered Telescope" Load="Merge">
+    <part Name="Render" DisplayName="telescópio motorizado" />
+    <part Name="ChargeSink" NameForStatus="ServoMotors" />
+  </object>
+  <object Name="Rock Tumbler" Load="Merge">
+    <part Name="Render" DisplayName="polidor de pedras" />
+    <part Name="Description" Short="Borracha reveste a topologia interna de um barril motorizado. Uma chaleira de grão de carbeto de ébano repousa na subcâmara, pronta para abrasar." />
+    <part Name="ItemConvertor" NameForStatus="Tumbling" />
+  </object>
+  <object Name="Lathe" Load="Merge">
+    <part Name="Render" DisplayName="torno" />
+    <part Name="Description" Short="Volante e fuso giram para lixar a matéria e presentear o mundo com hélices e coisas redondas. Poeira de metal se acumula no chão abaixo." />
+    <part Name="ChargeSink" NameForStatus="Rotation" />
+  </object>
+  <object Name="Solar Power Station" Load="Merge">
+    <part Name="Render" DisplayName="usina de energia {{W|solar}}" />
+    <part Name="Description" Short="Fotovoltaicos estão dispostos em duas lúnulas encaixadas. Giram para o alcance ideal e transferem a energia do sol a um volante em invólucro a vácuo." />
+    <part Name="ChargeSink" NameForStatus="KineticLossManager" />
+    <tag Name="HeroNameTitleDescriptor" Value="Aquecedor,Fototrópico,Fotovoltaico,Abundante,Reabastecedor" />
+    <tag Name="HeroNameTitleClientele" Value="eletrodomésticos,baterias,redes elétricas,os esgotados,os ligados,funileiros" />
+  </object>
+  <object Name="Solar Pumping Station" Load="Merge">
+    <part Name="Render" DisplayName="{{c|estação de bombeamento}} {{W|solar}}" />
+    <part Name="Description" Short="Raios de sol são captados por fotovoltaicos na fundação em torno de um cilindro de cromo, e o calor é usado para bombear água para canos de dispersão." />
+    <part Name="ChargeSink" NameForStatus="HydraulicLossManager" />
+    <tag Name="HeroNameTitleDescriptor" Value="Linfático,Fluente,Reabastecedor,Aquecedor,Fototrópico,Fotovoltaico,Abundante" />
+    <tag Name="HeroNameTitleClientele" Value="hidráulica,fluxo,fluido,funileiros" />
+  </object>
+  <object Name="Food Processor" Load="Merge">
+    <part Name="Render" DisplayName="processador de alimentos" />
+    <part Name="Description" Short="Metal aramado compõe um armário de gavetas e queimadores para tostar, conservar em salmoura e liofilizar." />
+    <tag Name="HeroNameTitleDescriptor" Value="Açougueiro,Conservador,Preservador" />
+    <tag Name="HeroNameTitleClientele" Value="chefs,os famintos" />
+  </object>
+  <object Name="Universal Charging Station" Load="Merge">
+    <part Name="Render" DisplayName="estação de recarga universal" />
+    <part Name="Description" Short="Prateleiras, almofadas, placas e berços são trabalhados em metal como um favo de cromo. A energia elétrica é concentrada em suco de bateria e servida às células ali acopladas." />
+    <part Name="Container" Preposition="em" />
+    <tag Name="HeroNameTitleDescriptor" Value="Universal,Potente,Reabastecedor,Restaurador" />
+    <tag Name="HeroNameTitleClientele" Value="Células de Energia,os Esgotados,os de Cérebro Laser,os Famintos de Energia,Funileiros" />
+  </object>
+  <object Name="Hydraulic Turbine" Load="Merge">
+    <part Name="Render" DisplayName="turbina {{B|hidráulica}}" />
+    <part Name="Description" Short="Rotores de cromo de corte perfeito estão empilhados ao longo de um eixo gerador, e largas lâminas aletadas captam o empuxo do fluido e fiam fio elétrico." />
+    <tag Name="HeroNameTitleDescriptor" Value="Aquoso,Pródigo,Nutridor,Abundante,Reabastecedor" />
+    <tag Name="HeroNameTitleClientele" Value="redes elétricas,bombas" />
+  </object>
+  <object Name="Hydraulic Press" Load="Merge">
+    <part Name="Render" DisplayName="prensa hidráulica" />
+    <part Name="Description" Short="Por uma viga transversal de metal de cisalhamento de placas desce um pistão hidráulico. Sua base plana está riscada em sulcos por fragmentos de lixo." />
+    <tag Name="HeroNameTitleDescriptor" Value="Compressor,Esmagador,Achatador,Destruidor,Espremedor" />
+    <tag Name="HeroNameTitleClientele" Value="funileiros,catadores,demolidores" />
+    <tag Name="QuestableVerb" Value="entrar em" />
+  </object>
+  <object Name="Force Projector" Load="Merge">
+    <part Name="Render" DisplayName="projetor de força" />
+    <part Name="Description" Short="Dentro do chassi de vidro e aço, um mar de fluido de força se revolve em turbulência. Depois é pulverizado em matéria sólida pelo dínamo e projetado no espaço como um campo." />
+  </object>
+  <object Name="Fluxthing" Load="Merge">
+    <part Name="Render" DisplayName="medidor de fluxo" />
+    <part Name="Description" Short="Quatro acoplamentos flangeados formam uma cruz com um mostrador de gráfico de ondas no centro. Conforme líquidos e gases passam pelos canos, leituras de fluxo aparecem em cadeias de neon." />
+    <part Name="ChargeSink" NameForStatus="FluxCapacitor" />
+  </object>
+  <object Name="Electrothing" Load="Merge">
+    <part Name="Render" DisplayName="eletródico" />
+    <part Name="Description" Short="Dois bulbos de cobre formam um eclodidor que facilita a corrente por um caminho de gás ionizado. A coisa estala e solta faíscas contra você." />
+    <part Name="ChargeSink" NameForStatus="ArcGenerator" />
+  </object>
+  <object Name="Unicomputer" Load="Merge">
+    <part Name="Render" DisplayName="unicomputador" />
+    <part Name="Description" Short="Dentro de um chassi de metal, glifos âmbar cavalgam as linhas de varredura pintadas por um raio catódico. Teclas de tronco de cone estão dispostas em silenciosas fileiras." />
+    <part Name="ChargeSink" NameForStatus="Processor" />
+  </object>
+  <object Name="Liquid-Cooled Unicomputer" Load="Merge">
+    <part Name="Render" DisplayName="unicomputador refrigerado a líquido" />
+  </object>
+  <object Name="Loudspeaker" Load="Merge">
+    <part Name="Render" DisplayName="alto-falante" />
+    <part Name="Description" Short="Entranhas magnetizadas digerem sinais elétricos e arrotam a forma de onda, enquanto um diafragma sopra poeira sobre uma grade de latão." />
+    <part Name="ChargeSink" NameForStatus="Speaker" />
+  </object>
+  <object Name="Glass Furnace" Load="Merge">
+    <part Name="Render" DisplayName="forno de vidro" />
+    <part Name="Description" Short="Barrilha e calcário escorrem por uma série de cadinhos e canais quentes rumo à manta de lote, onde o vidro é então recolhido e refinado." />
+    <part Name="ChargeSink" NameForStatus="Smelting" />
+  </object>
+  <object Name="Wire Extruder" Load="Merge">
+    <part Name="Render" DisplayName="extrusora de arame" />
+    <part Name="Description" Short="Um fuso de aço cintilante é espiralado de sulcos para extrair arame de pepitas brutas e lingotes." />
+    <part Name="ItemConvertor" NameForStatus="Extrusion" />
+  </object>
+  <object Name="Broadcast Power Station" Load="Merge">
+    <part Name="Render" DisplayName="estação de energia por transmissão" />
+    <part Name="Description" Short="O metal foi trançado em andaimes eletromagnéticos, e por eles o modulador molda o barro da banda base e divulga a forma do novo sinal." />
+    <tag Name="HeroNameTitleDescriptor" Value="Apoiador de Tudo,Generoso,Pródigo,Abundante,Potente,Esbanjador,Radiofrequente,Reabastecedor,Transmissivo,Sem Fio" />
+    <tag Name="HeroNameTitleClientele" Value="Eletrodomésticos,os Enrolados,os Esgotados,os Famintos de Energia,os Receptivos,Funileiros" />
+  </object>
+  <object Name="Fusion Power Station" Load="Merge">
+    <part Name="Render" DisplayName="usina de energia de {{C|fusão}}" />
+    <part Name="Description" Short="Fragmentos de matéria minúscula são esmagados uns contra os outros atrás da lúnula de um cilindro de cromo, e o calor é usado para bombear eletricidade rede abaixo." />
+    <tag Name="HeroNameTitleDescriptor" Value="Apoiador de Tudo,Coração de Fogo,Generoso,Pródigo,Microestrela,Abundante,Potente,Esbanjador,Reabastecedor" />
+    <tag Name="HeroNameTitleClientele" Value="Eletrodomésticos,Células de Energia,Redes Elétricas,os Esgotados,os Ligados,os Famintos de Energia,Funileiros" />
+  </object>
+  <object Name="Fusion Pumping Station" Load="Merge">
+    <part Name="Render" DisplayName="estação de bombeamento de {{C|fusão}}" />
+    <part Name="Description" Short="Fragmentos de matéria minúscula são esmagados uns contra os outros atrás da lúnula de um cilindro de vidro, e o calor é usado para bombear água para canos de dispersão." />
+    <tag Name="HeroNameTitleDescriptor" Value="Linfático,Fluente,Reabastecedor,Microestrela,Fusor" />
+    <tag Name="HeroNameTitleClientele" Value="hidráulica,fluxo,fluido,funileiros" />
+  </object>
+  <object Name="Industrial Fan" Load="Merge">
+    <part Name="Render" DisplayName="ventilador industrial" />
+    <part Name="Description" Short="Lâminas ciclópicas moldadas em aerofólio estão alojadas dentro de um anel metálico entalhado pelas cicatrizes do tempo. No passado distante, alguém dirigiu o curso do ar em escalas grandiosas." />
+  </object>
+  <object Name="Glass Printer" Load="Merge">
+    <part Name="Render" DisplayName="impressora de vidro" />
+    <part Name="Description" Short="Atrás do painel de uma moldura bronzeada estão os instrumentos programáveis da vidraria: fogão e maçarico para o trabalho a quente, lubrificador e roda para o trabalho a frio." />
+    <part Name="ChargeSink" NameForStatus="GlassFabrication" />
+  </object>
+  <object Name="Regen Tank" Load="Merge">
+    <part Name="Render" DisplayName="tanque de regeneração" />
+    <part Name="Description" Short="Paredes de tetraxenonovidro e gel convalescente recriam as condições do âmnio, onde embriões de répteis, aves e mamíferos são nutridos até a vida plena." />
+    <part Name="Enclosing" NameForStatus="FluidCirculation" />
+    <part Name="RegenTank" NameForStatus="RegenerationSystems" />
+    <part Name="TemperatureAdjuster" NameForStatus="TemperatureControl" />
+    <tag Name="HeroNameTitleDescriptor" Value="Terapêutico,Curador,Restaurador,Milagroso" />
+    <tag Name="HeroNameTitleClientele" Value="os Cansados,os Exaustos,os Feridos" />
+    <tag Name="QuestableVerb" Value="entrar em" />
+  </object>
+  <object Name="Psiamp Sarcophagus" Load="Merge">
+    <part Name="Render" DisplayName="sarcófago psiônico" />
+    <part Name="Description" Short="É trabalhado em calcário de outro mundo. A pedra foi extraída de um mundo à deriva que gira em torno de uma estrela sombria, cuja fraca luminescência não alvejou a matéria do vazio do coral da rocha. Agora isola seu adormecido dos raios da materialidade e os conduz ao éter psíquico." />
+    <part Name="Enclosing" NameForStatus="PsiAmp" />
+    <tag Name="QuestableVerb" Value="entrar em" />
+  </object>
+  <object Name="Base Ring Gate" Load="Merge">
+    <part Name="Render" DisplayName="portão" />
+    <part Name="Description" Short="Fitas de água sobem colunas de mármore alvejado como osso, em alto-relevo. Alcançam a arquivolta e serpenteiam entre anéis helicoidais antes de uma curva brusca para cima na pedra-chave. Aqui se torna lá." />
+    <xtagGrammar iArticle="o" />
+  </object>
+  <object Name="Ruined Ring Gate" Load="Merge">
+    <part Name="Render" DisplayName="portão em ruínas" />
+    <part Name="Description" Short="Fitas de água em alto-relevo se esfarelam do mármore quebrado. Pedaços do arco que um dia encerrou o movimento adiante dos viajantes agora jazem de dorso liso em algum outro lugar." />
+  </object>
+  <object Name="CyberneticsTerminal2" Load="Merge">
+    <part Name="Render" DisplayName="nicho do vir-a-ser" />
+    <part Name="Description" Short="Um retângulo de neutroespuma impresso com a forma humana pende sob um arco de vidro. Sobre a espuma, à altura dos olhos, glifos giram numa tela elíptica. Maquinário cirúrgico, obscurecido por uma luz ofuscante, despenca da parte inferior de uma cúpula envolvente." />
+  </object>
+  <object Name="ConveyorDrive" Load="Merge">
+    <part Name="Render" DisplayName="unidade motriz de esteira" />
+    <part Name="Description" Short="Graxa pinga de um motor de cromo brilhante e mancha os roletes. Polias estão posicionadas em ângulos estranhos para revolver correias planas de borracha pelo espaço." />
+  </object>
+  <object Name="ConveyorPad" Load="Merge">
+    <part Name="Render" DisplayName="esteira transportadora" />
+    <part Name="Description" Short="Escória pútrida gruda nos sulcos de di-borracha negra e plana." />
+  </object>
+  <object Name="CrematoryConveyorPad" Load="Merge">
+    <part Name="Description" Short="Cinza cor de osso gruda nos sulcos de di-borracha negra e plana." />
+  </object>
+  <object Name="BeltCurtains" Load="Merge">
+    <part Name="Render" DisplayName="cortinas de borracha" />
+    <part Name="Description" Short="Sob uma moldura de metal manchado pende uma folha de borracha negra cortada em tiras maleáveis de cortina." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Catchbasin" Load="Merge">
+    <part Name="Render" DisplayName="bacia coletora" />
+    <part Name="Description" Short="A louça de grés capta o mínimo de umidade cedida pelo ar seco como osso." />
+  </object>
+  <object Name="Air Well" Load="Merge">
+    <part Name="Render" DisplayName="poço de ar" />
+    <part Name="Description" Short="A pedra foi entalhada e moldada numa cúpula tosca com janelas quadradas e igualmente espaçadas para deixar o ar fluir. A pequena diferença de temperatura dentro da cúpula faz o orvalho se condensar do ar e se acumular numa bacia coletora abaixo." />
+    <tag Name="HeroNameTitleDescriptor" Value="Aquoso,Condensador,Orvalhado,Hidratador,Irrigador,Úmido" />
+    <tag Name="HeroNameTitleClientele" Value="os Dessecados,os Secos,os Salgados,os Sedentos" />
+  </object>
+  <object Name="Solar Still" Load="Merge">
+    <part Name="Render" DisplayName="destilador solar" />
+    <part Name="Description" Short="O calor do sol de sal evapora a água salobra. Quando a água se condensa de novo, é separada em seus elementos puros e impuros: o sal se agarra ao destilador, enquanto a água doce se acumula na bacia." />
+    <tag Name="HeroNameTitleDescriptor" Value="Aquoso,Condensador,Orvalhado,Hidratador,Irrigador,Úmido" />
+    <tag Name="HeroNameTitleClientele" Value="os Dessecados,os Secos,os Salgados,os Sedentos" />
+  </object>
+  <object Name="Solar Condenser" Load="Merge">
+    <part Name="Render" DisplayName="condensador solar" />
+    <part Name="Description" Short="Flanges de cromo maximizam a área de superfície para que o ar evaporado volte a assentar como orvalho destilado." />
+    <part Name="TemperatureAdjuster" NameForStatus="CoolingSystem" />
+    <part Name="LiquidProducer" NameForStatus="CollectionSystem" />
+    <tag Name="HeroNameTitleDescriptor" Value="Aquoso,Condensador,Orvalhado,Hidratador,Irrigador,Úmido" />
+    <tag Name="HeroNameTitleClientele" Value="os Dessecados,os Secos,os Salgados,os Sedentos" />
+  </object>
+  <object Name="GritGateChromeBeacon" Load="Merge">
+    <part Name="Render" DisplayName="retransmissor de sinal de cromezinho" />
+    <part Name="Description" Short="Ondas senoidais que se quebram na lúnula de vidro codificam as primitivas comportamentais dos filhos mecânicos do enclave. O campo de elétrons as suga pela antena e para o éter." />
+    <part Name="ZoneAdjust" NoAdjustSpecFailureDescription="PrecisaDeModeloDeSinal" NameForStatus="SignalGenerator" />
+  </object>
+  <object Name="Reclamation Cist" Load="Merge">
+    <part Name="Render" DisplayName="{{r|cista de recuperação}}" />
+    <part Name="Description" Short="Um caixão de aço, latão e tubo catódico oculta um conjunto de instrumentos de precisão usados para sugar a matéria dos órgãos dos mortos e devolvê-la aos parentes e entes queridos." />
+    <tag Name="HeroNameTitleDescriptor" Value="Biocíclico,Carmesim,Cubista,Ecológico,Sanguíneo" />
+    <tag Name="HeroNameTitleClientele" Value="Arcologias,Proteína,Recicladores,Sustentabilidade,os Famintos,os Verdadeiros" />
+  </object>
+  <object Name="FactoryArm" Load="Merge">
+    <part Name="Render" DisplayName="braço de máquina giratório" />
+    <part Name="Description" Short="Espuma de metal é compactada e chapeada num colossal simulacro do bioibraço, onde brilham as cabeças do bíceps e do tríceps braquiais. Juntas colossais rangem ao esforço da rotação." />
+  </object>
+  <object Name="GrabberArm" Load="Merge">
+    <part Name="Render" DisplayName="braço de máquina travante" />
+    <part Name="Description" Short="Espuma de metal é compactada e chapeada num colossal simulacro do bioibraço, onde brilham as cabeças do bíceps e do tríceps braquiais. Pinças de latão arrancam a cinese de seu alvo." />
+  </object>
+  <object Name="Exit Teleporter" Load="Merge">
+    <part Name="Render" DisplayName="teletransportador de escadaria" />
+    <part Name="Description" Short="Uma orla de latão cerca uma plataforma de desvio de espuma, e o entalhe acima da cabeça é trançado nos glifos outrora familiares da simbologia de saída." />
+  </object>
+  <object Name="Quantum Rippler" Load="Merge">
+    <part Name="Render" DisplayName="ondulador quântico" />
+    <part Name="Description" Short="De uma caixa banhada a ouro, ladrilhos e tons caleidoscópicos se harmonizam por várias dimensões." />
+  </object>
+  <object Name="NormCore" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de normalidade" />
+    <part Name="Description" Short="Coletores de diamante pressurizam o quartzo em sua forma Ω, cristalizando o espaço-tempo ao longo das linhas de ley na região local. Gotas de condensado de normalidade no duto refratam a luz para uma dimensão interior." />
+    <part Name="DeploymentMaintainer" NameForStatus="FieldProjector" />
+  </object>
+  <object Name="NormCore1" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de normalidade mk I" />
+  </object>
+  <object Name="NormCore2" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de normalidade mk II" />
+  </object>
+  <object Name="NormCore3" Load="Merge">
+    <part Name="Render" DisplayName="núcleo de normalidade mk III" />
+  </object>
+  <object Name="Full-Scale Recompositer" Load="Merge">
+    <part Name="Render" DisplayName="recompositor em escala real" />
+    <part Name="Description" Short="Uma orla de fullerita cerca uma plataforma de pouso de espuma, e o entalhe acima da cabeça é trançado nos glifos outrora familiares da simbologia de recomposição e retorno." />
+  </object>
+  <object Name="Melted Pad" Load="Merge">
+    <part Name="Render" DisplayName="plataforma de espuma tomada pela vegetação" />
+    <part Name="Description" Short="O rendilhado na orla de fullerita está derretido em branco brilhante e pinga sobre a plataforma de espuma rachada. Brotos de lírio se aceleram nas rachaduras e avançam; a vida se esgueira para fora." />
+  </object>
+  <object Name="Reshaping Nook" Load="Merge">
+    <part Name="Render" DisplayName="nicho de remodelagem" />
+    <part Name="Description" Short="O característico arco de vidro marca o compartimento como um nicho do vir-a-ser esvaziado e despido de fios para um novo propósito. Uma garra se estende para soldar e moldar, e no subtambor uma roda gira argila úmida, fresca e pronta para a fermentação de escória solar." />
+    <property Name="VehicleTerm" Value="golem" />
+  </object>
+  <object Name="Reshaping Pad" Load="Merge">
+    <part Name="Render" DisplayName="plataforma de remodelagem" />
+    <part Name="Description" Short="Uma orla tosca de pedra cerca uma plataforma de pouso de espuma, e o entalhe acima da cabeça é trançado nos glifos recém-inventados da simbologia de remodelagem e retorno." />
+  </object>
+  <object Name="BaseBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+    <part Name="Description" Short="Tábuas de madeira são pregadas em ângulos ortogonais, e a poeira dorme nas capas de papel." />
+    <part Name="Container" Preposition="em" />
+  </object>
+  <object Name="Joppa Bookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+  </object>
+  <object Name="NuntuBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+  </object>
+  <object Name="NuntuBookshelf2" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+  </object>
+  <object Name="Village Bookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+  </object>
+  <object Name="UndergroundBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+  </object>
+  <object Name="UndergroundMerchantBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+  </object>
+  <object Name="HydroponBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+  </object>
+  <object Name="Redrock Bookshelf" Load="Merge">
+    <part Name="Render" DisplayName="estante de madeira" />
+  </object>
+  <object Name="BaseBed" Load="Merge">
+    <tag Name="HeroNameTitleDescriptor" Value="Repousante,Macia,Encaroçada,Firme,Luxuosa,Confortável,De Lençol Curto,Sem Molas" />
+    <tag Name="HeroNameTitleClientele" Value="os Exaustos,os Cansados" />
+    <xtagTextFragments Skin="lençóis" PoeticFeatures="estatura reclinada,superfícies macias,planura convidativa" />
+    <tag Name="QuestableVerb" Value="dormir em" />
+  </object>
+  <object Name="Bed" Load="Merge">
+    <part Name="Render" DisplayName="cama" />
+    <part Name="Description" Short="Tecidos foram recheados com palha de vinha-d'água e dispostos sobre ripas de madeira ao estilo dos montanheses." />
+  </object>
+  <object Name="Bedroll" Load="Merge">
+    <part Name="Render" DisplayName="saco de dormir" />
+    <part Name="Description" Short="Uma cama de lã de bode presa com laços de lona." />
+  </object>
+  <object Name="Crib" Load="Merge">
+    <part Name="Render" DisplayName="berço" />
+    <part Name="Description" Short="Ripas de madeira são megálitos para uma criança. Travesseiros de pena são prados frios. Aqui estão os limites de seu mundo crepuscular." />
+    <tag Name="HeroNameTitleDescriptor" Value="Nutridor,Repousante,Confortável,Protetor,Aconchegante" />
+  </object>
+  <object Name="Folding Cot" Load="Merge">
+    <part Name="Render" DisplayName="cama dobrável" />
+    <part Name="Description" Short="Lona de vinha-d'água é esticada e dobrada sobre pernas de madeira." />
+    <tag Name="QuestableVerb" Value="dormir sobre" />
+  </object>
+  <object Name="Hammock" Load="Merge">
+    <part Name="Render" DisplayName="rede" />
+    <part Name="Description" Short="Palha de brine foi trançada numa sela de treliça de corda para ser pendurada entre dois velhos carvalhos e tirar cochilos. As fibras da parte central, que cede, estão extra desfiadas pela tensão do centro de massa de um traseiro reclinado." />
+  </object>
+  <object Name="Four-Poster Bed" Load="Merge">
+    <part Name="Render" DisplayName="cama de dossel" />
+    <part Name="Description" Short="A madeira foi meticulosamente torneada em colunas e ornamentalmente entalhada. Plumas acolchoadas foram trocadas com as costureiras às margens do Rio Svy, empilhadas como um bolo e cobertas de travesseiros como glacê. Aqui o adormecido abastado encontra uma entrada favorita ao vale dos sonhos." />
+    <tag Name="HeroNameTitleDescriptor" Value="Repousante,Macia,Encaroçada,Firme,Luxuosa,Esplêndida,Sonhadora" />
+  </object>
+  <object Name="Medical Bed" Load="Merge">
+    <part Name="Render" DisplayName="cama péptica" />
+    <part Name="Description" Short="Plástico branco como alvejante de sal foi contornado para o sono tranquilo, a convalescença e o realinhamento dos humores." />
+    <tag Name="HeroNameTitleDescriptor" Value="Firme,Cuidador,Ajustável,Samaritano,Péptico,Terapêutico,Restaurador" />
+  </object>
+  <object Name="Waterbed" Load="Merge">
+    <part Name="Render" DisplayName="cama d'água" />
+    <part Name="Description" Short="Ripas de madeira são dispostas em ângulos retos ao estilo dos montanheses. No lugar de uma almofada de palha, porém, jaz um colchão de plástico bombeado com água untuosa, uma alternativa preferida pelos navegadores de balsa que anseiam pelas ondas do lago." />
+    <tag Name="HeroNameTitleDescriptor" Value="Hidráulico,Úmido,Ondulado,Vai e Vem" />
+    <tag Name="HeroNameTitleClientele" Value="os Exaustos,os Cansados,o Vai e Vem,Marinheiros" />
+  </object>
+  <object Name="Bedger" Load="Merge">
+    <part Name="Render" DisplayName="texugo-cama" />
+    <part Name="Description" Short="Historiadores do lazer dividem todas as épocas nestas três eras: o período antes de as criaturas ursinas evoluírem ou de as civilizações surgirem para admirá-las, o período entre a proeminência ursina e a capacidade de uma civilização de fabricar divãs à sua semelhança, e daí o período até a queda da civilização." />
+    <part Name="Bed" NameForStatus="OrthopedicAdaptations" />
+    <tag Name="HeroNameTitleDescriptor" Value="Macio,Aconchegante,Peludinho,Quentinho,Adorável" />
+  </object>
+  <object Name="Hyperbiotic Bed" Load="Merge">
+    <part Name="Render" DisplayName="cama hiperbiótica" />
+    <part Name="Description" Short="Microrreatores ocultos chocam partículas, geram calor e alimentam o aparato maquínico biótico que rejuvenesce o adormecido exausto." />
+    <part Name="Bed" NameForStatus="HyperbioticSystems" />
+    <tag Name="HeroNameTitleDescriptor" Value="Terapêutico,Curador,Restaurador,Milagroso" />
+    <tag Name="HeroNameTitleClientele" Value="os Exaustos,os Cansados,os Feridos" />
+  </object>
+  <object Name="BaseChair" Load="Merge">
+    <tag Name="HeroNameTitleDescriptor" Value="Confortável,De Pernas Curtas,De Encosto Reto,Robusta,De Três Pernas" />
+    <tag Name="HeroNameTitleClientele" Value="Costas,Lombar,os Cansados" />
+    <tag Name="QuestableVerb" Value="sentar em" />
+  </object>
+  <object Name="Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira" />
+    <part Name="Description" Short="Tábuas de madeira são pregadas em ângulos retos ao estilo dos moradores do pântano." />
+  </object>
+  <object Name="Floor Cushion" Load="Merge">
+    <part Name="Render" DisplayName="almofada de chão" />
+    <part Name="Description" Short="Recheada com palha de vinha-d'água e penas de corvo-lume, esta almofada abotoada permite à gente repousar de pernas cruzadas." />
+    <tag Name="HeroNameTitleDescriptor" Value="Confortável,Reclinada,Sibarita,Macia,Voluptuosa,Epicurista" />
+  </object>
+  <object Name="Kline" Load="Merge">
+    <part Name="Render" DisplayName="kline" />
+    <part Name="Description" Short="O convívio no limen, a fronteira entre o Moghra'yi assado de sol e a sombra do Fuso, envolve o aquecimento de sidra, a holografia e o arranjo de klinai em ângulos retos." />
+    <tag Name="QuestableVerb" Value="sentar em,dormir em" />
+  </object>
+  <object Name="Bench" Load="Merge">
+    <part Name="Render" DisplayName="banco" />
+    <part Name="Description" Short="Tábuas de madeira são simplesmente pregadas para formar o austero assento." />
+  </object>
+  <object Name="Stool" Load="Merge">
+    <part Name="Render" DisplayName="banquinho" />
+    <part Name="Description" Short="Nada está in situ, tudo está em movimento, e o sentado deve se preparar para o próximo momento em que a memória do lazer é queimada em efígie neurótica. O banquinho respeita essas verdades." />
+  </object>
+  <object Name="Canvas Folding Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira dobrável de lona" />
+    <part Name="Description" Short="Madeira articulada e vinha-d'água tricotada formam um cais móvel para o traseiro." />
+  </object>
+  <object Name="Throne" Load="Merge">
+    <part Name="Render" DisplayName="trono" />
+    <part Name="Description" Short="A ornamentação de metal gravado e pedras preciosas designa o axis mundi." />
+    <tag Name="HeroNameTitleDescriptor" Value="Real,Imperial,Magnífico,Magnânimo,Pomposo,Cerimonioso,Imponente,Majestoso,Senhorial,Grandioso,Grandiloquente,Esplêndido,Elevado" />
+  </object>
+  <object Name="Armchair" Load="Merge">
+    <part Name="Render" DisplayName="poltrona" />
+    <part Name="Description" Short="Amassada sob o sol de sal por um couraceiro e recheada com penas de corvo-lume para o repouso de seu dono." />
+    <tag Name="HeroNameTitleDescriptor" Value="Luxuosa,Decadente,Confortável,Reclinada,Preguiçosa,Sibarita,Macia,Voluptuosa,Epicurista" />
+  </object>
+  <object Name="Medical Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira péptica" />
+    <part Name="Description" Short="Plástico branco como alvejante de sal foi contornado para a digestão ideal e a harmonia dos humores." />
+    <tag Name="HeroNameTitleDescriptor" Value="Cuidador,Ajustável,Salva-Vidas,Samaritano,Ortótico,Higiênico,Antisséptico,Terapêutico" />
+  </object>
+  <object Name="Massage Chair" Load="Merge">
+    <part Name="Render" DisplayName="amassador de carcaças" />
+    <part Name="Description" Short="Está equipada com um virabrequim que gira uma folha de borracha cheia de covinhas e amassa os nós do traseiro de quem se senta." />
+    <tag Name="HeroNameTitleDescriptor" Value="Luxuoso,Decadente,Sibarita,Macio,Voluptuoso,Epicurista,Amassador" />
+  </object>
+  <object Name="Work Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira giratória" />
+    <part Name="Description" Short="Uma malha preta justa endireita a coluna. Rodas descem dos rodízios e se locomovem." />
+    <tag Name="HeroNameTitleDescriptor" Value="Diligente,Ergonômica,Produtiva,De Rolar Suave,De Encosto Reto,Confortável" />
+  </object>
+  <object Name="Ergomax Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira ergonômica" />
+    <part Name="Description" Short="Plástico branco como alvejante de sal foi contornado à postura para a ruminação ideal." />
+    <part Name="Chair" NameForStatus="ErgonomicSystems" />
+    <tag Name="HeroNameTitleDescriptor" Value="Diligente,Ergonômica,Produtiva,De Rolar Suave,De Encosto Reto,Confortável,Flexível,Responsiva" />
+  </object>
+  <object Name="Chairbear" Load="Merge">
+    <part Name="Render" DisplayName="urso-cadeira" />
+    <part Name="Description" Short="Historiadores do lazer dividem todas as épocas nestas três eras: o período antes de as criaturas ursinas evoluírem ou de as civilizações surgirem para admirá-las, o período entre a proeminência ursina e a capacidade de uma civilização de fabricar divãs à sua semelhança, e daí o período até a queda da civilização." />
+    <part Name="Chair" NameForStatus="ErgonomicAdaptations" />
+    <tag Name="HeroNameTitleDescriptor" Value="Luxuosa,Decadente,Confortável,Reclinada,Preguiçosa,Sibarita,Macia,Voluptuosa,Epicurista" />
+  </object>
+  <object Name="Torture Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira de tortura" />
+    <part Name="Description" Short="Em seu novo contexto, a cadeira péptica ameaça. Sangue seco pinta o assento de plástico, e seus cateteres se desfiam como um nó de vermes." />
+    <part Name="Chair" NameForStatus="EnhancedInterrogationSystems" />
+    <tag Name="HeroNameTitleDescriptor" Value="Agonizador,Atroz,Sangrador,Açougueiro,Cruel,Destruidor,Exsanguinador,Empalador,Perfurador" />
+    <tag Name="HeroNameTitleClientele" Value="Inquisidores,Interrogadores,Sádicos,os Cruéis,os Penitentes,Torturadores" />
+  </object>
+  <object Name="Hyperbiotic Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira hiperbiótica" />
+    <part Name="Description" Short="Microrreatores ocultos chocam partículas, geram calor e alimentam o aparato maquínico biótico que devolve a vida ao reclinado ferido." />
+    <part Name="Chair" NameForStatus="HyperbioticSystems" />
+    <tag Name="HeroNameTitleDescriptor" Value="Cuidador,Ajustável,Ortótico,Terapêutico,Curador,Restaurador" />
+  </object>
+  <object Name="Gravchair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira {{K|grav}}" />
+    <part Name="Description" Short="Plástico alisado num torno de calor foi amassado num desenho que evoca a intuição de um Devorador de como uma esfera perfeita deforma o espaço-tempo em torno de si." />
+    <part Name="Chair" NameForStatus="ContragravSystems" />
+    <tag Name="HeroNameTitleDescriptor" Value="Luxuosa,Decadente,Confortável,Preguiçosa,Sibarita,Macia,Voluptuosa,Epicurista,Cinética" />
+  </object>
+  <object Name="Ornate Chair" Load="Merge">
+    <part Name="Render" DisplayName="cadeira ornamentada" />
+    <part Name="Description" Short="O vulto da almofada é medido para o pensador sentado, arcos ogivais se pressionam no encosto brincalhão, e pés de garra e bola sugerem uma vida oculta na própria peça. Esta é uma cadeira carregada de significado." />
+    <tag Name="HeroNameTitleDescriptor" Value="Confortável,Decadente,Epicurista,Preguiçosa,Luxuosa,Reclinada,Macia,Sibarita,Voluptuosa" />
+  </object>
+  <object Name="Ornate Bench" Load="Merge">
+    <part Name="Render" DisplayName="banco ornamentado" />
+    <part Name="Description" Short="Marceneiros da guilda, conspirando numa oficina clara sob o sol dos Devoradores, esticaram uma almofada ao tamanho exato de dois amantes ardentes e puseram um agradável losango de malha em seu ângulo reto. Os pés de garra e bola sugerem movimento." />
+  </object>
+  <object Name="Scrapasan" Load="Merge">
+    <part Name="Render" DisplayName="cadeira scrapasan" />
+    <part Name="Description" Short="Este cesto em forma de tigela, feito de tecidos e estofamento catados, se abre bocejando com a promessa de um abraço humilde e confortável seguido de uma fuga laboriosa." />
+    <tag Name="HeroNameTitleDescriptor" Value="Confortável,Tranquila,Humilde,Idiossincrática,Torta,Encaroçada,De Retalhos,Felpuda,Esquisita" />
+  </object>
+  <object Name="Starmchair" Load="Merge">
+    <part Name="Render" DisplayName="starmchair" />
+    <part Name="Description" Short="Braços de estrela-do-mar são recheados de matéria vegetal, enrijecidos e fixados em torno de um disco côncavo, na forma perfeita de uma almofada de chão para bípedes. O braço axial mantém o pescoço reto e ereto, e um prado de espinhos inferiores administra uma sutil perfuração terapêutica." />
+    <part Name="Chair" NameForStatus="ErgonomicAdaptations" />
+    <tag Name="HeroNameTitleDescriptor" Value="Luxuosa,Decadente,Confortável,Reclinada,Preguiçosa,Sibarita,Macia,Voluptuosa,Epicurista" />
+  </object>
+  <object Name="Sofa" Load="Merge">
+    <part Name="Render" DisplayName="sofá" />
+    <part Name="Description" Short="Tufos de verde-rico são tecidos numa treliça densa e macia, recheados com palha de vinha-d'água e penas de corvo-lume, e então pendurados numa estrutura de madeira angulada." />
+  </object>
+  <object Name="Sofa L" Load="Merge">
+    <part Name="Render" DisplayName="sofá" />
+  </object>
+  <object Name="Sofa C" Load="Merge">
+    <part Name="Render" DisplayName="sofá" />
+  </object>
+  <object Name="Sofa R" Load="Merge">
+    <part Name="Render" DisplayName="sofá" />
+  </object>
+  <object Name="Chest" Load="Merge">
+    <part Name="Render" DisplayName="baú" />
+    <part Name="Description" Short="Uma caixa de madeira para guardar coisas, com tampa articulada e trinco. Entalhes riscados na superfície sugerem toda a matriz de probabilidades da linguagem, e também sua ausência." />
+  </object>
+  <object Name="ChestIsner" Load="Merge">
+    <part Name="Description" Short="Uma caixa de madeira para guardar coisas, com tampa articulada e trinco. Entalhes riscados na superfície sugerem toda a matriz de probabilidades da linguagem, e também sua ausência. Uma gota de água derramada está gravada num cadeado aberto." />
+    <part Name="Render" DisplayName="baú" />
+  </object>
+  <object Name="Metal Chest1" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e estão manchadas pela idade dos dedos. A tampa está trancada." />
+  </object>
+  <object Name="Metal Chest2" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e estão manchadas pela idade dos dedos. A tampa está trancada." />
+  </object>
+  <object Name="Metal Chest3" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e estão manchadas pela idade dos dedos. A tampa está trancada." />
+  </object>
+  <object Name="Metal Chest4" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e estão manchadas pela idade dos dedos. A tampa está trancada." />
+  </object>
+  <object Name="Metal Chest5" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e estão manchadas pela idade dos dedos. A tampa está trancada." />
+  </object>
+  <object Name="Metal Chest6" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e estão manchadas pela idade dos dedos. A tampa está trancada." />
+  </object>
+  <object Name="Metal Chest7" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e estão manchadas pela idade dos dedos. A tampa está trancada." />
+  </object>
+  <object Name="Metal Chest8" Load="Merge">
+    <part Name="Description" Short="Superfícies de aço fosco têm cantos de latão e estão manchadas pela idade dos dedos. A tampa está trancada." />
+  </object>
+  <object Name="FossilizedRemains" Load="Merge">
+    <part Name="Render" DisplayName="restos fossilizados" />
+    <part Name="Description" Short="Dentes, carapaça e ossos foram enegrecidos até a estase pela gosma terrosa." />
+  </object>
+  <object Name="RustLocker" Load="Merge">
+    <part Name="Render" DisplayName="armário {{r|corroído de ferrugem}}" />
+    <part Name="Description" Short="Faixas de latão emolduram uma velha caixa de ferro comida de vermelho pelo ar e pela chuva." />
+  </object>
+  <object Name="MedLocker" Load="Merge">
+    <part Name="Render" DisplayName="armário médico" />
+    <part Name="Description" Short="Superfícies de aço fosco estão manchadas pela idade dos dedos. A tampa é pintada com uma cruz vermelha e está trancada." />
+  </object>
+  <object Name="Locker" Load="Merge">
+    <part Name="Render" DisplayName="armário" />
+    <part Name="Description" Short="Um armário de metal que parece gasto pela idade." />
+  </object>
+  <object Name="Scrapable Deposit Box 6" Load="Merge">
+    <part Name="Render" DisplayName="caixa de depósito desmontável" />
+    <part Name="Description" Short="Placas de metal repartem a caixa de cromo em retângulos áureos. Lá dentro, artefatos aguardam sua abrasão planejada e o retorno à forma mineral." />
+  </object>
+  <object Name="Weapon Rack" Load="Merge">
+    <part Name="Render" DisplayName="suporte de armas" />
+    <part Name="Description" Short="Hastes de madeira e cromo deixam as armas repousarem em paz." />
+    <part Name="Container" Preposition="em" />
+  </object>
+  <object Name="Gun Rack" Load="Merge">
+    <part Name="Render" DisplayName="suporte de armas de fogo" />
+    <part Name="Description" Short="Hastes de madeira e cromo deixam as armas de fogo repousarem em paz." />
+  </object>
+  <object Name="Armor Rack" Load="Merge">
+    <part Name="Render" DisplayName="suporte de armaduras" />
+    <part Name="Description" Short="Hastes de madeira e cromo deixam as armaduras repousarem em paz." />
+  </object>
+  <object Name="CyberneticsRack" Load="Merge">
+    <part Name="Render" DisplayName="suporte de cibernéticos" />
+    <part Name="Description" Short="Pinos de cromo formam uma treliça onde módulos biônicos aguardam o acoplamento." />
+    <part Name="Container" Preposition="em" />
+  </object>
+  <object Name="CyberneticsStationRack" Load="Merge">
+    <part Name="Render" DisplayName="suporte de cibernéticos" />
+    <part Name="Description" Short="Pinos de cromo formam uma treliça onde módulos aguardam o acoplamento." />
+    <part Name="Container" Preposition="em" />
+  </object>
+  <object Name="BaseWedgeChest" Load="Merge">
+    <part Name="Render" DisplayName="cofre de créditos" />
+    <part Name="Description" Short="Uma caixa trancada de metal polido e à prova do tempo é marcada com retângulos numerados." />
+  </object>
+  <object Name="Reliquary" Load="Merge">
+    <part Name="Render" DisplayName="relicário" />
+    <part Name="Description" Short="Num canto empoeirado do passado, operários anônimos vitrificaram mármore estriado e o incrustaram de ouro para abrigar as heranças e as oferendas funerárias de um Devorador de ombros caídos." />
+  </object>
+  <object Name="SultanReliquaryW" Load="Merge">
+    <part Name="Render" DisplayName="relicário" />
+    <part Name="Description" Short="Lajes ciclópicas de mármore encerram um prisma de interdição para os tesouros imperiais, incluindo a Face criatural e soberana. Por suas vastas superfícies, a obra de ouro traça as sequências geométricas da vida e de seus limites; a água escorre pelos corpos de cariátides-do-mundo e se enrosca de volta ao firmamento." />
+  </object>
+  <object Name="SultanReliquaryE" Load="Merge">
+    <part Name="Render" DisplayName="relicário" />
+    <part Name="Description" Short="Lajes ciclópicas de mármore encerram um prisma de interdição para os tesouros imperiais, incluindo a Face criatural e soberana. Por suas vastas superfícies, a obra de ouro traça as sequências geométricas da vida e de seus limites; a água escorre pelos corpos de cariátides-do-mundo e se enrosca de volta ao firmamento." />
+  </object>
+  <object Name="Recoming Reliquary" Load="Merge">
+    <part Name="Render" DisplayName="relicário do retorno" />
+    <part Name="Description" Short="Num canto empoeirado do passado, operários anônimos vitrificaram mármore estriado e o incrustaram de ametista para abrigar os pertences terrenos de um Alto Devorador que retornou." />
+  </object>
+  <object Name="Melted Reliquary" Load="Merge">
+    <part Name="Render" DisplayName="relicário derretido" />
+    <part Name="Description" Short="As estrias do mármore se borram em escória rosada de rocha derretida; a caixa sem idade jaz aberta." />
+  </object>
+  <object Name="Woven Basket" Load="Merge">
+    <part Name="Render" DisplayName="cesto trançado" />
+    <part Name="Description" Short="Junco de pântano foi cruzado à mão, trama e urdidura, num recipiente para feixes e outros secos." />
+    <tag Name="QuestableVerb" Value="guardar algo em" />
+  </object>
+  <object Name="Multicabinet" Load="Merge">
+    <part Name="Render" DisplayName="armário de gavetas deslizantes" />
+    <part Name="Description" Short="Gavetas deslizantes de metal galvanizado estão dispostas num armário como retângulos de dimensões variadas. O armazenamento é fractal." />
+  </object>
+  <object Name="Brazier" Load="Merge">
+    <part Name="Render" DisplayName="braseiro de bronze" />
+    <part Name="Description" Short="O bronze brunido é queimado até a luz em cerimônia por brasa quente." />
+  </object>
+  <object Name="Tall Brazier" Load="Merge">
+    <part Name="Render" DisplayName="braseiro de bronze" />
+    <part Name="Description" Short="O bronze brunido é queimado até a luz em cerimônia por brasa quente." />
+  </object>
+  <object Name="Sconce" Load="Merge">
+    <part Name="Render" DisplayName="tocheiro" />
+    <part Name="Description" Short="Um fogo de mão ardendo claro pende de madeira e ferro." />
+  </object>
+  <object Name="Torchpost" Load="Merge">
+    <part Name="Render" DisplayName="tocheiro" />
+    <part Name="Description" Short="Um fogo de mão ardendo claro pende de madeira e ferro." />
+  </object>
+  <object Name="Unlit Torchpost" Load="Merge">
+    <part Name="Render" DisplayName="tocheiro" />
+    <part Name="Description" Short="Um tocheiro de madeira e ferro pende sem luz." />
+  </object>
+  <object Name="Techlight1" Load="Merge">
+    <part Name="Render" DisplayName="arandela de arco" />
+    <part Name="Description" Short="Pontas afiadas de cromo são os vértices desta luminária utilitária. O brilho irrompe de suas bordas e ilumina o mundo." />
+  </object>
+  <object Name="Techlight2" Load="Merge">
+    <part Name="Render" DisplayName="arandela de arco" />
+    <part Name="Description" Short="Pontas afiadas de cromo são os vértices desta luminária utilitária. O brilho irrompe de suas bordas e ilumina o mundo." />
+  </object>
+  <object Name="Techlight3" Load="Merge">
+    <part Name="Render" DisplayName="arandela de arco" />
+    <part Name="Description" Short="Pontas afiadas de cromo são os vértices desta luminária utilitária. O brilho irrompe de suas bordas e ilumina o mundo." />
+  </object>
+  <object Name="Full-Spectrum Techlight" Load="Merge">
+    <part Name="Render" DisplayName="arandela brilhante de espectro total" />
+    <part Name="Description" Short="Pontas afiadas de cromo são os vértices desta luminária utilitária. O brilho de espectro total irrompe de suas bordas e ilumina o mundo." />
+  </object>
+  <object Name="Half Candelabra" Load="Merge">
+    <part Name="Render" DisplayName="candelabro" />
+    <part Name="Description" Short="A cera chora das velas teimosas, pinga nas arandelas, forma uma cascata de cera pelos andares de bronze." />
+  </object>
+  <object Name="Candelabra" Load="Merge">
+    <part Name="Render" DisplayName="candelabro" />
+    <part Name="Description" Short="A cera chora das velas teimosas, pinga nas arandelas, forma uma cascata de cera pelos andares de bronze." />
+  </object>
+  <object Name="Tomb Techlight1" Load="Merge">
+    <part Name="Render" DisplayName="arandela de arco" />
+    <part Name="Description" Short="Pontas afiadas de cromo são os vértices desta luminária ornamental. O brilho irrompe de suas bordas e incendeia o mundo." />
+  </object>
+  <object Name="Vessel" Load="Merge">
+    <tag Name="QuestableVerb" Value="beber de" />
+  </object>
+  <object Name="Vase" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+    <part Name="Description" Short="Um grande vaso de armazenamento com engobe decorativo. O estilo sugere que foi queimado no forno caseiro de um morador de cânion." />
+  </object>
+  <object Name="Vase Unhandled" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+  </object>
+  <object Name="Cider Vase" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+  </object>
+  <object Name="Honey Vase" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+  </object>
+  <object Name="Wine Vase" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+  </object>
+  <object Name="Oil Vase" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+  </object>
+  <object Name="Bottle" Load="Merge">
+    <part Name="Render" DisplayName="garrafa de vidro" />
+    <part Name="Description" Short="Um recipiente de vidro soprado livremente se curva no arco lunar. O estilo sugere que se origina da costa do Mar do Deus Fumegante, do outro lado de Moghra'yi, e que provavelmente foi exportado pelos camelitas." />
+  </object>
+  <object Name="Wide Bottle" Load="Merge">
+    <part Name="Render" DisplayName="garrafa de vidro larga" />
+    <part Name="Description" Short="O vidro foi soprado numa tigela larga e haste fina na tradição do lagynos da montanha coberta de bosques. Os primeiros artesãos do estilo trabalhavam no ar espesso e maduro do bosque de musa? O brilho do Fuso polvilhava seus mármores e canos?" />
+  </object>
+  <object Name="Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="jarra de barro" />
+    <part Name="Description" Short="Um recipiente com bico foi primeiro torneado na roda do oleiro no brando calor da manhã. Um morador do cânion moldou a borda com cuidado extra para preservar os preciosos líquidos da vida." />
+  </object>
+  <object Name="Ewer" Load="Merge">
+    <part Name="Render" DisplayName="aguadeira" />
+    <part Name="Description" Short="O bronze foi derretido e esfriado, moldado e gravado, para entregar a água da vida." />
+  </object>
+  <object Name="Jug" Load="Merge">
+    <part Name="Render" DisplayName="jarro de barro" />
+    <part Name="Description" Short="O barro foi arredondado e queimado para guardar óleos e vinho." />
+  </object>
+  <object Name="Jug Eastern Style" Load="Merge">
+    <part Name="Render" DisplayName="jarro de barro" />
+    <part Name="Description" Short="O barro foi arredondado e queimado para guardar óleos e vinho." />
+  </object>
+  <object Name="Jug Wide Eastern Style" Load="Merge">
+    <part Name="Render" DisplayName="jarro de barro" />
+    <part Name="Description" Short="O barro foi arredondado e queimado para guardar óleos e vinho." />
+  </object>
+  <object Name="Long Jug" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+    <part Name="Description" Short="O barro foi girado na roda do oleiro e moldado em ondas, queimado e vitrificado num vaso tradicional." />
+  </object>
+  <object Name="Recoming Water Jug" Load="Merge">
+    <part Name="Render" DisplayName="vaso do Primeiro Gole" />
+    <part Name="Description" Short="O barro foi girado na roda do oleiro e moldado em ondas, queimado e vitrificado num vaso cerimonial. Dois pictogramas estão lado a lado em painel: 'vida' e 'beber'." />
+  </object>
+  <object Name="Melted Jug" Load="Merge">
+    <part Name="Render" DisplayName="vaso decorativo rachado" />
+    <part Name="Description" Short="Barro vitrificado e superaquecido jaz rachado. Dois pictogramas ficaram ilegíveis." />
+  </object>
+  <object Name="Cider Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="jarra de barro" />
+  </object>
+  <object Name="Honey Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="jarra de barro" />
+  </object>
+  <object Name="Wine Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="jarra de barro" />
+  </object>
+  <object Name="Oil Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="jarra de barro" />
+  </object>
+  <object Name="Grit Gate Honey Vase" Load="Merge">
+    <part Name="Render" DisplayName="vaso" />
+    <part Name="Description" Short="Crenulações pintadas envolvem o equador deste vaso de metal." />
+  </object>
+  <object Name="Campfire" Load="Merge">
+    <part Name="Render" DisplayName="fogueira" />
+    <part Name="Description" Short="O fósforo aquecedor da terra primitiva é cuidadosamente reticulado por tijolos de lenha e funciona agora como uma estrela microscópica." />
+  </object>
+  <object Name="Campfire Remains" Load="Merge">
+    <part Name="Render" DisplayName="restos de fogueira" />
+    <part Name="Description" Short="Um miolo de lenha queimado está envolto em cinza marcada de pegadas." />
+  </object>
+  <object Name="Oven" Load="Merge">
+    <part Name="Render" DisplayName="forno de barro" />
+    <part Name="Description" Short="O calor irradia do fogo crepitante do espesso forno de barro, e com ele vem o cheiro de comida deliciosa." />
+    <tag Name="QuestableVerb" Value="cozinhar em" />
+  </object>
+  <object Name="ChefOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de barro" />
+    <part Name="Description" Short="O calor irradia do fogo crepitante do espesso forno de barro, e com ele vem o cheiro de comida deliciosa." />
+  </object>
+  <object Name="JoppaOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de barro" />
+    <tag Name="PresetMealMessage" Value="Coma matz de maçã fresca." />
+    <part Name="Description" Short="O calor irradia do fogo crepitante do espesso forno de barro, e com ele vem o cheiro de geleia quente de maçã-estrela e matz tostado." />
+  </object>
+  <object Name="KyakukyaOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de lama" />
+    <tag Name="PresetMealMessage" Value="Beba sidra quente de cogumelo." />
+    <part Name="Description" Short="O calor irradia do fogo crepitante do forno redondo de lama, e com ele vem o cheiro de sidra quente e cogumelos em salmoura." />
+  </object>
+  <object Name="EzraOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de barro" />
+    <tag Name="PresetMealMessage" Value="Coma bode em folha doce." />
+    <part Name="Description" Short="O calor irradia do fogo crepitante do forno redondo de barro, e com ele vem o cheiro de bode cozido no vapor e bananas doces." />
+  </object>
+  <object Name="YdFreeholdOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de barro" />
+    <tag Name="PresetMealMessage" Value="Coma um pouco de Língua e Bochecha." />
+    <part Name="Description" Short="O calor irradia do fogo crepitante do forno redondo de barro, e com ele vem o cheiro de língua fermentada e love coagulado." />
+  </object>
+  <object Name="MopangoOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de osso" />
+    <tag Name="PresetMealMessage" Value="Coma babka de osso." />
+    <part Name="Description" Short="O calor irradia do fogo crepitante do forno redondo de osso, e com ele vem o cheiro de massa fermentada, bananas doces e espreita quente." />
+  </object>
+  <object Name="StiltOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de pedra" />
+    <tag Name="PresetMealMessage" Value="Coma um pouco de Quente e Espinhoso." />
+    <part Name="Description" Short="O calor irradia do fogo crepitante do forno luminoso de pedra, e com ele vem o cheiro de geleia quente de fruta-espinho e cauda assada." />
+  </object>
+  <object Name="BeyLahOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de barro" />
+    <tag Name="PresetMealMessage" Value="Coma sopa mah lah." />
+    <part Name="Description" Short="O calor irradia do fogo crepitante do espesso forno de barro, e com ele vem o cheiro de caldo de lah e matz cozido no vapor." />
+  </object>
+  <object Name="GritGateOven" Load="Merge">
+    <part Name="Render" DisplayName="forno elétrico" />
+    <tag Name="PresetMealMessage" Value="Coma o Mingau." />
+    <part Name="Description" Short="O calor irradia do fogo crepitante do escuro forno elétrico, e com ele vem o cheiro de trigo-eca amargo e plasma fervido." />
+  </object>
+  <object Name="ChavvahOven" Load="Merge">
+    <part Name="Render" DisplayName="forno de cristal" />
+    <part Name="Description" Short="O calor irradia do fogo crepitante do forno redondo cristalino, e com ele vem o cheiro de estática esfriando. Curiosamente, não há aqui ingredientes de refeição preparados." />
+  </object>
+  <object Name="Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa" />
+    <part Name="Description" Short="Ramos da árvore viva foram reabsorvidos e reformados em nós do tronco. Então, centenas de anos depois, a serra lubrificada de um marceneiro da garganta desarranjou a geometria arbórea e a aplainou para uso civil. Essa história permanece moldada em duas dimensões, empoeirada de pó e riscada a lápis." />
+    <part Name="Container" Preposition="em" />
+    <tag Name="HeroNameTitleDescriptor" Value="Plana,Nodosa,Nivelada,Em L,Robusta,De Três Pernas,Bamba" />
+    <tag Name="HeroNameTitleClientele" Value="Decoradores,os Relaxados" />
+    <xtagTextFragments Skin="esmalte" PoeticFeatures="superfícies planas,engenho,quietude suave" />
+    <tag Name="QuestableVerb" Value="colocar algo sobre" />
+  </object>
+  <object Name="Metal Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa de metal" />
+    <tag Name="HeroNameTitleDescriptor" Value="Plana,Nivelada,Em L,Robusta,De Três Pernas,Bamba" />
+    <part Name="Description" Short="O aço foi ungido com cromo líquido, esfriado e malhado até virar uma superfície plana e trabalhável." />
+  </object>
+  <object Name="Workbench" Load="Merge">
+    <part Name="Render" DisplayName="bancada de trabalho" />
+    <part Name="Description" Short="Madeira nodosa de bom teor de umidade sustenta o peso da terra em ângulos retos. Marcas de chamuscado e sal decoram os sulcos." />
+  </object>
+  <object Name="Metal Workbench" Load="Merge">
+    <part Name="Render" DisplayName="bancada de trabalho de metal" />
+  </object>
+  <object Name="Desk" Load="Merge">
+    <part Name="Render" DisplayName="escrivaninha" />
+    <part Name="Description" Short="A madeira foi resgatada de bosques úmidos, raspada em tábuas e levada aos freeholds pela Ponte de Xisto. Lá foi recebida por carpinteiros que, aclimatados ao ar sem umidade, tomaram avidamente a madeira rica para seus próprios projetos." />
+  </object>
+  <object Name="Sleek Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa" />
+    <part Name="Description" Short="Um retângulo afiado parece ter sido equilibrado sobre um poste de metal acima de um retângulo menor, formando uma superfície de trabalho estável. Não se veem cicatrizes de solda." />
+  </object>
+  <object Name="Low Table" Load="Merge">
+    <part Name="Render" DisplayName="mensa baixa" />
+    <part Name="Description" Short="Está riscada no topo, onde um pilão estilhaçou a madeira." />
+    <part Name="Container" Preposition="em" />
+    <tag Name="HeroNameTitleDescriptor" Value="Plana,Nodosa,Nivelada,Em L,Robusta,De Três Pernas,Bamba" />
+    <tag Name="QuestableVerb" Value="colocar algo sobre" />
+  </object>
+  <object Name="Octagonal Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa octogonal" />
+    <part Name="Description" Short="Decorada com mandalas pintadas e moldada pela mão geométrica, a mesa honra a simetria e a numerologia." />
+    <part Name="Container" Preposition="em" />
+    <tag Name="HeroNameTitleDescriptor" Value="Óctupla,Plana,Nodosa,Nivelada,Em L,Robusta,De Três Pernas,Bamba" />
+    <tag Name="HeroNameTitleClientele" Value="Decoradores,os Relaxados" />
+    <tag Name="QuestableVerb" Value="colocar algo sobre" />
+  </object>
+  <object Name="Dresser" Load="Merge">
+    <part Name="Render" DisplayName="cômoda" />
+    <part Name="Description" Short="A madeira foi cortada com precisão em gavetas e posta sobre trilhos de latão para abrigar roupas." />
+    <tag Name="HeroNameTitleDescriptor" Value="Plana,Nodosa,Nivelada,Em L,Robusta,De Três Pernas,Bamba" />
+    <tag Name="HeroNameTitleClientele" Value="Roupas,Dândis,os Elegantes" />
+    <tag Name="QuestableVerb" Value="guardar algo em" />
+  </object>
+  <object Name="Book Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa de livros" />
+    <part Name="Description" Short="Moradores das fendas da terra fabricam mesas ao estilo de caixas-quebra-cabeça. Suas gavetas abrigam a imaginação estenográfica." />
+    <part Name="Container" Preposition="em" />
+    <tag Name="HeroNameTitleDescriptor" Value="Plana,Nodosa,Nivelada,Em L,Robusta,De Três Pernas,Bamba" />
+    <tag Name="HeroNameTitleClientele" Value="Decoradores,Leitores,os Relaxados" />
+    <tag Name="QuestableVerb" Value="colocar algo sobre" />
+  </object>
+  <object Name="Ornate Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa ornamentada" />
+    <part Name="Description" Short="O cromo gravado nas pernas luxuosas se afila em pés de garra e bola, e na superfície de mármore as imperfeições geométricas foram raspadas e jogadas num balde de ferro que talvez ainda exista em algum lugar. Devoradores falaram aqui, e planejaram." />
+  </object>
+  <object Name="Alchemist Table" Load="Merge">
+    <part Name="Render" DisplayName="mesa de alquimista" />
+    <part Name="Description" Short="Uma mesa chamuscada com os padrões radiais da química quente sustenta um suporte de fiolas e um alambique." />
+  </object>
+  <object Name="Grit Gate Table" Load="Merge">
+    <part Name="Render" DisplayName="bancada de trabalho" />
+  </object>
+  <object Name="Grit Gate Sleek Table" Load="Merge">
+    <part Name="Render" DisplayName="bancada de trabalho" />
+  </object>
+  <object Name="Grit Gate Metal Table" Load="Merge">
+    <part Name="Render" DisplayName="bancada de trabalho de metal" />
+  </object>
+  <object Name="Barathrum Table" Load="Merge">
+    <part Name="Render" DisplayName="bancada de trabalho" />
+  </object>
+  <object Name="Klanq Table" Load="Merge">
+    <part Name="Render" DisplayName="bancada de trabalho" />
+  </object>
+  <object Name="Globe" Load="Merge">
+    <part Name="Render" DisplayName="globo" />
+    <part Name="Description" Short="Em alto-relevo, dobras e nós de formas de matiz arenoso coroam a superfície safira do modelo esférico. A justaposição de escalas, a proporção de mar e terra e a sabedoria coletiva empregada para conceber tal coisa fazem sua cabeça girar." />
+  </object>
+  <object Name="Orrery" Load="Merge">
+    <part Name="Render" DisplayName="esfera armilar" />
+    <part Name="Description" Short="Engrenagens, esferas e anéis de latão giram em mimese precisa de mundos e estrelas." />
+  </object>
+  <object Name="Clockthing" Load="Merge">
+    <part Name="Render" DisplayName="relógio de Barathrum" />
+    <part Name="Description" Short="A invenção de Barathrum registra o tempo até o tique momentâneo, regulando seu avanço com uma roda de coroa. Ao saber de sua utilidade, os barões da água encomendaram a montagem de dezenas de outros para tomar medidas precisas de seus reservatórios em momentos fixos do dia." />
+  </object>
+  <object Name="Bubblething" Load="Merge">
+    <part Name="Render" DisplayName="espumador de latão" />
+    <part Name="Description" Short="Durante a empreitada da invenção, às vezes é preciso usar uma espuma cinza sem forma. Ou, pelo menos, talvez seja preciso um dia, e assim algum funileiro prudentemente se antecipou ao problema e inventou o espumador de latão. Inscrito na base: 'Toda a espuma, nada da tristeza de talvez um dia precisar de espuma e não tê-la'." />
+    <part Name="ChargeSink" NameForStatus="FoamSystems" />
+  </object>
+  <object Name="Telescope" Load="Merge">
+    <part Name="Render" DisplayName="telescópio" />
+    <part Name="Description" Short="Lúnulas de vidro refratam a luz e pintam imagens em tamanho angular fictício." />
+  </object>
+  <object Name="Bust of K4K5" Load="Merge">
+    <part Name="Render" DisplayName="busto de cromo de K4K5" />
+    <part Name="Description" Short="O semblante délfico do Rei de Tungstênio está congelado em cromo, fundido em perfeita especificação." />
+  </object>
+  <object Name="Bust of Mehmet I" Load="Merge">
+    <part Name="Render" DisplayName="busto de cromo de Mehmet I" />
+    <part Name="Description" Short="Cromo duro foi fundido no molde de bochechas macias e testa arredondada; o rei patrono da erudição é canonizado." />
+  </object>
+  <object Name="Ornate Potted Plant 1" Load="Merge">
+    <part Name="Render" DisplayName="planta em vaso ornamentado" />
+    <part Name="Description" Short="Lóbulos de planta verde-furtivo se abrem do antigo caldeirão de incisões de cromo. Vivem e respiram como seus primos presos ao solo, mas seus biodados foram emendados com a semente amarantina. Não morrem nem mesmo quando os Devoradores ao seu redor se decompõem." />
+  </object>
+  <object Name="Ornate Potted Plant 2" Load="Merge">
+    <part Name="Render" DisplayName="planta em vaso ornamentado" />
+    <part Name="Description" Short="Lóbulos de planta verde-furtivo se abrem do antigo caldeirão de incisões de cromo. Vivem e respiram como seus primos presos ao solo, mas seus biodados foram emendados com a semente amarantina. Não morrem nem mesmo quando os Devoradores ao seu redor se decompõem." />
+  </object>
+  <object Name="Ornate Potted Plant 3" Load="Merge">
+    <part Name="Render" DisplayName="planta em vaso ornamentado" />
+    <part Name="Description" Short="Lóbulos de planta verde-furtivo se abrem do antigo caldeirão de incisões de cromo. Vivem e respiram como seus primos presos ao solo, mas seus biodados foram emendados com a semente amarantina. Não morrem nem mesmo quando os Devoradores ao seu redor se decompõem." />
+  </object>
+  <object Name="Ornate Potted Plant 4" Load="Merge">
+    <part Name="Render" DisplayName="planta em vaso ornamentado" />
+    <part Name="Description" Short="Lóbulos de planta verde-furtivo se abrem do antigo caldeirão de incisões de cromo. Vivem e respiram como seus primos presos ao solo, mas seus biodados foram emendados com a semente amarantina. Não morrem nem mesmo quando os Devoradores ao seu redor se decompõem." />
+  </object>
+  <object Name="Chalkboard" Load="Merge">
+    <part Name="Render" DisplayName="lousa" />
+    <part Name="Description" Short="A pedra de ardósia cortada está empoeirada pelos restos nebulosos do pensamento externalizado e mantida no alto pelo monstro." />
+    <tag Name="HeroNameTitleDescriptor" Value="Sábia,Sofista,Apagável,Empoeirada" />
+    <tag Name="HeroNameTitleClientele" Value="Sofistas,Funileiros,Eruditos,Alunos" />
+  </object>
+  <object Name="Display Breadboard" Load="Merge">
+    <part Name="Render" DisplayName="placa de ensaio de exibição" />
+    <part Name="Description" Short="Plástico alojado em madeira granulada é perfurado numa grade de pontos de contato. Capacitores e indutores estão presos nas molas e ligados em rede com um buquê de fios." />
+  </object>
+  <object Name="Sewing Machine" Load="Merge">
+    <part Name="Render" DisplayName="máquina de costura" />
+    <part Name="Description" Short="Dentro do C de metal riscado, uma agulha e uma bobina se preparam para cravar dois fios num ponto fixo. Iniciais estão entalhadas por todo o seu pedestal." />
+  </object>
+  <object Name="Mannequin" Load="Merge">
+    <part Name="Render" DisplayName="manequim" />
+    <part Name="Description" Short="A forma bípede emerge de um casulo de madeira e fibra de vidro." />
+    <tag Name="HeroNameTitleDescriptor" Value="Bem-Formado,Belo,Justo,Imóvel,Sinistro,Realista" />
+    <tag Name="HeroNameTitleClientele" Value="Escultores,Armarinheiros,Alfaiates,Armeiros" />
+  </object>
+  <object Name="HamilcrabMannequin" Load="Merge">
+    <part Name="Render" DisplayName="manequim gigantesco" />
+    <part Name="Description" Short="A forma bípede emerge de um gigantesco casulo de madeira e fibra de vidro." />
+  </object>
+  <object Name="Light Sculpture" Load="Merge">
+    <part Name="Render" DisplayName="escultura de luz" />
+    <part Name="Description" Short="A luz laser azul irrompe do feixe de referência e reimagina uma frente de onda esculpida num torno de luz. O ar acrescenta uma camada de granulação." />
+  </object>
+  <object Name="Brain Sculpture" Load="Merge">
+    <part Name="Render" DisplayName="escultura de cérebro" />
+    <part Name="Description" Short="Pelúcia de espuma é disposta em giros e sulcos para imitar o labirinto do cérebro." />
+  </object>
+  <object Name="Unfinished Sculpture" Load="Merge">
+    <part Name="Render" DisplayName="escultura inacabada" />
+    <part Name="Description" Short="As tintas úmidas da terra -- argila, escória, cromo e corante -- arriam uma meia-ideia com peso material. A transformação é detida por indecisão ou descuido." />
+  </object>
+  <object Name="Painted Column L" Load="Merge">
+    <part Name="Render" DisplayName="coluna pintada" />
+    <part Name="Description" Short="O mármore floresce no topo como uma voluta em espiral. A coluna está respingada de tinta." />
+  </object>
+  <object Name="Painting" Load="Merge">
+    <part Name="Render" DisplayName="pintura" />
+    <part Name="Description" Short="Óleo nacarado umedece o linho cru e pingou no cavalete. Do plano da tela, uma imagem é espremida para fora." />
+  </object>
+  <object Name="Mushroom Case" Load="Merge">
+    <part Name="Render" DisplayName="vitrine de cogumelos" />
+    <part Name="Description" Short="Vidro em meia-lua cobre o subterrário e protege os comedores de cadáveres, que prosperaram lá dentro. São uma arcologia de lamelas." />
+  </object>
+  <object Name="Harp" Load="Merge">
+    <part Name="Render" DisplayName="harpa" />
+    <part Name="Description" Short="Cordas de tripa de gnu correm em estratos pelo tampo harmônico, e ouro rosé reveste o joelho e a cabeça da madeira rica.&#10;A moldura forma meio coração; o favorito dos Devoradores permanece." />
+  </object>
+  <object Name="Rectangular Bells" Load="Merge">
+    <part Name="Render" DisplayName="sinos retangulares" />
+    <part Name="Description" Short="Teclas retangulares estão dispostas na escada angulada para subir em altura. Pendurado na moldura, há um martelo de notas." />
+  </object>
+  <object Name="Hammered Dulcimer" Load="Merge">
+    <part Name="Render" DisplayName="saltério de martelos" />
+    <part Name="Description" Short="Cordas de tripa de gnu estão esticadas sobre o trapézio. A colher de notas pende numa bainha de madeira." />
+  </object>
+  <object Name="Iron Maiden" Load="Merge">
+    <part Name="Render" DisplayName="donzela de ferro" />
+    <part Name="Description" Short="Espinhos incrustados de ferrugem forram o interior de um sarcófago de ferro. Insatisfeito com o calibre dos castigos terrenos, seu idealizador buscou depravar até o sono repousante da eternidade." />
+    <tag Name="HeroNameTitleDescriptor" Value="Agonizador,Sangrador,Açougueiro,Cruel,Exsanguinador,Empalador,Perfurador,Torturador" />
+    <tag Name="HeroNameTitleClientele" Value="Inquisidores,Sádicos,os Cruéis,os Penitentes,Torturadores" />
+    <xtagTextFragments Skin="espigões" PoeticFeatures="estatura imponente,espigões ameaçadores,recinto sufocante" />
+    <tag Name="QuestableVerb" Value="entrar em" />
+  </object>
+  <object Name="Hookah" Load="Merge">
+    <part Name="Render" DisplayName="narguilé" />
+    <part Name="Description" Short="Hastes de fumar florescem de um cachimbo d'água de cristal." />
+    <tag Name="QuestableVerb" Value="fumar de" />
+  </object>
+  <object Name="Cage" Load="Merge">
+    <part Name="Render" DisplayName="jaula" />
+    <part Name="Description" Short="A caixa é forjada de arame roído e ferro amassado." />
+    <tag Name="QuestableVerb" Value="entrar em" />
+  </object>
+  <object Name="Forge" Load="Merge">
+    <part Name="Render" DisplayName="forja" />
+    <part Name="Description" Short="O canossalgue se estilhaça e fumega dentro de uma lareira encanada de pedra velha." />
+  </object>
+  <object Name="Anvil" Load="Merge">
+    <part Name="Render" DisplayName="bigorna de pedra" />
+    <part Name="Description" Short="Um bloco de granito bruto foi alisado no topo para o trabalho em metal e arredondado na lateral numa bigorna de moldagem." />
+  </object>
+  <object Name="Random Statue" Load="Merge">
+    <part Name="Description" Short="Esta estátua, trabalhada em *material*, retrata intrincadamente *creature.a**creature*:&#10;" />
+  </object>
+  <object Name="Random Stone Statue" Load="Merge">
+    <part Name="Render" DisplayName="estátua de pedra" />
+  </object>
+  <object Name="Random Marble Statue" Load="Merge">
+    <part Name="Render" DisplayName="estátua de mármore" />
+  </object>
+  <object Name="ImplantedEaterStatue" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Devorador implantado" />
+    <part Name="Description" Short="A erosão alisou suas feições até a abstração, mas um dia ela se ergueu como monumento ao acoplamento entre máquina e gente." />
+  </object>
+  <object Name="EaterStatue" Load="Merge">
+    <part Name="Render" DisplayName="estátua de Devorador" />
+    <part Name="Description" Short="Feições irrompem de uma tela de pedra e se estilhaçam numa figura do passado profundo. Cabelo, pele, sobrancelha, coxa: os detalhes chocam em você uma nova emoção, a sensação do estranho-familiar. Ao se mover em torno da semelhança petrificada, você se pergunta como este Devorador conseguiu se gravar na trança do seu espaço-tempo." />
+  </object>
+  </objects>

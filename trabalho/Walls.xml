@@ -1,0 +1,658 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objects Lang="pt-BR" Encoding="utf-8">
+  <object Name="Wall" Load="Merge">
+    <part Name="Description" Short="[parede]" />
+    <tag Name="HeroNameTitleDescriptor" Value="Rachada,Sem Rachaduras,Outrora Rachada,Pintada,Ainda de Pé,Cravejada,Robusta,Duas Vezes Rachada,Sem Pintura,Sem Cravos" />
+    <tag Name="HeroNameTitleClientele" Value="Construtores,Covardes,Defensores,Telhados,os Assediados,os Resolutos" />
+    <xtagTextFragments Skin="textura" PoeticFeatures="natureza imponente,quietude suave,abrigo reconfortante" />
+  </object>
+  <object Name="BaseMushroomWall" Load="Merge">
+    <part Name="Render" DisplayName="carne de cogumelo" />
+    <part Name="Description" Short="Lodo rico em esporos reluz no corpo de frutificação em forma de gaiola, aparado como uma sebe para se conformar aos ângulos ordenados da domesticidade." />
+  </object>
+  <object Name="Shale" Load="Merge">
+    <part Name="Render" DisplayName="xisto" />
+    <part Name="Description" Short="Argila e quartzo foram secos e esmagados na rocha vermelha que os montanheses extraem há milhares e milhares de anos." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Sandstone" Load="Merge">
+    <part Name="Render" DisplayName="arenito" />
+    <part Name="Description" Short="A rocha é erodida em areia, a areia é soprada para lagos, os lagos são soterrados em lama, e a lama esmaga a areia em rocha. A terra se reorganiza." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Limestone" Load="Merge">
+    <part Name="Render" DisplayName="calcário" />
+    <part Name="Description" Short="A vida invertebrada foi sugada de seus tecidos e sangrada até a imobilidade ao longo de milhões de anos. A rocha glauca é uma necrópole." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Marl" Load="Merge">
+    <part Name="Render" DisplayName="marga" />
+    <part Name="Description" Short="Ecossistemas lacustres, moldados em lama rica em cal, exibem seus assuntos de um milhão de anos num brilho branco-giz." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Halite" Load="Merge">
+    <part Name="Render" DisplayName="sal-gema" />
+    <part Name="Description" Short="Nuvens carmim assumem seu hábito cristalino: cubos aninhados por dentro e por fora. Por que Moghra'yi esconde essa forma do sol?" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Gypsum" Load="Merge">
+    <part Name="Render" DisplayName="gipsita" />
+    <part Name="Description" Short="Ouro de cristal queimado lança suas sombras geométricas sobre o chão de um milhão de grutas aquosas." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Black Shale" Load="Merge">
+    <part Name="Render" DisplayName="xisto negro" />
+    <part Name="Description" Short="A pedra negra se ergue em monumento às cidades de caracóis que pereceram sob a argila e apodreceram em pirita." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Coral Rag" Load="Merge">
+    <part Name="Render" DisplayName="calcário coralino" />
+    <part Name="Description" Short="Os recifes eram as arcologias dos oceanos jovens. Agora são criptas turquesa, com a superfície mordida por água ácida em feridas ásperas." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Oolite" Load="Merge">
+    <part Name="Render" DisplayName="oólito" />
+    <part Name="Description" Short="Ovos pétreos são incubados em lâminas planas perolizadas. Nenhuma larva jamais eclode; são abrasadas até virar pó." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Serpentinite" Load="Merge">
+    <part Name="Render" DisplayName="serpentinito" />
+    <part Name="Description" Short="Sem nome para os seres do mundo da superfície são os átrios de parto do subterrâneo, onde a rocha ultramáfica é umedecida em líquido amniótico e parida como uma serpente-do-mundo." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Slate" Load="Merge">
+    <part Name="Render" DisplayName="ardósia" />
+    <part Name="Description" Short="Poeira vulcânica se transformou em pupa em seu casulo nas profundezas da terra e rachou, livre, como pedra cinzenta. Sofistas teorizam que é a cor do éter puro." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Quartzite" Load="Merge">
+    <part Name="Render" DisplayName="quartzito" />
+    <part Name="Description" Short="Mosaicos de cristal malhados de vermelho e ciano são os resquícios metamórficos de placas do mundo que se desfazem. A nova terra luta para nascer." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Marble" Load="Merge">
+    <part Name="Render" DisplayName="parede de mármore" />
+    <part Name="Description" Short="Caracóis e corais foram esmagados na prensa geológica, pintados em fitas de impureza e polidos ao longo do plano ideal." />
+  </object>
+  <object Name="Star Orchid Marble" Load="Merge">
+    <part Name="Render" DisplayName="parede de mármore de orquídea-estrela" />
+    <part Name="Description" Short="Seres de casca dura de outros mundos foram colhidos de planetesimais, queimados em brilho no escapamento magenta das naves de seus catadores e esmagados juntos num estilingue astral até a reentrada." />
+  </object>
+  <object Name="Black Marble" Load="Merge">
+    <part Name="Render" DisplayName="mármore negro" />
+    <part Name="Description" Short="Vazios-do-mundo nos confins mais profundos do planeta são divididos por uma alvenaria numinosa. Há significado nos padrões de sua tênue filigrana branca, mas ninguém o discerne." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Polished Black Marble" Load="Merge">
+    <part Name="Render" DisplayName="mármore negro polido" />
+    <part Name="Description" Short="Vazios-do-mundo nos confins mais profundos do planeta são divididos por uma alvenaria numinosa. Há significado nos padrões de sua tênue filigrana branca, mas ninguém o discerne." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Granite" Load="Merge">
+    <part Name="Render" DisplayName="granito" />
+    <part Name="Description" Short="Feldspato e suas rochas primas são compostos e crivados de grãos em padrão estático. As rachaduras prenunciam os seixos do futuro." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Mudroot" Load="Merge">
+    <part Name="Render" DisplayName="raiz-de-lama emaranhada" />
+    <part Name="Description" Short="Tranças de veias vegetais fibrosas enredam lama compactada e choram um sangue salobro." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Basalt" Load="Merge">
+    <part Name="Render" DisplayName="basalto" />
+    <part Name="Description" Short="As cicatrizes do fluxo de lava são legíveis como pequenas saliências na pedra larga. Os pequenos buracos sombrios foram um dia crateras de nascimento de gases dissolvidos." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="GodshroomWall" Load="Merge">
+    <part Name="Render" DisplayName="carne de cogumelo" />
+  </object>
+  <object Name="MushroomWall-Red" Load="Merge">
+    <part Name="Render" DisplayName="carne de cogumelo" />
+  </object>
+  <object Name="MushroomWall-White" Load="Merge">
+    <part Name="Render" DisplayName="carne de cogumelo" />
+  </object>
+  <object Name="PlantWall" Load="Merge">
+    <part Name="Render" DisplayName="matéria vegetal" />
+    <part Name="Description" Short="O tempo e o acaso -- as duas mãos da natureza -- teceram raízes, caules e folhas numa represa fibrosa." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="AgateWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de xisto com veios de {{K|ágata}}" />
+    <part Name="Description" Short="Argila e quartzo foram secos e esmagados na rocha vermelha que os montanheses extraem há milhares e milhares de anos. A pedra inteira é cortada por fitas negras reluzentes." />
+  </object>
+  <object Name="TopazWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de xisto com veios de {{W|topázio}}" />
+    <part Name="Description" Short="Argila e quartzo foram secos e esmagados na rocha vermelha que os montanheses extraem há milhares e milhares de anos. A pedra inteira é cortada por fitas douradas reluzentes." />
+  </object>
+  <object Name="JasperWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de xisto com veios de {{R|jaspe}}" />
+    <part Name="Description" Short="Argila e quartzo foram secos e esmagados na rocha vermelha que os montanheses extraem há milhares e milhares de anos. A pedra inteira é cortada por fitas vermelhas reluzentes." />
+  </object>
+  <object Name="AmethystWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de xisto com veios de {{M|ametista}}" />
+    <part Name="Description" Short="Argila e quartzo foram secos e esmagados na rocha vermelha que os montanheses extraem há milhares e milhares de anos. A pedra inteira é cortada por fitas roxas reluzentes." />
+  </object>
+  <object Name="SapphireWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de xisto com veios de {{B|safira}}" />
+    <part Name="Description" Short="Argila e quartzo foram secos e esmagados na rocha vermelha que os montanheses extraem há milhares e milhares de anos. A pedra inteira é cortada por fitas azuis reluzentes." />
+  </object>
+  <object Name="EmeraldWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de xisto com veios de {{G|esmeralda}}" />
+    <part Name="Description" Short="Argila e quartzo foram secos e esmagados na rocha vermelha que os montanheses extraem há milhares e milhares de anos. A pedra inteira é cortada por fitas verdes reluzentes." />
+  </object>
+  <object Name="PeridotWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de meteorito com veios de {{peridot|peridoto}}" />
+    <part Name="Description" Short="Argila e quartzo foram secos e esmagados na rocha vermelha que os montanheses extraem há milhares e milhares de anos. A pedra inteira é cortada por fitas verdes e douradas reluzentes." />
+  </object>
+  <object Name="Fulcrete" Load="Merge">
+    <part Name="Render" DisplayName="fulcreto" />
+    <part Name="Description" Short="Ilhas de cascalho de carbono povoam um oceano de betume e se erguem do plano horizontal rumo ao vazio da raspa-de-ar. O tempo e a pressão abriram trincheiras finas como fios de cabelo ao longo da bacia." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="EbonFulcrete" Load="Merge">
+    <part Name="Description" Short="Ilhas negras de cascalho de carbono povoam um oceano de betume e se erguem do plano horizontal rumo ao vazio da raspa-de-ar. O tempo e a pressão abriram trincheiras finas como fios de cabelo ao longo da bacia." />
+    <part Name="Render" DisplayName="fulcreto de ébano" />
+  </object>
+  <object Name="MetalWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de metal" />
+    <part Name="Description" Short="Chapas de metal são travadas em padrão de losango e soldadas para cercar. A superfície está chamuscada e riscada em trechos." />
+  </object>
+  <object Name="RustedMetalWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de metal enferrujada" />
+    <part Name="Description" Short="Chapas de metal são travadas em padrão de losango e soldadas para cercar. A superfície está chamuscada e riscada em trechos." />
+  </object>
+  <object Name="CrysteelPlatedWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de cisalhamento de placas de cristaço" />
+    <part Name="Description" Short="Placas de preenchimento longitudinais de cristaço brunido são sustentadas por vigas de fulcreto. Sons de vida ecoam por seus espaços vazios." />
+  </object>
+  <object Name="Foamcrete" Load="Merge">
+    <part Name="Render" DisplayName="concreto espumado" />
+    <part Name="Description" Short="As rachaduras na parede são fósseis do padrão hexagonal de expansão do concreto espumado comprimido." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Verdigris" Load="Merge">
+    <part Name="Render" DisplayName="cromo manchado" />
+    <part Name="Description" Short="O musgo aquático venenoso ilumina a forma metálica e atrai insetos embriagados de latão." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Concrete" Load="Merge">
+    <part Name="Render" DisplayName="parede de concreto" />
+    <part Name="Description" Short="A pedra cinzenta e lisa esconde suas entranhas pedregosas coesas e sua pasta-sangue de cimento. Está riscada de sujeira." />
+  </object>
+  <object Name="PigskinWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de couro de porco" />
+    <part Name="Description" Short="Um corte de carne rosada e felpuda foi esticado e curtido para cobrir seus recintos." />
+  </object>
+  <object Name="WoodWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de canossalgue" />
+    <part Name="Description" Short="Aqui estão vários troncos descascados de canossalgue amarelado unidos com lama." />
+  </object>
+  <object Name="BrinestalkWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de canossalgue" />
+    <part Name="Description" Short="Aqui estão vários troncos descascados de canossalgue amarelado unidos com lama." />
+  </object>
+  <object Name="BurntWood" Load="Merge">
+    <part Name="Render" DisplayName="madeira carbonizada" />
+    <part Name="Description" Short="A casca da árvore foi queimada de negro por um assalto de fogo do céu e agora reluz na luz posterior." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="CanvasWall" Load="Merge">
+    <part Name="Render" DisplayName="lona" />
+    <part Name="Description" Short="O linho vivificado da terra foi tecido em lona num simples padrão quadrado e pendurado em estacas." />
+  </object>
+  <object Name="ThatchedWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de palha" />
+    <part Name="Description" Short="Tiras de palha de vinha-d'água e canossalgue são agrupadas e inclinadas para desviar a escória de sal." />
+  </object>
+  <object Name="WornWoodWall" Load="Merge">
+    <part Name="Render" DisplayName="madeira desgastada" />
+    <part Name="Description" Short="Aqui estão vários troncos descascados de canossalgue amarelado unidos com lama." />
+    <xtagGrammar iArticle="um pouco de" />
+  </object>
+  <object Name="WornWoodWall with Mask" Load="Merge">
+    <part Name="Render" DisplayName="madeira desgastada com máscara pendurada" />
+    <part Name="Description" Short="Aqui estão vários troncos descascados de canossalgue amarelado unidos com lama. Pendurada contra eles, por quatro pregos, há uma máscara de asa de mariposa desfiada; suas delicadas folhas de reboco enferrujado são trançadas com nanotecido e esticadas sobre uma armação de arame rígido. Onde olhos um dia espiaram e uma boca respirou, resina agora preenche as lacunas." />
+  </object>
+  <object Name="BrickWall" Load="Merge">
+    <part Name="Render" DisplayName="tijolo" />
+    <part Name="Description" Short="Lingotes de argila queimada são dispostos em cruz, e uma barreira se faz. Cada tijolo é marcado pelos cortes variegados do tempo, por imperfeições no equilíbrio térmico do forno em que foi cozido e por fungos em sua lama de nascimento." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="CyberWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de tetraxenonovidro" />
+    <part Name="Description" Short="Colunas caneladas de vidro prismático espalham a visão do vir-a-ser em mil vistas fraturadas." />
+  </object>
+  <object Name="MachineWallHotTubing" Load="Merge">
+    <part Name="Render" DisplayName="parede de máquina" />
+    <part Name="Description" Short="Válvulas a vácuo cortam a topografia de circuitos como rios num cinturão de dobramento. Gás quente irrompe e inunda seus acres de latão e silicone num brilho vermelho." />
+  </object>
+  <object Name="MachineWallColdTubing" Load="Merge">
+    <part Name="Render" DisplayName="parede de máquina" />
+    <part Name="Description" Short="Válvulas a vácuo cortam a topografia de circuitos como rios num cinturão de dobramento. Gás frio irrompe e inunda seus acres de latão e silicone num brilho ciano." />
+  </object>
+  <object Name="MachineWallEmptyTubing" Load="Merge">
+    <part Name="Render" DisplayName="parede de máquina" />
+    <part Name="Description" Short="Válvulas a vácuo cortam a topografia de circuitos como rios num cinturão de dobramento." />
+  </object>
+  <object Name="GlassWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de vidro" />
+    <part Name="Description" Short="Areia foi esmagada, queimada e moldada em painéis lúcidos." />
+  </object>
+  <object Name="TintedGlassWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de vidro fumê" />
+    <part Name="Description" Short="Areia foi esmagada, queimada, pigmentada e moldada em painéis esfumaçados." />
+  </object>
+  <object Name="SpindleGlassWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de vidro cintilante" />
+    <part Name="Description" Short="A luz cerúlea do interior do canal do Fuso cintila pelo painel como estrelas num disco galáctico ou diodos numa placa de circuito. A luz sopra divindade no vidro." />
+  </object>
+  <object Name="Burnished Azzurum" Load="Merge">
+    <part Name="Render" DisplayName="azzurum brunido" />
+    <part Name="Description" Short="O ciano irrompe por um casco vítreo e parece que o céu foi cristalizado num matagal de prismas hexagonais. Os Devoradores o desenterraram de seu local de nascimento magmático e o arranjaram em montes para consagrar o Fuso." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Petal-Strewn WoodWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de canossalgue coberta de pétalas" />
+    <part Name="Description" Short="Aqui estão vários troncos descascados de canossalgue amarelado unidos com lama e cobertos de pétalas de flores." />
+  </object>
+  <object Name="BrinestalkStakes" Load="Merge">
+    <part Name="Render" DisplayName="estacas de canossalgue" />
+    <part Name="Description" Short="Vários troncos afiados de canossalgue amarelado foram fincados no chão aqui." />
+  </object>
+  <object Name="BrinestalkArrowslit" Load="Merge">
+    <part Name="Render" DisplayName="seteira" />
+    <part Name="Description" Short="Vários troncos afiados de canossalgue amarelado foram fincados no chão aqui. As frestas não são largas o bastante para se espremer por elas." />
+  </object>
+  <object Name="WoodFence" Load="Merge">
+    <part Name="Render" DisplayName="cerca de madeira" />
+    <part Name="Description" Short="Espirais cruzam o veio das estacas de espinho-de-cão fincadas no chão." />
+  </object>
+  <object Name="IronFence" Load="Merge">
+    <part Name="Render" DisplayName="cerca de ferro forjado" />
+    <part Name="Description" Short="Grades de ferro entalhadas pela idade se alinham entre dois trilhos horizontais." />
+  </object>
+  <object Name="BrinestalkFence" Load="Merge">
+    <part Name="Render" DisplayName="cerca de canossalgue" />
+    <part Name="Description" Short="Ondas traçadas de sal cruzam o veio das estacas de canossalgue fincadas no chão." />
+  </object>
+  <object Name="HolographicShaleWall" Load="Merge">
+    <part Name="Render" DisplayName="xisto holográfico" />
+    <part Name="Description" Short="A luz cintilante é esculpida em paralaxe até a ilusão de uma parede de xisto: argila e quartzo foram secos e esmagados na rocha vermelha que os montanheses extraem há milhares e milhares de anos." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="HoloMarble" Load="Merge">
+    <part Name="Render" DisplayName="parede de mármore" />
+    <part Name="Description" Short="A luz cintilante é esculpida em paralaxe até a ilusão de uma parede de mármore: caracóis e corais foram esmagados na prensa geológica, pintados em fitas de impureza e polidos ao longo do plano ideal." />
+  </object>
+  <object Name="HolographicLowSandstoneWall" Load="Merge">
+    <part Name="Render" DisplayName="arenito holográfico" />
+    <part Name="Description" Short="A luz cintilante é esculpida em paralaxe até a ilusão de uma parede de arenito: a rocha é erodida em areia, a areia é soprada para lagos, os lagos são soterrados em lama, e a lama esmaga a areia em rocha. A terra se reorganiza." />
+  </object>
+  <object Name="HolographicThatchedWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de palha holográfica" />
+    <part Name="Description" Short="A luz cintilante é esculpida em paralaxe até a ilusão de uma parede de palha: tiras de palha de vinha-d'água e canossalgue são agrupadas e inclinadas para desviar a escória de sal." />
+  </object>
+  <object Name="HalfWall" Load="Merge">
+    <part Name="Render" DisplayName="muro baixo" />
+    <part Name="Description" Short="Pedra velha trabalhada à altura da cintura para deter o derramamento, mas não o olhar." />
+  </object>
+  <object Name="LowSandstoneWall" Load="Merge">
+    <part Name="Description" Short="Um muro baixo de arenito maciço." />
+  </object>
+  <object Name="HalfWall_Aquamarine" Load="Merge">
+    <part Name="Render" DisplayName="muro baixo de água-marinha" />
+  </object>
+  <object Name="WalltrapFire" Load="Merge">
+    <part Name="Render" DisplayName="respiradouros fumegantes" />
+    <part Name="Description" Short="Fiapos de vapor se enroscam para fora de respiradouros verticais recortados em colunas de cromo manchado." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapAcid" Load="Merge">
+    <part Name="Render" DisplayName="respiradouros esfumaçantes" />
+    <part Name="Description" Short="Fiapos de fumaça nociva se enroscam para fora de respiradouros verticais recortados em colunas de cromo manchado." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapShock" Load="Merge">
+    <part Name="Render" DisplayName="respiradouros faiscantes" />
+    <part Name="Description" Short="Faíscas voam de respiradouros verticais recortados em colunas de cromo manchado." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapCrabs" Load="Merge">
+    <part Name="Render" DisplayName="respiradouros arranhados" />
+    <part Name="Description" Short="Minúsculos arranhões marcam respiradouros laterais recortados em fileiras de cromo manchado." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapClockworkBeetles" Load="Merge">
+    <part Name="Render" DisplayName="respiradouros tiquetaqueantes" />
+    <part Name="Description" Short="Minúsculos arranhões marcam respiradouros laterais recortados em fileiras de cromo manchado." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapNormalityGas" Load="Merge">
+    <part Name="Render" DisplayName="respiradouros com resíduo hexagonal" />
+    <part Name="Description" Short="O condensado de normalidade tessela os respiradouros verticais recortados em colunas de cromo manchado." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapDefoliant" Load="Merge">
+    <part Name="Render" DisplayName="respiradouros com partículas de musgo" />
+    <part Name="Description" Short="Morto há muito e reduzido a partículas por rolos de Alvorada Dourada, o musgo morto gruda nos respiradouros de cromo manchado." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapFungicide" Load="Merge">
+    <part Name="Render" DisplayName="respiradouros com partículas de mofo" />
+    <part Name="Description" Short="Morta há muito e erodida em partículas por chuvas magenta, a matéria de mofo morta gruda nos respiradouros de cromo manchado." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapFireCrematory" Load="Merge">
+    <part Name="Render" DisplayName="respiradouros fumegantes" />
+    <part Name="Description" Short="Fiapos de vapor se enroscam para fora de respiradouros verticais recortados em colunas de cromo manchado de fuligem." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="CryochamberWall" Load="Merge">
+    <part Name="Render" DisplayName="pilar gelado" />
+    <part Name="Description" Short="Névoa gélida se enrosca para fora de respiradouros laterais recortados no lambril de cromo de um pilar de mármore." />
+  </object>
+  <object Name="CryochamberWallBroken" Load="Merge">
+    <part Name="Render" DisplayName="pilar gelado" />
+    <part Name="Description" Short="Orvalho frio reveste os respiradouros laterais recortados no lambril de cromo de um pilar de mármore." />
+  </object>
+  <object Name="BaseForcefield" Load="Merge">
+    <part Name="Description" Short="O potencial é polarizado numa malha hexagonal ciânica e sintonizado com seu arranjador. Objetos de massa suficiente são bloqueados, mas os pequenos disparados a sotavento podem atravessar." />
+  </object>
+  <object Name="Forcefield" Load="Merge">
+    <part Name="Render" DisplayName="campo de força" />
+  </object>
+  <object Name="ForceBarrier" Load="Merge">
+    <part Name="Render" DisplayName="barreira de força" />
+    <part Name="Description" Short="O potencial é polarizado numa malha hexagonal escarlate e sintonizado com seu arranjador. Objetos são bloqueados, a menos que estejam molecularmente autorizados." />
+  </object>
+  <object Name="Stasisfield" Load="Merge">
+    <part Name="Render" DisplayName="campo de estase" />
+    <part Name="Description" Short="Uma película turva isola uma cunha de espaço-tempo com tanto atrito quântico que seus habitantes são reduzidos à imobilidade." />
+  </object>
+  <object Name="SixDayStiltWall1" Load="Merge">
+    <part Name="Render" DisplayName="parede de concreto" />
+  </object>
+  <object Name="SixDayStiltWall2" Load="Merge">
+    <part Name="Render" DisplayName="parede de mármore" />
+  </object>
+  <object Name="SixDayStiltPillarWall1" Load="Merge">
+    <part Name="Render" DisplayName="coluna de mármore canelada" />
+  </object>
+  <object Name="SixDayStiltPillarWall2" Load="Merge">
+    <part Name="Render" DisplayName="coluna de mármore canelada" />
+  </object>
+  <object Name="Relief1" Load="Merge">
+    <part Name="Description" Short="Este é um alto-relevo de detalhes primorosos, talhado em precioso mármore cerúleo. Retrata a Sagrada União, conforme relatada por Shekhinah, o Pai, aos sumos sacerdotes do templo. Na aurora primeva de nosso universo, os Pais Argênteos vagavam pelo éter atemporal com corações inertes. Lá, na mais fria distância do espaço, descobriram a beleza-e-cromo encarnados, a Kasaphescência. Juntos forjaram máquinas de Seu ventre nu para habitar cem terras. Na cena aqui representada, os Pais se aproximam pela primeira vez de Sua Radiância. São conduzidos por Shekhinah, que ocupa uma posição de destaque." />
+  </object>
+  <object Name="Relief2" Load="Merge">
+    <part Name="Description" Short="Este é um alto-relevo talhado com detalhes primorosos em raro mármore cerúleo. Retrata a Edificação, conforme entoada nos Cânticos Cromáticos. Após a Sagrada União, os Pais Argênteos moldaram o metal plasmático da Kasaphescência em edifícios próprios para a habitação dos mortais. Forjaram pináculos sobre as montanhas e arcos sobre os rios. Aqui, Shekhinah supervisiona a construção, contemplando a leste Seu novo mundo reluzente." />
+  </object>
+  <object Name="Relief11" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Sagrada União" />
+  </object>
+  <object Name="Relief12" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Sagrada União" />
+  </object>
+  <object Name="Relief13" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Sagrada União" />
+  </object>
+  <object Name="Relief14" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Sagrada União" />
+  </object>
+  <object Name="Relief15" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Sagrada União" />
+  </object>
+  <object Name="Relief16" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Sagrada União" />
+  </object>
+  <object Name="Relief17" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Sagrada União" />
+  </object>
+  <object Name="Relief21" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Edificação" />
+  </object>
+  <object Name="Relief22" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Edificação" />
+  </object>
+  <object Name="Relief23" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Edificação" />
+  </object>
+  <object Name="Relief24" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Edificação" />
+  </object>
+  <object Name="Relief25" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Edificação" />
+  </object>
+  <object Name="Relief26" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Edificação" />
+  </object>
+  <object Name="Relief27" Load="Merge">
+    <part Name="Render" DisplayName="relevo de mármore da Edificação" />
+  </object>
+  <object Name="FulcreteWithSquareWave" Load="Merge">
+    <part Name="Render" DisplayName="fulcreto com onda quadrada" />
+    <part Name="Description" Short="O fulcreto tingido com pigmentos integrais irrompe em cor mesclada. Foi incisado com geometria regular que conduz o olhar pelo plano horizontal." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="CatacombWall" Load="Merge">
+    <part Name="Render" DisplayName="osso compactado" />
+    <part Name="Description" Short="Ossos da forma humana são desarranjados para tesselar com propriedade. Crânios redondos exigem nós de ulna para preencher as lacunas de suas sequências. Os limites deste mundo são brancos como arroz e repletos de presença." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="ColumbariumWall" Load="Merge">
+    <part Name="Render" DisplayName="mármore ricamente entalhado" />
+    <part Name="Description" Short="Mundos inteiros são entalhados em baixo-relevo, simulacros das vidas variegadas de Devoradores que sonham com cinzas. Folhas de palmeira erguem pirâmides ao céu fitado de estrelas, e a água da vida jorra sobre o bico de uma oinocoé." />
+  </object>
+  <object Name="CryptWall" Load="Merge">
+    <part Name="Render" DisplayName="mármore ricamente filigranado" />
+    <part Name="Description" Short="Mundos inteiros são tecidos em filigrana tridimensional, simulacros das vidas variegadas de Devoradores que sonham com cinzas. Folhas de palmeira erguem pirâmides ao céu fitado de estrelas, e a água da vida jorra sobre o bico de uma oinocoé." />
+  </object>
+  <object Name="BaseSultanWall" Load="Merge">
+    <part Name="Description" Short="sultan_wall" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="BaseInnerSultanWall" Load="Merge">
+    <part Name="Description" Short="sultan_wall" />
+  </object>
+  <object Name="SultanWall_Period1" Load="Merge">
+    <part Name="Render" DisplayName="pedra entalhada do sultanato de =sultan:1=" />
+    <part Name="Description" Short="Pedra gigantesca e antiga foi empilhada, lascada e entalhada em longos arcos ao estilo da época, no tempo de =sultan:1=. Desde então, o projeto acumulou colaboradores, e suas assinaturas estão escritas por toda parte: aqui, a lacuna da edição de um vândalo; ali, os traços suaves do pincel do tempo." />
+  </object>
+  <object Name="SultanWall_Period2" Load="Merge">
+    <part Name="Render" DisplayName="pedra entalhada do sultanato de =sultan:2=" />
+    <part Name="Description" Short="Pedra gigantesca e antiga foi empilhada, lascada e entalhada em longos arcos ao estilo da época, no tempo de =sultan:2=. Desde então, o projeto acumulou colaboradores, e suas assinaturas estão escritas por toda parte: aqui, a lacuna da edição de um vândalo; ali, os traços suaves do pincel do tempo." />
+  </object>
+  <object Name="SultanWall_Period3" Load="Merge">
+    <part Name="Render" DisplayName="pedra entalhada do sultanato de =sultan:3=" />
+    <part Name="Description" Short="Pedra gigantesca e antiga foi empilhada, lascada e entalhada em longos arcos ao estilo da época, no tempo de =sultan:3=. Desde então, o projeto acumulou colaboradores, e suas assinaturas estão escritas por toda parte: aqui, a lacuna da edição de um vândalo; ali, os traços suaves do pincel do tempo." />
+  </object>
+  <object Name="SultanWall_Period4" Load="Merge">
+    <part Name="Render" DisplayName="pedra entalhada do sultanato de =sultan:4=" />
+    <part Name="Description" Short="Pedra gigantesca e antiga foi empilhada, lascada e entalhada em longos arcos ao estilo da época, no tempo de =sultan:4=. Desde então, o projeto acumulou colaboradores, e suas assinaturas estão escritas por toda parte: aqui, a lacuna da edição de um vândalo; ali, os traços suaves do pincel do tempo." />
+  </object>
+  <object Name="SultanWall_Period5" Load="Merge">
+    <part Name="Render" DisplayName="pedra entalhada do sultanato de =sultan:5=" />
+    <part Name="Description" Short="Pedra gigantesca e antiga foi empilhada, lascada e entalhada em longos arcos ao estilo da época, no tempo de =sultan:5=. Desde então, o projeto acumulou colaboradores, e suas assinaturas estão escritas por toda parte: aqui, a lacuna da edição de um vândalo; ali, os traços suaves do pincel do tempo." />
+  </object>
+  <object Name="SultanWall_Period6" Load="Merge">
+    <part Name="Render" DisplayName="pedra entalhada do sultanato de Resheph" />
+    <part Name="Description" Short="Pedra gigantesca e antiga foi empilhada, lascada e entalhada em longos arcos ao estilo da época, no tempo de Resheph. Desde então, o projeto acumulou colaboradores, e suas assinaturas estão escritas por toda parte: aqui, a lacuna da edição de um vândalo; ali, os traços suaves do pincel do tempo." />
+  </object>
+  <object Name="SultanWall_Ornate_Period5" Load="Merge">
+    <part Name="Render" DisplayName="pedra entalhada do sultanato de =sultan:5=" />
+    <part Name="Description" Short="Pedra gigantesca e antiga foi empilhada, lascada e entalhada em longos arcos ao estilo da época, no tempo de =sultan:5=. Desde então, o projeto acumulou colaboradores, e suas assinaturas estão escritas por toda parte: aqui, a lacuna da edição de um vândalo; ali, os traços suaves do pincel do tempo." />
+  </object>
+  <object Name="InnerSultanWall_Period1" Load="Merge">
+    <part Name="Render" DisplayName="mármore dourado do sultanato de =sultan:1=" />
+    <part Name="Description" Short="Pedra preciosa foi arrastada dos confins da terra sonhadora, empilhada em desenhos ciclópicos e entalhada ao esplendor de mil floretes desabrochando. O ar sem umidade preserva a douração, mas o tempo suavizou suas arestas." />
+  </object>
+  <object Name="InnerSultanWall_Period2" Load="Merge">
+    <part Name="Render" DisplayName="mármore dourado do sultanato de =sultan:2=" />
+    <part Name="Description" Short="Pedra preciosa foi arrastada dos confins da terra sonhadora, empilhada em desenhos ciclópicos e entalhada ao esplendor de mil floretes desabrochando. O ar sem umidade preserva a douração, mas o tempo suavizou suas arestas." />
+  </object>
+  <object Name="InnerSultanWall_Period3" Load="Merge">
+    <part Name="Render" DisplayName="mármore dourado do sultanato de =sultan:3=" />
+    <part Name="Description" Short="Pedra preciosa foi arrastada dos confins da terra sonhadora, empilhada em desenhos ciclópicos e entalhada ao esplendor de mil floretes desabrochando. O ar sem umidade preserva a douração, mas o tempo suavizou suas arestas." />
+  </object>
+  <object Name="InnerSultanWall_Period4" Load="Merge">
+    <part Name="Render" DisplayName="mármore dourado do sultanato de =sultan:4=" />
+    <part Name="Description" Short="Pedra preciosa foi arrastada dos confins da terra sonhadora, empilhada em desenhos ciclópicos e entalhada ao esplendor de mil floretes desabrochando. O ar sem umidade preserva a douração, mas o tempo suavizou suas arestas." />
+  </object>
+  <object Name="InnerSultanWall_Period5" Load="Merge">
+    <part Name="Render" DisplayName="mármore dourado do sultanato de =sultan:5=" />
+    <part Name="Description" Short="Pedra preciosa foi arrastada dos confins da terra sonhadora, empilhada em desenhos ciclópicos e entalhada ao esplendor de mil floretes desabrochando. O ar sem umidade preserva a douração, mas o tempo suavizou suas arestas." />
+  </object>
+  <object Name="InnerSultanWall_Period6" Load="Merge">
+    <part Name="Render" DisplayName="mármore dourado do sultanato de Resheph" />
+    <part Name="Description" Short="Drapejados fluem congelados em mármore em torno de uma circunferência em alto-relevo. As paredes douradas do império são barrocas, mas ainda mais modestas que a douração dos sultões anteriores." />
+  </object>
+  <object Name="BaseMuralWall" Load="Merge">
+    <part Name="Description" Short="sultan_wall" />
+    <tag Name="HeroNameTitleDescriptor" Value="Robusta,Cravejada,Sem Cravos,Sem Rachaduras,Rachada,Outrora Rachada,Duas Vezes Rachada,Ainda de Pé,Pintada,Sem Pintura" />
+  </object>
+  <object Name="BaseMuralLeftend" Load="Merge">
+    <part Name="Render" DisplayName="extremidade de mural" />
+    <part Name="Description" Short="Pedra extraída da terra primitiva abriga a arte de uma vida." />
+  </object>
+  <object Name="BaseMuralCenter" Load="Merge">
+    <part Name="Render" DisplayName="trecho central de mural" />
+    <part Name="Description" Short="Pedra extraída da terra primitiva divide a arte de uma vida." />
+  </object>
+  <object Name="BaseMuralRightend" Load="Merge">
+    <part Name="Render" DisplayName="extremidade de mural" />
+    <part Name="Description" Short="Pedra extraída da terra primitiva abriga a arte de uma vida." />
+  </object>
+  <object Name="Mural Leftend Period 6" Load="Merge">
+    <part Name="Description" Short="Mármore negro extraído da terra primitiva abriga a arte de uma vida." />
+  </object>
+  <object Name="Mural Center Period 6" Load="Merge">
+    <part Name="Description" Short="Mármore negro extraído da terra primitiva divide a arte de uma vida." />
+  </object>
+  <object Name="Mural Rightend Period 6" Load="Merge">
+    <part Name="Description" Short="Mármore negro extraído da terra primitiva abriga a arte de uma vida." />
+  </object>
+  <object Name="SultanMuralWall" Load="Merge">
+    <part Name="Description" Short="O mármore negro foi raspado até virar uma tela abobadada de vazio, e então abandonado, inspirando assombro pelo que poderia ter sido." />
+  </object>
+  <object Name="GolemInteriorWall" Load="Merge">
+    <part Name="Render" DisplayName="argila eletroqueimada, chapeamento de metal e tecido" />
+    <part Name="Description" Short="Um revestimento de tecido úmido se estende sobre argila eletroqueimada e placas de metal soldadas. Sob uma película translúcida, grades de subcircuitos piscam sua luz dourada." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="GolemInteriorWall Endcap" Load="Merge">
+    <part Name="Render" DisplayName="interior" />
+  </object>
+  <object Name="InteriorContainer" Load="Merge">
+    <part Name="Description" Short="Um volumoso armário de armazenamento está embutido na caixa torácica geológica. Prateleiras suspensas por ímãs dividem o espaço." />
+    <part Name="Render" DisplayName="escotilha de inventário" />
+  </object>
+  <object Name="MechInteriorContainer" Load="Merge">
+    <part Name="Description" Short="Um volumoso armário de armazenamento está embutido na caixa torácica metálica. Prateleiras suspensas por ímãs dividem o espaço." />
+    <part Name="Render" DisplayName="escotilha de inventário" />
+  </object>
+  <object Name="BaseNephilimWall" Load="Merge">
+    <part Name="Render" DisplayName="parede de nephilim" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="BaseNephilimWall_Agolgot" Load="Merge">
+    <part Name="Render" DisplayName="camada de resina extrudada por Agolgot" />
+    <part Name="Description" Short="Fitas montanhosas de goma-laca oleosa são moldadas aos contornos do chão e traçam um caminho de orquídea-estrela. A seção inteira é vitrificada com lodo da morte seco." />
+  </object>
+  <object Name="BaseNephilimWall_Bethsaida" Load="Merge">
+    <part Name="Render" DisplayName="camada de resina extrudada por Bethsaida" />
+    <part Name="Description" Short="Fitas montanhosas de goma-laca oleosa são moldadas aos contornos do chão e traçam um caminho de orquídea-estrela. A seção inteira é vitrificada com nervos bifurcados." />
+  </object>
+  <object Name="BaseNephilimWall_Rermadon" Load="Merge">
+    <part Name="Render" DisplayName="camada de resina extrudada por Rermadon" />
+    <part Name="Description" Short="Fitas montanhosas de goma-laca oleosa são moldadas aos contornos do chão e traçam um caminho de orquídea-estrela. A seção inteira é vitrificada com gás estelar solidificado." />
+  </object>
+  <object Name="BaseNephilimWall_QasQon" Load="Merge">
+    <part Name="Render" DisplayName="camada de resina extrudada por Qas e Qon" />
+    <part Name="Description" Short="Fitas montanhosas de goma-laca oleosa são moldadas aos contornos do chão e traçam um caminho de orquídea-estrela. A seção inteira é vitrificada em ângulos retos com gás onírico solidificado." />
+  </object>
+  <object Name="BaseNephilimWall_Shug'rith" Load="Merge">
+    <part Name="Render" DisplayName="camada de resina extrudada por Shug'ruith" />
+    <part Name="Description" Short="Fitas montanhosas de goma-laca oleosa são moldadas aos contornos do chão e traçam um caminho de orquídea-estrela. A seção inteira é vitrificada com lascas e pó de xisto." />
+  </object>
+  <object Name="BaseNephilimWall_Shug'rithSpawn" Load="Merge">
+    <part Name="Render" DisplayName="camada de resina extrudada por cria de Shug'ruith" />
+    <part Name="Description" Short="Fitas inclinadas de goma-laca oleosa são moldadas aos contornos do chão e traçam um caminho de orquídea-estrela. A seção inteira é vitrificada com lascas e pó de xisto." />
+  </object>
+  <object Name="Rubble" Load="Merge">
+    <part Name="Render" DisplayName="entulho" />
+    <part Name="Description" Short="Volumes irregulares de pedra se amontoam. Por sua superfície, pontos de ordem despontam esporadicamente da pilha de entropia: o dedo de uma estátua, o gnômon de um relógio de sol, um fragmento de placa de circuito." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Rubble Grey" Load="Merge">
+    <part Name="Render" DisplayName="entulho" />
+  </object>
+  <object Name="Wax Block" Load="Merge">
+    <part Name="Render" DisplayName="bloco de cera" />
+    <part Name="Description" Short="É uma secreção de seiva pegajosa de palmeira que esfriou num grande bloco." />
+  </object>
+  <object Name="CrystalWall" Load="Merge">
+    <part Name="Render" DisplayName="grande cristal hexagonal" />
+    <part Name="Description" Short="Uma bagunça quântica esfriou e se arranjou como um hexágono imponente. Bolhas de gás terrestre e outras esquisitices do tempo estão congeladas no quartzo-âmbar, e a existência é lascada do torno do nada pelo luar." />
+  </object>
+  <object Name="SmallHexCrystal" Load="Merge">
+    <part Name="Render" DisplayName="cristal hexagonal" />
+    <part Name="Description" Short="O musgo debruça as pequenas faces enluaradas do quartzo de crescimento acelerado. Quando a entropia oblitera a ordem, ela se remonta em escalas menores." />
+  </object>
+  <object Name="ChavvahTrunk" Load="Merge">
+    <part Name="Render" DisplayName="tronco cristalino" />
+    <part Name="Description" Short="Matéria de quartzo em hábito radial se incrusta sobre uma camada de pedra-mole e, sob ela, uma camada de cristal morto pingando resina estática e cantando de promessa psíquica." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Chavvah Taproot" Load="Merge">
+    <part Name="Render" DisplayName="raiz pivotante cristalina" />
+    <part Name="Description" Short="Pequenos brotos de cristal foram esmagados pelo puro peso do ego num transdutor grosso, robusto e equidimensional de suave pensamento transitório. Emoção e memória decoerentes se cristalizam ao subir pela raiz." />
+  </object>
+  <object Name="CryochamberPlaque" Load="Merge">
+    <part Name="Render" DisplayName="placa de cromo" />
+    <part Name="Chat" Says="CÂMARA DESOCUPADA: AGUARDANDO ESPÉCIME" />
+    <part Name="Description" Short="A superfície reluzente de cromo-vivo nada em padrões de refração cambiantes. À medida que sua luz é focalizada, glifos começam a surgir." />
+  </object>
+  <object Name="CryochamberPlaqueSpider" Load="Merge">
+    <part Name="Chat" Says="ESPÉCIME: ARANHA DE FASE" />
+  </object>
+  <object Name="CryochamberPlaqueRhinox" Load="Merge">
+    <part Name="Chat" Says="ESPÉCIME: RINOBOI" />
+  </object>
+  <object Name="CryochamberPlaqueSkybear" Load="Merge">
+    <part Name="Chat" Says="ESPÉCIME: SAAD AMUS, O URSO-DO-CÉU, CAMPEÃO DE SALUM" />
+  </object>
+  <object Name="CryochamberPlaqueYempris" Load="Merge">
+    <part Name="Chat" Says="ESPÉCIME: YEMPURIS PHI" />
+  </object>
+  <object Name="GritGate Mainframe Tape Drive" Load="Merge">
+    <part Name="Render" DisplayName="unidade de fita de coluna a vácuo" />
+    <part Name="Description" Short="Fita magnética é enrolada em torno de uma roda e alimentada a uma cabeça de leitura que inscreve e perscruta, estampando dados para fora da terceira dimensão e depois os vivificando de volta." />
+    <part Name="ChargeSink" NameForStatus="StorageSystem" />
+  </object>
+  <object Name="GritGate Mainframe Status Panel" Load="Merge">
+    <part Name="Render" DisplayName="painel de status do mainframe" />
+    <part Name="Description" Short="Por um campo de latão e cromo, diodos piscam em giros." />
+    <part Name="ChargeSink" NameForStatus="Display" />
+  </object>
+  <object Name="GritGate Mainframe Monitor 1" Load="Merge">
+    <part Name="Render" DisplayName="monitor do mainframe" />
+    <part Name="Description" Short="Linhas de varredura pintam a lúnula em âmbar catódico." />
+    <part Name="ChargeSink" NameForStatus="Display" />
+  </object>
+  <object Name="GritGate Mainframe Monitor 2" Load="Merge">
+    <part Name="Render" DisplayName="painel de controle do mainframe" />
+    <part Name="Description" Short="Teclas de espuma-mola empurram de volta os dedos no curso do acoplamento sedutor entre máquina e gente." />
+    <part Name="ChargeSink" NameForStatus="Display" />
+  </object>
+  <object Name="Crematory Mainframe Monitor 1" Load="Merge">
+    <part Name="Render" DisplayName="monitor do mainframe" />
+    <part Name="Description" Short="Linhas de varredura pintam a lúnula em âmbar catódico." />
+    <part Name="ChargeSink" NameForStatus="Display" />
+  </object>
+  <object Name="Crematory Mainframe Status Panel" Load="Merge">
+    <part Name="Render" DisplayName="painel de status do mainframe" />
+    <part Name="Description" Short="Por um campo de latão e cromo, diodos piscam em giros." />
+    <part Name="ChargeSink" NameForStatus="Display" />
+  </object>
+</objects>

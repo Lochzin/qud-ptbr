@@ -1,0 +1,560 @@
+{
+  "commonPhrases": {
+    "astral=": [
+      "astral",
+      "de sombra",
+      "espectral",
+      "de ilusão",
+      "sublime",
+      "conceitual",
+      "perene",
+      "primordial"
+    ],
+    "intrepid=": [
+      "audaz",
+      "valente",
+      "galante",
+      "de grande coragem",
+      "de coração de leão",
+      "de valor"
+    ],
+    "odious=": [
+      "detestável",
+      "vil",
+      "infernal",
+      "infame",
+      "abominável",
+      "decadente",
+      "de natureza demoníaca",
+      "repugnante",
+      "de intenção nefasta"
+    ],
+    "lovers=": [
+      "amantes",
+      "=^:betrothed.!random="
+    ],
+    "eternally=": [
+      "eternamente",
+      "para sempre",
+      "sempre"
+    ],
+    "entwined=": [
+      "entrelaçados",
+      "trançados",
+      "abraçados"
+    ],
+    "blessed=": [
+      "abençoados",
+      "exaltados",
+      "sagrados"
+    ],
+    "betrothed=": [
+      "prometidos",
+      "desposados",
+      "unidos",
+      "acasalados"
+    ],
+    "voice=": [
+      "elevem",
+      "profiram",
+      "digam",
+      "entoem"
+    ],
+    "prayer=": [
+      "prece",
+      "bênção"
+    ],
+    "historic=": [
+      "de renome",
+      "célebre",
+      "influente",
+      "ilustre",
+      "imperial"
+    ],
+    "onlooker=": [
+      "vigia",
+      "contemplador",
+      "espectador",
+      "testemunha"
+    ],
+    "noble=": [
+      "nobre",
+      "de virtude",
+      "de honra"
+    ],
+    "corrupt=": [
+      "corruptos",
+      "fraudulentos",
+      "venais",
+      "depravados",
+      "vis",
+      "pérfidos",
+      "velhacos",
+      "traiçoeiros"
+    ],
+    "despots=": [
+      "déspotas",
+      "senhores",
+      "aristocratas",
+      "líderes",
+      "magistrados",
+      "pastores"
+    ],
+    "found=": [
+      "encontrado",
+      "descoberto"
+    ],
+    "inspired=": [
+      "inspirado",
+      "despertado",
+      "agitado"
+    ],
+    "prized=": [
+      "de grande valor",
+      "de preço inestimável",
+      "de grande estima",
+      "de valor sentimental"
+    ],
+    "demonstrate=": [
+      "demonstrar",
+      "exibir",
+      "provar",
+      "ostentar",
+      "evidenciar"
+    ],
+    "conquered=": [
+      "conquistou",
+      "anexou",
+      "descobriu",
+      "subjugou"
+    ],
+    "tamed=": [
+      "domou",
+      "pacificou",
+      "subjugou",
+      "amansou",
+      "pôs na linha"
+    ],
+    "wild=": [
+      "selvagens",
+      "indomáveis",
+      "ferozes",
+      "bravios",
+      "bárbaros"
+    ],
+    "humble=": [
+      "humilde",
+      "sereno",
+      "simples",
+      "gentil"
+    ],
+    "settled=": [
+      "estabeleceu-se",
+      "empoleirou-se",
+      "alojou-se",
+      "residiu",
+      "fixou residência"
+    ],
+    "worship=": [
+      "adoração",
+      "idolatria",
+      "rituais",
+      "amor"
+    ],
+    "morality=": [
+      "moralidade",
+      "decência",
+      "virtude",
+      "castidade",
+      "piedade",
+      "retidão",
+      "ordem moral"
+    ],
+    "restore=": [
+      "restaurar",
+      "reabilitar",
+      "resgatar",
+      "reviver",
+      "redimir",
+      "rejuvenescer",
+      "reconquistar"
+    ],
+    "rife=": [
+      "comum",
+      "frequente",
+      "corrente",
+      "reinante",
+      "onipresente"
+    ],
+    "depravity=": [
+      "depravação",
+      "degeneração",
+      "decadência",
+      "maldade",
+      "perversão"
+    ],
+    "commandeered=": [
+      "requisitou",
+      "sequestrou",
+      "anexou",
+      "usurpou"
+    ],
+    "chastisement=": [
+      "castigo",
+      "corretivo",
+      "repreensão",
+      "=^:curse.!random="
+    ],
+    "remember=": [
+      "lembrem",
+      "recordem"
+    ],
+    "fromThenOn=": [
+      "a partir de então",
+      "daquele dia em diante",
+      "pelo resto da vida de =spice.entity:name="
+    ],
+    "oneStarryNight=": [
+      "numa noite estrelada",
+      "na noite de lua cheia",
+      "ao amanhecer, no =spice:myth.mythicDays.!random=",
+      "numa noite sob a Lua-Besouro",
+      "num dia auspicioso",
+      "no aniversário de uma grande batalha"
+    ],
+    "scion=": [
+      "criança",
+      "cordeiro",
+      "herdeiro",
+      "rebento",
+      "semente",
+      "parente",
+      "bebê",
+      "herdeira",
+      "prole",
+      "broto"
+    ],
+    "ascended=": [
+      "subiu ao trono",
+      "tomou a coroa",
+      "ascendeu à coroa",
+      "proclamou =spice.entity:objectPronoun= mesmo sultão",
+      "tomou as rédeas do poder",
+      "apoderou-se da coroa",
+      "apoderou-se do cetro dourado"
+    ],
+    "killed=": [
+      "morto",
+      "assassinado",
+      "esquartejado",
+      "exilado",
+      "aprisionado",
+      "lançado em órbita",
+      "enterrado nas profundezas da terra",
+      "preso em =spice:elements.entity@elements[random].nouns.!random|article=",
+      "julgado, mas perdoado"
+    ],
+    "pretender=": [
+      "pretendente",
+      "reivindicante",
+      "aspirante"
+    ],
+    "strange=": [
+      "estranho",
+      "esquisito",
+      "curioso",
+      "raro",
+      "maravilhoso",
+      "insólito"
+    ],
+    "slaughtered=": [
+      "massacrado",
+      "perseguido"
+    ],
+    "liberated=": [
+      "libertou",
+      "soltou",
+      "resgatou"
+    ],
+    "rescued=": [
+      "resgatado",
+      "salvo",
+      "recuperado",
+      "livrado"
+    ],
+    "wrapped=": [
+      "envolto",
+      "revestido",
+      "coberto",
+      "enfaixado"
+    ],
+    "crowned=": [
+      "coroou",
+      "declarou",
+      "proclamou"
+    ],
+    "ravaged=": [
+      "devastou",
+      "invadiu",
+      "saqueou",
+      "pilhou",
+      "causou estragos em",
+      "arrasou"
+    ],
+    "allThroughout=": [
+      "em",
+      "ao longo de",
+      "por toda a extensão de"
+    ],
+    "scourge=": [
+      "flagelo",
+      "terror",
+      "castigo",
+      "tormento",
+      "infortúnio",
+      "luto"
+    ],
+    "treating=": [
+      "negociar",
+      "firmar um acordo",
+      "conferenciar"
+    ],
+    "bane=": [
+      "ruína",
+      "perdição",
+      "praga",
+      "desgraça"
+    ],
+    "boon=": [
+      "dádiva",
+      "amigo",
+      "presente"
+    ],
+    "finesse=": [
+      "destreza",
+      "agilidade",
+      "habilidade",
+      "engenho",
+      "arte",
+      "desenvoltura",
+      "proeza",
+      "perícia"
+    ],
+    "lostInTavern=": [
+      "num jogo de dados",
+      "para um ladrão local",
+      "para um batedor de carteiras local",
+      "numa aposta temerária"
+    ],
+    "ruins=": [
+      "ermos",
+      "ruínas",
+      "escombros",
+      "estragos",
+      "páramos",
+      "planícies",
+      "sertões",
+      "dunas",
+      "destroços",
+      "pântanos",
+      "charcos",
+      "charnecas",
+      "vazios",
+      "lamaçais"
+    ],
+    "bygone=": [
+      "de outrora",
+      "de antanho",
+      "de eras idas",
+      "de outros tempos"
+    ],
+    "hearth=": [
+      "lar",
+      "casa",
+      "lareira",
+      "refúgio",
+      "sede",
+      "poleiro"
+    ],
+    "shortHearth=": [
+      "lar",
+      "casa"
+    ],
+    "yard=": [
+      "pátio",
+      "curral",
+      "quadra",
+      "praça",
+      "largo"
+    ],
+    "stretches=": [
+      "se estende"
+    ],
+    "lost=": [
+      "perdido",
+      "desaparecido",
+      "esfarelado",
+      "desolado",
+      "extinto"
+    ],
+    "stamped=": [
+      "estampado",
+      "pintado",
+      "gravado",
+      "em relevo",
+      "entalhado",
+      "adornado",
+      "esculpido"
+    ],
+    "cult=": [
+      "culto",
+      "ordem",
+      "sociedade",
+      "igreja",
+      "povo",
+      "ninhada",
+      "família",
+      "parentela",
+      "gente",
+      "clã",
+      "rebanho",
+      "seita",
+      "parentes",
+      "cabala",
+      "hoste"
+    ],
+    "family=": [
+      "família",
+      "parentela",
+      "clã",
+      "ninhada",
+      "parentes",
+      "filhos",
+      "gente",
+      "tribo",
+      "prole"
+    ],
+    "familySingular=": [
+      "família",
+      "clã",
+      "ninhada",
+      "tribo"
+    ],
+    "familyPlural=": [
+      "parentes",
+      "aparentados",
+      "filhos",
+      "gente",
+      "descendentes"
+    ],
+    "epic=": [
+      "belo",
+      "insuperável",
+      "encantador",
+      "sublime"
+    ],
+    "celebrated=": [
+      "gritou de alegria",
+      "bebeu até perder os sentidos",
+      "contou histórias e renovou amizades"
+    ],
+    "eminent=": [
+      "grande",
+      "terrível",
+      "consagrado",
+      "predestinado",
+      "profetizado",
+      "eminente",
+      "glorioso",
+      "famoso",
+      "honrado",
+      "venerável"
+    ],
+    "whileTraveling=": [
+      "durante uma viagem",
+      "enquanto =spice.entity:subjectPronoun= cavalgava",
+      "numa jornada",
+      "numa expedição",
+      "em expedição",
+      "numa caminhada"
+    ],
+    "luckily=": [
+      "por sorte",
+      "pela graça do destino",
+      "fortuitamente",
+      "por acaso"
+    ],
+    "band=": [
+      "grupo",
+      "bando",
+      "séquito",
+      "esquadrão",
+      "grupelho",
+      "bando"
+    ],
+    "rogue=": [
+      "renegado",
+      "nefasto",
+      "bandido",
+      "trapaceiro",
+      "criminoso"
+    ],
+    "in=": [
+      "por",
+      "ao redor de",
+      "em"
+    ],
+    "itWasDiscovered=": [
+      "descobriu-se",
+      "o povo soube",
+      "o povo de Qud soube"
+    ],
+    "sultanClone=": [
+      "um clone de =spice.entity:name=",
+      "um simulacro de =spice.entity:name=",
+      "o gêmeo =spice.entity:name|'s="
+    ],
+    "ghost=": [
+      "fantasma",
+      "sombra",
+      "espectro",
+      "demônio",
+      "aparição"
+    ],
+    "calmly=": [
+      "calmamente",
+      "gentilmente",
+      "silenciosamente"
+    ],
+    "someone=": [
+      "alguém",
+      "alguém",
+      "uma pessoa misteriosa",
+      "uma criança",
+      "uma mulher",
+      "um homem",
+      "um bebê",
+      "alguém",
+      "alguém",
+      "alguém",
+      "alguém",
+      "alguém",
+      "uma pessoa misteriosa",
+      "uma criança",
+      "uma mulher",
+      "um homem",
+      "alguém",
+      "alguém",
+      "alguém"
+    ],
+    "group=": [
+      "grupo",
+      "seita",
+      "organização",
+      "bando",
+      "cabala",
+      "grupo de amigos",
+      "grupo de amantes"
+    ]
+  }
+}

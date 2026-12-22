@@ -1,0 +1,62 @@
+{
+  "cooking": {
+    "ate=": [
+      "Você come a refeição."
+    ],
+    "cookTemplate=": [
+      "Você joga =ingredients.andList= numa panela e mexe.",
+      "Você junta o que conseguir encontrar para a refeição: =ingredients.andList=.\n\nVocê joga tudo numa panela e mexe.",
+      "Revirando os arredores, você encontra estes ingredientes: =ingredients.andList=.\n\nVocê joga tudo numa panela e mexe.",
+      "Você reúne alguns ingredientes: =ingredients.andList=.\n\nVocê joga tudo numa panela e mexe."
+    ],
+    "ingredient=": [
+      "=^:pinchOf.!random= =^:terrain.$terrain.someIngredients.!random=",
+      "=^:pinchOf.!random= =^:terrain.$terrain.someIngredients.!random= =spice:adjectives.!random=",
+      "=^:terrain.$terrain.aIngredients.!random|article=",
+      "=^:terrain.$terrain.aIngredients.!random|article= =spice:adjectives.!random=",
+      "=^:pinchOf.!random= =^:terrain.$terrain.someIngredients.!random=",
+      "=^:pinchOf.!random= =^:terrain.$terrain.someIngredients.!random= =spice:adjectives.!random=",
+      "=^:terrain.$terrain.aIngredients.!random|article=",
+      "=^:terrain.$terrain.aIngredients.!random|article= =spice:adjectives.!random=",
+      "=^:pinchOf.!random= =^:terrain.General.someIngredients.!random=",
+      "=^:pinchOf.!random= =^:terrain.General.someIngredients.!random= =spice:adjectives.!random=",
+      "=^:terrain.General.aIngredients.!random|article=",
+      "=^:terrain.General.aIngredients.!random|article= =spice:adjectives.!random="
+    ],
+    "pinchOf=": [
+      "uma pitada de",
+      "um pouco de",
+      "um pouco de",
+      "um toque de",
+      "um tiquinho de",
+      "uma polvilhada de",
+      "um golinho de",
+      "uma dose de"
+    ],
+    "cookbooks=": {
+      "genericName": [
+        "=spice:nouns.!random= de =spice:commonPhrases.cooking.!random=",
+        "=spice:commonPhrases.cooking.!random= de =spice:nouns.!random=",
+        "=MARKOVTITLE=",
+        "=^:cookingPrefix.!random= =MARKOVTITLE=",
+        "=MARKOVTITLE=",
+        "=^:cookingPrefix.!random= =MARKOVTITLE=",
+        "=spice:commonPhrases.recipes.!random= =spice:adjectives.!random=",
+        "=spice:commonPhrases.cooking.!random=: =spice:commonPhrases.recipes.!random= =spice:adjectives.!random="
+      ],
+      "focalName": [
+        "=focus=: =spice:nouns.!random= de =spice:commonPhrases.cooking.!random=",
+        "=spice:nouns.!random= de =focus=",
+        "=spice:commonPhrases.cooking.!random= com =focus=",
+        "=focus=: =MARKOVTITLE=",
+        "=focus=: =MARKOVTITLE=",
+        "=focus=: =MARKOVTITLE=",
+        "=spice:commonPhrases.recipes.!random= =spice:adjectives.!random= com =focus=",
+        "=spice:commonPhrases.cooking.!random=: =spice:commonPhrases.recipes.!random= =spice:adjectives.!random= com =focus="
+      ],
+      "cookingPrefix": [
+        "=spice:commonPhrases.cooking.!random=:"
+      ]
+    }
+  }
+}

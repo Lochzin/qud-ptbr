@@ -1,0 +1,40 @@
+{
+  "gossip=": {
+    "twoFaction": [
+      "=f1= roubou =item.a==item.name|strip= de =f2=.",
+      "=f1= vendeu =item.a==item.name|strip= a =f2= por dinheiro demais.",
+      "=f1= matou um líder de =f2=.",
+      "=f1= lançou dúvida sobre a crença de =f2=.",
+      "=f1= insultou as mulheres de =f2=.",
+      "=f1= enganou =f2= para que dividisse parte da sua água doce.",
+      "=f1= semeou os campos de =f2= com sal.",
+      "=f1= refutou um famoso teorema de =f2=.",
+      "=f1= desenterrou alguns ancestrais de =f2=.",
+      "=f1= incendiou uma vila de =f2=.",
+      "=f1= venceu =f2= repetidas vezes nos dados.",
+      "=f1= soltou cobras num acampamento de =f2=.",
+      "=f1= desdenhou de um célebre poeta reverenciado por =f2=.",
+      "=f1= envenenou a água doce de =f2=.",
+      "=f1= se passou por um líder de =f2=.",
+      "=f1= liderou um bando de saqueadores contra um acampamento de =f2=.",
+      "=f1= cozinhou para =f2= uma refeição rançosa.",
+      "=f1= contou piadas obscenas a =f2=.",
+      "=f1= acendeu uma fogueira-sinal para avisar os inimigos de =f2=.",
+      "=f1= negou a =f2= a entrada numa biblioteca local.",
+      "=f1= vendeu a um aventureiro o mapa de um cofre de tesouros pertencente a =f2=.",
+      "=f1= comeu um cacho de frutas pertencente a =f2=.",
+      "=f1= reprogramou um robô pertencente a =f2=.",
+      "=f1= queimou em efígie um líder de =f2=.",
+      "=f1= deu a =f2= leituras de horóscopo desfavoráveis.",
+      "=f1= questionou a origem da lua, insultando as crenças de =f2=.",
+      "=f1= elogiou um ser altamente entrópico, insultando =f2=."
+    ],
+    "leadIns": [
+      "Você ouviu?",
+      "Ouvi dizer que",
+      "Alguém me contou que",
+      "Corre o boato de que",
+      "O falatório dos pássaros diz que"
+    ]
+  }
+}

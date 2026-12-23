@@ -31,8 +31,8 @@ Tradução completa do Caves of Qud para o português do Brasil: menus, itens, c
 
 [h2]Limitações conhecidas[/h2]
 [list]
-[*] Os 46 "segredos" da Casa Isner continuam em inglês.
-[*] Alguns textos gerados ainda aparecem em inglês (pronomes de entidade em algumas lendas).
+[*] Textos escritos direto no código do jogo: cerca de 850 frases traduzidas; mensagens internas (erros, depuração, IA) ficam em inglês.
+[*] Alguns textos gerados ainda podem aparecer em trechos em inglês quando o jogo os monta a partir de dados em inglês.
 [*] Objetos, livros e textos já criados em um save antigo mantêm o idioma em que foram gerados; para ver tudo em português, comece um personagem novo.
 [*] O sublinhado do nome original só funciona em títulos, menus e nomes; ainda não em descrições longas.
 [*] Não é possível trocar de idioma sem reiniciar o jogo.
@@ -131,8 +131,8 @@ A Brazilian Portuguese translation of Caves of Qud: menus, items, creatures, que
 
 [h2]Known limitations[/h2]
 [list]
-[*] The 46 "secrets" of the Isner house stay in English.
-[*] Some generated legends still show English pronouns.
+[*] Hard-coded game text: about 850 phrases are translated; internal messages (errors, debug, AI) stay in English.
+[*] Some generated legends may still show English fragments when the game builds them from English data.
 [*] Items, books and text created in an old save keep their old language; start a new character to see everything in Portuguese.
 [*] The name hover works on titles, menus and names, not yet inside long descriptions.
 [*] Switching language requires a restart (game limitation).
@@ -293,5 +293,33 @@ Spotted an odd translation, a better term or an agreement error? Suggest it here
 [*] [b]Names[/b]: canossalgue (was "salmoureira"), pedra de sal; Yrame's line fixed.
 [*] [b]Compare mode[/b]: the English original is underlined again and shown in long descriptions; no stray technical text.
 [*] Books already generated in old saves keep the old text: start a new character to see Portuguese books.
+[/list]
+```
+
+# Nota de alteração para o upload da 0.3.11c (campo "change note")
+
+```
+[b]0.3.11c[/b]
+[list]
+[*] [b]Pronomes em português[/b]: a escolha de pronomes e as criaturas "ela/ele/elu" agora saem em português (dele/dela, deus, senhor, filho...).
+[*] [b]Casa Isner[/b]: os 46 "segredos" da Ruína da Casa Isner traduzidos.
+[*] [b]Mais textos do código[/b]: cerca de 400 frases novas (avisos, estados como paralisado e adormecido, mutações, cibernética, diário, comércio, tela de status, mortes).
+[*] [b]Nomes criativos de tecnologia e criaturas[/b]: status do Techscan (BombaTérmica, RumoBússola, TecnoVarredura...), hidroberço, nanogume, azougado, eletrófugo, agolmosca, penhascudo, brocabô, hircão, Nuke-de-Mão, Arrivário, Artífice e outros. O original aparece no hover (e no modo comparar).
+[*] [b]Livros[/b]: limpeza do corpus (menos restos de formatação e de latim).
+[*] Livros e objetos já criados em saves antigos mantêm o texto antigo: comece um personagem novo.
+[/list]
+```
+
+# Change note for the 0.3.11c upload
+
+```
+[b]0.3.11c[/b]
+[list]
+[*] [b]Portuguese pronouns[/b]: pronoun choice and "she/he/they" creatures now appear in Portuguese (dele/dela, deus, senhor, filho...).
+[*] [b]House Isner[/b]: the 46 "secrets" of the Ruin of House Isner are translated.
+[*] [b]More hard-coded text[/b]: about 400 new phrases (warnings, states like paralyzed and asleep, mutations, cybernetics, journal, trade, status screen, deaths).
+[*] [b]Creative names for technology and creatures[/b]: Techscan statuses, hidroberço, nanogume, azougado, eletrófugo, agolmosca, penhascudo, brocabô, hircão, Nuke-de-Mão, Arrivário, Artífice and others. The original shows on hover (and in compare mode).
+[*] [b]Books[/b]: corpus cleanup (fewer formatting and Latin leftovers).
+[*] Books and items already created in old saves keep the old text: start a new character.
 [/list]
 ```

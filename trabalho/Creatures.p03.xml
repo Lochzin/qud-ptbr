@@ -47,7 +47,7 @@
   </object>
   <object Name="Gamma Moth Gaze" Load="Merge">
     <part Name="Render" DisplayName="olhar mutante" />
-    <part Name="EnergyAmmoLoader" NameForStatus="GammaLensing" />
+    <part Name="EnergyAmmoLoader" NameForStatus="LenteGama" />
   </object>
   <object Name="ProjectileGammaMothGaze" Load="Merge">
     <part Name="Render" DisplayName="{{M|clarão de luz}}" />
@@ -216,7 +216,7 @@
   </object>
   <object Name="Microturret" Load="Merge">
     <part Name="Render" DisplayName="{{c|microtorreta}}" />
-    <part Name="FabricateFromSelf" NameForStatus="MunitionsFab" />
+    <part Name="FabricateFromSelf" NameForStatus="MuniFábrica" />
   </object>
   <object Name="ChaingunTurret" Load="Merge">
     <part Name="Render" DisplayName="{{c|torreta de metralhadora em cadeia}}" />
@@ -590,12 +590,12 @@
   <object Name="Baetyls Cherub" Load="Merge">
     <part Name="Render" DisplayName="querubim betilo" />
     <part Name="Description" Short="" />
-    <part Name="PartsGas" NameForStatus="ParticulateRepulsion" />
+    <part Name="PartsGas" NameForStatus="RepelePartícula" />
   </object>
   <object Name="Mechanical Baetyls Cherub" Load="Merge">
     <part Name="Render" DisplayName="querubim betilo mecânico" />
     <part Name="Description" Short="" />
-    <part Name="PartsGas" NameForStatus="ParticulateRepulsion" />
+    <part Name="PartsGas" NameForStatus="RepelePartícula" />
   </object>
   <object Name="Antelopes Cherub" Load="Merge">
     <part Name="Render" DisplayName="querubim antílope" />
@@ -926,7 +926,7 @@
     <part Name="Render" DisplayName="golem de caranguejo" />
   </object>
   <object Name="Cragmensch Golem" Load="Merge">
-    <part Name="Render" DisplayName="golem de cragmensch" />
+    <part Name="Render" DisplayName="golem de penhascudo" />
   </object>
   <object Name="Crystal Golem" Load="Merge">
     <part Name="Render" DisplayName="golem de cristal" />

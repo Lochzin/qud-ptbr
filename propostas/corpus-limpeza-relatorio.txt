@@ -10,9 +10,6 @@
    - linha em caixa alta (titulo)                          1 ocorr.       1 palavras
    >> grandes cousas, e assegurada no segredo, pelas melhores maneiras que pôde, contando-lhe seu coração, lhe disse que fosse ver se andava pela ribeira d'aquele rio o pastor da
    >> disse éla) não o chameis vós; que prazerá a Deus que se me irá esta dôr: e isto, ao menos, ganharemos d'éla.» --«Assim praza a Deus (falou a
-   >> pudera acabar.» pensamentos de como se separaria d'êle, e mudaria o nome «Partindo o escudeiro com o recado (enganado êle, e para quem o levava) ficou o cavaleiro
-   >> outro mal: que correis risco de se saberem vossos prantos, e, como êles sejam tomados em tempo de bodas, não se poderá deixar de suspeitar d'eles mal. E,
-   >> para aquela parte onde está, ou vae, aquilo que podiam ver, se não fôra a fraqueza d'êles, ou o impedimento d'alguma cousa. «Mas como lhe pareceu que estaria
 
 ##### pg-camoes-lusiadas.txt  antes=59413 depois=55239 (93%)
    - cabecalho/rodape/licenca Gutenberg                    1 ocorr.    3041 palavras
@@ -20,11 +17,8 @@
    - titulo de canto                                      10 ocorr.      20 palavras
    - numeracao isolada                                  1102 ocorr.    1102 palavras
    - rodape/colofao/subtitulo                              2 ocorr.       5 palavras
-   >> luzente e fina pedraria, Cheiro suave, ardente especiaria. "Esta província, cujo porto agora Tomado tendes, Malabar se chama: Do culto antigo os ídolos adora, Que cá por estas
-   >> "Que, se aqui a razão se não mostrasse Vencida do temor demasiado, Bem fora que aqui Baco os sustentasse, Pois que de Luso vem, seu tão privado; Mas
-   >> ou estudando, Senão vendo, tratando e pelejando. Mas eu que falo, humilde, baxo e rudo, De vós não conhecido nem sonhado? Da boca dos pequenos sei, contudo, Que
-   >> menos nesta terra experimentara Namorados afeitos, quando nela A filha viu, que tinto o peito doma Do forte Rei, que por mulher a toma. "Este, que socorrer-lhe não
-   >> com força e saber, que mais importa, Batalha dá felice e soberana. Uns, paredes subindo, escusam porta; Outros a abrem na fera esquadra insana. Feitos farão tão dinos
+   >> castigo, Fazendo nela Rei leal e humano, Deitado fora o pérfido tirano. "Também farão Mombaça, que se arreia De casas sumptuosas e edifícios, Co ferro e fogo seu
+   >> Que tiveram por nome Fortunadas, Entramos, navegando, pelas filhas Do velho Hespério, Hespérides chamadas; Terras por onde novas maravilhas Andaram vendo já nossas armadas. Ali tomamos porto com
 
 ##### pg-fernao-lopes-d-pedro-i.txt  antes=40525 depois=33550 (83%)
    - cabecalho/rodape/licenca Gutenberg                    1 ocorr.    3069 palavras
@@ -35,75 +29,56 @@
    - titulo/cabecalho de secao                             1 ocorr.       1 palavras
    - separador                                             1 ocorr.       5 palavras
    - numero solto                                          1 ocorr.       1 palavras
-   >> tomar quando tinham, e mandou-as presas a Castro Exariz; e d'alli partiu-se, e veiu-se a Burgos, onde esteve uns oito dias, e alli lhe trouxeram as cabeças d'aquelles
-   >> terra, assim no tomar das viandas por preço mais baixo do que se vendiam, que porém elle mandava que nenhum de sua casa, nem dos infantes, nem d'outro
-   >> de que guisa foi. Segundo testemunho de alguns, que seus feitos d'este rei de Castella escreveram, elle foi muito cumpridor de toda cousa que lhe sua natural e
-   >> prata para se pôr no castello de Lisboa, em uma torre, que para isto fôra feita, que chamavam a torre albarrã. Esta torre era mui forte, e não
-   >> chamavam Diego Guterrez de Ceballos. E deitou fóra do reino Dom Vasco, arcebispo de Toledo, depois que matou seu irmão Guterre Fernandez, e mandou-lhe tomar quanto tinha, que
+   >> receba sua alma com os seus santos no paraiso, fiando n'elle que o ha feito. Prazer outro sim houvemos mui grande, Rei irmão, quando soubemos que ereis alçado
+   >> de Sevilha, sabendo que tinha voz por elle, onde foi recebido com tão grão festa que, pero el-rei chegou pela manhã a cerca do logar, passava de meio
 
 ##### pg-gil-vicente-maria-parda.txt  antes=5076 depois=1720 (34%)
    - cabecalho/rodape/licenca Gutenberg                    1 ocorr.    3089 palavras
    - capa/edicao/advertencia                               1 ocorr.     257 palavras
    - indicacao cenica/personagem                           2 ocorr.       9 palavras
    - caixa alta (personagem/titulo)                        1 ocorr.       1 palavras
-   >> Martim Alho, amigo meu Martim Alho meu amigo, Tão secco trago o embigo Como nariz de Judeu. De sêde não sei que faça: Ou fiado ou de graça,
-   >> Deos tirou o vinho? Ó anno triste cainho, Porque nos fazes pagãos? Os braços trago cansados De carpir estas queixadas, As orelhas engelhadas De me ouvir tantos brados.
-   >> então ninguem. E diz o exemplo dioso, Que bem passa de guloso O que come o que não tem. Muita agua ha em Boratem E no poço do
-   >> Sete mil custou a pipa; Se quereis fartar a tripa, Pagae, que a vinte se mede. Maria Parda Raivou tanto sideraque E tanta zarzagania, Vou-me a morrer de
-   >> E agora que estão erguidas As coitadas doloridas Das pipas limpas da borra, Achegou-lhe a paz com porra De crecerem as medidas. Ó Rua da Ferraria, Onde as
+   >> a dor da enchaqueca Me fez esta devação. Item mais mando fazer Hum espaçoso esprital, Que quem vier de Madrigal Tenha onde se acolher. E do termo d'Alcobaça
+   >> triste cainho, Porque nos fazes pagãos? Os braços trago cansados De carpir estas queixadas, As orelhas engelhadas De me ouvir tantos brados. Quero-m'ir ás taverneiras, Taverneiros, medideiras, Que
 
 ##### pg-gil-vicente-vaqueiro.txt  antes=4624 depois=483 (10%)
    - cabecalho/rodape/licenca Gutenberg                    1 ocorr.    3046 palavras
    - capa/personagens/prologo                              1 ocorr.     373 palavras
    - nota do editor/errata                                 1 ocorr.     701 palavras
    - indicacao cenica/personagem                           4 ocorr.      21 palavras
-   >> mesma cabana todas as glórias de Espanha. Que grão prazer sentirá a grão côrte castelhana! Quão alegre e quão ufana a vossa mãe não estará, e, á uma,
-   >> embora, quero dizer ao que venho, não diga que me detenho a nossa aldeia já agora. Por ella vim saber cá se certo é que pariu Vossa Nobreza?
-   >> á entrada, mas eu dei uma punhada num de aqueles figurões. Porém, se de tal soubera, não viera; e, vindo, não entraria; e se entrasse, eu olharia de
-   >> é o bem aparentado! Se agora vagar tivera e depressa não viera, maldito seja eu então se aqui a conta não dera de esta sua geração. Será rei
-   >> tão notavel de memória: esta deve ser a glória principal do paraiso terreal! Seja que não seja, embora, quero dizer ao que venho, não diga que me detenho
+   >> mais nobre que nasceu: seu pendão não sofre comparação. Que pai, que filho, e que mãe! Oh!, que avó, que avós os seus! E suas tias, tambem! Bemdito
+   >> não entraria; e se entrasse, eu olharia de maneira que nenhum me chegaria. Mas, está feito, está feito; e, se se fôr a apurar, já que entrei neste
 
-##### ws-cantigas-santa-maria.txt  antes=58194 depois=48504 (83%)
+##### ws-cantigas-santa-maria.txt  antes=58194 depois=48493 (83%)
    - numero de cantiga                                   108 ocorr.     216 palavras
    - refrao repetido                                    1313 ocorr.    9307 palavras
+   - marcas ':' ';' soltas/indentacao wikitexto          237 ocorr.       0 palavras
    - barra de hemistiquio (|)                            131 ocorr.       0 palavras
    - romano solto                                          1 ocorr.       1 palavras
-   >> guarido que sol non parecia per u fora ferido. Deu sa madr' a Deus graças que lle tan ben comprido foi o que demandava e donde sse doya.
-   >> Ceos son, ca chus brancos son e craros que é neve nen cristal.». Enton o soldan lle disse: «E que buscaron acá?» Diss' o mouro: « Per mandado
-   >> vistes mayor; e se a vossa mercee for, meted' y un voss' enqueredor, e mellor podedes per y o feit' entender.». Respos el Rei: «Daquesto me praz, e
-   >> assi, estand' en tal estado como vos retraý ant' eu, tev' assi por guysado d'ir a ssa terra; e enton vestiu-sse ben privado e ssayu-ss' enton daly, e
-   >> avia comesto todo o rostro. Par Deus, tal sennor muito val que toda door toll' e mal. Esta sennor que dit' ei é Santa Maria, que a Deus,
+   >> despeyto se ll' ela fezera, mais a seu proveito. Parasse mentes en guisa que a guareçesse, se non, que fezess' assi per que çedo morresse; e logo se
+   >> muy toste, e passou un recoste e viu cabo da fonte de ladrões grand' hoste jazer maltreitos, cegos, contreitos, que un non s' ergia. Entr' esses roubadores viu
 
 ##### ws-eu-augusto-dos-anjos.txt  antes=26494 depois=26191 (99%)
    - numeracao isolada                                    35 ocorr.      35 palavras
    - titulo de poema                                      87 ocorr.     255 palavras
    - numero solto                                         13 ocorr.      13 palavras
-   >> a noite a agua do Nilo! Meu coração tem cathedraes immensas Templos de priscas e longinquas datas, Onde um nume de amor, em serenatas, Canta a alleluia virginal
-   >> arrasta a gente para o cemiterio! E' o transcendentalissimo mysterio! E' o nous, é o pneuma, é o ego sum qui sum, E' a morte, é esse damnado
-   >> Maior que as epopéas carolingias! Era a revolta trágica dos typos Ontogénicos mais elementares, Desde os foraminiferos dos mares Á grey lilliputiana dos polypos. Todos os personagens da
-   >> acre fedôr das carnes mortas, Rodopiavam, com as brancas tibias tortas, N'uma dança de numeros quebrados! Todas as divindades malfazejas, Siva e Ahriman, os duendes, o Yn e
-   >> A cevar o anthropophago appetite, Comendo carne humana, á meia noite! Com uma illimitadissima tristeza, Na impaciencia do estomago vasio, Eu devorava aquelle bôlo frio Feito das podridões
+   >> fria E os trovões gritadores da dialéctica, Que a mais alta expressão da dôr esthética Consiste essencialmente na alegria. Continúa o martyrio das creaturas: — O homicidio nas
+   >> «Homem, já transpuzeste os meus degraus?!» E Augusto, o Hercules, o Homem, aos soluços, Ouvindo a Escada e o Mar, cahiu de bruços No pandemonio aterrador do Cháos!
 
 ##### ws-livro-de-esopo.txt  antes=33693 depois=14585 (43%)
    - comentario moderno/anotacoes                          1 ocorr.   14650 palavras
    - titulo de fabula                                     63 ocorr.     472 palavras
    - notas/indices (cabecalho)                            58 ocorr.      58 palavras
    - nota de rodape                                      290 ocorr.    3891 palavras
-   >> ueer como estauam, o quall avia nome Arguu, e avia çem olhos, e sse d'aquella podia escapar, era sseguro. Estando em estas palauras, chegou Arguu e conpeçou d'esguardar
-   >> aquelas cousas que nos ssom proueytosas, posto que ffeas sseiam; nem deuemos louuar as cousas que nom ssom proueytosos, posto que ffremosas sseiam: mas deuemos amar mays as
-   >> muy gramde foguo, e tirou ha serpemte do seo e posse-ha açerqua d'elle, e aqueemtaua-a o milhor que elle podia; e quando a serpemte foy bem queemte, vio-sse
-   >> aueremos maaos mereçimentos, como fez esta coobra, que deu maao gualardom àquel que a liurou do prijgo da morte. Comta-sse que hũa vez hũu asno encontrou com hũu
-   >> e foy greguo da çidade de Amtiochia e foy ajmda poeta famosisimo e de gramde emgenho, o quall fez este liuro em greguo, e depois foy trelladado de
+   >> ssenom homẽes cruees, e por elle amar ty nom he marauilha, ca tu es cruell como ell comtra aves, mas eu ssom homildoso e paçiemte, e por tanto
+   >> E partio-sse com vergonça. Per este emxemplo este doutor nos amoesta que os homẽes nom deuem a fazer a outrem o que elles nom queriam que a elles
 
-##### ws-pessoa-mensagem.txt  antes=3458 depois=3433 (99%)
+##### ws-pessoa-mensagem.txt  antes=3458 depois=3432 (99%)
    - notas/indices (cabecalho)                             2 ocorr.       2 palavras
    - nota de rodape                                        2 ocorr.      17 palavras
    - titulo de poema                                       1 ocorr.       6 palavras
-   >> sol aziago Erma, e entre choros de ancia e de presago Mysterio. Não voltou mais. A que ilha indescoberta Aportou? Voltará da sorte incerta Que teve? Deus guarda
-   >> a luz do gladio erguido dá Em minha face calma. Cheio de Deus, não temo o que virá, Pois, venha o que vier, nunca será Maior do que
-   >> a Hora? Quando virás a ser o Christo De a quem morreu o falso Deus, E a dispertar do mal que existo A Nova Terra e os Novos
-   >> Maior do que a minha alma. Não fui alguem. Minha alma estava estreita Entre tam grandes almas minhas pares, Inutilmente eleita, Virgemmente parada; Porque é do portuguez, pae
-   >> Na noite escreve um seu Cantar de Amigo O plantador de naus a haver, E ouve um silencio murmuro comsigo: É o rumor dos pinhaes que, como um
+   - marcas ':' ';' soltas/indentacao wikitexto            1 ocorr.       0 palavras
+   >> siderio Splendia sobre as naus da iniciação. Linha severa da longinqua costa — Quando a nau se approxima ergue-se a encosta Em arvores onde o Longe nada tinha;
+   >> desvendando a espuma, E a orla branca foi de ilha em continente, Clareou, correndo, até ao fim do mundo, E viu-se a terra inteira, de repente, Surgir, redonda,
 
 ##### ws-sertoes-a-terra.txt  antes=15285 depois=15131 (99%)
    - titulo/indice do livro                                1 ocorr.      75 palavras
@@ -115,11 +90,8 @@
    - marcador de nota inline                               1 ocorr.       0 palavras
    - numero solto                                         10 ocorr.      10 palavras
    - romano solto                                          1 ocorr.       1 palavras
-   >> logares proximos mais baixos, abrindo-se em sangradouros e levadas, irradiando por toda a parte, e embebendo o solo. De sorte que este systema de represas, além de outras
-   >> travessia desafogada e rapida. Aos lados do caminho ondulam taboleiros rasos. A pedra, afflorando em lagedos horizontaes, mal movimenta o solo, esgarçando a tenue capa de areas que
-   >> erigia já constituido, e corroendo-a, e triturando-a, remoinhando para oeste e arrebatando todos os materiaes desaggregados, modelava aquelle recanto da Bahia até que elle emergisse de todo, seguindo
-   >> até acabarem em chapadas altas á borda do S. Francisco. Deste modo, no ascender para o norte, procurando o chapadão que o Parnahyba excava, aquelle talude dos planaltos
-   >> sobre a varzea que se estende para sudeste, com a linha de cumiadas quasi rectilinea, o seu desmesurado paredão, vincado pelas linhas dos stractos, expostas pela erosão eolia,
+   >> planaltos, começa a derivar em desnivellamentos consideraveis. Revela-os o S. Francisco, no vivo inflectir com que torce para o levante, indicando, do mesmo passo, a transformação geral da
+   >> á ponta dos galhos para diminuirem o campo da insolação. Revestem de um indumento protector os fructos, rigidos, as vezes, como estrobilos. Dão-lhes na dehiscencia perfeita com que
 
 ##### ws-sertoes-o-homem.txt  antes=38956 depois=38265 (98%)
    - titulo/indice do livro                                1 ocorr.     245 palavras
@@ -132,29 +104,25 @@
    - marcador de nota inline                               7 ocorr.       0 palavras
    - numero solto                                         27 ocorr.      27 palavras
    - romano solto                                         11 ocorr.      11 palavras
-   >> ao chefe supremo, que raro abandonava o santuário, as novidades existentes. Completa-o, como um prolongamento, José Félix, o Taramela, quinhoneiro da mesma predileção, guarda das igrejas, chaveiro e
-   >> arreamento complicado e espetaculoso. O gaúcho andrajoso sobre um "pingo" bem aperado está decente, está corretíssimo. Pode atravessar sem vexames os vilarejos em festa. O vaqueiro, porém, criou-se
-   >> diluição no cruzamento. E durante o curso deste processo reductor, os mestiços emergentes, variaveis, com todas as nuanças da côr, da fórma e do caracter, sem feições definidas,
-   >> mordentes; precipitando-se, a toda brida, no largo dos tabuleiros... A sua compleição robusta ostenta-se, nesse momento, em toda a plenitude. Como que é o cavaleiro robusto que empresta
-   >> alimentando-se mal e ocasionalmente, dormindo ao relento à beira dos caminhos, numa penitência demorada e rude... Tornou-se logo alguma coisa de fantástico ou mal-assombrado para aquelas gentes simples.
+   >> novos arremessos, novas façanhas, novos riscos e novos perigos a despender, a atravessar e a vencer, até que o boiadão, não já pelo trabalho dos que o encalçam
+   >> ou menor densidade com que estas cruzaram nos varios pontos do paiz; e attendendo-se ainda á intrusão forçada pelas armas na quadra colonial e pelas immigrações em nossos
 
-##### ws-vieira-sermoes.txt  antes=29647 depois=27493 (93%)
-   - latim solto                                         100 ocorr.     738 palavras
+##### ws-vieira-sermoes.txt  antes=29647 depois=26710 (90%)
+   - latim solto                                          99 ocorr.     724 palavras
    - numeracao isolada                                     8 ocorr.       8 palavras
    - notas/indices (cabecalho)                             3 ocorr.       3 palavras
    - nota de rodape                                       88 ocorr.    1223 palavras
    - rodape/colofao/subtitulo                              2 ocorr.      19 palavras
    - sumario/§                                            18 ocorr.      40 palavras
    - linha curta isolada (<=2 palavras)                    2 ocorr.       3 palavras
+   - marcas ':' ';' soltas/indentacao wikitexto            5 ocorr.       0 palavras
    - referencia/citacao biblica entre parenteses          47 ocorr.       0 palavras
    - marcador de nota inline                              26 ocorr.       0 palavras
    - simbolos estranhos                                    1 ocorr.       0 palavras
-   - numero solto                                         14 ocorr.      14 palavras
+   - latim (vocabulario nao portugues)                   123 ocorr.     797 palavras
+   - numero solto                                          9 ocorr.       9 palavras
    - romano solto                                          1 ocorr.       1 palavras
-   >> queremos trabalhar e suar com o mundo, que descansar e regalar com Deus. Tanto podem conosco as aparências do presente, e tão pouco a fé e esperança do
-   >> fundamento do muito que encerra e nos há de ensinar, é que todos os que estamos presentes somos convidados para o banquete da glória. Para prova desta suposição,
-   >> do dia de hoje também de noite: Et coena facta. As luzes a que se há de ver toda esta famosa representação são as da fé; os lugares,
-   >> para descer Deus, a descida era muito maior que a escada. Pois a descida maior que a escada? Sim. Porque a escada chegava da terra ao céu, que
-   >> não com o sangue congelado nas veias, mas derramado delas. No mesmo texto temos o caso, e toda a história dele singularmente descrita. Quando o rei mandou segundo
+   >> originaram dela muitas desgraças. E se isto sucede quando os homens dizem o que ouviram, e só o que ouviram, que será quando dizem o que imaginaram, e
+   >> que o mesmo Deus que se goza no céu é o que está no Sacramento? Sim. Não é também certo que lá se vê esse mesmo Deus, e
 
-TOTAL antes=343036 depois=287512
+TOTAL antes=343036 depois=286717

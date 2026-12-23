@@ -298,7 +298,7 @@
     <part Name="Food" Message="A mordida é crocante, e então estoura em água." />
   </object>
   <object Name="Taco Suprema" Load="Merge">
-    <part Name="Render" DisplayName="{{m|taco suprema}}" />
+    <part Name="Render" DisplayName="{{m|taco supremo}}" />
     <part Name="Food" Message="Uma crocância divina se dissolve em maná salgado." />
     <part Name="Description" Short="Um papel fino e antigo, palimpsesto de gordura, envolve a sela crocante de wafer frito. Sete estratos de néctar coagulado preenchem a fenda crocante." />
   </object>

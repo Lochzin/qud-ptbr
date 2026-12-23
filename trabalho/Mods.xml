@@ -10,7 +10,7 @@
   <mod Part="ModScoped" TinkerCategory="rifles" TinkerDisplayName="com luneta" Description="Com luneta: esta arma tem precisão maior." />
   <mod Part="ModLiquidCooled" TinkerCategory="rifles" TinkerDisplayName="refrigerado a líquido" />
   <mod Part="ModBeamsplitter" TinkerCategory="rifles" TinkerDisplayName="com divisor de feixe" />
-  <mod Part="ModNanon" TinkerCategory="rifles" TinkerDisplayName="nanon" />
+  <mod Part="ModNanon" TinkerCategory="rifles" TinkerDisplayName="nanogume" />
   <mod Part="ModSharp" TinkerCategory="armas corpo a corpo" TinkerDisplayName="afiado" Description="Afiado: +1 nas rolagens de penetração" />
   <mod Part="ModMasterwork" TinkerCategory="armas corpo a corpo" TinkerDisplayName="obra-prima" Description="Obra-prima: esta arma faz acertos críticos duas vezes mais." />
   <mod Part="ModDisplacer" TinkerCategory="armas corpo a corpo" TinkerDisplayName="deslocador" />

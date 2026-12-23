@@ -216,7 +216,7 @@
   <string Context="Dominating Effect Conversation Message" ID="=subject.Does:are= utterly unresponsive.">=subject.Does:ficar= totalmente sem reação.</string>
   <string Context="Ecstatic Effect DisplayName" ID="{{G|ecstatic}}">{{G|extasiado}}</string>
   <string Context="ElectromagneticPulsed Effect DisplayName" ID="{{B|pulsed}}">{{B|pulsado}}</string>
-  <string Context="ElectromagneticPulsed Effect Tag" ID="[{{W|EMP}}]" OrderAdjust="40">[{{W|EMP}}]</string>
+  <string Context="ElectromagneticPulsed Effect Tag" ID="[{{W|EMP}}]" OrderAdjust="40">[{{W|PEM}}]</string>
   <string Context="Emboldened Effect Description" ID="emboldened">encorajado</string>
   <string Context="Emboldened Effect DisplayName" ID="Boosted =stat.name|title=">=stat.name|title= reforçado(a)</string>
   <string Context="Emboldened Effect Apply Message" ID="Your =stat.name= =stat.ifplural:increase:increases=!">=stat.name= =stat.ifplural:aumentam:aumenta=!</string>

@@ -266,7 +266,7 @@
   <string Context="Cybernetics Base Item - Short Description Rules" ID="Only compatible with True Kin genotypes">Compatível apenas com genótipos da Verdadeira Parentela</string>
   <string Context="hostile perception verb" ID="detect">detectar</string>
   <string Context="Cybernetics RandomCyberImplant" ID="{{implanted|implanted}}" OrderAdjust="0">{{implanted|implantado}}</string>
-  <string Context="CyberneticsSocialCoprocessor Tech-Scanning Status Name" ID="SocialCoprocessor">SocialCoprocessor</string>
+  <string Context="CyberneticsSocialCoprocessor Tech-Scanning Status Name" ID="SocialCoprocessor">CoProcessadorSocial</string>
   <string Context="CyberneticsSocialCoprocessor GetCyberneticsBehaviorDescriptionEvent Description" ID="Whenever you perform the water ritual with a new creature, you gain an extra =repBonus= reputation. If you install this implant after you treat with a creature for the first time, you gain =repBonus= reputation the next time you treat with them.&#10;Reputation costs in the water ritual are reduced by =ritualCostReduction=%.&#10;You may Proselytize =proselytizeLimitBonus.things:additional creature=.&#10;Compute power on the local lattice increases this implant's effectiveness." Value="Sempre que você realiza o ritual da água com uma criatura nova, ganha =repBonus= de reputação extra. Se você instalar este implante depois de tratar com uma criatura pela primeira vez, ganha =repBonus= de reputação na próxima vez que tratar com ela.&#10;Os custos de reputação no ritual da água são reduzidos em =ritualCostReduction=%.&#10;Você pode Proselitizar mais =proselytizeLimitBonus.things:criatura=.&#10;O poder de computação na malha local aumenta a eficácia deste implante." />
   <string Context="Description Default Text" ID="A really ugly specimen.">Um espécime realmente feio.</string>
   <string Context="Description Weight Text" ID="Weight: =weight= lbs.">Peso: =weight= lbs.</string>
@@ -429,22 +429,22 @@
   <string Context="HiddenRender RevealedSomewhere" ID="=subject.A.name= =subject.verb:are= revealed =subject.to.the.direction=!">=subject.A.name= =subject.verb:ser= revelado(a) =subject.to.the.direction=!</string>
   <string Context="Kith and Kin, Imporant NPC died popup" ID="The death of =subject.the.name= means that the investigation can go no further.">A morte =subject.de.the.name= significa que a investigação não pode ir mais longe.</string>
   <string Context="ActivePartStatus" ID="Operational">Operacional</string>
-  <string Context="ActivePartStatus" ID="NeedsSubject">NeedsSubject</string>
-  <string Context="ActivePartStatus" ID="EMP">EMP</string>
+  <string Context="ActivePartStatus" ID="NeedsSubject">PrecisaDeAlvo</string>
+  <string Context="ActivePartStatus" ID="EMP">PEM</string>
   <string Context="ActivePartStatus" ID="Broken">Quebrado</string>
   <string Context="ActivePartStatus" ID="Rusted">Enferrujado</string>
   <string Context="ActivePartStatus" ID="Booting">Inicializando</string>
-  <string Context="ActivePartStatus" ID="NotHanging">NotHanging</string>
-  <string Context="ActivePartStatus" ID="SwitchedOff">SwitchedOff</string>
-  <string Context="ActivePartStatus" ID="RealityStabilized">RealityStabilized</string>
-  <string Context="ActivePartStatus" ID="LimbIncompatible">LimbIncompatible</string>
-  <string Context="ActivePartStatus" ID="PrimarySystemOffline">PrimarySystemOffline</string>
-  <string Context="ActivePartStatus" ID="ProcessInputMissing">ProcessInputMissing</string>
-  <string Context="ActivePartStatus" ID="ProcessInputInvalid">ProcessInputInvalid</string>
+  <string Context="ActivePartStatus" ID="NotHanging">SemSuspensão</string>
+  <string Context="ActivePartStatus" ID="SwitchedOff">Desligado</string>
+  <string Context="ActivePartStatus" ID="RealityStabilized">RealidadeTravada</string>
+  <string Context="ActivePartStatus" ID="LimbIncompatible">MembroIncompatível</string>
+  <string Context="ActivePartStatus" ID="PrimarySystemOffline">SistemaPrimárioFora</string>
+  <string Context="ActivePartStatus" ID="ProcessInputMissing">EntradaAusente</string>
+  <string Context="ActivePartStatus" ID="ProcessInputInvalid">EntradaInválida</string>
   <string Context="ActivePartStatus" ID="Unpowered">Sem energia</string>
-  <string Context="ActivePartStatus" ID="LocallyDefinedFailure">LocallyDefinedFailure</string>
+  <string Context="ActivePartStatus" ID="LocallyDefinedFailure">FalhaLocal</string>
   <string Context="ActivePartStatus (should not be used)" ID="Invalid">Inválido</string>
-  <string Context="ActivePartStatus StatusSummary" ID="{{W|EMP}}">{{W|EMP}}</string>
+  <string Context="ActivePartStatus StatusSummary" ID="{{W|EMP}}">{{W|PEM}}</string>
   <string Context="ActivePartStatus StatusSummary" ID="{{K|unpowered}}">{{K|sem energia}}</string>
   <string Context="ActivePartStatus StatusSummary" ID="{{K|unfueled}}">{{K|sem combustível}}</string>
   <string Context="ActivePartStatus StatusSummary" ID="{{g|fuel contaminated}}">{{g|combustível contaminado}}</string>
@@ -480,7 +480,7 @@
   <string ID="You cannot budge =object.the.name=.">Você não consegue mover =object.the.name=.</string>
   <string Context="Inventory Unowned Container Confirm" ID="You don't own =container.the.name:withIndicativeProximal=. Are you sure you want to take =object.the.name=?">Você não possui =container.the.name:withIndicativeProximal=. Tem certeza de que quer pegar =object.the.name=?</string>
   <string Context="Inventory Drop Count" ID="How many do you want to drop?">Quantos você quer largar?</string>
-  <string Context="AccelerativeTeleporter Techscan Failure" ID="NoGroundContact">NoGroundContact</string>
+  <string Context="AccelerativeTeleporter Techscan Failure" ID="NoGroundContact">SemContatoComSolo</string>
   <string Context="ActiveLightSource Condition Equipped" ID="equipped">equipado</string>
   <string Context="ActiveLightSource Condition Power" ID="powered">energizado</string>
   <string Context="ActiveLightSource Condition Use" ID="in use">em uso</string>

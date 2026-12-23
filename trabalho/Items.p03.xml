@@ -378,7 +378,7 @@
   <object Name="NavigationSystem" Load="Merge">
     <part Name="Description" Short="Dados de localização geossocial são pintados na lúnula de vidro, sobre representações do solo vivo que se deslocou sobre a terra para tomar seu lugar." />
     <part Name="Render" DisplayName="{{Y|sistema de navegação}}" />
-    <part Name="MultiNavigationBonus" NameForStatus="NavigationModule" />
+    <part Name="MultiNavigationBonus" NameForStatus="MóduloNaveguia" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="Sua chance de se perder em ruínas diminui 30%.&#10;Sua chance de se perder em outros terrenos diminui 10%.&#10;Estes efeitos não se acumulam com os bônus de um bracelete-bússola." />
   </object>
   <object Name="TibularHydrojets" Load="Merge">
@@ -394,7 +394,7 @@
   </object>
   <object Name="SingleSkillsoft1" Load="Merge">
     <part Name="Description" Short="Neste chip estão codificados os padrões neurais de uma técnica específica." />
-    <part Name="Render" DisplayName="{{Y|skillsoft}}" />
+    <part Name="Render" DisplayName="{{Y|periciaware}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="Você ganha uma técnica cujo custo fica entre 0 e 50 SP." />
   </object>
   <object Name="DermalInsulation" Load="Merge">
@@ -443,7 +443,7 @@
   </object>
   <object Name="Pentaceps" Load="Merge">
     <part Name="Description" Short="O quarteto de extensores da articulação do joelho ganha a ajuda de um quinto, sintético." />
-    <part Name="Render" DisplayName="{{Y|pentaceps}}" />
+    <part Name="Render" DisplayName="{{Y|pentacéfalo}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="O alcance da sua Investida aumenta em 4 casas." />
   </object>
   <object Name="CommunicationsInterlock" Load="Merge">
@@ -499,12 +499,12 @@
   </object>
   <object Name="SingleSkillsoft2" Load="Merge">
     <part Name="Description" Short="Neste chip estão codificados os padrões neurais de uma técnica específica." />
-    <part Name="Render" DisplayName="{{Y|skillsoft}}" />
+    <part Name="Render" DisplayName="{{Y|periciaware}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="Você ganha uma técnica cujo custo fica entre 51 e 150 SP." />
   </object>
   <object Name="Schemasoft2" Load="Merge">
     <part Name="Description" Short="Neste chip estão codificados os esquemas de toda uma classe de artefatos de nível baixo." />
-    <part Name="Render" DisplayName="{{Y|Schemasoft}}" />
+    <part Name="Render" DisplayName="{{Y|Esquemaware}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="Você tem acesso a todos os esquemas de uma única classe de artefatos." />
   </object>
   <object Name="GroundingShunts" Load="Merge">
@@ -561,7 +561,7 @@
     <part Name="Description" Short="Stents e aplicadores pneumáticos estão ligados direto a uma unidade de controle inteligente que dita a injeção de corantes proteicos nas veias." />
     <part Name="Render" DisplayName="{{Y|módulo de assistência médica}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="Reduz em 80% o custo de ação de aplicar injetores.&#10;Pode ser carregado com até 8 injetores, que a IA do módulo de assistência médica aplicará automaticamente quando apropriado (a seu próprio critério), sem custo de ação." />
-    <part Name="ReduceEnergyCosts" NameForStatus="ManualStentSystem" />
+    <part Name="ReduceEnergyCosts" NameForStatus="StentManivela" />
   </object>
   <object Name="PalladiumElectrodeposits" Load="Merge">
     <part Name="Description" Short="Pó iônico dissolvido do paládio facilita a transferência de corrente computacional." />
@@ -610,12 +610,12 @@
   </object>
   <object Name="SingleSkillsoft3" Load="Merge">
     <part Name="Description" Short="Neste chip estão codificados os padrões neurais de uma técnica específica." />
-    <part Name="Render" DisplayName="{{Y|skillsoft}}" />
+    <part Name="Render" DisplayName="{{Y|periciaware}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="Você ganha uma técnica cujo custo é maior que 151 SP." />
   </object>
   <object Name="Schemasoft3" Load="Merge">
     <part Name="Description" Short="Neste chip estão codificados os esquemas de toda uma classe de artefatos de nível médio." />
-    <part Name="Render" DisplayName="{{Y|Schemasoft}}" />
+    <part Name="Render" DisplayName="{{Y|Esquemaware}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="Você tem acesso a todos os esquemas de uma única classe de artefatos." />
   </object>
   <object Name="FulleriteHandBones" Load="Merge">
@@ -631,13 +631,13 @@
     <part Name="Description" Short="Esteiras triangulares envolvem os dentes de engrenagens gigantes que giram para locomover. Seu humano escapou dos limites do movimento bípede." />
     <part Name="Render" DisplayName="{{Y|esteiras motorizadas}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="+150 de velocidade de movimento&#10;+4 nos testes contra movimento forçado, derrubada e imobilização&#10;Você não pode usar calçados.&#10;Este implante não pode ser desinstalado." />
-    <part Name="SaveModifier" NameForStatus="DriveTrain" />
+    <part Name="SaveModifier" NameForStatus="TremMotriz" />
   </object>
   <object Name="ReactiveTraumaPlate" Load="Merge">
     <part Name="Description" Short="Uma placa corporal contornada de plasteel absorve o choque do impacto e se desintegra na corrente sanguínea." />
     <part Name="Render" DisplayName="{{Y|placa reativa antitrauma}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="Neutraliza uma fonte de dano que causaria dano letal ou pelo menos 50% do seu HP máximo. Este implante é destruído no processo." />
-    <part Name="LifeSaver" LethalMessage="=object.name= =subject.name's= =object.verb:explodir= para fora, destruindo-se para evitar um dano potencialmente letal." MaxHitpointsThresholdMessage="=object.name= =subject.name's= =object.verb:explodir= para fora, destruindo-se para evitar um dano catastrófico." NameForStatus="TraumaInterventionSystem" />
+    <part Name="LifeSaver" LethalMessage="=object.name= =subject.name's= =object.verb:explodir= para fora, destruindo-se para evitar um dano potencialmente letal." MaxHitpointsThresholdMessage="=object.name= =subject.name's= =object.verb:explodir= para fora, destruindo-se para evitar um dano catastrófico." NameForStatus="SocorroTrauma" />
   </object>
   <object Name="GunRack" Load="Merge">
     <part Name="Description" Short="O porta-armas de cromo polido montado nas costas tem dois encaixes para pistolas, uma sobre cada ombro, ou para um único rifle sobre o ombro que preferir." />
@@ -661,7 +661,7 @@
   </object>
   <object Name="Schemasoft4" Load="Merge">
     <part Name="Description" Short="Neste chip estão codificados os esquemas de toda uma classe de artefatos de nível alto." />
-    <part Name="Render" DisplayName="{{Y|Schemasoft}}" />
+    <part Name="Render" DisplayName="{{Y|Esquemaware}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="Você tem acesso a todos os esquemas de uma única classe de artefatos." />
   </object>
   <object Name="PrecisionForceLathe" Load="Merge">
@@ -672,7 +672,7 @@
   <object Name="ForceKnife" Load="Merge">
     <part Name="Render" DisplayName="faca {{C|de força}}" />
     <part Name="Description" Short="Um pedaço de espaço cru foi cinetizado e afiado em ponta." />
-    <part Name="VibroWeapon" NameForStatus="PlanckEdge" />
+    <part Name="VibroWeapon" NameForStatus="GumePlanck" />
   </object>
   <object Name="GraftedMirrorArm" Load="Merge">
     <part Name="Description" Short="Um braço de plastiferro se bifurca da escápula e copia as instruções enviadas do nervo ao músculo em seu gêmeo crescido." />
@@ -683,7 +683,7 @@
     <part Name="Description" Short="Uma dúzia de armaduras e manipuladores se abre de uma braçadeira de metal que se funde aos metacarpos." />
     <part Name="Render" DisplayName="{{Y|conjunto de micromanipuladores}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="Você pode fazer funilaria e consertar em combate ao custo de ação de um turno.&#10;Reduz em 40% o custo de ação das outras técnicas de funilaria.&#10;Dá um bônus para identificar artefatos como se sua Inteligência fosse 8 pontos maior.&#10;+10% de chance de recuperar bits ao desmontar artefatos." />
-    <part Name="Toolbox" NameForStatus="DiagnosticSensors" />
+    <part Name="Toolbox" NameForStatus="DiagnoSensores" />
   </object>
   <object Name="PenetratingRadar" Load="Merge">
     <part Name="Description" Short="Matrizes de transceptores picofásicos montam um modelo requintadamente detalhado dos arredores." />
@@ -736,7 +736,7 @@
   </object>
   <object Name="TreeSkillsoft" Load="Merge">
     <part Name="Description" Short="Neste chip estão codificados os padrões neurais de uma árvore de perícia específica." />
-    <part Name="Render" DisplayName="{{Y|skillsoft}}" />
+    <part Name="Render" DisplayName="{{Y|periciaware}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="Você tem acesso a uma árvore de perícia inteira." />
   </object>
   <object Name="BaseCathedra" Load="Merge">
@@ -910,7 +910,7 @@
   <object Name="Fidget Cell" Load="Merge">
     <part Name="Render" DisplayName="{{c|célula}} {{w|inquieta}}" />
     <part Name="Description" Short="Girar o cuboide estânico em qualquer de seus eixos de rotação gera uma pitada de resistência. Uma alça de pulso e uma armação giroscópica permitem à célula absorver e armazenar a energia cinética de quem a usa." />
-    <part Name="EquipCharge" NameForStatus="KineticConvertor" />
+    <part Name="EquipCharge" NameForStatus="CinetoConversor" />
   </object>
   <object Name="Solar Cell" Load="Merge">
     <part Name="Render" DisplayName="{{c|célula}} {{W|solar}}" />

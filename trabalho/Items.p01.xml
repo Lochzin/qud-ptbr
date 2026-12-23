@@ -169,7 +169,7 @@
   <object Name="Steel Butcher Knife" Load="Merge">
     <part Name="Render" DisplayName="faca de açougueiro de {{Y|aço}}" />
     <part Name="Description" Short="Uma lâmina larga e brilhante foi pintada com entranhas." />
-    <part Name="IntPropertyChanger" NameForStatus="Edge" />
+    <part Name="IntPropertyChanger" NameForStatus="GumeFio" />
   </object>
   <object Name="Dagger3" Load="Merge">
     <part Name="Render" DisplayName="adaga de {{b|carbeto}}" />
@@ -499,7 +499,7 @@
     <part Name="Projectile" PassByVerb="crepitar" />
   </object>
   <object Name="Hypertractor" Load="Merge">
-    <part Name="Render" DisplayName="{{hypertractor|hypertractor}}" />
+    <part Name="Render" DisplayName="{{hypertractor|hipertrator}}" />
     <part Name="Description" Short="Um prisma raiado refrata e refoca a luz para tunelar as coisas até quem o empunha. Os sofistas o chamam de 'raio do aqui'." />
   </object>
   <object Name="ProjectileHookRay" Load="Merge">
@@ -555,8 +555,8 @@
   </object>
   <object Name="Turbow" Load="Merge">
     <part Name="Render" DisplayName="{{turbow|turboarco}}" />
-    <part Name="EnergyAmmoLoader" NameForStatus="ServoAssist" />
-    <part Name="MagazineAmmoLoader" NameForStatus="ProjectileDock" />
+    <part Name="EnergyAmmoLoader" NameForStatus="ServoAjuda" />
+    <part Name="MagazineAmmoLoader" NameForStatus="DocaProjétil" />
     <part Name="Description" Short="Servos estalam nos sulcos giratórios, e uma turbina de ar em miniatura exagera a puxada da corda." />
     <part Name="RulesDescription" Text="Esta arma aumenta em 4 a penetração base de sua munição.&#10;Esta arma aumenta em 4 o dado de dano de sua munição.&#10;Esta arma aumenta em 1 o bônus de dano de sua munição." />
   </object>
@@ -699,8 +699,8 @@
   <object Name="Linear Cannon" Load="Merge">
     <part Name="Render" DisplayName="canhão linear" />
     <part Name="Description" Short="Volumes barrocos de metal, como pipas, estão dispostos num eixo como um torno, para desbastar a dimensionalidade de seus espaços internos. Uma coronha e uma empunhadura gigantes de fulerita pintada sustentam seu peso tremendo." />
-    <part Name="MagazineAmmoLoader" NameForStatus="LoadingMechanism" />
-    <part Name="EnergyAmmoLoader" NameForStatus="LinearAccelerator" />
+    <part Name="MagazineAmmoLoader" NameForStatus="CarregaMecanismo" />
+    <part Name="EnergyAmmoLoader" NameForStatus="AceleraLinha" />
   </object>
   <object Name="ProjectileLinearCannon" Load="Merge">
     <part Name="Render" DisplayName="{{y|projétil 1D}}" />
@@ -708,7 +708,7 @@
   </object>
   <object Name="Blast Cannon" Load="Merge">
     <part Name="Render" DisplayName="canhão {{R|de explosão}}" />
-    <part Name="EquipCharge" NameForStatus="PowerUplink" />
+    <part Name="EquipCharge" NameForStatus="EnlaceEnergia" />
     <part Name="Description" Short="Canos espirais e lisos de metal matricial embalam um enorme cilindro de gás iônico. Ao disparar, a mistura é hiperpressurizada em projétil e enviada para explodir no fim da vista." />
   </object>
   <object Name="ProjectileBlastCannon" Load="Merge">
@@ -801,9 +801,9 @@
   </object>
   <object Name="Blood-Gradient Hand Vacuum" Load="Merge">
     <part Name="Render" DisplayName="aspirador manual de gradiente sanguíneo" />
-    <part Name="BioAmmoLoader" NameForStatus="VitalityTransferSystem" />
-    <part Name="LiquidProducer" NameForStatus="ExsanguinationMicrotubules" />
-    <part Name="LiquidFueledPowerPlant" NameForStatus="BiodynamicExtractor" />
+    <part Name="BioAmmoLoader" NameForStatus="TransfereVida" />
+    <part Name="LiquidProducer" NameForStatus="MicroSangradouros" />
+    <part Name="LiquidFueledPowerPlant" NameForStatus="BioExtrator" />
     <part Name="Description" Short="Sangue peneirado dos pedaços grossos chacoalha num cilindro de tetraxenonovidro. A pressão do vácuo suga ar pelo cano, e fendas na trava do ferrolho soltam um arroto metronômico." />
   </object>
   <object Name="ProjectileBloodGradientHandVacuumPulse" Load="Merge">
@@ -830,8 +830,8 @@
   <object Name="Psychal Fleshgun" Load="Merge">
     <part Name="Render" DisplayName="{{psychalflesh|pistola de carne psíquica}}" />
     <part Name="Description" Short="Carne crua esticada sobre um caroço que lembra a forma de uma pistola. A pressão esmaga uma veia latejante contra a subpele, e polpa de sangue é tossida por dois tubos de metal estriados no tique de um metrônomo. Em momentos fora de sequência, uma energia invisível é canalizada pelas linhas psíquicas até a massa de órgãos, produzindo um incômodo escorrido." />
-    <part Name="LiquidAmmoLoader" NameForStatus="BiodynamicPsychalProjector" />
-    <part Name="LiquidProducer" NameForStatus="CirculatoryGraft" />
+    <part Name="LiquidAmmoLoader" NameForStatus="BioPsicoProjetor" />
+    <part Name="LiquidProducer" NameForStatus="EnxertoCircular" />
   </object>
   <object Name="ProjectilePsychalFleshgun" Load="Merge">
     <part Name="Render" DisplayName="{{m|pulsação psíquica}}" />
@@ -1149,7 +1149,7 @@
     <part Name="Description" Short="Um bulbo de ferro fundido é preso por uma alavanca com argola de puxar. Muda de perspectiva sob pouca luz." />
   </object>
   <object Name="HandENuke" Load="Merge">
-    <part Name="Render" DisplayName="{{m|Hand-E-Nuke}}" />
+    <part Name="Render" DisplayName="{{m|Nuke-de-Mão}}" />
     <part Name="Description" Short="Uma grossa camisa de metal envolve o explosivo e é presa a uma alavanca de soltura rápida. Traz gravado um buquê de setas explosivas e chacoalha sob o próprio peso." />
   </object>
   <object Name="Carapace" Load="Merge">

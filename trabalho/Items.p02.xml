@@ -90,7 +90,7 @@
   <object Name="Plastifer Chem Vest" Load="Merge">
     <part Name="Render" DisplayName="colete {{G|químico}} de {{plastifer|plastiferro}}" />
     <part Name="Description" Short="Uma couraça de espuma de gás aprisionado enrijece no instante em que recebe pressão. Sua superfície cárstica é guarnecida de bainhas de tubos e salpicada das abrasões coloridas dos milênios e das reações químicas que produzem; o material ultrapassou os anéis externos de sua vida útil esperada e mergulhou no vazio do não-saber." />
-    <part Name="ReduceEnergyCosts" ScopeDescription="no custo de energia para aplicar um injetor" NameForStatus="StentSystem" />
+    <part Name="ReduceEnergyCosts" ScopeDescription="no custo de energia para aplicar um injetor" NameForStatus="StentSistema" />
   </object>
   <object Name="Recycling Suit" Load="Merge">
     <part Name="Render" DisplayName="{{B|traje reciclador}}" />
@@ -213,7 +213,7 @@
     <part Name="Render" DisplayName="mochila {{b-B-Y-Y-Y-Y-Y-Y-B-b alternation|girocóptero}}" />
     <part Name="Description" Short="Pás articuladas se desdobram formando um parafuso aéreo, soprado para cima por um propulsor de ar montado embaixo. Ao ser ativado, quem o equipa alça voo." />
     <part Name="BootSequence" VerbOnBootInitialized="tossir" VerbOnBootDone="zumbir" VerbOnBootAborted="engasgar" />
-    <part Name="MechanicalWings" NameForStatus="DriveTrain" FlightSourceDescription="Mochila Girocóptero" />
+    <part Name="MechanicalWings" NameForStatus="TremMotriz" FlightSourceDescription="Mochila Girocóptero" />
   </object>
   <object Name="Helping Hands" Load="Merge">
     <part Name="Render" DisplayName="{{Y|{{R|m}}ãos {{R|a}}migas}}" />
@@ -224,7 +224,7 @@
     <part Name="Description" Short="O ar circula e o pano-estandarte respira; as bordas do losango vermelho encolhem e se alongam. O sangue corre pelas artérias do tempo até o tecido da nova carne." />
   </object>
   <object Name="Mercurial Cloak" Load="Merge">
-    <part Name="Render" DisplayName="capa {{mercurial|mercurial}}" />
+    <part Name="Render" DisplayName="capa {{mercurial|azougada}}" />
     <part Name="Description" Short="O movimento põe em animação aos trancos os pássaros bordados nas pregas macias do pano." />
   </object>
   <object Name="Quartzfur Cloak" Load="Merge">
@@ -235,7 +235,7 @@
   <object Name="Strength Exo" Load="Merge">
     <part Name="Render" DisplayName="{{K-y-K-K-K-K-K-K-K-K sequence|exoesqueleto}} {{W-W-W-W-W-R sequence|motorizado}}" />
     <part Name="BootSequence" VerbOnBootInitialized="chiar" VerbOnBootDone="zumbir" VerbOnBootAborted="baquear" />
-    <part Name="EquipStatBoost" NameForStatus="ServoAssist" />
+    <part Name="EquipStatBoost" NameForStatus="ServoAjuda" />
     <part Name="Description" Short="Tubos cor de ardósia se montam como andaime da forma humana." />
   </object>
   <object Name="Rainboweave Cloak" Load="Merge">
@@ -372,7 +372,7 @@
   <object Name="Psychodyne Helmet" Load="Merge">
     <part Name="Render" DisplayName="capacete psicodínamo" />
     <part Name="Description" Short="Tetraxenonovidro desvia para o azul a luz que atinge a casca externa. Do lado de dentro, eletroímãs excitam um forro de tecido de molusco-estrela para criar a acústica psíquica perfeita." />
-    <part Name="EquipStatBoost" NameForStatus="PsychodyneCircuitry" />
+    <part Name="EquipStatBoost" NameForStatus="CircuitoPsicodínamo" />
   </object>
   <object Name="Issachari Sun Veil" Load="Merge">
     <part Name="Render" DisplayName="véu {{r-R-W sequence|solar}} {{issachari|Issachari}}" />
@@ -420,7 +420,7 @@
   <object Name="Telescopic Monocle" Load="Merge">
     <part Name="Render" DisplayName="monóculo telescópico" />
     <part Name="Description" Short="Vidro curvo arremata o mais estreito de uma série de tubos concêntricos de latão. O mais largo tem uma tira de couro para a cabeça." />
-    <part Name="Toolbox" BehaviorDescription="Dá um bônus para identificar artefatos como se sua Inteligência fosse 5 pontos maior." NameForStatus="Magnification" />
+    <part Name="Toolbox" BehaviorDescription="Dá um bônus para identificar artefatos como se sua Inteligência fosse 5 pontos maior." NameForStatus="LupaPotência" />
   </object>
   <object Name="Spectacles" Load="Merge">
     <part Name="Render" DisplayName="óculos" />
@@ -437,12 +437,12 @@
   <object Name="Telemetric Visor" Load="Merge">
     <part Name="Render" DisplayName="{{C|viseira}} {{telemetric|telemétrica}}" />
     <part Name="Description" Short="A lúnula de vidro é banhada de informação pelos canais eletromagnéticos." />
-    <part Name="IntPropertyChanger" NameForStatus="Techscanning" />
+    <part Name="IntPropertyChanger" NameForStatus="TecnoVarredura" />
   </object>
   <object Name="VISAGE" Load="Merge">
     <part Name="Render" DisplayName="{{visage|VISAGE}}" />
     <part Name="Description" Short="Visual Instrument and Sensory Augmentation (Edição G)&#10;&#10;Os dados são pintados de lá para cá entre as lúnulas de vidro da viseira e do bracelete. Enquanto o acabamento externo brilha dourado na Edição F, neste modelo ele se apaga em cinza." />
-    <part Name="MultiIntPropertyChanger" NameForStatus="ScanSystems" />
+    <part Name="MultiIntPropertyChanger" NameForStatus="VarreSistemas" />
   </object>
   <object Name="Night-Sight Interpolators" Load="Merge">
     <part Name="Render" DisplayName="interpoladores de {{K|visão noturna}}" />
@@ -457,8 +457,8 @@
   <object Name="Dazzle Cheek" Load="Merge">
     <part Name="Render" DisplayName="face deslumbrante" />
     <part Name="Description" Short="A geometria nada pelos diodos de cristal da máscara. Sua expressão sorri no tom hipnagógico." />
-    <part Name="EquipStatBoost" NameForStatus="DazzleCamouflageSystem" />
-    <part Name="AddsRep" NameForStatus="HypnoticGenerator" />
+    <part Name="EquipStatBoost" NameForStatus="OfuscaCamuflagem" />
+    <part Name="AddsRep" NameForStatus="GeraHipnose" />
   </object>
   <object Name="BaseBeadBracelet" Load="Merge">
     <part Name="Render" DisplayName="bracelete" />
@@ -480,12 +480,12 @@
   <object Name="Compass Bracelet" Load="Merge">
     <part Name="Render" DisplayName="bracelete-bússola" />
     <part Name="Description" Short="Uma lente de vidro aprisiona uma agulha magnetizada e fica dentro de uma pulseira de couro." />
-    <part Name="NavigationBonus" NameForStatus="Compass" />
+    <part Name="NavigationBonus" NameForStatus="RumoBússola" />
   </object>
   <object Name="Wrist Fan" Load="Merge">
     <part Name="Render" DisplayName="ventilador de pulso" />
     <part Name="Description" Short="Pás de aerofólio em miniatura giram na face circular e sopram um ar suave." />
-    <part Name="PartsGas" NameForStatus="RotaryMotor" />
+    <part Name="PartsGas" NameForStatus="RotoMotor" />
   </object>
   <object Name="Snakeskin Armlet" Load="Merge">
     <part Name="Render" DisplayName="bracelete de {{snakeskin|pele de cobra}}" />
@@ -498,12 +498,12 @@
   <object Name="Bio-Scanning Bracelet" Load="Merge">
     <part Name="Render" DisplayName="bracelete de {{bio|bioescaneamento}}" />
     <part Name="Description" Short="É um minigráfico mutável de voltagens de sinais vitais captadas nas assinaturas de calor e som da fauna próxima." />
-    <part Name="IntPropertyChanger" NameForStatus="Bioscanning" />
+    <part Name="IntPropertyChanger" NameForStatus="BioVarredura" />
   </object>
   <object Name="Structural Scanning Bracelet" Load="Merge">
     <part Name="Render" DisplayName="bracelete de {{Y-y-y-K-K-y-y-Y sequence|escaneamento}} {{structural|estrutural}}" />
     <part Name="Description" Short="No suporte de pulso, modelos tridimensionais em forma de eco expõem as irregularidades estruturais de objetos inanimados simples por perto." />
-    <part Name="IntPropertyChanger" NameForStatus="StructuralScanning" />
+    <part Name="IntPropertyChanger" NameForStatus="VarreEstrutura" />
   </object>
   <object Name="Hologram Bracelet" Load="Merge">
     <part Name="Render" DisplayName="bracelete {{hologram|holográfico}}" />
@@ -516,13 +516,13 @@
   <object Name="Wristcalc" Load="Merge">
     <part Name="Render" DisplayName="calculadora de pulso" />
     <part Name="Description" Short="Diodos queimam sua luz ciano através de uma atmosfera de vidro curvada em torno de um elo de metal." />
-    <part Name="Toolbox" BehaviorDescription="Equipado e energizado, este item dá um bônus para identificar artefatos como se sua Inteligência fosse 2 pontos maior." NameForStatus="Database" />
-    <part Name="ActiveLightSource" NameForStatus="Screen" />
+    <part Name="Toolbox" BehaviorDescription="Equipado e energizado, este item dá um bônus para identificar artefatos como se sua Inteligência fosse 2 pontos maior." NameForStatus="DadoTeca" />
+    <part Name="ActiveLightSource" NameForStatus="TelaViva" />
   </object>
   <object Name="Precinct Navigator" Load="Merge">
     <part Name="Render" DisplayName="navegador de distrito" />
     <part Name="Description" Short="Linhas de grade e um ponto vermelho estão pintados na lúnula de vidro, e retângulos simples retratam as ruas de cromo, outrora ordenadas, que desde então irromperam como raízes retorcidas pelo espaço e pelo tempo." />
-    <part Name="NavigationBonus" NameForStatus="NavigationSystems" />
+    <part Name="NavigationBonus" NameForStatus="NaveguiaSistemas" />
   </object>
   <object Name="Homoelectric Wrist Warmer" Load="Merge">
     <part Name="Render" DisplayName="aquecedor de pulso homoelétrico" />
@@ -616,10 +616,10 @@
     <part Name="Description" Short="Cerata pendem dos regalos como mofo de cristal num anel de árvore. Espelham ricos matizes de cerúleo, rubi, orquídea-estrela e vazio; juntos, brilham num efeito resplandecente." />
   </object>
   <object Name="Precision Nanon Fingers" Load="Merge">
-    <part Name="Render" DisplayName="dedos {{Y|nanon}} de precisão" />
+    <part Name="Render" DisplayName="dedos {{Y|nanogume}} de precisão" />
     <part Name="Description" Short="Extensores de dedo de fulereno se abrem como unhas da moda da corte. Sua espessura encolhe ou desencolhe conforme a tarefa, graças a servos minúsculos embutidos na membrana." />
     <part Name="RulesDescription" Text="Os efeitos percentuais de suas armas têm 3X mais chance de ocorrer, incluindo a chance base de acerto crítico." />
-    <part Name="AdjustSpecialEffectChances" NameForStatus="NanonOptimization" />
+    <part Name="AdjustSpecialEffectChances" NameForStatus="OtimizaNanogume" />
   </object>
   <object Name="Zetachrome Gloves" Load="Merge">
     <part Name="Render" DisplayName="luvas de {{zetachrome|zetacromo}}" />
@@ -629,8 +629,8 @@
     <part Name="Render" DisplayName="{{psymeridian|titereiros de ley}}" />
     <part Name="Description" Short="Sulcos de canal são cortados nas palmas das luvas, secas pela estática, nos padrões impossíveis da geometria das linhas de ley. Os dedos se articulam em radiais que se cruzam e tecem o latente até o ser." />
     <part Name="RulesDescription" Text="Requer 1 dracma de fluxo de nêutrons para funcionar.&#10;Chance muito pequena, a cada rodada, de consumir o fluxo de nêutrons.&#10;+10 de brilho psíquico" />
-    <part Name="ChargeSink" NameForStatus="LeyHarmonicCircuitry" />
-    <part Name="EquipStatBoost" NameForStatus="TemporalSheathing" />
+    <part Name="ChargeSink" NameForStatus="CircuitoLeyHarmônico" />
+    <part Name="EquipStatBoost" NameForStatus="BainhaTemporal" />
   </object>
   <object Name="BaseBoot" Load="Merge">
     <xtagGrammar adjunctNoun="par" />
@@ -654,7 +654,7 @@
   <object Name="Magnetized Boots" Load="Merge">
     <part Name="Render" DisplayName="botas magnetizadas" />
     <part Name="Description" Short="Da vira à alma sob a bota manchada de tinta, uma fina placa de níquel magnetizado solda à força quem a usa ao solo de ferro." />
-    <part Name="SaveModifier" NameForStatus="MagSoles" />
+    <part Name="SaveModifier" NameForStatus="MagSolados" />
   </object>
   <object Name="Sandals of the River-Wives" Load="Merge">
     <part Name="Render" DisplayName="sandálias das esposas-do-rio" />
@@ -705,8 +705,8 @@
     <part Name="Render" DisplayName="{{K|patins}} {{rocket|foguete}}" />
     <part Name="Description" Short="A bota com aletas e rodas tinha se tornado o emblema de várias seitas de socionautas no Sultanato Tardio. Por décadas, seus progenitores correram desabalados pelos dutos de cápsulas da arcologia decadente, desmontando-a placa por placa, perseguidos pela guarda mas levados por seus patins à segurança de esconderijos orlados de musgo. A metáfora foi escrita em letras garrafais nas entranhas de vidro da cidade: Queime o passado. Dispare rumo ao futuro." />
     <part Name="BootSequence" VerbOnBootInitialized="tossir" VerbOnBootDone="chamejar" VerbOnBootAborted="engasgar" />
-    <part Name="SaveModifier" NameForStatus="DriveTrain" />
-    <part Name="TemperatureAdjuster" NameForStatus="EmissionsControl" />
+    <part Name="SaveModifier" NameForStatus="TremMotriz" />
+    <part Name="TemperatureAdjuster" NameForStatus="FreiaFumaça" />
   </object>
   <object Name="Crysteel Boots" Load="Merge">
     <part Name="Render" DisplayName="{{K|botas de {{crysteel|cristaço}}}}" />
@@ -727,7 +727,7 @@
   <object Name="Anti-Gravity Boots" Load="Merge">
     <part Name="Render" DisplayName="{{K|botas antigravidade}}" />
     <part Name="Description" Short="Tiras de ur-metal nas solas são magnetizadas por bobinas bosônicas, produzindo uma fita contínua de bolhas de massa negativa que repelem quem as usa para cima." />
-    <part Name="MechanicalWings" NameForStatus="AntiGravitySystem" FlightSourceDescription="Botas Antigravidade" />
+    <part Name="MechanicalWings" NameForStatus="AntiGravitório" FlightSourceDescription="Botas Antigravidade" />
   </object>
   <object Name="Kaleidocera Krakows" Load="Merge">
     <part Name="Render" DisplayName="cracóvias de {{kaleidoslug|caleidocera}}" />
@@ -764,7 +764,7 @@
   <object Name="Quantum Mote" Load="Merge">
     <part Name="Render" DisplayName="{{quantum|cisco quântico}}" />
     <part Name="Description" Short="Partículas piscam a partir de um núcleo probabilístico e aparecem traçadas em camadas discretas de energia." />
-    <part Name="SaveModifier" NameForStatus="ProbabilityField" />
+    <part Name="SaveModifier" NameForStatus="CampoAcaso" />
   </object>
   <object Name="Point-Defense Drone" Load="Merge">
     <part Name="Render" DisplayName="drone de defesa de ponto" />
@@ -783,9 +783,9 @@
   <object Name="Black Mote" Load="Merge">
     <part Name="Render" DisplayName="cisco {{K|negro}}" />
     <part Name="Description" Short="Uma partícula negra desafia o mundo encharcado de luz e traça uma órbita helicoidal." />
-    <part Name="EquipStatBoost" NameForStatus="LightWarpingSystem" />
-    <part Name="CancelRangedAttacks" Message="=subject.T= =verb:engolir= =object.t=!" NameForStatus="SpaceWarpingSystem" />
-    <part Name="RandomLongRangeTeleportOnDamage" Message="=subject.T= =verb:tropeçar= =object.em.the.name=!" NameForStatus="ProximitySensor" />
+    <part Name="EquipStatBoost" NameForStatus="DobraLuz" />
+    <part Name="CancelRangedAttacks" Message="=subject.T= =verb:engolir= =object.t=!" NameForStatus="DobraEspaço" />
+    <part Name="RandomLongRangeTeleportOnDamage" Message="=subject.T= =verb:tropeçar= =object.em.the.name=!" NameForStatus="SensorPertinho" />
   </object>
   <object Name="BaseNephilimLightCircle" Load="Merge">
     <part Name="Render" DisplayName="círculo de luz" />
@@ -937,7 +937,7 @@
   <object Name="Vaam's Lens" Load="Merge">
     <part Name="Render" DisplayName="{{C-c-K-K sequence|lente}} {{K-K-K-K-c-C-Y sequence|de Va'am}}" />
     <part Name="Description" Short="Um tambor-oceano de zircão desconhecido se limpa da poeira até o último cisco por cancelamento eletrostático. A cruz central serve de empunhadura." />
-    <part Name="ReduceCooldowns" NameForStatus="KineticAcceleration" />
+    <part Name="ReduceCooldowns" NameForStatus="CinetoImpulso" />
     <xtagGrammar Proper="true" />
   </object>
   <object Name="Dagasha's Spur" Load="Merge">
@@ -987,7 +987,7 @@
     <part Name="Description" Short="Embora tenha mais ou menos o tamanho e o peso de um bebê humano, a forma deste reluzente dispositivo negro lembra mais um feto arrancado cedo do útero. Sua superfície é lisa e morna, com um pulso pálido respirando em algum lugar sob a pele negra como breu. Na ponta da cauda há um orifício cravejado de dentes em gancho, eternamente em busca de um ponto de ancoragem que nunca encontra." />
   </object>
   <object Name="Otherpearl" Load="Merge">
-    <part Name="Render" DisplayName="{{otherpearl|Otherpearl}}" />
+    <part Name="Render" DisplayName="{{otherpearl|Outrapérola}}" />
     <part Name="Description" Short="Nácar de todas as cores endurecido numa forma ontologicamente perfeita; a matemática das esferas é mera aproximação. Dentro, padrões de éter em fitas estão congelados em estase e se juntam numa vista enluarada, uma cena de algum modo amarrada ao ponto do espaço-tempo de onde você a observou. O sentido desse emparelhamento é desconhecido e incognoscível." />
     <part Name="RulesDescription" Text="+40 de brilho psíquico&#10;Objetos que você encontra têm cinco vezes mais chance de vir de outras dimensões." />
     <part Name="TakenAccomplishment" Text="Você agarrou =this.refname= e se vestiu no espelho das realidades." Hagiograph="Ó! Nossos corações viraram restos estelares quando =name= recitou uma elegia à menina desconhecida Eudóxia!" Gospel="No mês de =month= do ano =year=, um administrador corrupto foi nomeado ministro de uma cidade reluzente de ruas de ouro e vidro. =spice:pronouns.subject.!random|capitalize= proibiu a prática de compor elegias, e =name= teve de fugir." />

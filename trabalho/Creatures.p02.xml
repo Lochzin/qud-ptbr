@@ -27,7 +27,7 @@
   <object Name="Goatfolk" Load="Merge">
     <part Name="Render" DisplayName="homem-bode" />
     <part Name="Description" Short="Uma trança de pele de rã assada se estica tensa sobre os peitorais inchados =pronouns.possessive= e prende uma bolsa ao quadril =pronouns.possessive=. Os cascos =pronouns.possessive= estão manchados de uma mistura inclassificável de sangue, e saliva voa da boca baliante =pronouns.possessive= para um tufo de pelo ralo no queixo." />
-    <xtagTextFragments YounglingNoise="*rrrraaah*,*rrraah*,*rrah*" Activity="empanturrando-se da carne de feras à luz das estrelas" VillageActivity="▶ramming things with @their@ horns" />
+    <xtagTextFragments YounglingNoise="*rrrraaah*,*rrraah*,*rrah*" Activity="empanturrando-se da carne de feras à luz das estrelas" VillageActivity="empurrando coisas com os chifres @their@" />
   </object>
   <object Name="Goatfolk_Horns" Load="Merge">
     <part Name="Render" DisplayName="chifres encaracolados" />
@@ -96,7 +96,7 @@
     <part Name="Description" Short="Calhas de folhas mosqueadas se abrem em roseta. Elas crepitam e ardem sem chama." />
   </object>
   <object Name="Asphodelyte" Load="Merge">
-    <part Name="Render" DisplayName="asphodelyte" />
+    <part Name="Render" DisplayName="asfodelita" />
     <part Name="Description" Short="Um clã de pétalas contornadas se dobra para cima num cálice florido. Uma corrente afiada sobe pelo filamento =pronouns.possessive= e salta de antera em antera, enquanto a terra gagueja sob as raízes escavadoras =pronouns.possessive=." />
   </object>
   <object Name="Black Jel" Load="Merge">
@@ -131,21 +131,21 @@
     <part Name="Render" DisplayName="bisturi" />
   </object>
   <object Name="Cragmensch" Load="Merge">
-    <part Name="Render" DisplayName="cragmensch" />
+    <part Name="Render" DisplayName="penhascudo" />
     <part Name="Description" Short="Ideias como a tetravalência do carbono e do silício foram sufocadas no ar espesso dos vales dos povoados da selva. O coletor humano que sobe num outeiro trançado de raízes e contempla o horizonte maravilhado, que avista grãos de granito se mexendo na face da montanha e que, com pavor ancestral, pondera que tributo as próprias rochas foram animadas a cobrar, esse não pode conhecer os milagres da química que sofistas inscreveram em discos de dados no Long Before. Esses milagres são para ele as cifras de coisas-deuses." />
   </object>
   <object Name="Cragmensch Fist" Load="Merge">
     <part Name="Render" DisplayName="punho encanecido" />
   </object>
   <object Name="Cragmensch Brainer" Load="Merge">
-    <part Name="Render" DisplayName="cragmensch esmaga-crânios" />
+    <part Name="Render" DisplayName="penhascudo esmaga-crânios" />
   </object>
   <object Name="Cragmensch Boulderer" Load="Merge">
-    <part Name="Render" DisplayName="cragmensch pedregulheiro" />
+    <part Name="Render" DisplayName="penhascudo pedregulheiro" />
     <part Name="FabricateFromSelf" FabricateVerb="escavar" />
   </object>
   <object Name="Cragmensch Luminary" Load="Merge">
-    <part Name="Render" DisplayName="cragmensch luminar" />
+    <part Name="Render" DisplayName="penhascudo luminar" />
   </object>
   <object Name="Dervish of the Sightless Way" Load="Merge">
     <part Name="Render" DisplayName="dervixe do Caminho Cego" />
@@ -213,7 +213,7 @@
     <part Name="Render" DisplayName="{{C|pseudópode gigante}}" />
   </object>
   <object Name="Hyrkhound" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|hyrkhound}}" />
+    <part Name="Render" DisplayName="{{Y|hircão}}" />
     <part Name="Description" Short="Uma bagunça de pelo queimado cobre as papadas de um mastim rosnante e malvado, e dois comprimentos de osso canino afiado pingam a saliva alvejante =pronouns.possessive=." />
   </object>
   <object Name="Hyrkhound_Bite" Load="Merge">
@@ -247,7 +247,7 @@
     <stag Name="Plank" Value="aduela" />
   </object>
   <object Name="Mercurial" Load="Merge">
-    <part Name="Render" DisplayName="{{mercurial|mercurial}}" />
+    <part Name="Render" DisplayName="{{mercurial|azougado}}" />
     <part Name="Description" Short="Andadores digitígrados se postam em ângulo cruzado e sustentam um suporte de laser canelado. A carapaça de ouropel =pronouns.possessive= se estilhaça no impacto e se reconstitui longe do perigo." />
   </object>
   <object Name="Miner Mk II" Load="Merge">
@@ -275,7 +275,7 @@
   <object Name="Traipsing Mortar" Load="Merge">
     <part Name="Render" DisplayName="{{c|morteiro andarilho}}" />
     <part Name="Description" Short="Um tubo de morteiro esmaltado de bolhas de fogo balança num suporte giroscópico entre um par de pernas chutadoras de cascos de cromo." />
-    <part Name="FabricateFromSelf" FabricateAlternateSource="detritos e sucata" NameForStatus="MunitionsFab" />
+    <part Name="FabricateFromSelf" FabricateAlternateSource="detritos e sucata" NameForStatus="MuniFábrica" />
   </object>
   <object Name="TraipsingMortar_LaunchAssembly" Load="Merge">
     <part Name="Render" DisplayName="conjunto de lançamento" />
@@ -408,7 +408,7 @@
     <part Name="Render" DisplayName="mordida acrômica" />
   </object>
   <object Name="Agolzvuv" Load="Merge">
-    <part Name="Render" DisplayName="agolzvuv" />
+    <part Name="Render" DisplayName="agolzunido" />
     <part Name="Description" Short="Leite de cano apodrecido encharcou as asas =pronouns.possessive= e as colou para sempre aos flancos como uma segunda pele. Farpas úmidas de pus enluvam um par combinado de patas dianteiras e médias de mosca, enquanto um terceiro par se dobra sob o traseiro =pronouns.possessive=, magro e nu." />
   </object>
   <object Name="Agolzvuv_Foreleg_Barbs" Load="Merge">
@@ -423,7 +423,7 @@
   </object>
   <object Name="Baetyl" Load="Merge">
     <part Name="Render" DisplayName="{{G|betilo}}" />
-    <part Name="PartsGas" NameForStatus="ParticulateRepulsion" />
+    <part Name="PartsGas" NameForStatus="RepelePartícula" />
     <xtagTextFragments Skin="chassi" PoeticFeatures="brilho de cromo,diodos piscantes,saídas de ar" YounglingNoise="*bip*,*bup*" Activity="recompondo sentido a partir de séculos de bits invertidos" VillageActivity="emitindo um pulso monótono" SacredThing="a vida maquinal" />
   </object>
   <object Name="SparkingBaetyl" Load="Merge">
@@ -444,7 +444,7 @@
     <part Name="Food" Message="A carne tem gosto de serragem imemorial." />
   </object>
   <object Name="Boosterbot" Load="Merge">
-    <part Name="Render" DisplayName="{{B|boosterbot}}" />
+    <part Name="Render" DisplayName="{{B|turbobô}}" />
     <part Name="Description" Short="Uma face em sela de material metálico escrutável exibe pictogramas de cura e transformação. Ela gira sobre uma argola que se bifurca em dois braços de cromo, cada um ostentando uma mão de disparo rápido com dedos sulcados para reforços." />
   </object>
   <object Name="Boosterbot_Claw" Load="Merge">
@@ -470,7 +470,7 @@
     <part Name="Description" Short="Matéria orgânica é liquefeita pelos agentes da decomposição e prensada por espaços apertados em formas de prismatoides. Galvanizada por um instinto primo da fome, a entidade gelatinosa agora se extruda adiante em forma de prisma." />
   </object>
   <object Name="Gyrohumor" Load="Merge">
-    <part Name="Render" DisplayName="gyrohumor" />
+    <part Name="Render" DisplayName="girumor" />
     <part Name="Description" Short="Humores são os pedacinhos erodidos da terra: poeira descascada de uma parede de xisto de um milhão de anos, salmoura escorrida por uma fissura fina no cromo, orvalho agarrado aos lábios de um cano depois de ele arrotar seu vapor séptico. Sob as condições certas, em escalas de tempo inescrutáveis a parentes e aderentes, os pedacinhos são amontoados pela geometria da entropia e remoldados de novo na matéria primordial." />
   </object>
   <object Name="Gyrohumor_Pseudopod" Load="Merge">
@@ -510,7 +510,7 @@
     <part Name="Description" Short="Uma extensão encharcada de tecido mole se funde ao chão. =pronouns.Subjective= =verb:amassar-se:afterpronoun= de vida quente." />
   </object>
   <object Name="Ickslug Bite" Load="Merge">
-    <part Name="VibroWeapon" NameForStatus="VibroTeeth" />
+    <part Name="VibroWeapon" NameForStatus="VibroDentes" />
   </object>
   <object Name="Irritable Palm" Load="Merge">
     <part Name="Render" DisplayName="palmeira irritadiça" />
@@ -538,7 +538,7 @@
   </object>
   <object Name="Molting Basilisk Bite" Load="Merge">
     <part Name="Render" DisplayName="mordida pétrea" />
-    <part Name="VibroWeapon" NameForStatus="VibroTeeth" />
+    <part Name="VibroWeapon" NameForStatus="VibroDentes" />
   </object>
   <object Name="Molting Basilisk Husk" Load="Merge">
     <part Name="Render" DisplayName="casca de basilisco em muda" />
@@ -550,7 +550,7 @@
   </object>
   <object Name="Point-Defense Laser" Load="Merge">
     <part Name="Render" DisplayName="laser de defesa de ponto" />
-    <part Name="RespondToEvent" NameForStatus="TrackingDataProcessor" />
+    <part Name="RespondToEvent" NameForStatus="CalcuRastro" />
     <part Name="Description" Short="É um meio-olho robótico com pálpebra de um chassi bifurcado e enfeitado de cílios-antenas. Um cano minúsculo desponta de sua pupila e vibra. A pálpebra interna é articulada, permitindo que o drone rastreie projéteis que se aproximam e os derrube a tiros." />
   </object>
   <object Name="Bot Mallet" Load="Merge">
@@ -583,7 +583,7 @@
     <part Name="Render" DisplayName="mão vermelha" />
   </object>
   <object Name="Rimewyk" Load="Merge">
-    <part Name="Render" DisplayName="rimewyk" />
+    <part Name="Render" DisplayName="geadapavio" />
     <part Name="Description" Short="Grânulos de poeira congelados por eras pétreas marmorizam a barbela de uma iguana azul gigante." />
   </object>
   <object Name="Rimewyk_Bite" Load="Merge">
@@ -997,7 +997,7 @@
   </object>
   <object Name="LightRondure" Load="Merge">
     <part Name="Render" DisplayName="{{Y|esfera de luz}}" />
-    <part Name="EquipCharge" NameForStatus="PowerUplink" />
+    <part Name="EquipCharge" NameForStatus="EnlaceEnergia" />
   </object>
   <object Name="ProjectileLaserColumn" Load="Merge">
     <part Name="Render" DisplayName="{{Y|coluna de laser}}" />
@@ -1016,21 +1016,21 @@
     <part Name="Description" Short="Matéria orgânica é liquefeita pelos agentes da decomposição e prensada por espaços apertados em formas de prismatoides. Galvanizada por um instinto primo da fome, a entidade gelatinosa agora se extruda adiante em forma de antiprisma." />
   </object>
   <object Name="Glittermensch" Load="Merge">
-    <part Name="Render" DisplayName="glittermensch" />
+    <part Name="Render" DisplayName="cintilhudo" />
     <part Name="Description" Short="Calor, pressão, beleza e transformação são conceitos compreendidos por toda sorte de ser humano. Quando as diversas tribos comungam junto à fogueira e o povo das colinas afirma a divindade da face da montanha, assim também a troglodita fala maravilhada das coisas-cristais espalhadas que reluzem nas sombras de sua caverna. Embora nenhum deles tenha a linguagem para articular os mecanismos que os ligam, juntos sabem que essas coisas são a mesma." />
   </object>
   <object Name="Glittermensch_Fist" Load="Merge">
     <part Name="Render" DisplayName="punho de cristal" />
   </object>
   <object Name="Glittermensch Brainer" Load="Merge">
-    <part Name="Render" DisplayName="glittermensch esmaga-crânios" />
+    <part Name="Render" DisplayName="cintilhudo esmaga-crânios" />
   </object>
   <object Name="Glittermensch Boulderer" Load="Merge">
-    <part Name="Render" DisplayName="glittermensch pedregulheiro" />
+    <part Name="Render" DisplayName="cintilhudo pedregulheiro" />
     <part Name="FabricateFromSelf" FabricateVerb="escavar" />
   </object>
   <object Name="Glittermensch Luminary" Load="Merge">
-    <part Name="Render" DisplayName="glittermensch luminar" />
+    <part Name="Render" DisplayName="cintilhudo luminar" />
   </object>
   <object Name="Great Saltback" Load="Merge">
     <part Name="Render" DisplayName="grande lombo-de-sal" />
@@ -1199,7 +1199,7 @@
   <object Name="Chrome Pyramid" Load="Merge">
     <part Name="Render" DisplayName="{{c|pirâmide de cromo}}" />
     <part Name="Description" Short="O espaço e o tempo saltam das dobradiças e despedaçam sua percepção. Pelo novo hachurado da consciência, o som só chega em ondas, o brilho do cromo explode em supernova, e você aos poucos se dá conta do volume sulcado de ar em torno da forma de uma pirâmide monstruosa." />
-    <part Name="FabricateFromSelf" NameForStatus="MunitionsFab" />
+    <part Name="FabricateFromSelf" NameForStatus="MuniFábrica" />
   </object>
   <object Name="ChromePyramid_SpacetimeDistortion" Load="Merge">
     <part Name="Render" DisplayName="campo de distorção" />

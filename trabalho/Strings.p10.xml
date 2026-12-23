@@ -2,7 +2,7 @@
 <strings Lang="pt-BR" Encoding="utf-8">
   <string Context="ModFilters Display Adjective" ID="{{Y|filters}}" OrderAdjust="0">{{Y|com filtros}}</string>
   <string Context="ModFilters Short Description" ID="Fitted with filters: This item protects against breathing in dangerous gases.">Com filtros: este item protege contra a inalação de gases perigosos.</string>
-  <string Context="ModFlaming Techscanning NameForStatus" ID="HeatingElement">HeatingElement</string>
+  <string Context="ModFlaming Techscanning NameForStatus" ID="HeatingElement">ResistênciaQuente</string>
   <string Context="ModFlaming Display Adjective" ID="{{fiery|flaming}}" OrderAdjust="0">{{fiery|flamejante}}</string>
   <string Context="ModFlaming Description Tier&gt;0" ID="Flaming: When powered, this weapon deals an additional =damageRange= heat damage on hit.">Flamejante: quando energizada, esta arma causa =damageRange= de dano de calor adicional ao acertar.</string>
   <string Context="ModFlaming Description Tier Zero" ID="Flaming: When powered, this weapon deals additional heat damage on hit.">Flamejante: quando energizada, esta arma causa dano de calor adicional ao acertar.</string>
@@ -10,7 +10,7 @@
   <string Context="ModFlexiweaved Display Adjective" ID="flexiweaved(=modLevel=)" OrderAdjust="0">flexitramado(=modLevel=)</string>
   <string Context="ModFlexiweaved Description Tier&gt;0" ID="Flexiweaved: This item's DV penalty is reduced by =modLevel=.">Flexitramado: a penalidade de DV deste item é reduzida em =modLevel=.</string>
   <string Context="ModFlexiweaved Description Tier Zero" ID="Flexiweaved: This item's DV penalty is reduced.">Flexitramado: a penalidade de DV deste item é reduzida.</string>
-  <string Context="ModFreezing Techscanning NameForStatus" ID="HeatPump">HeatPump</string>
+  <string Context="ModFreezing Techscanning NameForStatus" ID="HeatPump">BombaTérmica</string>
   <string Context="ModFreezing Display Adjective" ID="{{freezing|freezing}}" OrderAdjust="0">{{freezing|congelante}}</string>
   <string Context="ModFreezing Description Tier&gt;0" ID="Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.">Congelante: quando energizada, esta arma causa =damageRange= de dano de frio adicional ao acertar.</string>
   <string Context="ModFreezing Description Tier Zero" ID="Freezing: When powered, this weapon deals additional cold damage on hit.">Congelante: quando energizada, esta arma causa dano de frio adicional ao acertar.</string>
@@ -18,7 +18,7 @@
   <string Context="ModGearbox Description" ID="Gearbox: Has mechanical power transmission components installed.">Caixa de engrenagens: possui componentes mecânicos de transmissão de força instalados.</string>
   <string Context="ModGesticulating Display Adjective" ID="{{m|gesticulating}}" OrderAdjust="0">{{m|gesticulante}}</string>
   <string Context="ModGesticulating Description" ID="Gesticulating: This item grants +=bonus= =strength.Name= but disallows the use of the Floating Nearby equipment slot.">Gesticulante: este item concede +=bonus= de =strength.Name=, mas impede o uso do espaço de equipamento Flutuando por Perto.</string>
-  <string Context="ModGigantic Techscanning NameForStatus" ID="MassEnhancement">MassEnhancement</string>
+  <string Context="ModGigantic Techscanning NameForStatus" ID="MassEnhancement">EngordaMassa</string>
   <string Context="ModGigantic DisplayName Adjective" ID="gigantic" OrderAdjust="-20">gigante</string>
   <string Context="ModGigantic Description" ID="Gigantic: This item is much heavier than usual and can only be equipped by gigantic creatures.">Gigante: este item é muito mais pesado que o normal e só pode ser equipado por criaturas gigantes.</string>
   <string Context="ModGigantic GetDescription" ID="Gigantic: =subject.modGiganticDescription=">Gigante: =subject.modGiganticDescription=</string>
@@ -28,13 +28,13 @@
   <string Context="ModGlassArmor Reflect" ID="=subject.Does:reflect= =amount= damage back at =object.the.name=.">=subject.Does:refletir= =amount= de dano de volta =object.a.the.name=.</string>
   <string Context="ModGlassArmor Short Description" ID="Reflects =tier=% damage back at your attackers, rounded up.">Reflete =tier=% do dano de volta contra seus atacantes, arredondado para cima.</string>
   <string Context="ModGlazed Short Description" ID="=chance=% chance to dismember on hit.">=chance=% de chance de desmembrar ao acertar.</string>
-  <string Context="ModHardened Techscanning NameForStatus" ID="ElectromagneticShielding">ElectromagneticShielding</string>
+  <string Context="ModHardened Techscanning NameForStatus" ID="ElectromagneticShielding">BlindagemEletroMag</string>
   <string Context="ModHardened Display Adjective" ID="{{mercurial|electromagnetic}} shielding" OrderAdjust="0">blindagem {{mercurial|eletromagnética}}</string>
   <string Context="ModHardened Description" ID="Electromagnetic shielding: This item is immune to electromagnetic pulses and magnetic pull.">Blindagem eletromagnética: este item é imune a pulsos eletromagnéticos e à atração magnética.</string>
-  <string Context="ModHeatSeeking Techscanning NameForStatus" ID="Homing">Homing</string>
+  <string Context="ModHeatSeeking Techscanning NameForStatus" ID="Homing">CaçaAlvo</string>
   <string Context="ModHeatSeeking Display Adjective" ID="homing" OrderAdjust="0">autoguiado</string>
   <string Context="ModHeatSeeking Description" ID="Homing: This weapon ignores DV.">Autoguiado: esta arma ignora o DV.</string>
-  <string Context="ModHighCapacity Techscanning NameForStatus" ID="HighCapacityStorage">HighCapacityStorage</string>
+  <string Context="ModHighCapacity Techscanning NameForStatus" ID="HighCapacityStorage">BojoAmplo</string>
   <string Context="ModHighCapacity Display Adjective" ID="{{c|high-capacity}}" OrderAdjust="0">{{c|de alta capacidade}}</string>
   <string Context="ModHighCapacity Description" ID="High-capacity: This item has increased charge capacity.">De alta capacidade: este item tem capacidade de carga aumentada.</string>
   <string Context="ModIlluminated Display Adjective" ID="[{{illuminated|illuminated}}]" OrderAdjust="0">[{{illuminated|iluminado}}]</string>
@@ -49,7 +49,7 @@
   <string Context="ModLacquered Description" ID="Lacquered: This item repels liquids and cannot rust.">Laqueado: este item repele líquidos e não enferruja.</string>
   <string Context="ModLanterned Display Adjective" ID="{{lanterned|lanterned}}" OrderAdjust="0">{{lanterned|com lanterna}}</string>
   <string Context="ModLanterned Description" ID="Lanterned: This item provides light.">Com lanterna: este item fornece luz.</string>
-  <string Context="ModLiquidCooled Techscanning NameForStatus" ID="CoolantSystem">CoolantSystem</string>
+  <string Context="ModLiquidCooled Techscanning NameForStatus" ID="CoolantSystem">ArrefeceSistema</string>
   <string Context="ModLiquidCooled Empty Colorful Volume" ID=" [{{=color=|empty}}]" Value=" [{{=color=|vazio}}]" />
   <string Context="ModLiquidCooled Empty Colorless Volume" ID=" [empty]" Value=" [vazio]" />
   <string Context="ModLiquidCooled Colorful Volume" ID=" [{{=color=|=amount=}}]" Value=" [{{=color=|=amount=}}]" />
@@ -70,7 +70,7 @@
   <string Context="ModLiquidCooled Instance Description" ID="Liquid-cooled: This weapon's rate of fire is increased by =fireBonus=, but =subject.it.does:require= =mustBePure.if:pure :==liquid.name|strip= to function. When fired, there's a one in =chance= chance that 1 dram is consumed.">Refrigerada a líquido: a cadência de tiro desta arma aumenta em =fireBonus=, mas =subject.it.does:exigir= =liquid.name|strip==mustBePure.if: de alta pureza:= para funcionar. Ao disparar, há uma chance em =chance= de que 1 dracma seja consumido.</string>
   <string Context="ModLiquidCooled Status Message Input Missing" ID="=subject.Does:emit= a grinding noise.">=subject.Does:emitir= um ruído de rangido.</string>
   <string Context="ModLiquidCooled Status Message" ID="=subject.Does:are= =statusPhrase=.">=subject.Does:estar= =statusPhrase=.</string>
-  <string Context="ModMagnetized Techscanning NameForStatus" ID="MagLev">MagLev</string>
+  <string Context="ModMagnetized Techscanning NameForStatus" ID="MagLev">MagFlutua</string>
   <string Context="ModMagnetized Display Adjective" ID="magnetized" OrderAdjust="-5">magnetizado</string>
   <string Context="ModMagnetized Cant Float" ID="=subject.Does:are= not able to float right now.">=subject.Does:estar= incapaz de flutuar agora.</string>
   <string Context="ModMagnetized Description" ID="Magnetized: This item floats around you.">Magnetizado: este item flutua ao seu redor.</string>
@@ -78,23 +78,23 @@
   <string Context="ModMagnetic Falls Down" ID="=subject.Does:fall= to the ground.">=subject.Does:cair= no chão.</string>
   <string Context="ModMasterwork Display Adjective" ID="{{Y|masterwork}}" OrderAdjust="-20">{{Y|obra-prima}}</string>
   <string Context="ModMasterwork Description" ID="Masterwork: This weapon scores critical hits =bonus=% of the time instead of 5%.">Obra-prima: esta arma faz acertos críticos em =bonus=% das vezes, em vez de 5%.</string>
-  <string Context="ModMercurial Techscanning NameForStatus" ID="ReactiveTeleporter">ReactiveTeleporter</string>
-  <string Context="ModMercurial Display Adjective" ID="{{Y|mercurial}}" OrderAdjust="0">{{Y|mercurial}}</string>
-  <string Context="ModMercurial Instance Description Assured" ID="Mercurial: Teleports the user to safety upon taking damage.">Mercurial: teletransporta o usuário para um lugar seguro ao sofrer dano.</string>
-  <string Context="ModMercurial Instance Description Chance" ID="Mercurial: Teleports the user to safety upon taking damage (=chance=% chance).">Mercurial: teletransporta o usuário para um lugar seguro ao sofrer dano (=chance=% de chance).</string>
-  <string Context="ModMetered Techscanning NameForStatus" ID="ChargeMeter">ChargeMeter</string>
+  <string Context="ModMercurial Techscanning NameForStatus" ID="ReactiveTeleporter">TeleReativo</string>
+  <string Context="ModMercurial Display Adjective" ID="{{Y|mercurial}}" OrderAdjust="0">{{Y|azougado}}</string>
+  <string Context="ModMercurial Instance Description Assured" ID="Mercurial: Teleports the user to safety upon taking damage.">Azougado: teletransporta o usuário para um lugar seguro ao sofrer dano.</string>
+  <string Context="ModMercurial Instance Description Chance" ID="Mercurial: Teleports the user to safety upon taking damage (=chance=% chance).">Azougado: teletransporta o usuário para um lugar seguro ao sofrer dano (=chance=% de chance).</string>
+  <string Context="ModMetered Techscanning NameForStatus" ID="ChargeMeter">MedeCarga</string>
   <string Context="ModMetered Display Adjective" ID="{{c|metered}}" OrderAdjust="0">{{c|com medidor}}</string>
   <string Context="ModMetered Description" ID="Metered: This item has a readout displaying its charge percentage.">Com medidor: este item tem um visor que mostra a porcentagem de carga.</string>
-  <string Context="ModMorphogenetic Techscanning NameForStatus" ID="MorphogeneticResonator">MorphogeneticResonator</string>
+  <string Context="ModMorphogenetic Techscanning NameForStatus" ID="MorphogeneticResonator">RessoadorMorfogênico</string>
   <string Context="ModMorphogenetic Display Adjective" ID="{{m|morphogenetic}}" OrderAdjust="0">{{m|morfogenético}}</string>
   <string Context="ModMorphogenetic Description" ID="Morphogenetic: When powered and used to perform a successful, damaging hit, this weapon attempts to daze all other creatures of the same species as your target on the local map. Compute power on the local lattice increases the strength of this effect.">Morfogenético: quando energizada e usada para dar um golpe bem-sucedido que cause dano, esta arma tenta atordoar todas as outras criaturas da mesma espécie do seu alvo no mapa local. O poder de computação da rede local aumenta a força deste efeito.</string>
   <string Context="ModMorphogenetic Shock Message" ID="A weird=analgesic.if::, painful= shock reverberates through you.">Um choque estranho=analgesic.if::, doloroso= reverbera por você.</string>
-  <string Context="ModNanon Techscanning NameForStatus" ID="Nanon">Nanon</string>
-  <string Context="ModNanon Display Adjective" ID="{{K|nanon}}" OrderAdjust="0">{{K|nanon}}</string>
-  <string Context="ModNanon Description" ID="Nanon: This weapon has a chance to dismember on penetration.">Nanon: esta arma tem chance de desmembrar ao penetrar.</string>
-  <string Context="ModNanon Description Non Zero Tier Single" ID="Nanon: =high=% chance to dismember on penetration">Nanon: =high=% de chance de desmembrar ao penetrar</string>
-  <string Context="ModNanon Description Non Zero Tier Single" ID="Nanon: =low=-=high=% chance to dismember on penetration">Nanon: =low=-=high=% de chance de desmembrar ao penetrar</string>
-  <string Context="ModNanon Instance Description" ID="Nanon: =chance=% chance to dismember upon penetration">Nanon: =chance=% de chance de desmembrar ao penetrar</string>
+  <string Context="ModNanon Techscanning NameForStatus" ID="Nanon">Nanogume</string>
+  <string Context="ModNanon Display Adjective" ID="{{K|nanon}}" OrderAdjust="0">{{K|nanogume}}</string>
+  <string Context="ModNanon Description" ID="Nanon: This weapon has a chance to dismember on penetration.">Nanogume: esta arma tem chance de desmembrar ao penetrar.</string>
+  <string Context="ModNanon Description Non Zero Tier Single" ID="Nanon: =high=% chance to dismember on penetration">Nanogume: =high=% de chance de desmembrar ao penetrar</string>
+  <string Context="ModNanon Description Non Zero Tier Single" ID="Nanon: =low=-=high=% chance to dismember on penetration">Nanogume: =low=-=high=% de chance de desmembrar ao penetrar</string>
+  <string Context="ModNanon Instance Description" ID="Nanon: =chance=% chance to dismember upon penetration">Nanogume: =chance=% de chance de desmembrar ao penetrar</string>
   <string Context="ModNav Display Adjective" ID="{{r|nav}}" OrderAdjust="0">{{r|de navegação}}</string>
   <string Context="ModNav Description" ID="Nav: When powered and booted up, this item enhances navigation.">De navegação: quando energizado e inicializado, este item melhora a navegação.</string>
   <string Context="ModNulling Display Adjective" ID="{{K|nulling}}" OrderAdjust="0">{{K|anulador}}</string>
@@ -102,10 +102,10 @@
   <string Context="ModNulling Armor Description" ID="Nulling: When powered, this armor astrally burdens its wearer. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: quando energizada, esta armadura sobrecarrega astralmente quem a usa. O poder de computação da rede local aumenta a eficácia deste efeito.</string>
   <string Context="ModNulling Shield Description" ID="Nulling: When powered, this shield astrally burdens its wielder. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: quando energizado, este escudo sobrecarrega astralmente quem o empunha. O poder de computação da rede local aumenta a eficácia deste efeito.</string>
   <string Context="ModNulling Weapon Description" ID="Nulling: When powered, this weapon astrally burdens its target on hit. Compute power on the local lattice increases the effectiveness of this effect.">Anulador: quando energizada, esta arma sobrecarrega astralmente o alvo ao acertar. O poder de computação da rede local aumenta a eficácia deste efeito.</string>
-  <string Context="ModOverloaded Techscanning NameForStatus" ID="PowerRegulator">PowerRegulator</string>
+  <string Context="ModOverloaded Techscanning NameForStatus" ID="PowerRegulator">RegulaPotência</string>
   <string Context="ModOverloaded Display Adjective" ID="{{overloaded|overloaded}}" OrderAdjust="-20">{{overloaded|sobrecarregado}}</string>
   <string Context="ModOverloaded Description" ID="Overloaded: This item has increased performance but consumes extra charge, generates heat when used, and has a chance to break relative to its charge draw.">Sobrecarregado: este item tem desempenho aumentado, mas consome carga extra, gera calor ao ser usado e tem chance de quebrar proporcional ao seu consumo de carga.</string>
-  <string Context="ModPadded Techscanning NameForStatus" ID="Padding">Padding</string>
+  <string Context="ModPadded Techscanning NameForStatus" ID="Padding">AcolchoaMento</string>
   <string Context="ModPadded Description Adjective" ID="padded" OrderAdjust="0">acolchoado</string>
   <string Context="ModPadded Stun Resist Particle Text" ID="Resisted stun!">Resistiu ao atordoamento!</string>
   <string Context="ModPadded Daze Resist Particle Text" ID="Resisted daze!">Resistiu à desorientação!</string>
@@ -116,7 +116,7 @@
   <string Context="ModPainted Story Marred" ID="&lt;marred and unreadable&gt;">&lt;danificado e ilegível&gt;</string>
   <string Context="ModPhaseConjugate" ID="{{K|phase-conjugate}}" OrderAdjust="0">{{K|de fase conjugada}}</string>
   <string Context="ModPhaseConjugate Description" ID="Phase-conjugate: This explosive shifts phase immediately before detonating.">De fase conjugada: este explosivo muda de fase imediatamente antes de detonar.</string>
-  <string Context="ModPhaseHarmonic Techscanning NameForStatus" ID="PhaseRegulator">PhaseRegulator</string>
+  <string Context="ModPhaseHarmonic Techscanning NameForStatus" ID="PhaseRegulator">RegulaFase</string>
   <string Context="ModPhaseHarmonic Display Adjective" ID="{{phase-harmonic|phase-harmonic}}" OrderAdjust="0">{{phase-harmonic|harmônico de fase}}</string>
   <string Context="ModPhaseHarmonic Description" ID="Phase-Harmonic: This weapon can affect both in-phase and out-of-phase objects.">Harmônico de fase: esta arma pode afetar objetos tanto em fase quanto fora de fase.</string>
   <string Context="ModPiping Display Adjective" ID="piping" OrderAdjust="0">encanado</string>
@@ -131,7 +131,7 @@
   <string Context="ModPsionic Remaining Adjective Near Full" ID="lambent">trêmulo</string>
   <string Context="ModPsionic Remaining Adjective Near Empty" ID="tenuous">tênue</string>
   <string Context="ModPsionic Remaining Adjective Empty" ID="insubstantial">insubstancial</string>
-  <string Context="ModQuantumReverb Techscanning NameForStatus" ID="QuantumReverb">QuantumReverb</string>
+  <string Context="ModQuantumReverb Techscanning NameForStatus" ID="QuantumReverb">EcoQuântico</string>
   <string Context="ModQuantumReverb Hologram Display Name" ID="hologram of =subject.a.name=">holograma de =subject.a.name=</string>
   <string Context="ModQuantumReverb Hologram Description" ID="Light stammers in parallax to form the image of an object. =subject.description.short=">A luz gagueja em paralaxe para formar a imagem de um objeto. =subject.description.short=</string>
   <string Context="ModQuantumReverb Hologram Appear Message" ID="=subject.A.name= =subject.verb:appear=.">=subject.A.name= =subject.verb:aparecer=.</string>
@@ -147,7 +147,7 @@
   <string Context="ModRefractive Instance Description" ID="Refractive: This item has =refractChance.a.number=% chance to refract light-based attacks.">Refrativo: este item tem =refractChance.a.number=% de chance de refratar ataques baseados em luz.</string>
   <string Context="ModReinforced Display Adjective" ID="reinforced" OrderAdjust="0">reforçado</string>
   <string Context="ModReinforced Description" ID="Reinforced: +1 AV">Reforçado: +1 AV</string>
-  <string Context="ModRelicFreezing Techscanning NameForStatus" ID="HeatPump">HeatPump</string>
+  <string Context="ModRelicFreezing Techscanning NameForStatus" ID="HeatPump">BombaTérmica</string>
   <string Context="ModRelicFreezing Description Tier Positive" ID="Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.">Congelante: quando energizada, esta arma causa =damageRange= de dano de frio adicional ao acertar.</string>
   <string Context="ModRelicFreezing Description Tier Zero" ID="Freezing: When powered, this weapon deals additional cold damage on hit.">Congelante: quando energizada, esta arma causa dano de frio adicional ao acertar.</string>
   <string Context="ModRelicFreezing Instance Description" ID="Freezing: When powered, this weapon deals an additional =damageRange= cold damage on hit.">Congelante: quando energizada, esta arma causa =damageRange= de dano de frio adicional ao acertar.</string>
@@ -156,13 +156,13 @@
   <string Context="ModScaled Instance Description" ID="Scaled: This item grants the wearer =bonus.signed= reputation with unshelled reptiles.">Escamado: este item concede a quem o usa =bonus.signed= de reputação com os répteis sem casco.</string>
   <string Context="ModScoped Display Adjective" ID="scoped" OrderAdjust="0">com luneta</string>
   <string Context="ModScoped Description" ID="Scoped: This weapon has increased accuracy.">Com luneta: esta arma tem precisão maior.</string>
-  <string Context="ModSereneVisage Techscanning NameForStatus" ID="SereneVisage">SereneVisage</string>
+  <string Context="ModSereneVisage Techscanning NameForStatus" ID="SereneVisage">SemblanteSereno</string>
   <string Context="ModSereneVisage Display Adjective" ID="{{Y|serene}} visage" OrderAdjust="0">semblante {{Y|sereno}}</string>
   <string Context="ModSereneVisage Description" ID="Serene visage: This item grants bonus Willpower, and reduces the cooldown of Meditate by 40 rounds. It requires both the head and face to wear.">Semblante sereno: este item concede Vontade de bônus e reduz em 40 rodadas a recarga de Meditar. Exige tanto a cabeça quanto o rosto para ser usado.</string>
   <string Context="ModSerrated Display Adjective" ID="{{Y|serra{{R|t}}ed}}" OrderAdjust="0">{{Y|serri{{R|l}}hado}}</string>
   <string Context="ModSerrated Description" ID="Serrated: This weapon has a chance to dismember opponents.">Serrilhado: esta arma tem chance de desmembrar oponentes.</string>
   <string Context="ModSerrated Instance Description" ID="Serrated: This weapon has =chance.a.number=% chance to dismember opponents.">Serrilhado: esta arma tem =chance.a.number=% de chance de desmembrar oponentes.</string>
-  <string Context="ModSharp Techscanning NameForStatus" ID="EdgeEnhancement">EdgeEnhancement</string>
+  <string Context="ModSharp Techscanning NameForStatus" ID="EdgeEnhancement">AfiaGume</string>
   <string Context="ModSharp Display Adjective" ID="sharp" OrderAdjust="-20">afiado</string>
   <string Context="ModSharp Description" ID="Sharp: +1 to penetration rolls">Afiado: +1 nas rolagens de penetração</string>
   <string Context="ModSixFingered Display Adjective" ID="{{G|six-fingered}}">{{G|de seis dedos}}</string>
@@ -173,23 +173,23 @@
   <string Context="ModSnailEncrusted Display Adjective" ID="{{snail-encrusted|snail-encrusted}}" OrderAdjust="0">{{snail-encrusted|incrustado de caramujos}}</string>
   <string Context="ModSnailEncrusted Description" ID="Snail-Encrusted: This item is crawling with tiny snails and grants the wearer reputation with mollusks.">Incrustado de caramujos: este item fervilha de caramujinhos e concede a quem o usa reputação com os moluscos.</string>
   <string Context="ModSnailEncrustedDescription" ID="Snail-Encrusted: This item is crawling with tiny snails and grants the wearer =amount.signed= reputation with mollusks.">Incrustado de caramujos: este item fervilha de caramujinhos e concede a quem o usa =amount.signed= de reputação com os moluscos.</string>
-  <string Context="ModSpiked Techscanning NameForStatus" ID="PenetrationModule">PenetrationModule</string>
+  <string Context="ModSpiked Techscanning NameForStatus" ID="PenetrationModule">MóduloPerfurante</string>
   <string Context="ModSpiked ShieldSlamDamage ExtraDesc (default)" ID="+bleeding">+sangramento</string>
   <string Context="ModSpiked Display Adjective" ID="{{spiked|spiked}}" OrderAdjust="5">{{spiked|cravejado de pontas}}</string>
   <string Context="ModSpiked Description" ID="Spiked: This item causes additional bleeding damage.">Cravejado de pontas: este item causa dano adicional de sangramento.</string>
   <string Context="ModSpiked Description Shield" ID="Spiked: This item adds bonus damage to Shield Slam equal to your Strength modifier and causes your target to bleed.">Cravejado de pontas: este item adiciona ao Pancada de Escudo dano de bônus igual ao seu modificador de Força e faz o alvo sangrar.</string>
   <string Context="ModSpiked Description Unarmed" ID="Spiked: Unarmed attacks performed while this item is equipped cause bleeding.">Cravejado de pontas: ataques desarmados feitos com este item equipado causam sangramento.</string>
-  <string Context="ModSpringLoaded Techscanning NameForStatus" ID="MobilityAssist">MobilityAssist</string>
+  <string Context="ModSpringLoaded Techscanning NameForStatus" ID="MobilityAssist">MobiliAjuda</string>
   <string Context="ModSpringLoaded Display Adjective" ID="spring-loaded" OrderAdjust="0">com molas</string>
   <string Context="ModSpringLoaded Description" ID="Spring-loaded: This item grants bonus move speed.">Com molas: este item concede velocidade de movimento de bônus.</string>
-  <string Context="ModSturdy Techscanning NameForStatus" ID="StructuralSupport">StructuralSupport</string>
+  <string Context="ModSturdy Techscanning NameForStatus" ID="StructuralSupport">EsteioEstrutural</string>
   <string Context="ModSturdy Display Adjective" ID="sturdy" OrderAdjust="0">robusto</string>
   <string Context="ModSturdy Description" ID="Sturdy: This item cannot break or crack, though it can still be destroyed.">Robusto: este item não quebra nem racha, embora ainda possa ser destruído.</string>
   <string Context="ModSturdy Instance Description Can't Be Damaged" ID="Sturdy: This item cannot break or crack.">Robusto: este item não quebra nem racha.</string>
   <string Context="ModSturdy Instance Description" ID="Sturdy: This item cannot break or crack, though it can still be destroyed.">Robusto: este item não quebra nem racha, embora ainda possa ser destruído.</string>
   <string Context="ModSuspensor Display Adjective" ID="{{watery|suspensors}}" OrderAdjust="0">{{watery|com suspensores}}</string>
   <string Context="ModSuspensor Description" ID="Fitted with suspensors: When powered, this item is weightless.">Com suspensores: quando energizado, este item não tem peso.</string>
-  <string Context="ModTerrifyingVisage Techscanning NameForStatus" ID="TerrifyingVisage">TerrifyingVisage</string>
+  <string Context="ModTerrifyingVisage Techscanning NameForStatus" ID="TerrifyingVisage">SemblanteTerrível</string>
   <string Context="ModTerrifyingVisage Display Adjective" ID="{{K|terrifying}} visage" OrderAdjust="0">semblante {{K|aterrador}}</string>
   <string Context="ModTerrifying Visage Description" ID="Terrifying visage: This item reduces the cooldowns of =berateName=, =intimidateName=, and =menacingStareName= by 10 rounds. It requires both the head and face to wear.">Semblante aterrador: este item reduz em 10 rodadas as recargas de =berateName=, =intimidateName= e =menacingStareName=. Exige tanto a cabeça quanto o rosto para ser usado.</string>
   <string Context="ModTransmuteOnHit Message" ID="=subject.Does:were= transmuted into =object.a.name=.">=subject.Does:virar= =object.a.name=.</string>
@@ -198,19 +198,19 @@
   <string Context="ModTransmuteOnHit Description" ID="=chance=% chance to transmute an enemy into =descriptionTerm= on hit.">=chance=% de chance de transmutar um inimigo em =descriptionTerm= ao acertar.</string>
   <string Context="ModTwoFaced Display Adjective" ID="two-faced" OrderAdjust="0">de duas caras</string>
   <string Context="ModTwoFaced Description" ID="Two-faced: This item grants an additional face slot.">De duas caras: este item concede um espaço de rosto adicional.</string>
-  <string Context="ModVisor Techscanning NameForStatus" ID="Visor">Visor</string>
+  <string Context="ModVisor Techscanning NameForStatus" ID="Visor">ViseiraViva</string>
   <string Context="ModVisored Display Adjective" ID="visored" OrderAdjust="0">com viseira</string>
   <string Context="ModVisored Description" ID="Visored: +1 DV">Com viseira: +1 DV</string>
   <string Context="ModWillowy Adjective" ID="willowy" OrderAdjust="0">delgado</string>
   <string Context="ModWillowy ShortDescription" ID="Willowy: This item weighs much less than normal.">Delgado: este item pesa muito menos que o normal.</string>
-  <string Context="ModWired Techscanning NameForStatus" ID="Wiring">Wiring</string>
+  <string Context="ModWired Techscanning NameForStatus" ID="Wiring">FiaTeia</string>
   <string Context="ModWired Adjective" ID="{{c|wired}}" OrderAdjust="0">{{c|com fiação}}</string>
   <string Context="ModWired Description" ID="Wired: Has electrical wiring.">Com fiação: possui fiação elétrica.</string>
   <string Context="ModWooly Adjective" ID="{{Y|wooly}}" OrderAdjust="0">{{Y|lanoso}}</string>
   <string Context="ModWooly Description" ID="Wooly: This item grants resistance to heat and cold.">Lanoso: este item concede resistência ao calor e ao frio.</string>
   <string Context="ModImprovedMutationBase Mutation Display Name Snapshot" ID="=mutation.name=">=mutation.name=</string>
   <string Context="ModImprovedMutationBase Description" ID="Grants you =mutationName= at level =tier=. If you already have =mutationName=, its level is increased by =tier=.">Concede a você =mutationName= no nível =tier=. Se você já tiver =mutationName=, o nível dela aumenta em =tier=.</string>
-  <string Context="ModImprovedBlock Techscanning NameForStatus" ID="ImprovedBlock">ImprovedBlock</string>
+  <string Context="ModImprovedBlock Techscanning NameForStatus" ID="ImprovedBlock">BloqueioAprimo</string>
   <string Context="ModImprovedBlock Description" ID="Your chance to block with shields is increased by 25%.">Sua chance de bloquear com escudos aumenta em 25%.</string>
   <string Context="BaseMutation DefectMarker" ID="({{r|D}})">({{r|D}})</string>
   <string Context="Amnesia Forgot Secret Message" ID="You feel like you forgot something important.">Você sente que esqueceu algo importante.</string>

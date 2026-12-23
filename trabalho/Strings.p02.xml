@@ -49,7 +49,7 @@
   <string Context="ModToolkit menu item text" ID="Blueprint Browser">Navegador de blueprints</string>
   <string Context="ModToolkit menu item text" ID="Open Save Folder">Abrir pasta de saves</string>
   <string Context="ModToolkit menu item text" ID="Write Mods.csproj File">Gravar arquivo Mods.csproj</string>
-  <string Context="ModToolkit menu item text" ID="Histographicnomicon">Histographicnomicon</string>
+  <string Context="ModToolkit menu item text" ID="Histographicnomicon">Histografonomicon</string>
   <string Context="ModToolkit menu item text" ID="Waveform Collapse Map Generator">Gerador de mapas Waveform Collapse</string>
   <string Context="Nearby objects window header" ID="Nearby objects">Objetos próximos</string>
   <string Context="Nearby objects right text" ID="{{K|=item.weight= lbs.}}">{{K|=item.weight= lbs.}}</string>

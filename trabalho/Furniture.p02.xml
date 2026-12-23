@@ -169,7 +169,7 @@
     <part Name="RulesDescription" Text="Este objeto é um monumento a uma cena da história de {{M|Kyakukya}}.&#10;&#10;Em 979, Nuntu, o lendário macaco albino, cansou-se de espancar coisas até a morte e viajou até um lugar estrangulado por raízes às margens do Rio Svy. Lá encontrou Kyakukya e seus habitantes. Os aldeões de Kyakukya pediram a Nuntu que empregasse suas habilidades magisteriais e liderasse a vila.&#10;" />
   </object>
   <object Name="Yd Village Monument 1" Load="Merge">
-    <part Name="RulesDescription" Text="Este objeto é um monumento a uma cena da história do {{M|Yd Freehold}}.&#10;&#10;Séculos após o auge do Gyre, os svardym Goek, Mak e Geeub conheceram o galgal Many Eyes enquanto definhavam dentro de uma esponja de recife. Juntos fundaram o Yd Freehold para viver o resto de suas vidas.&#10;" />
+    <part Name="RulesDescription" Text="Este objeto é um monumento a uma cena da história do {{M|Yd Freehold}}.&#10;&#10;Séculos após o auge do Gyre, os svardym Goek, Mak e Geeub conheceram o galgal Muitos-Olhos enquanto definhavam dentro de uma esponja de recife. Juntos fundaram o Yd Freehold para viver o resto de suas vidas.&#10;" />
   </object>
   <object Name="Yd Village Monument 2" Load="Merge">
     <part Name="RulesDescription" Text="Este objeto é um monumento a uma cena da história do {{M|Yd Freehold}}.&#10;&#10;Em 901, os aldeões do Yd Freehold e seus fundadores aboliram todas as formas de hierarquia de seu assentamento. Os dois pilares da vida cívica no Freehold tornaram-se assim a anarquia e a autenticidade.&#10;" />
@@ -472,7 +472,7 @@
   </object>
   <object Name="YdManyEyesSign" Load="Merge">
     <part Name="Render" DisplayName="placa" />
-    <part Name="Chat" Says="Many Eyes" />
+    <part Name="Chat" Says="Muitos-Olhos" />
   </object>
   <object Name="YdSalonSign" Load="Merge">
     <part Name="Render" DisplayName="placa" />

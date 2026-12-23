@@ -6,7 +6,7 @@
     <tag Name="staticFaction3" Value=",friend,desenvolver um modelo de mecânica quântica" />
     <tag Name="staticFaction2" Value=",dislike,a aparência estranha =pronouns.possessive=" />
     <tag Name="staticFaction1" Value=",hate,questionar a legitimidade de suas hierarquias" />
-    <tag Name="PronounSet" Value="▶she/her" />
+    <tag Name="PronounSet" Value="she/her" />
     <xtagGrammar Proper="true" />
   </object>
   <object Name="Barathrum" Load="Merge">
@@ -177,7 +177,7 @@
     <part Name="Render" DisplayName="Oboroqoru" />
     <part Name="Titles" Primary="Deus Símio" />
     <part Name="Description" Short="Você não está ao pé de um outeiro invernal, mas sob uma montanha de músculo, envolta em pelo alvejado, que deve ser a joia da coroa da natureza. Moldado na forma dos grandes símios (ou talvez no exemplar de que esses símios foram moldados), o deus vivo difere apenas por =pronouns.subjective= =verb:portar:afterpronoun= não dois, mas seis braços, cada um dos quais poderia ser o tronco felpudo de um teixo ancião. Os punhos =pronouns.possessive= têm proporções que sugerem a força com que deuses encanecidos moldaram as montanhas quando a terra era jovem. Porém, o aspecto =pronouns.possessive= não traz um fiapo daquela fúria divina; =pronouns.subjective= não =verb:sentir:afterpronoun= ira, mas =verb:ficar:afterpronoun= sentado em contemplação de eras." />
-    <tag Name="PronounSet" Value="▶He/Him/His/His/Himself/god/godling/lord/Son/Brother/Father" />
+    <tag Name="PronounSet" Value="He/Him/His/His/Himself/god/godling/lord/Son/Brother/Father" />
     <xtagGrammar Proper="true" />
   </object>
   <object Name="Vast Fist" Load="Merge">
@@ -261,7 +261,7 @@
   <object Name="Yla Haj" Load="Merge">
     <part Name="Render" DisplayName="Yla Haj" />
     <part Name="Description" Short="Carretéis de cabelo se agrupam sob o tronco de cone do hábito =pronouns.possessive=, as bochechas redondas =pronouns.possessive= estão manchadas de poliuretano e pó do Fuso, e o rosto =pronouns.possessive= é puxado para baixo pela violência da mandíbula quadrada =pronouns.possessive=. Antebraços longos e musculosos estão tensos pelo movimento repetido de pinça da manipulação de ferramentas. Os olhos =pronouns.possessive= são ultra aguçados e brilham em ciano vivo, e a visão =pronouns.possessive= transita suavemente entre o trabalho =pronouns.possessive= e o entorno =pronouns.possessive=." />
-    <tag Name="PronounSet" Value="▶she/her" />
+    <tag Name="PronounSet" Value="she/her" />
     <xtagGrammar Proper="true" />
   </object>
   <object Name="BasePaxKlanq" Load="Merge">
@@ -399,7 +399,7 @@
     <xtagGrammar Proper="true" />
   </object>
   <object Name="Many Eyes" Load="Merge">
-    <part Name="Render" DisplayName="Many Eyes" />
+    <part Name="Render" DisplayName="Muitos-Olhos" />
     <xtagGrammar Proper="true" />
   </object>
   <object Name="Thah" Load="Merge">

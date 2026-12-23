@@ -355,7 +355,7 @@
       <zone Level="0-9" x="0-2" y="0-2" Load="Merge" Name="órbita alta" />
     </cell>
     <cell Name="ArrivariumCell" Load="Merge">
-      <zone Level="10" x="1" y="0" Load="Merge" Name="Arrivarium" NameContext="o North Sheva" />
+      <zone Level="10" x="1" y="0" Load="Merge" Name="Arrivário" NameContext="o North Sheva" />
     </cell>
     <cell Name="EarthGateCell" Load="Merge">
       <zone Level="10" x="1" y="0" Load="Merge" Name="Portão da Terra" NameContext="o North Sheva" IndefiniteArticle="o" />

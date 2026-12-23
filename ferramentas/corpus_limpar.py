@@ -291,6 +291,11 @@ def titulos_de_poema(linhas, rel):
 def limpa_inline(texto, rel):
     n0 = pal(texto)
     t = RE_COLCH_EDIT.sub(" ", texto)
+    n_col = len(re.findall(r"(?:^|\s):+(?=[\w\u00c0-\u00ff\u00ab\"'])|(?:^|\s)[:;]+(?=\s|$)", t))
+    if n_col:
+        rel.add("marcas ':' ';' soltas/indentacao wikitexto", "", n_col)
+    t = re.sub(r"(^|\s):+(?=[\w\u00c0-\u00ff\u00ab\"'])", r"\1", t)           # ':' / '::::' de indentacao colado na palavra
+    t = re.sub(r"(^|\s)[:;]+(?=\s|$)", " ", t)                                          # ' :' ou ' ;' soltos (marcas de hemistiquio)
     if "|" in t:
         rel.add("barra de hemistiquio (|)", "", t.count("|"))
         t = re.sub(r"\s*\|\s*", " ", t)
@@ -329,6 +334,52 @@ def tira_latim(texto, rel):
     return " ".join(out)
 
 
+_VOCAB = {}
+RE_PAL = re.compile(r"[A-Za-z\u00c0-\u00ff]{2,}")
+RE_TERM_LAT = re.compile(r"(?:um|us|ibus|orum|arum|tur|ntur|bat|isse|erunt|ebat|avit|uit|ere|ntes|nem|tem|tis)$")
+
+
+def vocab_sem(nome):
+    """Palavras portuguesas conhecidas = todas as OUTRAS fontes (cru, minusculas). Serve para achar o que NAO e portugues (latim) numa obra."""
+    if nome not in _VOCAB:
+        v = set()
+        for f in glob.glob(os.path.join(FONTES, "*.txt")):
+            if os.path.basename(f) != nome:
+                v.update(re.findall(r"[a-z\u00e7\u00e3\u00f5\u00e1\u00e9\u00ed\u00f3\u00fa\u00e2\u00ea\u00f4\u00e0\u00fc\u00f1]+", open(f, encoding="utf-8-sig").read().lower()))
+        _VOCAB[nome] = v
+    return _VOCAB[nome]
+
+
+def eh_latim_vocab(seg, voc):
+    tk = [w.lower() for w in RE_PAL.findall(seg)]
+    if len(tk) < 2:
+        return False
+    desc = sum(1 for w in tk if w not in voc)
+    lat = sum(1 for w in tk if w in LATIM or (len(w) > 4 and RE_TERM_LAT.search(w) and w not in voc))
+    r = desc / float(len(tk))
+    return (len(tk) >= 4 and r >= 0.6) or (len(tk) >= 3 and r >= 0.45 and lat >= 1) or (r >= 0.99 and lat >= 1)
+
+
+def tira_latim_vocab(texto, nome, rel):
+    """Vieira: frases e trechos (por . ! ? : ; e virgula) cujo vocabulario nao e portugues: citacoes em latim, titulos do tipo 'Ut videret discumbentes'."""
+    voc = vocab_sem(nome)
+    out = []
+    for seg in re.split(r"(?<=[.!?:;])\s+", texto):
+        if eh_latim_vocab(seg, voc):
+            rel.add("latim (vocabulario nao portugues)", seg); continue
+        partes = re.split(r"(?<=,)\s+", seg)
+        if len(partes) > 1:
+            novas = []
+            for pt in partes:
+                if eh_latim_vocab(pt, voc) and not any(w.lower() in voc for w in RE_PAL.findall(pt)[:1] if len(w) > 4):
+                    rel.add("latim (vocabulario nao portugues)", pt); continue
+                novas.append(pt)
+            seg = " ".join(novas)
+        if seg.strip():
+            out.append(seg)
+    return " ".join(out)
+
+
 def tira_isolados(texto, rel):
     """Numeros arabicos/romanos soltos que sobram no meio do texto; tokens de 1 letra maiuscula-romana sozinhos."""
     toks = texto.split(" ")
@@ -362,6 +413,8 @@ def limpar(nome, bruto):
     t = " ".join(linhas)
     t = limpa_inline(t, rel)
     t = tira_latim(t, rel)
+    if nome.startswith("ws-vieira"):
+        t = tira_latim_vocab(t, nome, rel)
     t = tira_isolados(t, rel)
     t = re.sub(r"\(\s*\)", " ", t)
     t = re.sub(r"\s+(?:Roma|Lisboa)\.$", ".", t) if nome.startswith("ws-vieira") else t

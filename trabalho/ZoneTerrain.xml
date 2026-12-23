@@ -127,7 +127,7 @@
     <stag Name="FiberMaterial" Value="vinha" />
   </object>
   <object Name="Nimbus Beam" Load="Merge">
-    <part Name="Render" DisplayName="nimbus beam" />
+    <part Name="Render" DisplayName="facho-nimbo" />
     <part Name="Description" Short="Halos fofos de folhas verde-ácido e verde-mirto cingem toda a extensão de um minarete de madeira voltado ao céu. O cume rompe o dossel para vencer o jogo de beber sol." />
   </object>
   <object Name="Nachash Tree" Load="Merge">
@@ -177,7 +177,7 @@
     <part Name="Description" Short="Seu caule é grosso como um tronco, e pó reveste as manchas de seu chapéu descomunal. O pigmento de sua pele é corante líquido de um choro de seiva próximo." />
   </object>
   <object Name="Dandy Cap" Load="Merge">
-    <part Name="Render" DisplayName="dandy cap" />
+    <part Name="Render" DisplayName="chapéu-janota" />
     <part Name="Description" Short="A natureza legou um chapéu garboso ao caule esguio e curvo e às lamelas que se franzem em sua parte de baixo. O pigmento de sua pele é corante líquido de um choro de seiva próximo." />
   </object>
   <object Name="Arsplice Hyphae" Load="Merge">
@@ -457,7 +457,7 @@
     <part Name="Render" DisplayName="escada para baixo até o mercado" />
   </object>
   <object Name="Yd StairsDown Many Eyes" Load="Merge">
-    <part Name="Render" DisplayName="escada para baixo até Many Eyes" />
+    <part Name="Render" DisplayName="escada para baixo até Muitos-Olhos" />
   </object>
   <object Name="Yd StairsDown Salon" Load="Merge">
     <part Name="Render" DisplayName="escada para baixo até o salão" />

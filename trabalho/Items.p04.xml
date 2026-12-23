@@ -2,7 +2,7 @@
 <objects Lang="pt-BR" Encoding="utf-8">
   <object Name="Neuro Animator" Load="Merge">
     <part Name="Render" DisplayName="{{Y|animador}} {{nanoneuro|nanoneuro}}" />
-    <part Name="Description" Short="Impulsionado pela aspiração a um bananal totalmente autônomo e climatizado, o setor de Pesquisa e Desenvolvimento da Hegemonic Fruit concebeu o neuroanimador, que tece um sistema nervoso na matéria inorgânica de objetos inanimados. De início, a senciência plena era o diferencial do produto, mas em poucos meses alternativas mais baratas, como o Spray-a-Brain, passaram a dominar o mercado." />
+    <part Name="Description" Short="Impulsionado pela aspiração a um bananal totalmente autônomo e climatizado, o setor de Pesquisa e Desenvolvimento da Hegemonic Fruit concebeu o neuroanimador, que tece um sistema nervoso na matéria inorgânica de objetos inanimados. De início, a senciência plena era o diferencial do produto, mas em poucos meses alternativas mais baratas, como o Borrifa-o-Miolo, passaram a dominar o mercado." />
   </object>
   <object Name="Droid Scrambler" Load="Merge">
     <part Name="Render" DisplayName="{{Y|embaralhador de droides}}" />
@@ -64,8 +64,8 @@
     <xtagGrammar adjunctNoun="tubo" massNoun="true" />
   </object>
   <object Name="Spray-a-Brain" Load="Merge">
-    <part Name="Render" DisplayName="Spray{{r|-}}a{{r|-}}Brain" />
-    <part Name="Description" Short="&quot;SPRAY-A-BRAIN: Se estas paredes pudessem falar...&quot;" />
+    <part Name="Render" DisplayName="Borrifa{{r|-}}o{{r|-}}Miolo" />
+    <part Name="Description" Short="&quot;BORRIFA-O-MIOLO: Se estas paredes pudessem falar...&quot;" />
   </object>
   <object Name="High-Powered Magnet" Load="Merge">
     <part Name="Render" DisplayName="ímã de alta potência" />
@@ -295,7 +295,7 @@
     <part Name="Description" Short="Dezenas de minúsculas bocas tesselam a pele infectada, os lábios úmidos se franzindo fora de sincronia e arquejando tagarelice. De vez em quando, a cacofonia se harmoniza numa fala sensata." />
   </object>
   <object Name="WaxInfection" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|waxflab}}" />
+    <part Name="Render" DisplayName="{{Y|banhacera}}" />
     <part Name="Description" Short="Um fungo que chora cera envolveu o apêndice num molde lúcido. O calor do corpo derrete a camada mais interna, e um leite espesso e ceroso se agita contra sua prisão endurecida." />
   </object>
   <object Name="PaxInfection" Load="Merge">

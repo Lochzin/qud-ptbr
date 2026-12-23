@@ -628,31 +628,31 @@
   <object Name="GritGate Mainframe Tape Drive" Load="Merge">
     <part Name="Render" DisplayName="unidade de fita de coluna a vácuo" />
     <part Name="Description" Short="Fita magnética é enrolada em torno de uma roda e alimentada a uma cabeça de leitura que inscreve e perscruta, estampando dados para fora da terceira dimensão e depois os vivificando de volta." />
-    <part Name="ChargeSink" NameForStatus="StorageSystem" />
+    <part Name="ChargeSink" NameForStatus="GuardaTudo" />
   </object>
   <object Name="GritGate Mainframe Status Panel" Load="Merge">
     <part Name="Render" DisplayName="painel de status do mainframe" />
     <part Name="Description" Short="Por um campo de latão e cromo, diodos piscam em giros." />
-    <part Name="ChargeSink" NameForStatus="Display" />
+    <part Name="ChargeSink" NameForStatus="PainelVisor" />
   </object>
   <object Name="GritGate Mainframe Monitor 1" Load="Merge">
     <part Name="Render" DisplayName="monitor do mainframe" />
     <part Name="Description" Short="Linhas de varredura pintam a lúnula em âmbar catódico." />
-    <part Name="ChargeSink" NameForStatus="Display" />
+    <part Name="ChargeSink" NameForStatus="PainelVisor" />
   </object>
   <object Name="GritGate Mainframe Monitor 2" Load="Merge">
     <part Name="Render" DisplayName="painel de controle do mainframe" />
     <part Name="Description" Short="Teclas de espuma-mola empurram de volta os dedos no curso do acoplamento sedutor entre máquina e gente." />
-    <part Name="ChargeSink" NameForStatus="Display" />
+    <part Name="ChargeSink" NameForStatus="PainelVisor" />
   </object>
   <object Name="Crematory Mainframe Monitor 1" Load="Merge">
     <part Name="Render" DisplayName="monitor do mainframe" />
     <part Name="Description" Short="Linhas de varredura pintam a lúnula em âmbar catódico." />
-    <part Name="ChargeSink" NameForStatus="Display" />
+    <part Name="ChargeSink" NameForStatus="PainelVisor" />
   </object>
   <object Name="Crematory Mainframe Status Panel" Load="Merge">
     <part Name="Render" DisplayName="painel de status do mainframe" />
     <part Name="Description" Short="Por um campo de latão e cromo, diodos piscam em giros." />
-    <part Name="ChargeSink" NameForStatus="Display" />
+    <part Name="ChargeSink" NameForStatus="PainelVisor" />
   </object>
 </objects>

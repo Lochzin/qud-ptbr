@@ -3,12 +3,12 @@
   <object Name="GritGateCommPanel" Load="Merge">
     <part Name="Render" DisplayName="painel de comunicações" />
     <part Name="Description" Short="Ripas de metal difundem o volume de um alto-falante bidirecional. Um pequeno botão desponta do canto inferior." />
-    <part Name="ChargeSink" NameForStatus="Intercom" />
+    <part Name="ChargeSink" NameForStatus="FalaPorta" />
   </object>
   <object Name="GritGateMainframeRoomCommPanel" Load="Merge">
     <part Name="Render" DisplayName="painel de comunicações" />
     <part Name="Description" Short="Ripas de metal difundem o volume de um alto-falante bidirecional. Um pequeno botão desponta do canto inferior." />
-    <part Name="ChargeSink" NameForStatus="Intercom" />
+    <part Name="ChargeSink" NameForStatus="FalaPorta" />
   </object>
   <object Name="Bell of Rest" Load="Merge">
     <part Name="Render" DisplayName="Sino do Repouso" />
@@ -250,7 +250,7 @@
   <object Name="Wooden Wind Turbine" Load="Merge">
     <part Name="Render" DisplayName="turbina eólica {{w|de madeira}}" />
     <part Name="Description" Short="Lona de vela é presa a braços de madeira salgada que giram ao canto do vento e movem o eixo central." />
-    <part Name="Circuitry" NameForStatus="Gearbox" />
+    <part Name="Circuitry" NameForStatus="CaixaEngrenagem" />
     <tag Name="HeroNameTitleDescriptor" Value="Cíclico,Generoso,Giratório,Aletado" />
     <tag Name="HeroNameTitleClientele" Value="moleiros" />
   </object>
@@ -263,18 +263,18 @@
   <object Name="Wooden Water Wheel" Load="Merge">
     <part Name="Render" DisplayName="roda d'água {{w|de madeira}}" />
     <part Name="Description" Short="Pás de madeira negras de podridão úmida captam a força do riacho murmurante e põem a roda no lento movimento dos séculos." />
-    <part Name="Circuitry" NameForStatus="Gearbox" />
+    <part Name="Circuitry" NameForStatus="CaixaEngrenagem" />
     <tag Name="HeroNameTitleDescriptor" Value="Cíclico,Generoso,Hidrológico,Pródigo,Esbanjador,Reabastecedor,Rotador" />
     <tag Name="HeroNameTitleClientele" Value="Mecanismos,Engenheiros,Moleiros" />
   </object>
   <object Name="Powered Orrery" Load="Merge">
     <part Name="Render" DisplayName="esfera armilar motorizada" />
-    <part Name="ChargeSink" NameForStatus="ServoMotors" />
+    <part Name="ChargeSink" NameForStatus="ServoMotores" />
   </object>
   <object Name="Kiln" Load="Merge">
     <part Name="Render" DisplayName="forno de cerâmica" />
     <part Name="Description" Short="Uma camisa de aço brunido abraça uma fogueira em brasa. Marcas de chamuscados de muitos materiais incrustam suas laterais." />
-    <part Name="ChargeSink" NameForStatus="Heating" />
+    <part Name="ChargeSink" NameForStatus="CalorFicação" />
   </object>
   <object Name="Electric Generator" Load="Merge">
     <part Name="Render" DisplayName="gerador elétrico" />
@@ -292,51 +292,51 @@
   <object Name="Hydraulic Irrigator" Load="Merge">
     <part Name="Render" DisplayName="irrigador {{B|hidráulico}}" />
     <part Name="Description" Short="Aço magnetizado impulsiona um diafragma para cima e a água da vida é propelida por canos de cromo até plantas sedentas." />
-    <part Name="RadiusEventSender" NameForStatus="IrrigationSystem" />
-    <part Name="ChargeSink" NameForStatus="ServoMotors" />
+    <part Name="RadiusEventSender" NameForStatus="RegaTudo" />
+    <part Name="ChargeSink" NameForStatus="ServoMotores" />
     <tag Name="HeroNameTitleDescriptor" Value="Aquoso,Generoso,Pródigo,Nutridor,Abundante,Trazedor de Água" />
     <tag Name="HeroNameTitleClientele" Value="colheitas,fazendeiros,plantas,a fazenda" />
   </object>
   <object Name="Clockthing_QGirl" Load="Merge">
     <part Name="Render" DisplayName="relógio de Barathrum com {{Y|pêndulo}} de {{M|Q Girl}}" />
     <part Name="Description" Short="Q Girl substituiu o antigo oscilador deste relógio de Barathrum por um pêndulo oscilante. Agora as várias horas por dia que o Tempo furta de seus observadores se reduzem a meros minutos." />
-    <part Name="ChargeSink" NameForStatus="ServoMotors" />
+    <part Name="ChargeSink" NameForStatus="ServoMotores" />
   </object>
   <object Name="Hydraulic Bubblething" Load="Merge">
     <part Name="Render" DisplayName="espumador hidráulico de latão" />
     <part Name="Description" Short="Durante a empreitada da invenção, às vezes é preciso usar uma espuma cinza sem forma. Ou, pelo menos, talvez seja preciso um dia, e assim algum funileiro prudentemente se antecipou ao problema e inventou o espumador de latão. Inscrito na base: 'Toda a espuma, nada da tristeza de talvez um dia precisar de espuma e não tê-la'." />
-    <part Name="ChargeSink" NameForStatus="FoamSystems" />
+    <part Name="ChargeSink" NameForStatus="EspumaSistemas" />
   </object>
   <object Name="Gas Burner" Load="Merge">
     <part Name="Render" DisplayName="queimador a gás" />
     <part Name="Description" Short="O gás é empurrado por uma mangueira e inflamado em chama. O orvalho dá textura às farpas da mangueira." />
-    <part Name="ChargeSink" NameForStatus="PilotLight" />
+    <part Name="ChargeSink" NameForStatus="ChamaGuia" />
   </object>
   <object Name="Powered Telescope" Load="Merge">
     <part Name="Render" DisplayName="telescópio motorizado" />
-    <part Name="ChargeSink" NameForStatus="ServoMotors" />
+    <part Name="ChargeSink" NameForStatus="ServoMotores" />
   </object>
   <object Name="Rock Tumbler" Load="Merge">
     <part Name="Render" DisplayName="polidor de pedras" />
     <part Name="Description" Short="Borracha reveste a topologia interna de um barril motorizado. Uma chaleira de grão de carbeto de ébano repousa na subcâmara, pronta para abrasar." />
-    <part Name="ItemConvertor" NameForStatus="Tumbling" />
+    <part Name="ItemConvertor" NameForStatus="CambalhoGiro" />
   </object>
   <object Name="Lathe" Load="Merge">
     <part Name="Render" DisplayName="torno" />
     <part Name="Description" Short="Volante e fuso giram para lixar a matéria e presentear o mundo com hélices e coisas redondas. Poeira de metal se acumula no chão abaixo." />
-    <part Name="ChargeSink" NameForStatus="Rotation" />
+    <part Name="ChargeSink" NameForStatus="GiroVolta" />
   </object>
   <object Name="Solar Power Station" Load="Merge">
     <part Name="Render" DisplayName="usina de energia {{W|solar}}" />
     <part Name="Description" Short="Fotovoltaicos estão dispostos em duas lúnulas encaixadas. Giram para o alcance ideal e transferem a energia do sol a um volante em invólucro a vácuo." />
-    <part Name="ChargeSink" NameForStatus="KineticLossManager" />
+    <part Name="ChargeSink" NameForStatus="GestorCinetoPerda" />
     <tag Name="HeroNameTitleDescriptor" Value="Aquecedor,Fototrópico,Fotovoltaico,Abundante,Reabastecedor" />
     <tag Name="HeroNameTitleClientele" Value="eletrodomésticos,baterias,redes elétricas,os esgotados,os ligados,funileiros" />
   </object>
   <object Name="Solar Pumping Station" Load="Merge">
     <part Name="Render" DisplayName="{{c|estação de bombeamento}} {{W|solar}}" />
     <part Name="Description" Short="Raios de sol são captados por fotovoltaicos na fundação em torno de um cilindro de cromo, e o calor é usado para bombear água para canos de dispersão." />
-    <part Name="ChargeSink" NameForStatus="HydraulicLossManager" />
+    <part Name="ChargeSink" NameForStatus="GestorHidroPerda" />
     <tag Name="HeroNameTitleDescriptor" Value="Linfático,Fluente,Reabastecedor,Aquecedor,Fototrópico,Fotovoltaico,Abundante" />
     <tag Name="HeroNameTitleClientele" Value="hidráulica,fluxo,fluido,funileiros" />
   </object>
@@ -373,17 +373,17 @@
   <object Name="Fluxthing" Load="Merge">
     <part Name="Render" DisplayName="medidor de fluxo" />
     <part Name="Description" Short="Quatro acoplamentos flangeados formam uma cruz com um mostrador de gráfico de ondas no centro. Conforme líquidos e gases passam pelos canos, leituras de fluxo aparecem em cadeias de neon." />
-    <part Name="ChargeSink" NameForStatus="FluxCapacitor" />
+    <part Name="ChargeSink" NameForStatus="CapacitorDeFluxo" />
   </object>
   <object Name="Electrothing" Load="Merge">
     <part Name="Render" DisplayName="eletródico" />
     <part Name="Description" Short="Dois bulbos de cobre formam um eclodidor que facilita a corrente por um caminho de gás ionizado. A coisa estala e solta faíscas contra você." />
-    <part Name="ChargeSink" NameForStatus="ArcGenerator" />
+    <part Name="ChargeSink" NameForStatus="GeraArco" />
   </object>
   <object Name="Unicomputer" Load="Merge">
     <part Name="Render" DisplayName="unicomputador" />
     <part Name="Description" Short="Dentro de um chassi de metal, glifos âmbar cavalgam as linhas de varredura pintadas por um raio catódico. Teclas de tronco de cone estão dispostas em silenciosas fileiras." />
-    <part Name="ChargeSink" NameForStatus="Processor" />
+    <part Name="ChargeSink" NameForStatus="CalcuCerne" />
   </object>
   <object Name="Liquid-Cooled Unicomputer" Load="Merge">
     <part Name="Render" DisplayName="unicomputador refrigerado a líquido" />
@@ -391,17 +391,17 @@
   <object Name="Loudspeaker" Load="Merge">
     <part Name="Render" DisplayName="alto-falante" />
     <part Name="Description" Short="Entranhas magnetizadas digerem sinais elétricos e arrotam a forma de onda, enquanto um diafragma sopra poeira sobre uma grade de latão." />
-    <part Name="ChargeSink" NameForStatus="Speaker" />
+    <part Name="ChargeSink" NameForStatus="AltoFalador" />
   </object>
   <object Name="Glass Furnace" Load="Merge">
     <part Name="Render" DisplayName="forno de vidro" />
     <part Name="Description" Short="Barrilha e calcário escorrem por uma série de cadinhos e canais quentes rumo à manta de lote, onde o vidro é então recolhido e refinado." />
-    <part Name="ChargeSink" NameForStatus="Smelting" />
+    <part Name="ChargeSink" NameForStatus="FundiForno" />
   </object>
   <object Name="Wire Extruder" Load="Merge">
     <part Name="Render" DisplayName="extrusora de arame" />
     <part Name="Description" Short="Um fuso de aço cintilante é espiralado de sulcos para extrair arame de pepitas brutas e lingotes." />
-    <part Name="ItemConvertor" NameForStatus="Extrusion" />
+    <part Name="ItemConvertor" NameForStatus="ExtruSaída" />
   </object>
   <object Name="Broadcast Power Station" Load="Merge">
     <part Name="Render" DisplayName="estação de energia por transmissão" />
@@ -428,14 +428,14 @@
   <object Name="Glass Printer" Load="Merge">
     <part Name="Render" DisplayName="impressora de vidro" />
     <part Name="Description" Short="Atrás do painel de uma moldura bronzeada estão os instrumentos programáveis da vidraria: fogão e maçarico para o trabalho a quente, lubrificador e roda para o trabalho a frio." />
-    <part Name="ChargeSink" NameForStatus="GlassFabrication" />
+    <part Name="ChargeSink" NameForStatus="VidroFábrica" />
   </object>
   <object Name="Regen Tank" Load="Merge">
     <part Name="Render" DisplayName="tanque de regeneração" />
     <part Name="Description" Short="Paredes de tetraxenonovidro e gel convalescente recriam as condições do âmnio, onde embriões de répteis, aves e mamíferos são nutridos até a vida plena." />
-    <part Name="Enclosing" NameForStatus="FluidCirculation" />
-    <part Name="RegenTank" NameForStatus="RegenerationSystems" />
-    <part Name="TemperatureAdjuster" NameForStatus="TemperatureControl" />
+    <part Name="Enclosing" NameForStatus="CiclaFluido" />
+    <part Name="RegenTank" NameForStatus="RegeneraSistemas" />
+    <part Name="TemperatureAdjuster" NameForStatus="TermoControle" />
     <tag Name="HeroNameTitleDescriptor" Value="Terapêutico,Curador,Restaurador,Milagroso" />
     <tag Name="HeroNameTitleClientele" Value="os Cansados,os Exaustos,os Feridos" />
     <tag Name="QuestableVerb" Value="entrar em" />
@@ -443,7 +443,7 @@
   <object Name="Psiamp Sarcophagus" Load="Merge">
     <part Name="Render" DisplayName="sarcófago psiônico" />
     <part Name="Description" Short="É trabalhado em calcário de outro mundo. A pedra foi extraída de um mundo à deriva que gira em torno de uma estrela sombria, cuja fraca luminescência não alvejou a matéria do vazio do coral da rocha. Agora isola seu adormecido dos raios da materialidade e os conduz ao éter psíquico." />
-    <part Name="Enclosing" NameForStatus="PsiAmp" />
+    <part Name="Enclosing" NameForStatus="PsiAmpli" />
     <tag Name="QuestableVerb" Value="entrar em" />
   </object>
   <object Name="Base Ring Gate" Load="Merge">
@@ -494,15 +494,15 @@
   <object Name="Solar Condenser" Load="Merge">
     <part Name="Render" DisplayName="condensador solar" />
     <part Name="Description" Short="Flanges de cromo maximizam a área de superfície para que o ar evaporado volte a assentar como orvalho destilado." />
-    <part Name="TemperatureAdjuster" NameForStatus="CoolingSystem" />
-    <part Name="LiquidProducer" NameForStatus="CollectionSystem" />
+    <part Name="TemperatureAdjuster" NameForStatus="ResfriaTudo" />
+    <part Name="LiquidProducer" NameForStatus="ColetaTudo" />
     <tag Name="HeroNameTitleDescriptor" Value="Aquoso,Condensador,Orvalhado,Hidratador,Irrigador,Úmido" />
     <tag Name="HeroNameTitleClientele" Value="os Dessecados,os Secos,os Salgados,os Sedentos" />
   </object>
   <object Name="GritGateChromeBeacon" Load="Merge">
     <part Name="Render" DisplayName="retransmissor de sinal de cromezinho" />
     <part Name="Description" Short="Ondas senoidais que se quebram na lúnula de vidro codificam as primitivas comportamentais dos filhos mecânicos do enclave. O campo de elétrons as suga pela antena e para o éter." />
-    <part Name="ZoneAdjust" NoAdjustSpecFailureDescription="PrecisaDeModeloDeSinal" NameForStatus="SignalGenerator" />
+    <part Name="ZoneAdjust" NoAdjustSpecFailureDescription="PrecisaDeModeloDeSinal" NameForStatus="GeraSinal" />
   </object>
   <object Name="Reclamation Cist" Load="Merge">
     <part Name="Render" DisplayName="{{r|cista de recuperação}}" />
@@ -529,7 +529,7 @@
   <object Name="NormCore" Load="Merge">
     <part Name="Render" DisplayName="núcleo de normalidade" />
     <part Name="Description" Short="Coletores de diamante pressurizam o quartzo em sua forma Ω, cristalizando o espaço-tempo ao longo das linhas de ley na região local. Gotas de condensado de normalidade no duto refratam a luz para uma dimensão interior." />
-    <part Name="DeploymentMaintainer" NameForStatus="FieldProjector" />
+    <part Name="DeploymentMaintainer" NameForStatus="CampoProjetor" />
   </object>
   <object Name="NormCore1" Load="Merge">
     <part Name="Render" DisplayName="núcleo de normalidade mk I" />
@@ -633,13 +633,13 @@
   <object Name="Bedger" Load="Merge">
     <part Name="Render" DisplayName="texugo-cama" />
     <part Name="Description" Short="Historiadores do lazer dividem todas as épocas nestas três eras: o período antes de as criaturas ursinas evoluírem ou de as civilizações surgirem para admirá-las, o período entre a proeminência ursina e a capacidade de uma civilização de fabricar divãs à sua semelhança, e daí o período até a queda da civilização." />
-    <part Name="Bed" NameForStatus="OrthopedicAdaptations" />
+    <part Name="Bed" NameForStatus="OrtoAdaptações" />
     <tag Name="HeroNameTitleDescriptor" Value="Macio,Aconchegante,Peludinho,Quentinho,Adorável" />
   </object>
   <object Name="Hyperbiotic Bed" Load="Merge">
     <part Name="Render" DisplayName="cama hiperbiótica" />
     <part Name="Description" Short="Microrreatores ocultos chocam partículas, geram calor e alimentam o aparato maquínico biótico que rejuvenesce o adormecido exausto." />
-    <part Name="Bed" NameForStatus="HyperbioticSystems" />
+    <part Name="Bed" NameForStatus="HiperBiosSistemas" />
     <tag Name="HeroNameTitleDescriptor" Value="Terapêutico,Curador,Restaurador,Milagroso" />
     <tag Name="HeroNameTitleClientele" Value="os Exaustos,os Cansados,os Feridos" />
   </object>
@@ -702,32 +702,32 @@
   <object Name="Ergomax Chair" Load="Merge">
     <part Name="Render" DisplayName="cadeira ergonômica" />
     <part Name="Description" Short="Plástico branco como alvejante de sal foi contornado à postura para a ruminação ideal." />
-    <part Name="Chair" NameForStatus="ErgonomicSystems" />
+    <part Name="Chair" NameForStatus="ErgoSistemas" />
     <tag Name="HeroNameTitleDescriptor" Value="Diligente,Ergonômica,Produtiva,De Rolar Suave,De Encosto Reto,Confortável,Flexível,Responsiva" />
   </object>
   <object Name="Chairbear" Load="Merge">
     <part Name="Render" DisplayName="urso-cadeira" />
     <part Name="Description" Short="Historiadores do lazer dividem todas as épocas nestas três eras: o período antes de as criaturas ursinas evoluírem ou de as civilizações surgirem para admirá-las, o período entre a proeminência ursina e a capacidade de uma civilização de fabricar divãs à sua semelhança, e daí o período até a queda da civilização." />
-    <part Name="Chair" NameForStatus="ErgonomicAdaptations" />
+    <part Name="Chair" NameForStatus="ErgoAdaptações" />
     <tag Name="HeroNameTitleDescriptor" Value="Luxuosa,Decadente,Confortável,Reclinada,Preguiçosa,Sibarita,Macia,Voluptuosa,Epicurista" />
   </object>
   <object Name="Torture Chair" Load="Merge">
     <part Name="Render" DisplayName="cadeira de tortura" />
     <part Name="Description" Short="Em seu novo contexto, a cadeira péptica ameaça. Sangue seco pinta o assento de plástico, e seus cateteres se desfiam como um nó de vermes." />
-    <part Name="Chair" NameForStatus="EnhancedInterrogationSystems" />
+    <part Name="Chair" NameForStatus="SuperInterrogatório" />
     <tag Name="HeroNameTitleDescriptor" Value="Agonizador,Atroz,Sangrador,Açougueiro,Cruel,Destruidor,Exsanguinador,Empalador,Perfurador" />
     <tag Name="HeroNameTitleClientele" Value="Inquisidores,Interrogadores,Sádicos,os Cruéis,os Penitentes,Torturadores" />
   </object>
   <object Name="Hyperbiotic Chair" Load="Merge">
     <part Name="Render" DisplayName="cadeira hiperbiótica" />
     <part Name="Description" Short="Microrreatores ocultos chocam partículas, geram calor e alimentam o aparato maquínico biótico que devolve a vida ao reclinado ferido." />
-    <part Name="Chair" NameForStatus="HyperbioticSystems" />
+    <part Name="Chair" NameForStatus="HiperBiosSistemas" />
     <tag Name="HeroNameTitleDescriptor" Value="Cuidador,Ajustável,Ortótico,Terapêutico,Curador,Restaurador" />
   </object>
   <object Name="Gravchair" Load="Merge">
     <part Name="Render" DisplayName="cadeira {{K|grav}}" />
     <part Name="Description" Short="Plástico alisado num torno de calor foi amassado num desenho que evoca a intuição de um Devorador de como uma esfera perfeita deforma o espaço-tempo em torno de si." />
-    <part Name="Chair" NameForStatus="ContragravSystems" />
+    <part Name="Chair" NameForStatus="ContraPeso" />
     <tag Name="HeroNameTitleDescriptor" Value="Luxuosa,Decadente,Confortável,Preguiçosa,Sibarita,Macia,Voluptuosa,Epicurista,Cinética" />
   </object>
   <object Name="Ornate Chair" Load="Merge">
@@ -745,9 +745,9 @@
     <tag Name="HeroNameTitleDescriptor" Value="Confortável,Tranquila,Humilde,Idiossincrática,Torta,Encaroçada,De Retalhos,Felpuda,Esquisita" />
   </object>
   <object Name="Starmchair" Load="Merge">
-    <part Name="Render" DisplayName="starmchair" />
+    <part Name="Render" DisplayName="poltrestrela" />
     <part Name="Description" Short="Braços de estrela-do-mar são recheados de matéria vegetal, enrijecidos e fixados em torno de um disco côncavo, na forma perfeita de uma almofada de chão para bípedes. O braço axial mantém o pescoço reto e ereto, e um prado de espinhos inferiores administra uma sutil perfuração terapêutica." />
-    <part Name="Chair" NameForStatus="ErgonomicAdaptations" />
+    <part Name="Chair" NameForStatus="ErgoAdaptações" />
     <tag Name="HeroNameTitleDescriptor" Value="Luxuosa,Decadente,Confortável,Reclinada,Preguiçosa,Sibarita,Macia,Voluptuosa,Epicurista" />
   </object>
   <object Name="Sofa" Load="Merge">
@@ -1155,7 +1155,7 @@
   <object Name="Bubblething" Load="Merge">
     <part Name="Render" DisplayName="espumador de latão" />
     <part Name="Description" Short="Durante a empreitada da invenção, às vezes é preciso usar uma espuma cinza sem forma. Ou, pelo menos, talvez seja preciso um dia, e assim algum funileiro prudentemente se antecipou ao problema e inventou o espumador de latão. Inscrito na base: 'Toda a espuma, nada da tristeza de talvez um dia precisar de espuma e não tê-la'." />
-    <part Name="ChargeSink" NameForStatus="FoamSystems" />
+    <part Name="ChargeSink" NameForStatus="EspumaSistemas" />
   </object>
   <object Name="Telescope" Load="Merge">
     <part Name="Render" DisplayName="telescópio" />

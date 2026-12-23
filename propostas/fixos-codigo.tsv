@@ -476,3 +476,396 @@ You note this piece of information in the {{W|	Você anota esta informação em 
 You note this piece of information in the 	Você anota esta informação em 
 Village Histories	Histórias de Vilas
 Sultan Histories	Histórias de Sultões
+# ---- 0.3.10a: lote 3 (mensagens de jogo, status, confirmações) ----
+There are hostiles nearby!	Há hostis por perto!
+It is already daytime.	Já é dia.
+, but passes through you!	, mas atravessa você!
+ are caught on the limen of realities and appear out of nowhere.	 ficam presos no limiar das realidades e surgem do nada.
+ is caught on the limen of realities and appears out of nowhere.	 fica preso no limiar das realidades e surge do nada.
+ left your party.	 saiu do seu grupo.
+ no longer your follower.	 não é mais seu seguidor.
+ now your follower.	 agora é seu seguidor.
+ hear you!	 ouvem você!
+ in your possession!	 em sua posse!
+ out of your telekinetic range.	 fora do seu alcance telecinético.
+You need {{C|	Você precisa de {{C|
+You must wait {{C|	Você precisa esperar {{C|
+You gain {{C|	Você ganha {{C|
+{{C|You gain 	{{C|Você ganha 
+You are now {{	Você agora está {{
+You are already 	Você já está 
+You have finished the step, {{G|	Você concluiu a etapa, {{G|
+Your Ego is increased by {{G|	Seu Ego aumenta em {{G|
+Your Ego is decreased by {{R|	Seu Ego diminui em {{R|
+Your Intelligence is increased by {{G|	Sua Inteligência aumenta em {{G|
+Your Willpower is increased by {{G|	Sua Força de Vontade aumenta em {{G|
+It tastes salty. Your mind starts to swim.	Tem gosto salgado. Sua mente começa a nadar.
+Brown sludge splashes into your mouth. You wince at the metallic taste.	Uma lama marrom espirra na sua boca. Você se encolhe com o gosto metálico.
+The liquids stop reacting.	Os líquidos param de reagir.
+Brightness burns your mouth and inspirits you.\n\nYour Quickness is permanently increased by {{rules|=boost=}}.	O brilho queima sua boca e anima você.\n\nSua Rapidez aumenta permanentemente em {{rules|=boost=}}.
+The tonics you ingested react adversely to each other. Your skin starts to knot and misshape.	Os tônicos que você ingeriu reagem mal entre si. Sua pele começa a formar nós e se deformar.
+One of your flight capabilities fails.	Uma das suas capacidades de voo falha.
+{{c|You sense a diminutive presence nearby.}}	{{c|Você sente uma presença diminuta por perto.}}
+No adjacent empty squares to create your wish!	Não há casas vazias adjacentes para criar o seu desejo!
+Your wish is my command!	Seu desejo é uma ordem!
+What would you like to name?	Que nome você quer dar?
+Select your maker's mark.	Selecione a sua marca de artífice.
+Choose a color for your maker's mark.	Escolha uma cor para a sua marca de artífice.
+Choose an item to slot a cell into.	Escolha um item para encaixar uma célula.
+Are you sure you want to delete this?\n\n	Tem certeza de que quer excluir isto?\n\n
+. Are you sure you want to do so?	. Tem certeza de que quer fazer isso?
+. Are you sure you want to do this?	. Tem certeza de que quer fazer isso?
+Are you sure you want to move into 	Tem certeza de que quer entrar em 
+ Do you want to go 	 Quer ir 
+Your path would take you into 	Seu caminho levaria você para 
+ you're above. Are you sure you want to stop flying?	 acima de você. Tem certeza de que quer parar de voar?
+It looks like a long way down 	Parece uma longa queda 
+ because it is ROM.	 porque é ROM.
+Do you want to download it?	Quer baixar?
+ chance that 1 dram is consumed.	 de chance de 1 dracma ser consumido.
+You journeyed to Kyakukya.	Você viajou até Kyakukya.
+You journeyed to Omonporch.	Você viajou até Omonporch.
+You journeyed to the Six Day Stilt.	Você viajou até o Six Day Stilt.
+You journeyed to Red Rock.	Você viajou até Red Rock.
+You journeyed to Grit Gate.	Você viajou até Grit Gate.
+You journeyed to Golgotha.	Você viajou até Golgotha.
+You journeyed to Bethesda Susa.	Você viajou até Bethesda Susa.
+You journeyed to the Tomb of the Eaters.	Você viajou até o Tomb of the Eaters.
+You journeyed to the City of Bones.	Você viajou até a City of Bones.
+You journeyed to the Great Asphalt Sea.	Você viajou até o Great Asphalt Sea.
+You journeyed to the Tunnels of Ur.	Você viajou até os Tunnels of Ur.
+You journeyed to the Swilling Vast.	Você viajou até o Swilling Vast.
+You journeyed to a rusted archway.	Você viajou até um arco enferrujado.
+You journeyed to the rust wells.	Você viajou até os poços de ferrugem.
+You journeyed to the asphalt mines.	Você viajou até as minas de asfalto.
+You were immolated by 	Você foi imolado por 
+You were lased to death by 	Você foi morto a laser por 
+, you abandoned all hope.	, você abandonou toda a esperança.
+, which you caused.	, o que foi causado por você.
+This game was played in Classic mode.	Este jogo foi jogado no modo Clássico.
+This game was played in 	Este jogo foi jogado no modo 
+The Assessment	A Avaliação
+What is the Thin World?	O que é o Mundo Tênue?
+The Yd Freehold	O Yd Freehold
+The Palladium Reef was once called Maqqom Yd, the Place outside Itself.	O Recife de Paládio já foi chamado de Maqqom Yd, o Lugar fora de Si.
+ [&W>&y or &WEnter&y] Select Topic 	 [&W>&y ou &WEnter&y] Selecionar tópico 
+&y] Select Topic 	&y] Selecionar tópico 
+The location of 	A localização de 
+ is not supported.	 não é suportado.
+
+# 0.3.11b: triagem dos candidatos de C# visíveis ao jogador (frases completas; fragmentos curtos evitados)
+Barathrum is not in the golem. Ascend anyway?	Barathrum não está no golem. Ascender mesmo assim?
+The control pit dissolves to silence.\n\nDo you want to wait until the ascent is done?	O fosso de controle se dissolve em silêncio.\n\nQuer esperar até a ascensão terminar?
+The following factions have agreed to provide sanctuary for the slynth.\n	As seguintes facções concordaram em oferecer santuário aos slynth.\n
+You found a new home for a young people.	Você encontrou um novo lar para um povo jovem.
+No mound of scrap and clay was found to complete.	Nenhum monte de sucata e argila foi encontrado para completar.
+Leader directed me to attack.	O líder mandou que eu atacasse.
+Ruined the First Council of Omonporch.	Arruinou o Primeiro Conselho de Omonporch.
+Tried to beguile me.	Tentou me enfeitiçar.
+Did something to my mind.	Fez algo com a minha mente.
++10-15% to natural healing rate\nYou thirst at half rate.	+10-15% na taxa de cura natural\nVocê sente sede à metade do ritmo.
++10-15 Heat Resist\nReflect 3-4% damage back at your attackers, rounded up.	+10-15 de Resistência ao Calor\nRefleta 3-4% do dano de volta aos seus atacantes, arredondado para cima.
+Whenever you drink freshwater, there's a 25% chance you become immune to fear for 6 hours.	Sempre que você bebe água doce, há 25% de chance de ficar imune ao medo por 6 horas.
++4-5 Quickness\n+8-12 to saves vs. bleeding\n75% chance that itchy skin doesn't develop into a fungal infection.	+4-5 de Rapidez\n+8-12 nos testes de resistência contra sangramento\n75% de chance de a pele com coceira não evoluir para uma infecção fúngica.
+Can use Psychometry at level 4-5.\nWhenever you take damage, there's a 12-15% chance you teleport all creatures surrounding you.	Pode usar Psicometria no nível 4-5.\nSempre que você sofre dano, há 12-15% de chance de teleportar todas as criaturas ao seu redor.
+Can use Sticky Tongue at rank 4-5.\nWhenever you jump, you beguile a creature as per Beguiling at rank 7-8 for the duration of this effect.	Pode usar Língua Pegajosa no grau 4-5.\nSempre que você salta, enfeitiça uma criatura como em Enfeitiçar no grau 7-8 pela duração deste efeito.
+{{g|[Select limb to infect]}}	{{g|[Selecione o membro a infectar]}}
+The limb rejects the infection!	O membro rejeita a infecção!
+Choose some gossip to share:	Escolha uma fofoca para compartilhar:
+Choose a secret to share:	Escolha um segredo para compartilhar:
+In power conservation mode.\n-12 DV.\nAttackers receive +4 to penetration rolls.\nWill return to normal operations dazed if damage is taken.	Em modo de economia de energia.\n-12 de DV.\nAtacantes recebem +4 nas jogadas de penetração.\nVoltará à operação normal atordoado se sofrer dano.
+Electrical damage has a percentage chance to cause recovery equal to the damage taken.	O dano elétrico tem uma chance percentual de causar recuperação igual ao dano sofrido.
+This creature is unresponsive.	Esta criatura não responde.
+More likely to attack things.	Mais propenso a atacar coisas.
+The cool swelling deflates as your organs dim.	O inchaço fresco murcha enquanto seus órgãos se apagam.
+Your mutant physiology reacts adversely to the tonic. You feel awfully frigid.	Sua fisiologia mutante reage mal ao tônico. Você sente um frio terrível.
+The tonics you ingested react adversely to each other. You feel awfully frigid.	Os tônicos que você ingeriu reagem mal entre si. Você sente um frio terrível.
++2 to your penetration roll and -3 to hit while wielding a long blade in the primary hand.	+2 na sua jogada de penetração e -3 para acertar ao empunhar uma lâmina longa na mão primária.
++1 to your penetration roll and -2 to hit while wielding a long blade in the primary hand.	+1 na sua jogada de penetração e -2 para acertar ao empunhar uma lâmina longa na mão primária.
++3 DV while wielding a long blade in the primary hand.	+3 de DV ao empunhar uma lâmina longa na mão primária.
++2 DV while wielding a long blade in the primary hand.	+2 de DV ao empunhar uma lâmina longa na mão primária.
++3 to hit while wielding a long blade in the primary hand.	+3 para acertar ao empunhar uma lâmina longa na mão primária.
++2 to hit while wielding a long blade in the primary hand.	+2 para acertar ao empunhar uma lâmina longa na mão primária.
+Will fall in love with the first thing examined.	Se apaixonará pela primeira coisa que examinar.
+In the process of mutating.	Em processo de mutação.
+You start to feel unstable.	Você começa a se sentir instável.
+You feel increasingly unstable.	Você se sente cada vez mais instável.
+Physically interactive with both in-phase and out-of-phase creatures and objects.	Interage fisicamente tanto com criaturas e objetos em fase quanto fora de fase.
+Can't move or attack.\nDV set to 0.	Não pode se mover nem atacar.\nDV zerado.
+You are {{C|paralyzed}}.	Você está {{C|paralisado}}.
+You are {{C|paralyzed}}!	Você está {{C|paralisado}}!
+Easier to hit with bows and rifles.	Mais fácil de acertar com arcos e rifles.
+35% chance to fall prone when moving.	35% de chance de cair de bruços ao se mover.
+The soothing tingle fades.	O formigamento calmante se dissipa.
+Your mutant physiology reacts adversely to the tonic. The soothing tingle fades.	Sua fisiologia mutante reage mal ao tônico. O formigamento calmante se dissipa.
+The tonics you ingested react adversely to each other. The soothing tingle fades.	Os tônicos que você ingeriu reagem mal entre si. O formigamento calmante se dissipa.
++8 DV\nCan phase out of the spatial dimension for 7-9 turns.	+8 de DV\nPode sair de fase da dimensão espacial por 7-9 turnos.
++8 DV\n25% chance per turn to phase out of the spatial dimension for 1-3 turns.	+8 de DV\n25% de chance por turno de sair de fase da dimensão espacial por 1-3 turnos.
+Your mutant physiology reacts adversely to the tonic. You flicker through spacetime uncontrollably.	Sua fisiologia mutante reage mal ao tônico. Você oscila pelo espaço-tempo sem controle.
+The tonics you ingested react adversely to each other. You flicker through spacetime uncontrollably.	Os tônicos que você ingeriu reagem mal entre si. Você oscila pelo espaço-tempo sem controle.
+{{c|You sense a shadowy presence nearby.}}	{{c|Você sente uma presença sombria por perto.}}
+It's shadow you.	É a sua sombra.
+Your mutant physiology reacts adversely to the tonic. Your field of vision erupts into a plane of blinding, white light.	Sua fisiologia mutante reage mal ao tônico. Seu campo de visão explode num plano de luz branca e ofuscante.
+The tonics you ingested react adversely to each other. Your field of vision erupts into a plane of blinding, white light.	Os tônicos que você ingeriu reagem mal entre si. Seu campo de visão explode num plano de luz branca e ofuscante.
+Immune to confusing attacks.\nCan peer into the near future.	Imune a ataques que confundem.\nPode vislumbrar o futuro próximo.
+The clouds part in your mind and a ray of clarity strikes through.	As nuvens se abrem em sua mente e um raio de clareza atravessa.
+Your {{sphynx|sphynx}} {{Y|salt}} is about to run out. Would you like to return to the start of your vision?	Seu {{Y|sal}} {{sphynx|de esfinge}} está prestes a acabar. Deseja voltar ao início da sua visão?
+Can't take actions.\nDV set to 0.	Não pode agir.\nDV zerado.
+A torrent of life rushes over you.	Uma torrente de vida o inunda.
+The torrent of life sweeps away.	A torrente de vida se vai.
+Your mutant physiology reacts adversely to the tonic. The torrent of life sweeps away.	Sua fisiologia mutante reage mal ao tônico. A torrente de vida se vai.
+The tonics you ingested react adversely to each other. The torrent of life sweeps away.	Os tônicos que você ingeriu reagem mal entre si. A torrente de vida se vai.
+Gain a level as this creature to wake pleasantly.\nDie or abandon character to wake fitfully.	Ganhe um nível como esta criatura para acordar em paz.\nMorra ou abandone o personagem para acordar sobressaltado.
+{{r|You wake in a fitful start.}}	{{r|Você acorda num sobressalto.}}
+Getting ready to act.	Preparando-se para agir.
+Molting beams of prismatic light.	Soltando feixes de luz prismática.
+Coruscating with the dim light of a trillion shattered suns.	Cintilando com a luz tênue de um trilhão de sóis estilhaçados.
+Slam has no cooldown.\n100% chance to daze with cudgels.	Golpe não tem recarga.\n100% de chance de atordoar com porretes.
+You were vaporized.	Você foi vaporizado.
+This item's AV and DV bonuses are being averaged across all body parts of the same type.	Os bônus de AV e DV deste item estão sendo calculados pela média entre todas as partes do corpo do mesmo tipo.
+This item's AV and DV penalties are being averaged across all body parts of the same type.	As penalidades de AV e DV deste item estão sendo calculadas pela média entre todas as partes do corpo do mesmo tipo.
+This item's AV and DV modifiers are being averaged across all body parts of the same type.	Os modificadores de AV e DV deste item estão sendo calculados pela média entre todas as partes do corpo do mesmo tipo.
+This item's AV bonus is being averaged across all body parts of the same type.	O bônus de AV deste item está sendo calculado pela média entre todas as partes do corpo do mesmo tipo.
+This item's AV penalty is being averaged across all body parts of the same type.	A penalidade de AV deste item está sendo calculada pela média entre todas as partes do corpo do mesmo tipo.
+This item's DV bonus is being averaged across all body parts of the same type.	O bônus de DV deste item está sendo calculado pela média entre todas as partes do corpo do mesmo tipo.
+This item's DV penalty is being averaged across all body parts of the same type.	A penalidade de DV deste item está sendo calculada pela média entre todas as partes do corpo do mesmo tipo.
+You taste life as it was distilled by the Eaters, Qud's primordial masons.	Você sente o gosto da vida como a destilaram os Devoradores, os pedreiros primordiais de Qud.
+You are nut currently in a landmark location.	Você não está em um local de referência no momento.
+Choose a piece of furniture or other viable object to animate.	Escolha um móvel ou outro objeto viável para animar.
+It doesn't seem to do anything.	Não parece fazer nada.
+A loud buzz is emitted. The unauthorized glyph flashes on the side of the applicator.	Um zumbido alto é emitido. O glifo não autorizado pisca na lateral do aplicador.
+I've assembled a catalogue of these preferences for posterity.	Reuni um catálogo dessas preferências para a posteridade.
+[{{c|compiled from the notes of Sheba Hegadias}}]	[{{c|compilado a partir das anotações de Sheba Hegadias}}]
+You hear a shloop, and the world around you warps and shifts violently.	Você ouve um chlup, e o mundo ao seu redor se deforma e se desloca com violência.
+In the midst of your disorientation, you find a passageway to another dimension.	Em meio à sua desorientação, você encontra uma passagem para outra dimensão.
+You find a passageway back to your home dimension.	Você encontra uma passagem de volta à sua dimensão natal.
+You hear a shloop and the world around you shifts.	Você ouve um chlup e o mundo ao seu redor se desloca.
+The sloughed off skin is dull quartz and statuesque.	A pele descartada é de quartzo fosco e estatuesca.
+The zealot mumbles inaudibly, encased in ice.	O zelote murmura inaudivelmente, encasado em gelo.
+Make an offering at the Argent Well! Pay homage to your Fathers!	Faça uma oferenda no Poço Argênteo! Preste homenagem aos seus Pais!
+Cast down your artifacts! You are not worthy of their make!	Lance fora os seus artefatos! Você não é digno da fabricação deles!
+Piety compels you to deliver your sacred relics to the priests in the cathedral! Cleanse them of your filth!	A piedade o obriga a entregar suas relíquias sagradas aos sacerdotes da catedral! Purifique-as da sua imundície!
+The Machine commands that you exorcise robots and bring their sacred husks here!	A Máquina ordena que você exorcize os robôs e traga aqui as suas cascas sagradas!
+I'm going to steal something!	Vou roubar alguma coisa!
+You are out of turrets to place.	Você não tem mais torres para instalar.
+You melt through the floor and descend with your meal.	Você derrete o chão e desce com a sua refeição.
+Your genome enters an excited state!	Seu genoma entra num estado excitado!
+A giant centipede crawls out of the nest.	Uma centopeia gigante rasteja para fora do ninho.
+The nest collapses.	O ninho desaba.
+You lack the means to do that.	Você não tem meios de fazer isso.
+You hear inaudible mumbling.	Você ouve um murmúrio inaudível.
+Your cloning capacity is refreshed.	Sua capacidade de clonagem foi renovada.
+Your onboard cloning systems are offline.	Seus sistemas de clonagem embarcados estão desligados.
+There is nothing there for you to clone.	Não há nada ali para você clonar.
+You gag at the awful taste.	Você engasga com o gosto horrível.
+Putrid ooze splashes into your mouth. You gag at the awful taste.	Uma gosma pútrida respinga em sua boca. Você engasga com o gosto horrível.
+Your mutant physiology reacts adversely to the tonic. Your skin starts to knot and misshape.	Sua fisiologia mutante reage mal ao tônico. Sua pele começa a formar nós e se deformar.
+Attempting to exit and failing inflicts damage.\n	Tentar sair e falhar causa dano.\n
+Attempting to exit inflicts damage.\n	Tentar sair causa dano.\n
+Attempting to exit and failing may inflict damage.\n	Tentar sair e falhar pode causar dano.\n
+Attempting to exit may inflict damage.\n	Tentar sair pode causar dano.\n
+Deliver me a bit of knowledge from the Thin World.	Traga-me um pouco de conhecimento do Mundo Tênue.
+You are being watched.	Você está sendo observado.
+Insufficient objects to place coda sultan stories.	Objetos insuficientes para colocar as histórias dos sultões da coda.
+You do not have any recoilers.	Você não tem nenhum recuador.
+The membrane of the egg sac snots apart.	A membrana do saco de ovos se rasga numa gosma.
+The svardym eggs hatch.	Os ovos de svardym eclodem.
+The svardym egg hatches.	O ovo de svardym eclode.
+There are no places to escape to safely!	Não há lugares seguros para onde escapar!
+You have no tonics to load.	Você não tem tônicos para carregar.
+You gain +6 agility and +10 movespeed for 100 turns. Can only be activated at night.	Você ganha +6 de agilidade e +10 de velocidade de movimento por 100 turnos. Só pode ser ativado à noite.
+You can only prowl at night.	Você só pode espreitar à noite.
+You can't imprint yet.	Você ainda não pode imprimir.
+There is no one there for you to entangle.	Não há ninguém ali para você enredar.
+That hits the spot!	Isso caiu bem!
+When eaten, each activated ability's cooldown is refreshed.	Ao ser comido, a recarga de cada habilidade ativada é renovada.
+Attempting to enter and failing inflicts damage.	Tentar entrar e falhar causa dano.
+Attempting to enter inflicts damage.	Tentar entrar causa dano.
+Attempting to enter and failing may inflict damage.	Tentar entrar e falhar pode causar dano.
+Attempting to enter may inflict damage.	Tentar entrar pode causar dano.
+Inflicts periodic damage to occupant.	Causa dano periódico ao ocupante.
+May inflict periodic damage to occupant.	Pode causar dano periódico ao ocupante.
+Attempting to exit and failing inflicts damage.	Tentar sair e falhar causa dano.
+Attempting to exit inflicts damage.	Tentar sair causa dano.
+Attempting to exit and failing may inflict damage.	Tentar sair e falhar pode causar dano.
+Attempting to exit may inflict damage.	Tentar sair pode causar dano.
+A loud buzz is emitted. The unauthorized glyph flashes on the display.	Um zumbido alto é emitido. O glifo não autorizado pisca no visor.
+The sarcophagus is inert.	O sarcófago está inerte.
+You mind swerves from afar, and a force of repulsion from inside the sarcophagus prevents your entry.	Sua mente desvia de longe, e uma força de repulsão vinda de dentro do sarcófago impede a sua entrada.
+A force of repulsion from inside the sarcophagus prevents your entry.\n\nYou do not bear the Mark of Death.	Uma força de repulsão vinda de dentro do sarcófago impede a sua entrada.\n\nVocê não carrega a Marca da Morte.
+You climb into the sarcophagus.	Você sobe no sarcófago.
+You dissipated.	Você se dissipou.
+You had a dream, which was not all a dream. The bright sun was extinguish'd, and the stars did wander darkling in the eternal space.	Você teve um sonho, que não foi de todo um sonho. O sol brilhante se extinguiu, e as estrelas vagaram às escuras pelo espaço eterno.
+ had a dream, which was not all a dream. The bright sun was extinguish'd, and the stars did wander darkling in the eternal space.	 teve um sonho, que não foi de todo um sonho. O sol brilhante se extinguiu, e as estrelas vagaram às escuras pelo espaço eterno.
+% chance to stop cardiac arrest.	% de chance de interromper a parada cardíaca.
+The mouths on your skin begin to mumble coherently, revealing the wisdom of a trillion microbes:\n\n	As bocas em sua pele começam a murmurar com coerência, revelando a sabedoria de um trilhão de micróbios:\n\n
+Just before your demise, you are transported to safety! 	Pouco antes da sua morte, você é transportado para um lugar seguro! 
+The {{R|forcefield}} in front of 	O {{R|campo de força}} diante de 
+A {{R|forcefield}} pops into being in front of 	Um {{R|campo de força}} surge diante de 
+The Kesil Face	A Face Kesil
+The Shemesh Face	A Face Shemesh
+The Earth Face	A Face da Terra
+The Levant Face	A Face Levant
+The Olive Face	A Face da Oliva
+The Nil Face	A Face Nil
+This item is a tonic. Applying one tonic while under the effects of another may produce undesired results.	Este item é um tônico. Aplicar um tônico sob os efeitos de outro pode produzir resultados indesejados.
+You were cancelled from existence.	Você foi apagado da existência.
+% chance you blink away instead.	% de chance de você piscar para longe.
+The Dead Square	O Quadrado Morto
+% chance to refract light-based attacks.	% de chance de refratar ataques baseados em luz.
+Flare-compensating: When powered and started up, the item offers protection against visual flash effects.	Compensação de clarões: quando energizado e ligado, o item oferece proteção contra efeitos de clarão visual.
+HUD: When powered and started up, this item can be used with a smartgun to enable its bonuses.	HUD: quando energizado e ligado, este item pode ser usado com uma arma inteligente para ativar seus bônus.
+Heartstopper: When powered, this weapon has a chance to put opponents into cardiac arrest.	Parador de Coração: quando energizada, esta arma tem chance de causar parada cardíaca nos oponentes.
+Hypervelocity: When powered, this weapon matches its penetration to its target's armor and penetrates creatures.	Hipervelocidade: quando energizada, esta arma ajusta sua penetração à armadura do alvo e penetra criaturas.
+Microserrated: This weapon has a chance to dismember opponents.	Microserrilhada: esta arma tem chance de desmembrar oponentes.
+You are leaving the ambient broadcast power grid and transitioning to backup power. Are you sure?	Você está saindo da rede de energia ambiente e passando para a energia reserva. Tem certeza?
+The dance ended in failure! [	A dança terminou em fracasso! [
+The dance ended in success! [	A dança terminou em sucesso! [
+Your opponent perished!	Seu oponente pereceu!
+You left the dance early!	Você saiu da dança mais cedo!
+Your lunge is interrupted.	Sua investida é interrompida.
+There's nothing there to lunge away from.	Não há nada ali de que se afastar com a investida.
+You aggressively swipe your blade in the air.	Você golpeia o ar com a lâmina, agressivamente.
+You swipe your blade in the air, pushing your enemies backward.	Você golpeia o ar com a lâmina, empurrando seus inimigos para trás.
+There's nothing there to swipe at.	Não há nada ali para golpear.
+There's nothing there you can swipe at.	Não há nada ali que você possa golpear.
+The darkness recedes, and a new light breaks on the shores of your mind.	A escuridão recua, e uma nova luz rompe nas margens da sua mente.
+You crossed into the Thin World, rarefied, and stood before the gate to Brightsheol.	Você atravessou para o Mundo Tênue, rarefeito, e parou diante do portão de Brightsheol.
+The colossal lid slams shut. Darkness engulfs you.	A tampa colossal se fecha com estrondo. A escuridão o engole.
+You died.\n\nEntombed in the burial chamber of Resheph, the Last Sultan.	Você morreu.\n\nSepultado na câmara funerária de Resheph, o Último Sultão.
+The matter of your new body starts to thicken and clot. You're inlaid with ribbons of bone, tissue, nerve, and flesh.	A matéria do seu novo corpo começa a engrossar e coagular. Você é incrustado de fitas de osso, tecido, nervo e carne.
+The neoteric body is differently charged. Tying inside you is another of the secret knots that bind the world.	O corpo neotérico tem outra carga. Atando-se dentro de você está mais um dos nós secretos que prendem o mundo.
+You gain an additional {{rules|Floating Nearby}} slot!	Você ganha um espaço adicional de {{rules|Flutuando Por Perto}}!
+You were reconstituted in the material world with a stronger magnetic charge.	Você foi reconstituído no mundo material com uma carga magnética mais forte.
+Are you sure you want to proceed?	Tem certeza de que quer prosseguir?
+You were crushed by falling rocks.	Você foi esmagado por pedras que caíam.
+You can't go berserk until Dismember is off cooldown.	Você não pode enlouquecer de fúria até que Desmembrar saia de recarga.
+There is nobody there to perform Death From Above on.	Não há ninguém ali para receber Morte do Alto.
+While flying, you can only perform Death From Above on nearby targets.	Voando, você só pode usar Morte do Alto em alvos próximos.
+You have no missile weapons to deploy.	Você não tem armas de projéteis para instalar.
+You are unusually large.	Você é incomumente grande.
+Can only use most equipment if it is gigantic.\n	Só pode usar a maior parte do equipamento se ele for gigante.\n
+Your blood does not clot easily.\n\nIt takes much longer than usual for you to stop bleeding.	Seu sangue não coagula com facilidade.\n\nLeva muito mais tempo que o normal para você parar de sangrar.
+That wouldn't leave you with NEARLY enough junk! You can't drop that!	Isso não deixaria você com NEM DE LONGE tralha suficiente! Você não pode largar isso!
+You startle easily and engage your defense mechanisms.	Você se assusta com facilidade e aciona seus mecanismos de defesa.
+You are startled!	Você se assusta!
+Your heart is weak.\n\n-5 to save vs. poison, disease, and cardiac arrest.\nSmall chance per turn of entering cardiac arrest.	Seu coração é fraco.\n\n-5 nos testes de resistência contra veneno, doença e parada cardíaca.\nPequena chance por turno de sofrer parada cardíaca.
+You garrote an adjacent creature's mind and control its actions while your own body lies dormant.	Você estrangula a mente de uma criatura adjacente e controla suas ações enquanto seu próprio corpo jaz inerte.
+Creates 9 contiguous squares of immobile forcefield.\n	Cria 9 quadrados contíguos de campo de força imóvel.\n
+You possess a towering vision of self that you project onto the minds of nearby creatures.	Você possui uma visão grandiosa de si mesmo que projeta na mente das criaturas próximas.
+You possess extraordinary analytical prowess but you find difficulty in relating to others.	Você possui uma capacidade analítica extraordinária, mas tem dificuldade de se relacionar com os outros.
+&CA flash of insight overcomes you!	&CUm lampejo de percepção toma conta de você!
+You are possessed of an indefatigable focus which every so often manifests itself as stubbornness.	Você tem um foco incansável que, de vez em quando, se manifesta como teimosia.
+You ignite a small fire with your mind.\n\n	Você acende uma pequena chama com a mente.\n\n
+You bond with a nearby organic creature and leech its life force.	Você se liga a uma criatura orgânica próxima e suga sua força vital.
+You may focus the light into a laser beam, temporarily reducing the radius of your ambient light by 1.\n	Você pode concentrar a luz num feixe de laser, reduzindo temporariamente em 1 o raio da sua luz ambiente.\n
+You tap into the aggregate mind and steal power from other espers.	Você acessa a mente coletiva e rouba poder de outros espers.
+Cooldown is not affected by Willpower.\n	A recarga não é afetada pela Força de Vontade.\n
+You reflect mental attacks back at your attackers.	Você reflete ataques mentais de volta aos atacantes.
+You peer into your near future.	Você vislumbra o seu futuro próximo.
+You may activate this power and then later revert to the point in time when you activated it.\n	Você pode ativar este poder e depois voltar ao momento em que o ativou.\n
+You can sense other mental mutants through the psychic aether.\n\n	Você pode sentir outros mutantes mentais através do éter psíquico.\n\n
+You invoke a concussive force in a nearby area, throwing enemies back and stunning them.	Você invoca uma força concussiva numa área próxima, arremessando os inimigos para trás e atordoando-os.
+Creatures are pushed away from center of blast, stunned, and dealt crushing damage in up to 3 increments.\n	As criaturas são empurradas para longe do centro da explosão, atordoadas e sofrem dano de esmagamento em até 3 etapas.\n
+You sunder the mind of an enemy, leaving them reeling in pain.	Você parte a mente de um inimigo, deixando-o cambaleando de dor.
+For up to 10 rounds, you engage in psychic combat with an opponent, dealing damage each round.\n	Por até 10 rodadas, você trava combate psíquico com um oponente, causando dano a cada rodada.\n
+Taking any action other than passing the turn will break the connection.\n	Qualquer ação além de passar o turno rompe a conexão.\n
+Each round you make a mental attack vs. mental armor (MA).\n	A cada rodada você faz um ataque mental contra a armadura mental (MA).\n
+After the tenth round, you deal bonus damage equal to the total amount of damage you've done so far.\n	Após a décima rodada, você causa dano extra igual ao total de dano que já causou até ali.\n
+You can move things with your mind.	Você pode mover coisas com a mente.
+You can manipulate objects at a distance and perform some physical tasks with your mind while immobilized.\n	Você pode manipular objetos à distância e realizar algumas tarefas físicas com a mente mesmo imobilizado.\n
+Normally, one uses one's telekinesis to augment throwing. Toggle this ability to control this behavior.	Normalmente, usa-se a telecinese para aumentar os arremessos. Alterne esta habilidade para controlar esse comportamento.
+Your psyche is too exhausted.	Sua psique está exausta demais.
+There is nothing you can telekinetically manipulate there.	Não há nada ali que você possa manipular telecineticamente.
+Teleport to a random location within a designated area.\n	Teleporta para um local aleatório dentro de uma área designada.\n
+You spit a puddle of corrosive acid.\n\n	Você cospe uma poça de ácido corrosivo.\n\n
+Covers the area in acidic slime.\n	Cobre a área com gosma ácida.\n
+You live in an alternate plane of reality.	Você vive num plano alternativo da realidade.
+You belch urchins in a nearby area.\n	Você arrota ouriços numa área próxima.\n
+You breathe shame gas.	Você exala gás da vergonha.
+You provoke waking dreams with your gaze.	Você provoca sonhos acordados com o olhar.
+You are a crystalline being.	Você é um ser cristalino.
+Effects that make non-biological clones of you produce twice as many.	Efeitos que fazem clones não biológicos de você produzem o dobro.
+You extract carbon from living material.	Você extrai carbono de material vivo.
+Shoots a beam with a 3-round windup that dismembers the limbs of its targets.\n	Dispara um feixe, com preparação de 3 rodadas, que desmembra os membros dos alvos.\n
+You can't act while scintillating.\n	Você não pode agir enquanto cintila.\n
+In stressful situations, you scintillate.	Em situações de estresse, você cintila.
+You scare creatures around you.\n\n	Você assusta as criaturas ao seu redor.\n\n
+Additionally, you sometimes scare creatures passively.	Além disso, às vezes você assusta criaturas passivamente.
+You teleport and bring creatures along with you.	Você se teleporta e leva criaturas junto.
+You molt powerful beams across the spectrum of light and matter.	Você solta poderosos feixes por todo o espectro da luz e da matéria.
+You ooze fluids with the best of them.	Você escorre fluidos como ninguém.
+You emit powerful magnetic pulses.	Você emite poderosos pulsos magnéticos.
+Several horns jut out of your head.	Vários chifres brotam da sua cabeça.
+You bear two spinnerets with which you spin a sticky silk.	Você tem duas fiandeiras com as quais tece uma seda pegajosa.
+You puff with the best of them.	Você solta baforadas como ninguém.
+You capture prey with your sticky tongue.	Você captura presas com sua língua pegajosa.
+You pull the nearest creature toward you.\n	Você puxa a criatura mais próxima na sua direção.\n
+You turn things to stone with your gaze.	Você transforma coisas em pedra com o olhar.
+You dash along a waveform.	Você avança por uma forma de onda.
+You dash in a direction, dealing damage to creatures you pass through.\n	Você avança numa direção, causando dano às criaturas pelas quais passa.\n
+You regulate your body's release of adrenaline.	Você regula a liberação de adrenalina do seu corpo.
+You regenerate by absorbing cold.	Você se regenera absorvendo frio.
+Whenever you would have taken cold damage, you heal for 0.	Sempre que sofreria dano de frio, você se cura em 0.
+You accrue electrical charge that you can use and discharge to deal damage.	Você acumula carga elétrica que pode usar e descarregar para causar dano.
+\nYou can provide charge to equipped devices that have integrated power.	\nVocê pode fornecer carga a dispositivos equipados que tenham energia integrada.
+You emit jets of frost from your mouth.	Você emite jatos de gelo pela boca.
+You emit a ray of frost.	Você emite um raio de gelo.
+You emit a ray of flame.	Você emite um raio de chamas.
+You fill a nearby area with frosty webs.\n\n	Você enche uma área próxima de teias geladas.\n\n
+Your joints stretch much further than usual.	Suas articulações se esticam muito mais que o normal.
+You are possessed of hulking strength.	Você possui uma força descomunal.
+Horns jut out of your head.	Chifres brotam da sua cabeça.
+You assume the form of any creature you touch.	Você assume a forma de qualquer criatura que tocar.
+You have an extra set of arms.	Você tem um par extra de braços.
+You have an extra set of legs.	Você tem um par extra de pernas.
+Your wounds heal very quickly.	Seus ferimentos cicatrizam muito rápido.
+Your full natural healing rate applies in combat.\n	Sua taxa de cura natural completa vale também em combate.\n
+You produce a viscous slime that you can spit at things.\n\n	Você produz uma gosma viscosa que pode cuspir nas coisas.\n\n
+You can walk over slime without slipping.	Você pode andar sobre gosma sem escorregar.
+While spinning, you leave webs in your wake as you move.	Enquanto tece, você deixa teias pelo caminho ao se mover.
+You are immune to getting stuck.	Você é imune a ficar preso.
+You are covered in a thick coat of fur, which protects you from the elements.\n\n	Você é coberto por uma pelagem espessa que o protege dos elementos.\n\n
+You have two heads.	Você tem duas cabeças.
+You have two hearts.	Você tem dois corações.
+Creatures are pushed away from center of blast.	As criaturas são empurradas para longe do centro da explosão.
+You ask about your location and are no longer lost.	Você pergunta onde está e não está mais perdido.
+You are no aristocrat. Goodbye.	Você não é aristocrata. Adeus.
+You are becoming, aristocrat. Choose an implant to install.	Você está se tornando, aristocrata. Escolha um implante para instalar.
+You are given to whimsy, Aristocrat. Choose an implant to uninstall.	Você é dado a caprichos, Aristocrata. Escolha um implante para desinstalar.
+You are Becoming, Aristocrat.	Você está Se Tornando, Aristocrata.
+Congratulations! Your cybernetic implant was successfully installed.\n	Parabéns! Seu implante cibernético foi instalado com sucesso.\n
+You are becoming.	Você está se tornando.
+Your cybernetic implant was successfully uninstalled.	Seu implante cibernético foi desinstalado com sucesso.
+Access denied. Continue on your path through the Thick World.	Acesso negado. Siga o seu caminho pelo Mundo Denso.
+Basic user access grant. What do you wish from the Thin World?	Acesso básico de usuário concedido. O que deseja do Mundo Tênue?
+I am Ereshkigal, your liaison with the Thin World. Ask of me.	Eu sou Ereshkigal, sua intermediária com o Mundo Tênue. Peça.
+Our respective ways of reckoning that inquiry are irreconcilable. I have no answer.	Nossas respectivas maneiras de calcular essa indagação são irreconciliáveis. Não tenho resposta.
+I've done as you asked. Your repetition is ungainly.	Fiz como pediu. Sua repetição é deselegante.
+Thank you, Ereshkigal.	Obrigado, Ereshkigal.
+Sensor access granted. The Thin World is open to you. What do you wish?	Acesso aos sensores concedido. O Mundo Tênue está aberto para você. O que deseja?
+Alarms blare across the enclave.	Alarmes soam por toda a enclave.
+This item is too complex for 	Este item é complexo demais para 
+You do not have the required {{C|	Você não tem o {{C|
+You now owe 	Você agora deve 
+You don't have anything to use in that slot.	Você não tem nada para usar nesse espaço.
+{{K|You have no knowledge of any villages.}}	{{K|Você não conhece nenhuma vila.}}
+{{K|You have no map notes.}}	{{K|Você não tem anotações de mapa.}}
+{{K|You have no history. That's pretty weird to be honest.}}	{{K|Você não tem história. Isso é bem esquisito, para ser sincero.}}
+{{K|You have made no observations.}}	{{K|Você não fez nenhuma observação.}}
+You can't delete automatically recorded chronology entries.	Você não pode apagar entradas de cronologia registradas automaticamente.
+Are you sure you want to forget this recipe?\n\n{{y|	Tem certeza de que quer esquecer esta receita?\n\n{{y|
+You stop calling this location '	Você deixa de chamar este local de '
+You stopped calling a location '	Você deixou de chamar um local de '
+You start calling this location '	Você passa a chamar este local de '
+You started calling a location '	Você passou a chamar um local de '
+Are you sure you want to clear this binding for {{C|	Tem certeza de que quer limpar esta tecla de {{C|
+Your genome destabilized and you gained the 	Seu genoma se desestabilizou e você ganhou o 
+\n\nDo you want to do so now?	\n\nQuer fazer isso agora?
+[Select a weapon to deploy on the turret]\n\n	[Selecione uma arma para instalar na torre]\n\n
+You make some progress repairing 	Você progride um pouco no conserto de 
+You have a flash of insight and scribe 	Você tem um lampejo de percepção e registra 
+You are exhausted for 3 rounds after using this power.\n	Você fica exausto por 3 rodadas após usar este poder.\n
+You can sprint for {{rules|	Você pode correr a toda velocidade por {{rules|
+You can jump {{rules|	Você pode saltar {{rules|
+You can charge {{rules|	Você pode investir {{rules|

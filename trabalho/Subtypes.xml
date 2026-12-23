@@ -8,7 +8,7 @@
       <subtype Name="Syzygyrior" DisplayName="Siziguerreiro" />
     </category>
     <category Name="Ibul" DisplayName="{{C|A Arcologia Revestida de Gelo de Ibul}}">
-      <subtype Name="Artifex" DisplayName="Artifex" />
+      <subtype Name="Artifex" DisplayName="Artífice" />
       <subtype Name="Consul" DisplayName="Cônsul" />
       <subtype Name="Praetorian" DisplayName="Pretoriano" />
       <subtype Name="Eunuch" DisplayName="Eunuco" />

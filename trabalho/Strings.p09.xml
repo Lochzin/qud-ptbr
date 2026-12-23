@@ -42,7 +42,7 @@
   <string Context="SpiralIronPart PressSpiralIron" ID="=subject.Does:hiss=.">=subject.Does:sibilar=.</string>
   <string Context="SkybearShroud ActivatedAbility Name" ID="Activate Flume-Flier">Ativar Flume-Flier</string>
   <string Context="SkybearShroud Activate Message" ID="=subject.Does:start= dashing in a plume of flame and smoke!">=subject.Does:começar= a disparar numa labareda de fogo e fumaça!</string>
-  <string Context="Stopsvaalinn Techscanning NameForStatus" ID="ForceEmitter">ForceEmitter</string>
+  <string Context="Stopsvaalinn Techscanning NameForStatus" ID="ForceEmitter">EmissorDeForça</string>
   <string Context="Stopsvaalinn DirectionPicker Label" ID="Activate Stopsvaalinn">Ativar Stopsvaalinn</string>
   <string Context="Stopsvaalinn ActivatedAbility Name" ID="Activate Stopsvalinn">Ativar Stopsvalinn</string>
   <string Context="Stopsvaalinn Suspended Message" ID="=subject.Does:vibrate= slightly.">=subject.Does:vibrar= levemente.</string>
@@ -57,7 +57,7 @@
   <string Context="SummoningCurio RulesPostfix ShortDescription" ID="Fabricates one =creature.displayNameOnlyDirect|strip=, cognitively altered to like you.">Fabrica um(a) =creature.displayNameOnlyDirect|strip=, alterado(a) cognitivamente para gostar de você.</string>
   <string Context="SummoningCurio TargetPicker Label" ID="Fabricate =creature.displayNameOnlyDirect|strip=">Fabricar =creature.displayNameOnlyDirect|strip=</string>
   <string Context="SwapOnHit AnnounceSwapMessage" ID="=subject.Does:swap= positions with =object.the.name=.">=subject.Does:trocar= de posição com =object.the.name=.</string>
-  <string Context="TattooGun NameForStatus" ID="IntradermalInjector">IntradermalInjector</string>
+  <string Context="TattooGun NameForStatus" ID="IntradermalInjector">InjetorDerme</string>
   <string Context="TattooGun Hostiles Fail" ID="You can't tattoo with hostiles nearby.">Você não pode tatuar com hostis por perto.</string>
   <string Context="TattooGun Out Of Liquid" ID="=subject.Does:are= out of =liquid.name|colorSafe=.">=subject.Does:ficar= sem =liquid.name|colorSafe=.</string>
   <string Context="TattooGun Contaminated" ID="The =liquid.name|colorSafe= in =subject.the.name= is contaminated!">O líquido (=liquid.name|colorSafe=) =subject.em.the.name= está contaminado!</string>
@@ -103,20 +103,20 @@
   <string Context="TemperatureController Configure SetPrompt" ID="Set target temperature.">Defina a temperatura alvo.</string>
   <string Context="TemperatureController Configure AnnounceNewSetting" ID="You set a target temperature of =target=.">Você define uma temperatura alvo de =target=.</string>
   <string Context="TemperatureController Ability Name" ID="Set Target Temperature">Definir temperatura alvo</string>
-  <string Context="TemplarPhylactery NameForStatus" ID="ContinuityEngine">ContinuityEngine</string>
+  <string Context="TemplarPhylactery NameForStatus" ID="ContinuityEngine">MotorContinuidade</string>
   <string Context="TemplarPhylactery InventoryAction NotReadyFail" ID="=subject.Does:are= unresponsive.">=subject.Does:estar= sem resposta.</string>
   <string Context="TemplarPhylactery CreateObject DisplayName" ID="phylactery of =wraith.refname=">filactério de =wraith.refname=</string>
   <string Context="Templar Phylactery Despawn" ID="=subject.The.name= =subject.directionIfAny= =subject.verb:disappear=.">=subject.The.name= =subject.directionIfAny= =subject.verb:desaparecer=.</string>
   <string Context="TemplarPhylactery Spawn Activates" ID="=subject.Does:activate= =object.the.name=.">=subject.Does:ativar= =object.the.name=.</string>
   <string Context="TemplarPhylactery Spawn Appears" ID="=subject.Does:appear=.">=subject.Does:aparecer=.</string>
-  <string Context="ThermalAmp NameForStatus" ID="ThermalAmp">ThermalAmp</string>
+  <string Context="ThermalAmp NameForStatus" ID="ThermalAmp">TermoAmpli</string>
   <string Context="ThermalAmp Rulespostfix HeatDamage" ID="{{=color=|=value.signed=% heat damage dealt}} =part.statusSummary|addParens=">{{=color=|=value.signed=% de dano de calor causado}} =part.statusSummary|addParens=</string>
   <string Context="ThermalAmp Rulespostfix ColdDamage" ID="{{=color=|=value.signed=% cold damage dealt}} =part.statusSummary|addParens=">{{=color=|=value.signed=% de dano de frio causado}} =part.statusSummary|addParens=</string>
   <string Context="ThermalAmp Rulespostfix ModifyHeat" ID="{{=color=|=value.signed=% to the intensity of your heating effects}} =part.statusSummary|addParens=">{{=color=|=value.signed=% na intensidade dos seus efeitos de aquecimento}} =part.statusSummary|addParens=</string>
   <string Context="ThermalAmp Rulespostfix ModifyCold" ID="{{=color=|=value.signed=% to the intensity of your cooling effects}} =part.statusSummary|addParens=">{{=color=|=value.signed=% na intensidade dos seus efeitos de resfriamento}} =part.statusSummary|addParens=</string>
   <string Context="Thurible SmokeThurible Announce" ID="=subject.Does:incense= =object.the.name=.">=subject.Does:enfurecer= =object.the.name=.</string>
   <string Context="TimeCube Failure Popup" ID="{{R|Fraudulent}} {{W|ONEness}} is taught by {{O|evil}} {{G|educators}}! Nothing happens!">A {{R|fraudulenta}} {{W|UNIdade}} é ensinada por {{O|maus}} {{G|educadores}}! Nada acontece!</string>
-  <string Context="Toolbox NameForStatus" ID="ToolSystems">ToolSystems</string>
+  <string Context="Toolbox NameForStatus" ID="ToolSystems">FerramentaTudo</string>
   <string Context="Toolbox WarnTinkeringBonus UnpoweredBonusAvailable" ID="=subject.The.name= =subject.is= unpowered. Do you want to continue without =subject.its= full benefits?">=subject.The.name= =subject.is= sem energia. Quer continuar sem os benefícios completos =subject.possessiveAfter=?</string>
   <string Context="Toolbox WarnTinkeringBonus UnpoweredBonusNotAvailable" ID="=subject.The.name= =subject.is= unpowered. Do you want to continue without =subject.its= benefits?">=subject.The.name= =subject.is= sem energia. Quer continuar sem os benefícios =subject.possessiveAfter=?</string>
   <string Context="Toolbox WarnTinkeringBonus BootingBonusAvailable" ID="=subject.The.name= =subject.is= still starting up. Do you want to continue without =subject.its= full benefits?">=subject.The.name= =subject.is= ainda inicializando. Quer continuar sem os benefícios completos =subject.possessiveAfter=?</string>
@@ -291,7 +291,7 @@
   <string Context="ProneOnHit Melee" ID="Melee attacks cause enemies to be knocked prone">Ataques corpo a corpo derrubam os inimigos</string>
   <string Context="SapOnPenetration PermanentlyDrainMessage" ID="=subject.Doesly:permanently:drain= =object.the.name's= =stat.narration= by =amount.things:point=!">=subject.Doesly:permanentemente:drenar= =amount.things:ponto= de =stat.narration= =object.the.name's=!</string>
   <string Context="StickOnHit AppendEffect" ID="Melee attacks cause enemies to get stuck for =duration= turns">Ataques corpo a corpo prendem os inimigos por =duration= turnos</string>
-  <string Context="StunOnHit TechScanning NameForStatus" ID="StunMechanism">StunMechanism</string>
+  <string Context="StunOnHit TechScanning NameForStatus" ID="StunMechanism">AtordoaMecanismo</string>
   <string Context="VampiricWeapon AppendEffect RequiresLiving w/Reduction w/Maximum" ID="Heal for =percent=% of damage dealt vs. organic creatures, -=reduction=, max =maximum=">Cura =percent=% do dano causado contra criaturas orgânicas, -=reduction=, máx. =maximum=</string>
   <string Context="VampiricWeapon AppendEffect RequiresLiving w/Maximum" ID="Heal for =percent=% of damage dealt vs. organic creatures, max =maximum=">Cura =percent=% do dano causado contra criaturas orgânicas, máx. =maximum=</string>
   <string Context="VampiricWeapon AppendEffect RequiresLiving w/Reduction" ID="Heal for =percent=% of damage dealt vs. organic creatures, -=reduction=">Cura =percent=% do dano causado contra criaturas orgânicas, -=reduction=</string>
@@ -332,7 +332,7 @@
   <string Context="CooldownAmmoLoader GetCoolingdownMessage NoReadout" ID="=subject.Does:are= unresponsive as =subject.it.does:cool= down.">=subject.Does:ficar= sem resposta enquanto =subject.it.does:esfriar=.</string>
   <string Context="CooldownAmmoLoader CooldownDisplay WithReadout" ID="[=left= sec]">[=left= s]</string>
   <string Context="CooldownAmmoLoader CooldownDisplay NoReadout" ID="[cooldown]">[recarga]</string>
-  <string Context="ElectricalDischargeLoader NameForStatus TechScanning" ID="ElectricalDischargeSystem">ElectricalDischargeSystem</string>
+  <string Context="ElectricalDischargeLoader NameForStatus TechScanning" ID="ElectricalDischargeSystem">DescargaElétroSistema</string>
   <string Context="ElectricalDischargeLoader MissileWeaponStatusEvent NoEnergyCell" ID="[{{K|empty}}]">[{{K|vazio}}]</string>
   <string Context="ElectricalDischargeLoader MissileWeaponStatusEvent NotUnderstood" ID="[?]">[?]</string>
   <string Context="ElectricalDischargeLoader MissileWeaponStatusEvent CellChargeStatus" ID="[=chargeStatus=]">[=chargeStatus=]</string>
@@ -342,7 +342,7 @@
   <string Context="ElectricalDischargeLoader SupplyWithCell PickOption" ID="Select =already.sign:one:another= of your cells to supply =object.the.name= with, if desired.">Selecione =already.sign:uma:outra= de suas células para abastecer =object.the.name=, se desejar.</string>
   <string Context="ElectricalDischargeLoader SupplyWithCell Success" ID="=subject.Does:transfer= =cell.a.name= to =host.aForNPCSubject.name=.">=subject.Does:transferir= =cell.a.name= para =host.aForNPCSubject.name=.</string>
   <string Context="ElectricalDischargeLoader SupplyWithCell CannotTake" ID="=subject.The.name= cannot take =cell.the.name=.">=subject.The.name= não pode pegar =cell.the.name=.</string>
-  <string Context="EnergyAmmoLoader NameForStatus TechScanning" ID="EnergyWeaponSystem">EnergyWeaponSystem</string>
+  <string Context="EnergyAmmoLoader NameForStatus TechScanning" ID="EnergyWeaponSystem">ArmaEnergética</string>
   <string Context="EnergyAmmoLoader MissileWeaponStatusEvent NoEnergyCell" ID="[{{K|empty}}]">[{{K|vazio}}]</string>
   <string Context="EnergyAmmoLoader MissileWeaponStatusEvent NotUnderstood" ID="[?]">[?]</string>
   <string Context="EnergyAmmoLoader MissileWeaponStatusEvent CellChargeStatus" ID="[=chargeStatus=]">[=chargeStatus=]</string>
@@ -351,7 +351,7 @@
   <string Context="EnergyAmmoLoader SupplyWithCell PickOption" ID="Select =already.sign:one:another= of your cells to supply =object.the.name= with, if desired.">Selecione =already.sign:uma:outra= de suas células para abastecer =object.the.name=, se desejar.</string>
   <string Context="EnergyAmmoLoader SupplyWithCell Success" ID="=subject.Does:transfer= =cell.a.name= to =host.aForNPCSubject.name=.">=subject.Does:transferir= =cell.a.name= para =host.aForNPCSubject.name=.</string>
   <string Context="EnergyAmmoLoader SupplyWithCell CannotTake" ID="=subject.The.name= cannot take =cell.the.name=.">=subject.The.name= não pode pegar =cell.the.name=.</string>
-  <string Context="LiquidAmmoLoader NameForStatus TechScanning" ID="LiquidProjector">LiquidProjector</string>
+  <string Context="LiquidAmmoLoader NameForStatus TechScanning" ID="LiquidProjector">EsguichaLíquido</string>
   <string Context="LiquidAmmoLoader OutOfLiquid Color" ID="[{{=color=|empty}}]">[{{=color=|vazio}}]</string>
   <string Context="LiquidAmmoLoader OutOfLiquid NoColor" ID="[empty]">[vazio]</string>
   <string Context="LiquidAmmoLoader PureLiquid" ID="[=amount|color#amountColor=]">[=amount|color#amountColor=]</string>
@@ -368,7 +368,7 @@
   <string Context="LiquidAmmoLoader SupplyHostWithLiquid NoLiquid" ID="You have no =liquid.name|strip= to supply =object.the.name= with.">Você não tem =liquid.name|strip= para abastecer =object.the.name=.</string>
   <string Context="LiquidAmmoLoader SupplyHostWithLiquid NoRoom" ID="=subject.Does:have= no room for more =liquid.name|strip=.">=subject.Does:estar= sem espaço para mais =liquid.name|strip=.</string>
   <string Context="LiquidAmmoLoader SupplyHostWithLiquid Success" ID="=subject.Does:transfer= =liquid.cardinal.drams.of.liquid#amount|strip= to =object.aForNPCSubject.name=.">=subject.Does:transferir= =liquid.cardinal.drams.of.liquid#amount|strip= para =object.aForNPCSubject.name=.</string>
-  <string Context="MagazineAmmoLoader NameForStatus TechScanning" ID="FiringMechanism">FiringMechanism</string>
+  <string Context="MagazineAmmoLoader NameForStatus TechScanning" ID="FiringMechanism">DisparaMecanismo</string>
   <string Context="MagazineAmmoLoader CheckLoadAmmoEvent NoMoreAmmo" ID="=subject.Does:have= no more ammo!">=subject.Does:ficar= sem munição!</string>
   <string Context="MagazineAmmoLoader CheckLoadAmmoEvent Jammed" ID="=subject.Does:are= jammed!">=subject.Does:sofrer= um travamento!</string>
   <string Context="MagazineAmmoLoader LoadAmmoEvent NoMoreAmmo" ID="=subject.Does:have= no more ammo!">=subject.Does:ficar= sem munição!</string>
@@ -415,40 +415,40 @@
   <string Context="NoteImprovedRateOfFire RulesPostfix Bonus AmmoPerAction" ID="=amount.signed= to =subject.its= ammo per action">=amount.signed= na munição por ação</string>
   <string Context="NoteImprovedRateOfFire RulesPostfix Bonus AmmoCapacityAmount" ID="=amount.signed= to =subject.its= ammo capacity">=amount.signed= na capacidade de munição</string>
   <string Context="NoteImprovedRateOfFire RulesPostfix" ID="=subject.This.category= =subject.verb:have= =bonusList.andList=.">=subject.This.category= =subject.verb:ter= =bonusList.andList=.</string>
-  <string Context="PoweredMissilePerformance Techscanning NameForStatus" ID="PerformanceEnhancementSystems">PerformanceEnhancementSystems</string>
+  <string Context="PoweredMissilePerformance Techscanning NameForStatus" ID="PerformanceEnhancementSystems">TurbinaDesempenho</string>
   <string Context="Projectile Default PassByVerb" ID="whiz">zunir</string>
-  <string Context="Smartgun Local Failure Status" ID="DataProviderNotFound">DataProviderNotFound</string>
+  <string Context="Smartgun Local Failure Status" ID="DataProviderNotFound">FonteDeDadosAusente</string>
   <string Context="IModification Wish No Modification" ID="No modification specified.">Nenhuma modificação especificada.</string>
   <string Context="IModification Wish Modification Unfound" ID="No modification by the name '=modName=' could be found.">Nenhuma modificação com o nome '=modName=' foi encontrada.</string>
   <string Context="IModification Wish Blueprint Unfound" ID="No blueprint by the name '=objectName=' could be found.">Nenhum blueprint com o nome '=objectName=' foi encontrado.</string>
   <string Context="ModAirfoil Adjective" ID="{{Y|airfoil}}" OrderAdjust="0">{{Y|aerofólio}}</string>
   <string Context="ModAirfoil Description" ID="Airfoil: This item can be thrown at +4 throwing range.">Aerofólio: este item pode ser arremessado com +4 de alcance de arremesso.</string>
-  <string Context="ModBeamSplitter TechScanning NameForStatus" ID="Beamsplitter">Beamsplitter</string>
+  <string Context="ModBeamSplitter TechScanning NameForStatus" ID="Beamsplitter">RachaFeixe</string>
   <string Context="ModBeamSplitter Display Adjective" ID="{{R-R-r-r-g-g-G-G-B-B-b-b sequence|beamsplitter}}" OrderAdjust="0">{{R-R-r-r-g-g-G-G-B-B-b-b sequence|divisor de feixe}}</string>
   <string Context="ModBeamsplitter Description" ID="Fitted with beamsplitter: This weapon has =split.a.number=-way spread with each shot at -1 penetration roll.">Equipado com divisor de feixe: esta arma tem dispersão de =split.a.number= vias a cada tiro, com -1 de rolagem de penetração.</string>
-  <string Context="ModBeetlehost Techscanning NameForStatus" ID="AutomataFab">AutomataFab</string>
+  <string Context="ModBeetlehost Techscanning NameForStatus" ID="AutomataFab">AutômatoFábrica</string>
   <string Context="ModBeetlehost Postfix" ID="When powered, discharges a clockwork beetle friend on hit. Drains cell power quickly.">Quando energizado, libera um besouro mecânico amigo ao acertar. Esgota rapidamente a energia da célula.</string>
-  <string Context="ModBiomech Techscanning NameForStatus" ID="Biomachinery">Biomachinery</string>
+  <string Context="ModBiomech Techscanning NameForStatus" ID="Biomachinery">BioMaquinaria</string>
   <string Context="ModBiomech Description Adjective" ID="{{biomech|biomech}}" OrderAdjust="0">{{biomech|biomecânico}}</string>
   <string Context="ModBiomech Description" ID="Biomech: Has biomechanical power transmission systems.">Biomecânico: possui sistemas biomecânicos de transmissão de energia.</string>
-  <string Context="ModBlinkEscape Techscanning NameForStatus" ID="EmergencyTeleporter">EmergencyTeleporter</string>
+  <string Context="ModBlinkEscape Techscanning NameForStatus" ID="EmergencyTeleporter">TeleSocorro</string>
   <string Context="ModBlinkEscape Description" ID="Whenever you're about to take avoidable damage, there's =chance.a.number=% chance you blink away instead.">Sempre que você estiver prestes a sofrer dano evitável, há =chance.a.number=% de chance de você se teletransportar para longe.</string>
   <string ID="Fate intervenes and you deal no damage to =object.the.name=.">O destino intervém e você não causa dano a =object.the.name=.</string>
-  <string Context="ModCleated Techscanning NameForStatus" ID="StabilityAssist">StabilityAssist</string>
+  <string Context="ModCleated Techscanning NameForStatus" ID="StabilityAssist">FirmaPasso</string>
   <string Context="ModCleated DisplayName WithClause" ID="cleats" OrderAdjust="0">cravos</string>
   <string Context="ModCleated Description" ID="Fitted with cleats: =saveVs.saveBonus#amount=">Com travas: =saveVs.saveBonus#amount=</string>
-  <string Context="ModCoProcessor Techscanning NameForStatus" ID="CoProcessor">CoProcessor</string>
+  <string Context="ModCoProcessor Techscanning NameForStatus" ID="CoProcessor">CoCalcuCerne</string>
   <string Context="ModCoProcessor Clause" ID="{{brainbrine|co-processor}}" OrderAdjust="0">{{brainbrine|coprocessador}}</string>
   <string Context="ModCoProcessor StatShifter DisplayName" ID="co-processor">coprocessador</string>
   <string Context="ModCoProcessor Description Tier Zero" ID="Co-Processor: When powered, this item grants bonus =stat.Name= and provides compute power to the local lattice.">Coprocessador: quando energizado, este item concede bônus de =stat.Name= e fornece poder de computação à malha local.</string>
   <string Context="ModCoProcessor Description Tier Not Zero" ID="Co-Processor: When powered, this item grants =bonus.signed= =stat.Name= and provides =compute.things:unit= of compute power to the local lattice.">Coprocessador: Quando energizado, este item concede =bonus.signed= =stat.Name= e fornece =compute.things:unidade= de poder de computação à treliça local.</string>
   <string Context="ModCoProcessor Instance Description" ID="Co-processor: When powered, this item grants =attributeBonus.signed= =stat.Name= and provides =computePower= units of compute power to the local lattice.">Coprocessador: quando energizado, este item concede =attributeBonus.signed= de =stat.Name= e fornece =computePower= unidades de poder de computação à malha local.</string>
-  <string Context="ModCounterweighted Techscanning NameForStatus" ID="BalanceSystems">BalanceSystems</string>
+  <string Context="ModCounterweighted Techscanning NameForStatus" ID="BalanceSystems">EquiliSistemas</string>
   <string Context="ModCounterWeighted DisplayName Adjective Level&gt;1" ID="counterweighted(=level=)" OrderAdjust="0">contrapesado(=level=)</string>
   <string Context="ModCounterWeighted DisplayName Adjective Level&lt;=1" ID="counterweighted" OrderAdjust="0">contrapesado</string>
   <string Context="ModCounterweighted Description" ID="Counterweighted: Adds =bonus.signed= to hit.">Contrapesado: adiciona =bonus.signed= de acerto.</string>
   <string Context="ModCounterweighted Description" ID="Counterweighted: Adds a bonus to hit.">Contrapesado: adiciona um bônus de acerto.</string>
-  <string Context="ModCybrid Techscanning NameForStatus" ID="BiomechanicalAdapter">BiomechanicalAdapter</string>
+  <string Context="ModCybrid Techscanning NameForStatus" ID="BiomechanicalAdapter">BioMecAdaptador</string>
   <string Context="ModCybrid Adjective" ID="{{biomech|cybrid}}" OrderAdjust="0">{{biomech|cíbrido}}</string>
   <string Context="ModCybrid Description" ID="Cybrid: Can draw power from biomechanical power transmission systems in addition to an electrical power grid.">Cíbrido: pode extrair energia de sistemas biomecânicos de transmissão de energia, além de uma rede elétrica.</string>
   <string Context="ModDesecrated Adjective" ID="{{K|desecrated}}" OrderAdjust="0">{{K|profanado}}</string>
@@ -462,14 +462,14 @@
   <string Context="ModDisguise Description" ID="Disguise: This item changes its wearer's appearance and improves their reputation with the faction of the mimicked creature.">Disfarce: este item muda a aparência de quem o veste e melhora sua reputação com a facção da criatura imitada.</string>
   <string Context="ModDisguise Instance Description Part1" ID="Disguise: This item makes its wearer appear to be =appearance=.">Disfarce: este item faz com que quem o veste pareça ser =appearance=.</string>
   <string Context="ModDisguise Instance Description Reputation Lines" ID="=level.signed= reputation with =faction.formattedName=">=level.signed= de reputação com =faction.formattedName=</string>
-  <string Context="ModDisplacer Techscanning NameForStatus" ID="SpatialTransposer">SpatialTransposer</string>
+  <string Context="ModDisplacer Techscanning NameForStatus" ID="SpatialTransposer">TranspoEspaço</string>
   <string Context="ModDisplacer DisplayName Adjective" ID="{{displacer|displacer}}" OrderAdjust="5">{{displacer|deslocador}}</string>
   <string Context="ModDisplacer Description" ID="Displacer: When powered, this weapon randomly teleports its target =min=-=max= tiles away on a successful hit.">Deslocador: quando energizado, esta arma teleporta seu alvo aleatoriamente de =min=-=max= quadrados de distância ao acertar.</string>
   <string Context="ModDisplacer Examine Failure" ID="=subject.Does:bump= into =object.the.name=.">=subject.Does:bater= =object.em.the.name=.</string>
   <string Context="ModDisplacer Examine Failure Popup" ID="You are suddenly elsewhere!">De repente você está em outro lugar!</string>
   <string Context="ModDrumLoaded DisplayName Adjective" ID="drum-loaded">com tambor</string>
   <string Context="ModDrumLoaded Short Description" ID="Drum-loaded: This weapon may hold 20% additional ammo.">Tambor: esta arma pode carregar 20% a mais de munição.</string>
-  <string Context="ModElectrified Techscanning NameForStatus" ID="ArcDischarger">ArcDischarger</string>
+  <string Context="ModElectrified Techscanning NameForStatus" ID="ArcDischarger">DescarregaArco</string>
   <string Context="ModElectrified DisplayName Adjective" ID="{{electrical|electrified}}" OrderAdjust="0">{{electrical|eletrificado}}</string>
   <string Context="ModElectrified Description Tier&gt;0" ID="Electrified: When powered, this weapon deals an additional =damageRange= electrical damage on hit.">Eletrificado: quando energizado, esta arma causa =damageRange= adicionais de dano elétrico ao acertar.</string>
   <string Context="ModElectrified Description Tier Zero" ID="Electrified: When powered, this weapon deals additional electrical damage on hit.">Eletrificado: quando energizado, esta arma causa dano elétrico adicional ao acertar.</string>
@@ -481,9 +481,9 @@
   <string Context="ModExtradimensional DisplayName Adjective" ID="{{extradimensional|extradimensional}}" OrderAdjust="0">{{extradimensional|extradimensional}}</string>
   <string Context="ModExtraDimensional Description" ID="Extradimensional: This item recently materialized in this dimension having inherited some properties from its home dimension, {{O|=dimensionName=}}.&#10;" Value="Extradimensional: este item se materializou recentemente nesta dimensão, tendo herdado algumas propriedades de sua dimensão de origem, {{O|=dimensionName=}}.&#10;" />
   <string Context="ModExtraDimensional Make Popup Title" ID="Pick item">Escolha o item</string>
-  <string Context="ModFactionSlayer Techscanning NameForStatus" ID="ProfilingEngine">ProfilingEngine</string>
+  <string Context="ModFactionSlayer Techscanning NameForStatus" ID="ProfilingEngine">MotorPerfilador</string>
   <string Context="ModFactionSlayer Short Description" ID="=chance=% chance to behead =faction.formattedName= on hit.">=chance=% de chance de decapitar =faction.formattedName= ao acertar.</string>
-  <string Context="ModFateCaller Techscanning NameForStatus" ID="ProbabilityEngine">ProbabilityEngine</string>
+  <string Context="ModFateCaller Techscanning NameForStatus" ID="ProbabilityEngine">MotorDoAcaso</string>
   <string Context="ModFateCaller Short Description" ID="=chance=% of the time, the Fates have their way.">=chance=% das vezes, os Fados fazem o que querem.</string>
   <string Context="ModFeathered DisplayName Adjective" ID="{{feathered|feathered}}" OrderAdjust="0">{{feathered|emplumado}}</string>
   <string Context="ModFeathered Short Description" ID="Feathered: This item grants the wearer =amount.signed= reputation with birds.">Emplumado: este item concede a quem o veste =amount.signed= de reputação com aves.</string>

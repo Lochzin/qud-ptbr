@@ -238,9 +238,9 @@
       <text>Diga a Thah que reúna os slynth e tome uma decisão.</text>
     </step>
   </quest>
-  <quest ID="Return to the Hydropon" Name="Voltar ao Hydropon">
-    <step ID="Return to the Hydropon" Name="Voltar ao Hydropon">
-      <text>Quando os slynth chegarem ao novo lar, fale com Thah no hydropon.</text>
+  <quest ID="Return to the Hydropon" Name="Voltar ao Hidroberço">
+    <step ID="Return to the Hydropon" Name="Voltar ao Hidroberço">
+      <text>Quando os slynth chegarem ao novo lar, fale com Thah no hidroberço.</text>
     </step>
   </quest>
   <quest ID="If, Then, Else" Name="Se, Então, Senão" Accomplishment="Você ajudou Chavvah, a Árvore da Vida, a completar o ritual do -senão e a cortar para sempre um de seus sinos de entidade." Hagiograph="Beleza na subtração! O podador =name= talhou a Árvore da Vida numa forma mais estética." Gospel="Agindo de acordo com as muitas vontades da Árvore da Vida, =name= levou uma pedra de trânsito ao brilhante Soft sob o tronco de Chavvah. Ali, realizou um ritual secreto e voltou à superfície para sempre transformado.">

@@ -85,8 +85,8 @@
   <string Context="DeployableInfraStructure Other Deploy Message" ID="=subject.Does#verb= =object.a.name:single=.">=subject.Does#verb= =object.a.name:single=.</string>
   <string Context="DestroyOnUnequip Default Message" ID="The mote of light is extinguished.">A partícula de luz se extingue.</string>
   <string Context="DestroyOnUnEquipMessage Popup Message" ID="=subject.The.name= will be destroyed if =subject.itis= unequipped. Do you want to continue?">=subject.The.name= será destruído se =subject.itis= desequipado. Quer continuar?</string>
-  <string Context="DismemberAdjacentHostiles Techscanning NameForStatus" ID="AntipersonnelSystems">AntipersonnelSystems</string>
-  <string Context="Displacer Techscanning NameForStatus" ID="SpatialTransposer">SpatialTransposer</string>
+  <string Context="DismemberAdjacentHostiles Techscanning NameForStatus" ID="AntipersonnelSystems">AntiPessoal</string>
+  <string Context="Displacer Techscanning NameForStatus" ID="SpatialTransposer">TranspoEspaço</string>
   <string Context="DiThermoBeam Player Message" ID="=subject.Does:flip= the thermal polarity on =object.the.name=.">=subject.Does:inverter= a polaridade térmica =object.de.the.name=.</string>
   <string Context="DoubleEdge Description Two Parts" ID="Take =received.abs=% =received.threshold:0:more:less= damage =bothSignsAreSame.if:and:but= deal =dealt.abs=% =dealt.threshold:0:more:less= damage">Recebe =received.abs=% =received.threshold:0:mais:menos= dano =bothSignsAreSame.if:e:mas= causa =dealt.abs=% =dealt.threshold:0:mais:menos= dano</string>
   <string Context="DoubleEdge Description Only Received" ID="Take =received.abs=% =received.threshold:0:more:less= damage">Recebe =received.abs=% =received.threshold:0:mais:menos= dano</string>
@@ -94,7 +94,7 @@
   <string Context="Drill Description" ID="=usesCharge.if:When powered, ==pen.signed= penetration vs. walls.">=usesCharge.if:Quando energizada, ==pen.signed= de penetração contra paredes.</string>
   <string Context="Drill Description Hit Count" ID="=usesCharge.if:When powered, destroys:Destroys= walls after =hitCount.things:penetrating hit=.">=usesCharge.if:Quando energizada, destrói:Destrói= paredes após =hitCount.things:golpe= de penetração.</string>
   <string Context="DrinkMagnifier Description" ID="=chance=% chance for liquid-drinking effects to apply twice">=chance=% de chance de efeitos de beber líquidos serem aplicados duas vezes</string>
-  <string Context="Engraver NameForStatus" ID="PrecisionEngraver">PrecisionEngraver</string>
+  <string Context="Engraver NameForStatus" ID="PrecisionEngraver">BurilPreciso</string>
   <string Context="Engraver Hostiles Fail" ID="You can't engrave with hostiles nearby.">Você não pode gravar com hostis por perto.</string>
   <string Context="Engraver Unpowered" ID="=subject.Doesly:merely:click=.">=subject.Doesly:apenas:clicar=.</string>
   <string Context="Engraver Status Not Operational" ID="=subject.Does:are= =engraver.statusPhrase=.">=subject.Does:estar= =engraver.statusPhrase=.</string>
@@ -154,7 +154,7 @@
   <string Context="PaxInfection ActivatePaxInfection" ID="=subject.Does:spew= a cloud of spores =subject.to.the.direction:noHere=.">=subject.Does:expelir= uma nuvem de esporos =subject.to.the.direction:noHere=.</string>
   <string Context="PaxInfection BeforeApplyDamage" ID="=subject.The.name's:withTitles= =limb.ordinalName= =limb.ifplural:spew:spews= a cloud of spores.">O membro (=limb.ordinalName=) =subject.the.name's:withTitles= =limb.ifplural:expelem:expele= uma nuvem de esporos.</string>
   <string Context="PuffInfection FireEvent BeforeApplyDamage" ID="=subject.The.name's:withTitles|colorSafe= =limb.ordinalName= =limb.ifplural:spew:spews= a cloud of spores.">O membro (=limb.ordinalName=) =subject.the.name's:withTitles|colorSafe= =limb.ifplural:expelem:expele= uma nuvem de esporos.</string>
-  <string Context="GasTumbler NameForStatus TechScanning" ID="GasDensifier">GasDensifier</string>
+  <string Context="GasTumbler NameForStatus TechScanning" ID="GasDensifier">AdensaGás</string>
   <string Context="GasTumbler RulesPostfix Denser" ID="Gases you release are =density=% denser.">Os gases que você libera são =density=% mais densos.</string>
   <string Context="GasTumbler RulesPostfix Less Dense" ID="Gases you release are =density.abs=% less dense.">Os gases que você libera são =density.abs=% menos densos.</string>
   <string Context="GasTumbler RulesPostfix Disperse Slower" ID="Gases you release disperse =dispersal.abs=% slower.">Os gases que você libera se dispersam =dispersal.abs=% mais devagar.</string>
@@ -182,7 +182,7 @@
   <string Context="Harvestable Harvest" ID="=subject.Does#verb= =amount.a.or.cardinal.names#result= =subject.from.its.direction:ifAny#direction=.">=subject.Does#verb= =amount.a.or.cardinal.names#result= =subject.from.its.direction:ifAny#direction=.</string>
   <string Context="Harvestable Player NothingLeft" ID="There is nothing left to harvest.">Não resta nada para colher.</string>
   <string Context="HighBitBonus RulesPostfix" ID="=chance=% chance when disassembling an artifact that you receive =amount= extra =amount.pluralize:bit= of the highest tier">=chance=% de chance, ao desmontar um artefato, de você receber =amount= =amount.pluralize:bit:bits= extra do nível mais alto</string>
-  <string Context="HologramProjector NameForStatus TechScanning" ID="Holography">Holography</string>
+  <string Context="HologramProjector NameForStatus TechScanning" ID="Holography">HoloGrafia</string>
   <string Context="HologramProjector Appears" ID="=subject.A.name= =subject.verb:appear= =subject.to.the.direction=.">=subject.A.name= =subject.verb:aparecer= =subject.to.the.direction=.</string>
   <string Context="HologramProjector Disappears" ID="=subject.A.name= =subject.verb:disappear= =subject.to.the.direction=.">=subject.A.name= =subject.verb:desaparecer= =subject.to.the.direction=.</string>
   <string Context="Hookah Fail NoWater" ID="=subject.Does:need= water in =subject.them=.">=subject.Does:precisar= de água em =subject.them=.</string>
@@ -192,9 +192,9 @@
   <string Context="IProgrammableRecoiler Fail MerelyClicks" ID="=subject.Doesly:merely:click=.">=subject.Doesly:apenas:clicar=.</string>
   <string Context="IProgrammableRecoiler ImprintFail InsufficientCharge" ID="=subject.Does:do= not have enough charge to be imprinted with the current location.">=subject.Does:ter= carga insuficiente para ser gravado com a localização atual.</string>
   <string Context="IProgrammableRecoiler Imprint Success" ID="=subject.Does:vibrate= as the current location is imprinted in =subject.its= geospatial core.">=subject.Does:vibrar= enquanto a localização atual é gravada no núcleo geoespacial =subject.possessiveAfter=.</string>
-  <string Context="ITeleporter FailureDescription FAIL_WORLD" ID="RelativityCompensationFailure">RelativityCompensationFailure</string>
-  <string Context="ITeleporter FailureDescription FAIL_PLANE" ID="QuantumPhaseMismatch">QuantumPhaseMismatch</string>
-  <string Context="ITeleporter FailureDescription FAIL_PROTOCOL" ID="ProtocolMismatch">ProtocolMismatch</string>
+  <string Context="ITeleporter FailureDescription FAIL_WORLD" ID="RelativityCompensationFailure">FalhaRelativística</string>
+  <string Context="ITeleporter FailureDescription FAIL_PLANE" ID="QuantumPhaseMismatch">FaseQuânticaTrocada</string>
+  <string Context="ITeleporter FailureDescription FAIL_PROTOCOL" ID="ProtocolMismatch">ProtocoloTrocado</string>
   <string Context="ITeleporter Fail NothingHappens" ID="Nothing happens.">Nada acontece.</string>
   <string Context="ITeleporter Onboard Fail Hostiles" ID="You can't recoil with hostiles nearby!">Você não pode recuar com hostis por perto!</string>
   <string Context="ITeleporter Fail Hostiles" ID="You can't use =object.the.name= with hostiles nearby!">Você não pode usar =object.the.name= com hostis por perto!</string>
@@ -236,7 +236,7 @@
   <string Context="MoveCostMultiplier RulesPostfix" ID="=amount.signed= =statistics[MoveSpeed].name=">=amount.signed= =statistics[MoveSpeed].name=</string>
   <string Context="MovespeedInLiquid RulesPostfix" ID="=amount.signed= =statistics[MoveSpeed].name= while moving through at least =minamount= =minamount.pluralize:dram= of =liquid=">=amount.signed= =statistics[MoveSpeed].name= ao se mover por pelo menos =minamount= =minamount.pluralize:dracma:dracmas= de =liquid=</string>
   <string Context="MovespeedInLiquid RulesPostfix" ID="=amount.signed= =statistics[MoveSpeed].name= while moving through at least =minamount= =minamount.pluralize:dram= of liquid">=amount.signed= =statistics[MoveSpeed].name= ao se mover por pelo menos =minamount= =minamount.pluralize:dracma:dracmas= de líquido</string>
-  <string Context="MultiIntPropertyChanger NameForStatus TechScanning" ID="ActiveSystems">ActiveSystems</string>
+  <string Context="MultiIntPropertyChanger NameForStatus TechScanning" ID="ActiveSystems">SistemaAtivante</string>
   <string Context="MultiNavigationBonus LostReduced AllTerrain" ID="Chance of becoming lost reduced by =min.range#max=%. =part.statusSummary|addParens=">Chance de se perder reduzida em =min.range#max=%. =part.statusSummary|addParens=</string>
   <string Context="MultiNavigationBonus LostReduced OtherTerrain" ID="Chance of becoming lost in other terrain reduced by =min.range#max=%. =part.statusSummary|addParens=">Chance de se perder em outros terrenos reduzida em =min.range#max=%. =part.statusSummary|addParens=</string>
   <string Context="MultiNavigationBonus LostReduced CertainTerrain" ID="Chance of becoming lost in certain terrain reduced by =min.range#max=%. =part.statusSummary|addParens=">Chance de se perder em certos terrenos reduzida em =min.range#max=%. =part.statusSummary|addParens=</string>
@@ -252,7 +252,7 @@
   <string Context="MutationOnEquip RulesPostfix CanLevel" ID="Grants you =mutation.name= at level =level=.">Concede a você =mutation.name= no nível =level=.</string>
   <string Context="MutationOnEquip RulesPostfix NoLevel" ID="Grants you =mutation.name=.">Concede a você =mutation.name=.</string>
   <string Context="NaturalWeapon Unequip failure message" ID="You can't remove =object.the.name=.">Você não pode remover =object.the.name=.</string>
-  <string Context="PartsGas NameForStatus Techscanning" ID="GasDispersal">GasDispersal</string>
+  <string Context="PartsGas NameForStatus Techscanning" ID="GasDispersal">EspalhaGás</string>
   <string Context="PartsGas RulesPostfix Always Nearby" ID="Repels gases near =part.operationalScope=. =part.statusSummary|addParens=">Repele gases perto de =part.operationalScope=. =part.statusSummary|addParens=</string>
   <string Context="PartsGas RulesPostfix Always CircularRadius" ID="Repels gases within =radius.a.number=-square radius of =part.operationalScope=. =part.statusSummary|addParens=">Repele gases em um raio de =radius.a.number= quadrados de =part.operationalScope=. =part.statusSummary|addParens=</string>
   <string Context="PartsGas RulesPostfix Always Squares" ID="Repels gases within =radius= squares of =part.operationalScope=. =part.statusSummary|addParens=">Repele gases a até =radius= quadrados de =part.operationalScope=. =part.statusSummary|addParens=</string>
@@ -263,7 +263,7 @@
   <string Context="PetPhylactery Despawn Announce" ID="=subject.The.name= =subject.directionIfAny= =subject.verb:disappear=.">=subject.The.name= =subject.directionIfAny= =subject.verb:desaparecer=.</string>
   <string Context="PetPhylactery Spawn Activate" ID="=subject.Does:activate= =object.the.name=.">=subject.Does:ativar= =object.the.name=.</string>
   <string Context="PetPhylactery Spawn Appear" ID="=subject.Does:appear=.">=subject.Does:aparecer=.</string>
-  <string Context="PointDefense NameForStatus TechScanning" ID="PointDefenseTracking">PointDefenseTracking</string>
+  <string Context="PointDefense NameForStatus TechScanning" ID="PointDefenseTracking">DefesaRentePontual</string>
   <string Context="PointDefense Intercept OutOfPhase" ID="=subject.Does:intercept= =object.the.name:notAsPossessed=, but =projectile.does:pass= through =object.them=!">=subject.Does:interceptar= =object.the.name:notAsPossessed=, mas =projectile.does:atravessar= =object.them=!</string>
   <string Context="PointDefense Intercept FailsOtherReason" ID="=subject.Does:intercept= =object.the.name:notAsPossessed=, but =projectile.does:fail= to affect =object.them=!">=subject.Does:interceptar= =object.the.name:notAsPossessed=, mas =projectile.does:falhar= ao afetar =object.them=!</string>
   <string Context="PointDefense Intercept Success" ID="=subject.Does:intercept= =object.the.name:notAsPossessed=!">=subject.Does:interceptar= =object.the.name:notAsPossessed=!</string>
@@ -274,7 +274,7 @@
   <string Context="PointedAsteriskBuilder BuildAsteriskName" ID="=points=-pointed asterisk of =useArticle.if:the= {{=color=|=factionName=}}">asterisco de =points= pontas de =useArticle.if:o= {{=color=|=factionName=}}</string>
   <string Context="PortableWall default Message" ID="You open the box and expose the compressed foamcrete to air. It starts to expand.">Você abre a caixa e expõe o espumacreto comprimido ao ar. Ele começa a se expandir.</string>
   <string Context="PortableWall default DeployingWhat (used in title bar when picking tiles)" ID="Wall">Parede</string>
-  <string Context="PoweredFloating NameForStatus TechScanning" ID="HoverSystems">HoverSystems</string>
+  <string Context="PoweredFloating NameForStatus TechScanning" ID="HoverSystems">PairaSistemas</string>
   <string Context="PoweredFloating FailureMessage" ID="=subject.Does:do= not seem to be able to float at this time.">=subject.Does:parecer= incapaz de flutuar neste momento.</string>
   <string Context="PoweredFloating CheckFloating Cease Announce" ID="=subject.Does:cease= floating near you.">=subject.Does:parar= de flutuar perto de você.</string>
   <string Context="PoweredFloating CheckFloating FallScoop Announce" ID="=subject.Does:fall= to the ground; you scoop =subject.them= up.">=subject.Does:cair= no chão; você recolhe =subject.them=.</string>
@@ -302,7 +302,7 @@
   <string Context="RandomLongRangeTeleportOnDamage RulesPostfix ShortDescription AlwaysOn" ID="=chance=% chance of being randomly long-range teleported when taking =avoidable.if:avoidable= damage.">=chance=% de chance de ser teleportado aleatoriamente a longa distância ao sofrer dano =avoidable.if:avoidable=.</string>
   <string Context="RandomRuinRecoiler Location-Based Name Fragment" ID="=zoneID.recoiler.name=">=zoneID.recoiler.name=</string>
   <string Context="RandomRuinRecoiler GetDisplayName" ID="=locationNameCache= recoiler" OrderAdjust="0">=locationNameCache= retornador</string>
-  <string Context="RecoilOnDeath NameForStatus TechScanning" ID="EmergencyMedEvac">EmergencyMedEvac</string>
+  <string Context="RecoilOnDeath NameForStatus TechScanning" ID="EmergencyMedEvac">SocorroAéreo</string>
   <string Context="RecoilOnDeath Player TransportedToSafety" ID="Just before your demise, you are transported to safety! =object.Does:disintegrate=.">Pouco antes da sua morte, você é transportado para um lugar seguro! =object.Does:desintegrar=.</string>
   <string Context="RecoilOnDeath Activation Message" ID="=subject.Does:dematerialize= out of the local region of spacetime.">=subject.Does:desmaterializar= para fora da região local do espaço-tempo.</string>
   <string Context="ReduceCooldowns RulesPostfix Powered PercentageReduction Inclusive" ID="When powered, provides =min.range#max=% reduction in the =count.isplural:cooldowns of the abilities:cooldown of the ability= =abilities.andList|strip=.">Quando energizado, concede =min.range#max=% de redução =count.isplural:nos tempos de recarga das habilidades:no tempo de recarga da habilidade= =abilities.andList|strip=.</string>

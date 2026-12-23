@@ -120,7 +120,7 @@
     <part Name="Description" Short="As travas estão rompidas e a carga magnética flui para fora; a captura de movers não é mais possível." />
   </object>
   <object Name="TerrainArrivarium" Load="Merge">
-    <part Name="Render" DisplayName="Arrivarium" />
+    <part Name="Render" DisplayName="Arrivário" />
     <part Name="Description" Short="O trecho do cabo do Fuso rumo ao Sheva está preso nos mecanismos de travamento da câmara de chegada. Batedores estabilizadores soam seus gongos e suavizam aberrações vibratórias da órbita geotravada dos Shevas." />
     <xtagGrammar Proper="true" />
     <tag Name="IndefiniteArticle" Value="o" />
@@ -317,12 +317,12 @@
   <object Name="Fluent Lock" Load="Merge">
     <part Name="Render" DisplayName="trava fluente" />
     <part Name="Description" Short="Uma gotícula de fluido tixotrópico é puxada para uma bacia pela força centrípeta. Em sincronização com suas travas-cônjuges, o efeito líquido estabiliza o Sheva Norte em órbita geoestacionária e simula as pressões ambientes de 1g." />
-    <part Name="ChargeSink" NameForStatus="OrbitalStabilization" />
+    <part Name="ChargeSink" NameForStatus="OrbiEstabilizador" />
   </object>
   <object Name="Phasic Screw" Load="Merge">
     <part Name="Render" DisplayName="parafuso fásico" />
     <part Name="Description" Short="Painéis quartzíferos giram em hélices agudas em torno de um polo magnético. Suas faces espelhadas refletem partículas para fora de dimensões laterais e através do bolsão enfraquecido do interespaço. Uma fração da energia é capturada." />
-    <part Name="ChargeSink" NameForStatus="HyperdimensionalRotary" />
+    <part Name="ChargeSink" NameForStatus="HiperRotor" />
   </object>
   <object Name="BaseEaterMonument" Load="Merge">
     <part Name="Description" Short="" />
@@ -551,12 +551,12 @@
   <object Name="Starship Pilot Console" Load="Merge">
     <part Name="Render" DisplayName="console do piloto" />
     <part Name="Description" Short="A lúnula de vidro exibe braços espiralados e as comportas sem fim que correm entre eles. Pinças, controles deslizantes, assobios e mostradores dispõem-se no aro e oferecem recursos de navegação pela variedade." />
-    <part Name="ChargeSink" NameForStatus="StarflightControl" />
+    <part Name="ChargeSink" NameForStatus="VooAstralComando" />
   </object>
   <object Name="Starship Copilot Console" Load="Merge">
     <part Name="Render" DisplayName="console do copiloto" />
     <part Name="Description" Short="Diagnósticos de nave e estrela descem pela lúnula de vidro até os bancos de dados. Uma série de chaves, deslizes e esferas de precisão flanqueiam o painel em placas curvas e oferecem recursos de consulta pela variedade." />
-    <part Name="ChargeSink" NameForStatus="StarflightMonitoring" />
+    <part Name="ChargeSink" NameForStatus="VooAstralVigia" />
   </object>
   <object Name="Starship1 ExitHatch" Load="Merge">
     <part Name="Render" DisplayName="escotilha de saída" />
@@ -565,17 +565,17 @@
   <object Name="Starship1 Pilot Seat" Load="Merge">
     <part Name="Render" DisplayName="assento do piloto" />
     <part Name="Description" Short="As almofadas do assento são envoltas em vinil na cor de um oceano congelado escapando livre do calor das marés. Mostradores de controle, deslizantes e interruptores quadriculam o apoio de braço de painel plano." />
-    <part Name="Chair" NameForStatus="ErgonomicSystems" />
+    <part Name="Chair" NameForStatus="ErgoSistemas" />
   </object>
   <object Name="Starship1 Copilot Seat" Load="Merge">
     <part Name="Render" DisplayName="assento do copiloto" />
     <part Name="Description" Short="As almofadas do assento são envoltas em vinil na cor de um oceano congelado escapando livre do calor das marés. Mostradores de controle, deslizantes e interruptores quadriculam o apoio de braço de painel plano." />
-    <part Name="Chair" NameForStatus="ErgonomicSystems" />
+    <part Name="Chair" NameForStatus="ErgoSistemas" />
   </object>
   <object Name="Starship1 Passenger Seat" Load="Merge">
     <part Name="Render" DisplayName="assento do passageiro" />
     <part Name="Description" Short="A espuma do assento está marcada com estranhas impressões de costas, pintada com uma dúzia de misturas de suor e equilibrada sobre um estrado de metal." />
-    <part Name="Chair" NameForStatus="ErgonomicSystems" />
+    <part Name="Chair" NameForStatus="ErgoSistemas" />
   </object>
   <object Name="Starship1 Tree Sculpture" Load="Merge">
     <part Name="Render" DisplayName="escultura de árvore de Triangulum" />
@@ -594,7 +594,7 @@
   <object Name="Starship1 Status Panel" Load="Merge">
     <part Name="Render" DisplayName="painel de status" />
     <part Name="Description" Short="Por um campo de vidro a vácuo e cromo, diodos piscam em sequência hedrônica." />
-    <part Name="ChargeSink" NameForStatus="HedronStatusDiodes" />
+    <part Name="ChargeSink" NameForStatus="DiodosHédricos" />
   </object>
   <object Name="Starship1 Cargo Crate" Load="Merge">
     <part Name="Render" DisplayName="caixote de carga" />
@@ -607,7 +607,7 @@
   <object Name="Starship1 Comms" Load="Merge">
     <part Name="Render" DisplayName="fitas de comunicação" />
     <part Name="Description" Short="Uma tríade de fios encordoados pende de um giratório, cada um encimado por um alto-falante de seis vias. Estática em diferentes oitavas jorra na paisagem sonora." />
-    <part Name="ChargeSink" NameForStatus="VoiceProjection" />
+    <part Name="ChargeSink" NameForStatus="ProjetaVoz" />
   </object>
   <object Name="Star Carousel Wall" Load="Merge">
     <part Name="Render" DisplayName="brânquias de cristafólio" />
@@ -621,7 +621,7 @@
   <object Name="Star Carousel Pilot Console" Load="Merge">
     <part Name="Render" DisplayName="console do piloto" />
     <part Name="Description" Short="Um painel de barras de tom em razões harmônicas brilha em luz azul esculpida. O espaço zumbe com o esquema residual de entrada de voos passados." />
-    <part Name="ChargeSink" NameForStatus="SpiralCareening" />
+    <part Name="ChargeSink" NameForStatus="GiraEspiral" />
   </object>
   <object Name="Star Carousel Pilot Console N" Load="Merge">
     <part Name="Render" DisplayName="console do piloto" />
@@ -632,7 +632,7 @@
   <object Name="Star Carousel Passenger Console 1" Load="Merge">
     <part Name="Render" DisplayName="console do piloto" />
     <part Name="Description" Short="Representações audiovisuais da variedade de umidade respingam sobre a superfície holográfica do painel. Uma pequena e suave melodia nula soa da luz inferior." />
-    <part Name="ChargeSink" NameForStatus="ExoticMoistureManifold" />
+    <part Name="ChargeSink" NameForStatus="ColetorUmidExótico" />
   </object>
   <object Name="Star Carousel Passenger Console 2" Load="Merge">
     <part Name="Render" DisplayName="console de passageiros" />
@@ -644,12 +644,12 @@
   <object Name="Star Carousel Pilot Seat" Load="Merge">
     <part Name="Render" DisplayName="assento do piloto" />
     <part Name="Description" Short="Lúnulas giratórias em alturas de balcão oferecem postura concentrativa a uma variedade de geometrias corporais." />
-    <part Name="Chair" NameForStatus="ErgonomicSystems" />
+    <part Name="Chair" NameForStatus="ErgoSistemas" />
   </object>
   <object Name="Star Carousel Passenger Seat" Load="Merge">
     <part Name="Render" DisplayName="assento do passageiro" />
     <part Name="Description" Short="Lúnulas giratórias em alturas de balcão oferecem postura concentrativa a uma variedade de geometrias corporais." />
-    <part Name="Chair" NameForStatus="ErgonomicSystems" />
+    <part Name="Chair" NameForStatus="ErgoSistemas" />
   </object>
   <object Name="Star Carousel Table" Load="Merge">
     <part Name="Render" DisplayName="cariátide de estrato" />
@@ -700,37 +700,37 @@
   <object Name="ReshephWall1" Load="Merge">
     <part Name="Render" DisplayName="processador de fluxo de vácuo" />
     <part Name="Description" Short="A floração cromodinâmica sobre as dimensões compactadas do multiespaço-tempo é vista através de um uniprisma. A coerção de um ângulo de visão podado de pétalas produz algo análogo a uma computação." />
-    <part Name="ChargeSink" NameForStatus="ChromodynamicFlowering" />
+    <part Name="ChargeSink" NameForStatus="CromoFloração" />
   </object>
   <object Name="ReshephWall2" Load="Merge">
     <part Name="Render" DisplayName="toro de memória" />
     <part Name="Description" Short="Um toro gelificado fornece a superfície topológica ideal para o deslizamento e a aglomeração da informação rastreada." />
-    <part Name="ChargeSink" NameForStatus="PhenomenologicalSorting" />
+    <part Name="ChargeSink" NameForStatus="TriagemFenomênica" />
   </object>
   <object Name="ReshephWall3" Load="Merge">
     <part Name="Render" DisplayName="painel de status do mainframe" />
     <part Name="Description" Short="Por um campo de vidro a vácuo e zetacromo, diodos piscam em giros." />
-    <part Name="ChargeSink" NameForStatus="QualiaObservation" />
+    <part Name="ChargeSink" NameForStatus="ObservaQualia" />
   </object>
   <object Name="ReshephWall4" Load="Merge">
     <part Name="Render" DisplayName="monitor do mainframe" />
     <part Name="Description" Short="Grandes domínios epifenomenais são inventados, interpretados e tokenizados como linguagem para transmitir o bem-estar do núcleo não determinístico." />
-    <part Name="ChargeSink" NameForStatus="GestaltEpiphenomena" />
+    <part Name="ChargeSink" NameForStatus="EpiFenômenoGestalt" />
   </object>
   <object Name="ReshephWall5" Load="Merge">
     <part Name="Render" DisplayName="unidade de fótons" />
     <part Name="Description" Short="Cabeças laser traçam o acionamento de galáxias espirais e gravam hologramas em discos de matéria escura." />
-    <part Name="ChargeSink" NameForStatus="BackgroundRadiationPalimpsest" />
+    <part Name="ChargeSink" NameForStatus="PalimpsestoRadiante" />
   </object>
   <object Name="ReshephWall6" Load="Merge">
     <part Name="Render" DisplayName="respiradouro de normalidade" />
     <part Name="Description" Short="Rajadas de normalidade cristalizante são expelidas pelos respiradouros de exaustão para manter os núcleos de computação livres e fenomenologicamente maleáveis." />
-    <part Name="ChargeSink" NameForStatus="OrthogonalizedThroughput" />
+    <part Name="ChargeSink" NameForStatus="VazãoOrtogonal" />
   </object>
   <object Name="ReshephWall7" Load="Merge">
     <part Name="Render" DisplayName="amostrador aleatório verdadeiro" />
     <part Name="Description" Short="Se uma máquina cria e desfaz um mundo com pressa suficiente, geram-se qualia que podem ser amostrados mas não modelados." />
-    <part Name="ChargeSink" NameForStatus="WorldGen/WorldDestruct" />
+    <part Name="ChargeSink" NameForStatus="CriaDestróiMundo" />
   </object>
   <object Name="BaseHologramProjector" Load="Merge">
     <part Name="Render" DisplayName="projetor de hologramas" />
@@ -765,7 +765,7 @@
   <object Name="BaseArkCore" Load="Merge">
     <part Name="Render" DisplayName="núcleo não determinístico" />
     <part Name="Description" Short="Uma cortina de azul, magenta e escarlate pende sobre o recinto sagrado de sombra de lua-e-sol e ouro de hipernova (especificações de cor transmitidas diretamente do ser maquínico que surgiu do enteos interior). A amaterialidade bruta é titulada para fora do limite do recipiente e canalizada em doses controladas a processadores que a quebram para fazer o incomputável: decidir a partir do nada." />
-    <part Name="ChargeSink" NameForStatus="Amateriality" />
+    <part Name="ChargeSink" NameForStatus="NãoMatéria" />
   </object>
   <object Name="Sheyd" Load="Merge">
     <part Name="Render" DisplayName="sheyd" />
@@ -893,7 +893,7 @@
   <object Name="Mechanical Golem" Load="Merge">
     <part Name="Description" Short="Sucatas de metais de além da tabela periódica foram soldadas numa escultura de feições míticas: =body.features=. Sopa velha e derramamentos de =catalyst= mancham o torso enferrujado, e, na luz fumegante, a pose evoca a presença moribunda de =atzmus.creature=. Membros de ferro foram malhados no formato de =armament.skill.snippet=, e no centro do corpo pende o sigilo quebrado de =hamsa.an=." />
     <part Name="Interactable" Action="entrar" Message="=object.Does:ser= velho e enferrujado demais para entrar." />
-    <part Name="ChargeSink" NameForStatus="PrimeMover" />
+    <part Name="ChargeSink" NameForStatus="MotorPrimeiro" />
   </object>
   <object Name="Chiliad Slynth Joppa" Load="Merge">
     <part Name="Render" DisplayName="slynth irrigador" />
@@ -1014,7 +1014,7 @@
   <object Name="Chiliad Creature Baetyls" Load="Merge">
     <part Name="Render" DisplayName="betilo =creatureRegionAdjective=" />
     <part Name="Description" Short="Uma esfera de cristal de blusão de musgo se agacha em observância praticada." />
-    <part Name="PartsGas" NameForStatus="ParticulateRepulsion" />
+    <part Name="PartsGas" NameForStatus="RepelePartícula" />
   </object>
   <object Name="Chiliad Creature Barathrumites" Load="Merge">
     <part Name="Render" DisplayName="=creatureRegionNoun= urshiib" />
@@ -1050,7 +1050,7 @@
     <part Name="Description" Short="=pronouns.Subjective= =verb:pairar:afterpronoun= rente ao chão e tosa a grama aos pares." />
   </object>
   <object Name="Chiliad Creature Cragmensch" Load="Merge">
-    <part Name="Render" DisplayName="=creatureRegionNoun= cragmensch" />
+    <part Name="Render" DisplayName="=creatureRegionNoun= penhascudo" />
     <part Name="Description" Short="Uma laje de rocha se enfeitou =pronouns.reflexive= com arame, xales e contas." />
   </object>
   <object Name="Chiliad Creature Daughters" Load="Merge">

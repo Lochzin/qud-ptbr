@@ -402,11 +402,11 @@
     <part Name="Description" Short="Remendado com sucata de metal, =pronouns.subjective= =verb:cambalear:afterpronoun=. O que pensavam o artista e o artífice ao martelar metal até obter uma semelhança? =pronouns.Subjective= =verb:ocupar:afterpronoun= um ponto entre polos em vários eixos: a meio caminho entre chimpanzé e humano, a meio caminho entre criança e adulto. =pronouns.Subjective= =verb:ser:afterpronoun= pequeno, e há sombras sob a bochecha de cromo =pronouns.possessive=." />
   </object>
   <object Name="Electrofuge" Load="Merge">
-    <part Name="Render" DisplayName="electrofuge" />
+    <part Name="Render" DisplayName="eletrófugo" />
     <part Name="Description" Short="Pelos finos como teia se eriçam em carga estática por todo o octeto de pernas do Fuso =pronouns.possessive=, e =pronouns.subjective= =verb:crepitar:afterpronoun= enquanto =pronouns.subjective= =verb:rastejar:afterpronoun=." />
   </object>
   <object Name="Electrofuge Corpse" Load="Merge">
-    <part Name="Render" DisplayName="cadáver de electrofuge" />
+    <part Name="Render" DisplayName="cadáver de eletrófugo" />
     <part Name="Description" Short="Pelos finos como teia se abrem em ângulos retos de suas pernas-coisas amarrotadas." />
     <part Name="Food" Message="É chocantemente delicioso." />
   </object>
@@ -979,7 +979,7 @@
     <part Name="Description" Short="Um ovo guarnecido de metal e vidro com circuitos foi pescado da chuva de cromo para ser soldado e servir de massa central espiritual a um minyan de sapos-lenha. O painel sensorial =pronouns.possessive= está fundido nos pontos de junção à mesma máscara do criador/lacaios =pronouns.possessive=, atado com fitas de musgo e fio." />
   </object>
   <object Name="Agolfly" Load="Merge">
-    <part Name="Render" DisplayName="agolfly" />
+    <part Name="Render" DisplayName="agolmosca" />
     <part Name="Description" Short="O tórax =pronouns.possessive= é cheio de verrugas de sacos metastáticos, e as patas de mosca pintadas a alfinete =pronouns.possessive= se contorcem com instinto cego. Uma luz sinistra e ictérica inunda o tórax =pronouns.possessive= e acende o filamento das asas finas como papel =pronouns.possessive=." />
   </object>
   <object Name="Girshfly_Mandibles" Load="Merge">
@@ -993,7 +993,7 @@
     <part Name="Projectile" PassByVerb="zumbir" />
   </object>
   <object Name="Agolmaggot" Load="Merge">
-    <part Name="Render" DisplayName="agolmaggot" />
+    <part Name="Render" DisplayName="agolverme" />
     <part Name="Description" Short="=pronouns.Subjective= =verb:ser:afterpronoun= uma larva contorcida e pálida, e pústulas de gás nocivo acolchoam o abdômen inchado =pronouns.possessive=." />
   </object>
   <object Name="YithMaggotBite" Load="Merge">
@@ -1052,7 +1052,7 @@
     <part Name="Description" Short="Os músculos entrelaçados na espinha =pronouns.possessive= encolheram a quase nada, e as pregas do kittel ornamental =pronouns.possessive= pendem em sua ausência. =pronouns.Subjective= vibra na frequência de outro tempolugar." />
   </object>
   <object Name="Drillbot" Load="Merge">
-    <part Name="Render" DisplayName="{{c|drillbot}}" />
+    <part Name="Render" DisplayName="{{c|brocabô}}" />
     <part Name="Description" Short="Nós de shing giram pelo dorso de chapa metálica =pronouns.possessive= e, pela nuca =pronouns.possessive=, antenas prateadas lambem e provam o ar. Presos aos cotos de braço =pronouns.possessive= há um par de monstruosas brocas cônicas, girando, para pulverizar e escavar pedra ou osso." />
   </object>
   <object Name="Drillbot_Drill" Load="Merge">

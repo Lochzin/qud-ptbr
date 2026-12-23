@@ -1,0 +1,430 @@
+ingles	pt_singular	pt_plural	genero	etimologia_e_justificativa	exemplos_de_uso
+Amateriality	NãoMatéria	NãoMatéria	m	nome de status do Techscan (CamelCase, como o original)	NãoMatéria: pronto
+AntiGravitySystem	AntiGravitório	AntiGravitório	m	nome de status do Techscan (CamelCase, como o original)	AntiGravitório: pronto
+ArcGenerator	GeraArco	GeraArco	m	nome de status do Techscan (CamelCase, como o original)	GeraArco: pronto
+BackgroundRadiationPalimpsest	PalimpsestoRadiante	PalimpsestoRadiante	m	nome de status do Techscan (CamelCase, como o original)	PalimpsestoRadiante: pronto
+BiodynamicExtractor	BioExtrator	BioExtrator	m	nome de status do Techscan (CamelCase, como o original)	BioExtrator: pronto
+BiodynamicPsychalProjector	BioPsicoProjetor	BioPsicoProjetor	m	nome de status do Techscan (CamelCase, como o original)	BioPsicoProjetor: pronto
+Bioscanning	BioVarredura	BioVarredura	m	nome de status do Techscan (CamelCase, como o original)	BioVarredura: pronto
+ChromodynamicFlowering	CromoFloração	CromoFloração	m	nome de status do Techscan (CamelCase, como o original)	CromoFloração: pronto
+CirculatoryGraft	EnxertoCircular	EnxertoCircular	m	nome de status do Techscan (CamelCase, como o original)	EnxertoCircular: pronto
+CollectionSystem	ColetaTudo	ColetaTudo	m	nome de status do Techscan (CamelCase, como o original)	ColetaTudo: pronto
+Compass	RumoBússola	RumoBússola	m	nome de status do Techscan (CamelCase, como o original)	RumoBússola: pronto
+ContragravSystems	ContraPeso	ContraPeso	m	nome de status do Techscan (CamelCase, como o original)	ContraPeso: pronto
+CoolingSystem	ResfriaTudo	ResfriaTudo	m	nome de status do Techscan (CamelCase, como o original)	ResfriaTudo: pronto
+Database	DadoTeca	DadoTeca	m	nome de status do Techscan (CamelCase, como o original)	DadoTeca: pronto
+DazzleCamouflageSystem	OfuscaCamuflagem	OfuscaCamuflagem	m	nome de status do Techscan (CamelCase, como o original)	OfuscaCamuflagem: pronto
+DiagnosticSensors	DiagnoSensores	DiagnoSensores	m	nome de status do Techscan (CamelCase, como o original)	DiagnoSensores: pronto
+Display	PainelVisor	PainelVisor	m	nome de status do Techscan (CamelCase, como o original)	PainelVisor: pronto
+DriveTrain	TremMotriz	TremMotriz	m	nome de status do Techscan (CamelCase, como o original)	TremMotriz: pronto
+Edge	GumeFio	GumeFio	m	nome de status do Techscan (CamelCase, como o original)	GumeFio: pronto
+EmissionsControl	FreiaFumaça	FreiaFumaça	m	nome de status do Techscan (CamelCase, como o original)	FreiaFumaça: pronto
+EnhancedInterrogationSystems	SuperInterrogatório	SuperInterrogatório	m	nome de status do Techscan (CamelCase, como o original)	SuperInterrogatório: pronto
+ErgonomicAdaptations	ErgoAdaptações	ErgoAdaptações	m	nome de status do Techscan (CamelCase, como o original)	ErgoAdaptações: pronto
+ErgonomicSystems	ErgoSistemas	ErgoSistemas	m	nome de status do Techscan (CamelCase, como o original)	ErgoSistemas: pronto
+ExoticMoistureManifold	ColetorUmidExótico	ColetorUmidExótico	m	nome de status do Techscan (CamelCase, como o original)	ColetorUmidExótico: pronto
+ExsanguinationMicrotubules	MicroSangradouros	MicroSangradouros	m	nome de status do Techscan (CamelCase, como o original)	MicroSangradouros: pronto
+Extrusion	ExtruSaída	ExtruSaída	m	nome de status do Techscan (CamelCase, como o original)	ExtruSaída: pronto
+FieldProjector	CampoProjetor	CampoProjetor	m	nome de status do Techscan (CamelCase, como o original)	CampoProjetor: pronto
+FluidCirculation	CiclaFluido	CiclaFluido	m	nome de status do Techscan (CamelCase, como o original)	CiclaFluido: pronto
+FluxCapacitor	CapacitorDeFluxo	CapacitorDeFluxo	m	nome de status do Techscan (CamelCase, como o original)	CapacitorDeFluxo: pronto
+FoamSystems	EspumaSistemas	EspumaSistemas	m	nome de status do Techscan (CamelCase, como o original)	EspumaSistemas: pronto
+GammaLensing	LenteGama	LenteGama	m	nome de status do Techscan (CamelCase, como o original)	LenteGama: pronto
+Gearbox	CaixaEngrenagem	CaixaEngrenagem	m	nome de status do Techscan (CamelCase, como o original)	CaixaEngrenagem: pronto
+GestaltEpiphenomena	EpiFenômenoGestalt	EpiFenômenoGestalt	m	nome de status do Techscan (CamelCase, como o original)	EpiFenômenoGestalt: pronto
+GlassFabrication	VidroFábrica	VidroFábrica	m	nome de status do Techscan (CamelCase, como o original)	VidroFábrica: pronto
+Heating	CalorFicação	CalorFicação	m	nome de status do Techscan (CamelCase, como o original)	CalorFicação: pronto
+HedronStatusDiodes	DiodosHédricos	DiodosHédricos	m	nome de status do Techscan (CamelCase, como o original)	DiodosHédricos: pronto
+HydraulicLossManager	GestorHidroPerda	GestorHidroPerda	m	nome de status do Techscan (CamelCase, como o original)	GestorHidroPerda: pronto
+HyperbioticSystems	HiperBiosSistemas	HiperBiosSistemas	m	nome de status do Techscan (CamelCase, como o original)	HiperBiosSistemas: pronto
+HyperdimensionalRotary	HiperRotor	HiperRotor	m	nome de status do Techscan (CamelCase, como o original)	HiperRotor: pronto
+HypnoticGenerator	GeraHipnose	GeraHipnose	m	nome de status do Techscan (CamelCase, como o original)	GeraHipnose: pronto
+Intercom	FalaPorta	FalaPorta	m	nome de status do Techscan (CamelCase, como o original)	FalaPorta: pronto
+IrrigationSystem	RegaTudo	RegaTudo	m	nome de status do Techscan (CamelCase, como o original)	RegaTudo: pronto
+KineticAcceleration	CinetoImpulso	CinetoImpulso	m	nome de status do Techscan (CamelCase, como o original)	CinetoImpulso: pronto
+KineticConvertor	CinetoConversor	CinetoConversor	m	nome de status do Techscan (CamelCase, como o original)	CinetoConversor: pronto
+KineticLossManager	GestorCinetoPerda	GestorCinetoPerda	m	nome de status do Techscan (CamelCase, como o original)	GestorCinetoPerda: pronto
+LeyHarmonicCircuitry	CircuitoLeyHarmônico	CircuitoLeyHarmônico	m	nome de status do Techscan (CamelCase, como o original)	CircuitoLeyHarmônico: pronto
+LightWarpingSystem	DobraLuz	DobraLuz	m	nome de status do Techscan (CamelCase, como o original)	DobraLuz: pronto
+LinearAccelerator	AceleraLinha	AceleraLinha	m	nome de status do Techscan (CamelCase, como o original)	AceleraLinha: pronto
+LoadingMechanism	CarregaMecanismo	CarregaMecanismo	m	nome de status do Techscan (CamelCase, como o original)	CarregaMecanismo: pronto
+MagSoles	MagSolados	MagSolados	m	nome de status do Techscan (CamelCase, como o original)	MagSolados: pronto
+Magnification	LupaPotência	LupaPotência	m	nome de status do Techscan (CamelCase, como o original)	LupaPotência: pronto
+ManualStentSystem	StentManivela	StentManivela	m	nome de status do Techscan (CamelCase, como o original)	StentManivela: pronto
+MunitionsFab	MuniFábrica	MuniFábrica	m	nome de status do Techscan (CamelCase, como o original)	MuniFábrica: pronto
+NanonOptimization	OtimizaNanogume	OtimizaNanogume	m	nome de status do Techscan (CamelCase, como o original)	OtimizaNanogume: pronto
+NavigationModule	MóduloNaveguia	MóduloNaveguia	m	nome de status do Techscan (CamelCase, como o original)	MóduloNaveguia: pronto
+NavigationSystems	NaveguiaSistemas	NaveguiaSistemas	m	nome de status do Techscan (CamelCase, como o original)	NaveguiaSistemas: pronto
+OrbitalStabilization	OrbiEstabilizador	OrbiEstabilizador	m	nome de status do Techscan (CamelCase, como o original)	OrbiEstabilizador: pronto
+OrthogonalizedThroughput	VazãoOrtogonal	VazãoOrtogonal	m	nome de status do Techscan (CamelCase, como o original)	VazãoOrtogonal: pronto
+OrthopedicAdaptations	OrtoAdaptações	OrtoAdaptações	m	nome de status do Techscan (CamelCase, como o original)	OrtoAdaptações: pronto
+ParticulateRepulsion	RepelePartícula	RepelePartícula	m	nome de status do Techscan (CamelCase, como o original)	RepelePartícula: pronto
+PhenomenologicalSorting	TriagemFenomênica	TriagemFenomênica	m	nome de status do Techscan (CamelCase, como o original)	TriagemFenomênica: pronto
+PilotLight	ChamaGuia	ChamaGuia	m	nome de status do Techscan (CamelCase, como o original)	ChamaGuia: pronto
+PlanckEdge	GumePlanck	GumePlanck	m	nome de status do Techscan (CamelCase, como o original)	GumePlanck: pronto
+PowerUplink	EnlaceEnergia	EnlaceEnergia	m	nome de status do Techscan (CamelCase, como o original)	EnlaceEnergia: pronto
+PrimeMover	MotorPrimeiro	MotorPrimeiro	m	nome de status do Techscan (CamelCase, como o original)	MotorPrimeiro: pronto
+ProbabilityField	CampoAcaso	CampoAcaso	m	nome de status do Techscan (CamelCase, como o original)	CampoAcaso: pronto
+Processor	CalcuCerne	CalcuCerne	m	nome de status do Techscan (CamelCase, como o original)	CalcuCerne: pronto
+ProjectileDock	DocaProjétil	DocaProjétil	m	nome de status do Techscan (CamelCase, como o original)	DocaProjétil: pronto
+ProximitySensor	SensorPertinho	SensorPertinho	m	nome de status do Techscan (CamelCase, como o original)	SensorPertinho: pronto
+PsiAmp	PsiAmpli	PsiAmpli	m	nome de status do Techscan (CamelCase, como o original)	PsiAmpli: pronto
+PsychodyneCircuitry	CircuitoPsicodínamo	CircuitoPsicodínamo	m	nome de status do Techscan (CamelCase, como o original)	CircuitoPsicodínamo: pronto
+QualiaObservation	ObservaQualia	ObservaQualia	m	nome de status do Techscan (CamelCase, como o original)	ObservaQualia: pronto
+RegenerationSystems	RegeneraSistemas	RegeneraSistemas	m	nome de status do Techscan (CamelCase, como o original)	RegeneraSistemas: pronto
+RotaryMotor	RotoMotor	RotoMotor	m	nome de status do Techscan (CamelCase, como o original)	RotoMotor: pronto
+Rotation	GiroVolta	GiroVolta	m	nome de status do Techscan (CamelCase, como o original)	GiroVolta: pronto
+ScanSystems	VarreSistemas	VarreSistemas	m	nome de status do Techscan (CamelCase, como o original)	VarreSistemas: pronto
+Screen	TelaViva	TelaViva	m	nome de status do Techscan (CamelCase, como o original)	TelaViva: pronto
+ServoAssist	ServoAjuda	ServoAjuda	m	nome de status do Techscan (CamelCase, como o original)	ServoAjuda: pronto
+ServoMotors	ServoMotores	ServoMotores	m	nome de status do Techscan (CamelCase, como o original)	ServoMotores: pronto
+SignalGenerator	GeraSinal	GeraSinal	m	nome de status do Techscan (CamelCase, como o original)	GeraSinal: pronto
+Smelting	FundiForno	FundiForno	m	nome de status do Techscan (CamelCase, como o original)	FundiForno: pronto
+SpaceWarpingSystem	DobraEspaço	DobraEspaço	m	nome de status do Techscan (CamelCase, como o original)	DobraEspaço: pronto
+Speaker	AltoFalador	AltoFalador	m	nome de status do Techscan (CamelCase, como o original)	AltoFalador: pronto
+SpiralCareening	GiraEspiral	GiraEspiral	m	nome de status do Techscan (CamelCase, como o original)	GiraEspiral: pronto
+StarflightControl	VooAstralComando	VooAstralComando	m	nome de status do Techscan (CamelCase, como o original)	VooAstralComando: pronto
+StarflightMonitoring	VooAstralVigia	VooAstralVigia	m	nome de status do Techscan (CamelCase, como o original)	VooAstralVigia: pronto
+StentSystem	StentSistema	StentSistema	m	nome de status do Techscan (CamelCase, como o original)	StentSistema: pronto
+StorageSystem	GuardaTudo	GuardaTudo	m	nome de status do Techscan (CamelCase, como o original)	GuardaTudo: pronto
+StructuralScanning	VarreEstrutura	VarreEstrutura	m	nome de status do Techscan (CamelCase, como o original)	VarreEstrutura: pronto
+Techscanning	TecnoVarredura	TecnoVarredura	m	nome de status do Techscan (CamelCase, como o original)	TecnoVarredura: pronto
+TemperatureControl	TermoControle	TermoControle	m	nome de status do Techscan (CamelCase, como o original)	TermoControle: pronto
+TemporalSheathing	BainhaTemporal	BainhaTemporal	m	nome de status do Techscan (CamelCase, como o original)	BainhaTemporal: pronto
+TrackingDataProcessor	CalcuRastro	CalcuRastro	m	nome de status do Techscan (CamelCase, como o original)	CalcuRastro: pronto
+TraumaInterventionSystem	SocorroTrauma	SocorroTrauma	m	nome de status do Techscan (CamelCase, como o original)	SocorroTrauma: pronto
+Tumbling	CambalhoGiro	CambalhoGiro	m	nome de status do Techscan (CamelCase, como o original)	CambalhoGiro: pronto
+VibroTeeth	VibroDentes	VibroDentes	m	nome de status do Techscan (CamelCase, como o original)	VibroDentes: pronto
+VitalityTransferSystem	TransfereVida	TransfereVida	m	nome de status do Techscan (CamelCase, como o original)	TransfereVida: pronto
+VoiceProjection	ProjetaVoz	ProjetaVoz	m	nome de status do Techscan (CamelCase, como o original)	ProjetaVoz: pronto
+WorldGen/WorldDestruct	CriaDestróiMundo	CriaDestróiMundo	m	nome de status do Techscan (CamelCase, como o original)	CriaDestróiMundo: pronto
+AntipersonnelSystems	AntiPessoal	AntiPessoal	m	nome de status do Techscan (CamelCase, como o original)	AntiPessoal: pronto
+SpatialTransposer	TranspoEspaço	TranspoEspaço	m	nome de status do Techscan (CamelCase, como o original)	TranspoEspaço: pronto
+PrecisionEngraver	BurilPreciso	BurilPreciso	m	nome de status do Techscan (CamelCase, como o original)	BurilPreciso: pronto
+GasDensifier	AdensaGás	AdensaGás	m	nome de status do Techscan (CamelCase, como o original)	AdensaGás: pronto
+Holography	HoloGrafia	HoloGrafia	m	nome de status do Techscan (CamelCase, como o original)	HoloGrafia: pronto
+ActiveSystems	SistemaAtivante	SistemaAtivante	m	nome de status do Techscan (CamelCase, como o original)	SistemaAtivante: pronto
+GasDispersal	EspalhaGás	EspalhaGás	m	nome de status do Techscan (CamelCase, como o original)	EspalhaGás: pronto
+PointDefenseTracking	DefesaRentePontual	DefesaRentePontual	m	nome de status do Techscan (CamelCase, como o original)	DefesaRentePontual: pronto
+HoverSystems	PairaSistemas	PairaSistemas	m	nome de status do Techscan (CamelCase, como o original)	PairaSistemas: pronto
+EmergencyMedEvac	SocorroAéreo	SocorroAéreo	m	nome de status do Techscan (CamelCase, como o original)	SocorroAéreo: pronto
+ForceEmitter	EmissorDeForça	EmissorDeForça	m	nome de status do Techscan (CamelCase, como o original)	EmissorDeForça: pronto
+IntradermalInjector	InjetorDerme	InjetorDerme	m	nome de status do Techscan (CamelCase, como o original)	InjetorDerme: pronto
+ContinuityEngine	MotorContinuidade	MotorContinuidade	m	nome de status do Techscan (CamelCase, como o original)	MotorContinuidade: pronto
+ThermalAmp	TermoAmpli	TermoAmpli	m	nome de status do Techscan (CamelCase, como o original)	TermoAmpli: pronto
+ToolSystems	FerramentaTudo	FerramentaTudo	m	nome de status do Techscan (CamelCase, como o original)	FerramentaTudo: pronto
+StunMechanism	AtordoaMecanismo	AtordoaMecanismo	m	nome de status do Techscan (CamelCase, como o original)	AtordoaMecanismo: pronto
+ElectricalDischargeSystem	DescargaElétroSistema	DescargaElétroSistema	m	nome de status do Techscan (CamelCase, como o original)	DescargaElétroSistema: pronto
+EnergyWeaponSystem	ArmaEnergética	ArmaEnergética	m	nome de status do Techscan (CamelCase, como o original)	ArmaEnergética: pronto
+LiquidProjector	EsguichaLíquido	EsguichaLíquido	m	nome de status do Techscan (CamelCase, como o original)	EsguichaLíquido: pronto
+FiringMechanism	DisparaMecanismo	DisparaMecanismo	m	nome de status do Techscan (CamelCase, como o original)	DisparaMecanismo: pronto
+PerformanceEnhancementSystems	TurbinaDesempenho	TurbinaDesempenho	m	nome de status do Techscan (CamelCase, como o original)	TurbinaDesempenho: pronto
+Beamsplitter	RachaFeixe	RachaFeixe	m	nome de status do Techscan (CamelCase, como o original)	RachaFeixe: pronto
+AutomataFab	AutômatoFábrica	AutômatoFábrica	m	nome de status do Techscan (CamelCase, como o original)	AutômatoFábrica: pronto
+Biomachinery	BioMaquinaria	BioMaquinaria	m	nome de status do Techscan (CamelCase, como o original)	BioMaquinaria: pronto
+EmergencyTeleporter	TeleSocorro	TeleSocorro	m	nome de status do Techscan (CamelCase, como o original)	TeleSocorro: pronto
+StabilityAssist	FirmaPasso	FirmaPasso	m	nome de status do Techscan (CamelCase, como o original)	FirmaPasso: pronto
+CoProcessor	CoCalcuCerne	CoCalcuCerne	m	nome de status do Techscan (CamelCase, como o original)	CoCalcuCerne: pronto
+BalanceSystems	EquiliSistemas	EquiliSistemas	m	nome de status do Techscan (CamelCase, como o original)	EquiliSistemas: pronto
+BiomechanicalAdapter	BioMecAdaptador	BioMecAdaptador	m	nome de status do Techscan (CamelCase, como o original)	BioMecAdaptador: pronto
+ArcDischarger	DescarregaArco	DescarregaArco	m	nome de status do Techscan (CamelCase, como o original)	DescarregaArco: pronto
+ProfilingEngine	MotorPerfilador	MotorPerfilador	m	nome de status do Techscan (CamelCase, como o original)	MotorPerfilador: pronto
+ProbabilityEngine	MotorDoAcaso	MotorDoAcaso	m	nome de status do Techscan (CamelCase, como o original)	MotorDoAcaso: pronto
+HeatingElement	ResistênciaQuente	ResistênciaQuente	m	nome de status do Techscan (CamelCase, como o original)	ResistênciaQuente: pronto
+HeatPump	BombaTérmica	BombaTérmica	m	nome de status do Techscan (CamelCase, como o original)	BombaTérmica: pronto
+MassEnhancement	EngordaMassa	EngordaMassa	m	nome de status do Techscan (CamelCase, como o original)	EngordaMassa: pronto
+ElectromagneticShielding	BlindagemEletroMag	BlindagemEletroMag	m	nome de status do Techscan (CamelCase, como o original)	BlindagemEletroMag: pronto
+Homing	CaçaAlvo	CaçaAlvo	m	nome de status do Techscan (CamelCase, como o original)	CaçaAlvo: pronto
+HighCapacityStorage	BojoAmplo	BojoAmplo	m	nome de status do Techscan (CamelCase, como o original)	BojoAmplo: pronto
+CoolantSystem	ArrefeceSistema	ArrefeceSistema	m	nome de status do Techscan (CamelCase, como o original)	ArrefeceSistema: pronto
+MagLev	MagFlutua	MagFlutua	m	nome de status do Techscan (CamelCase, como o original)	MagFlutua: pronto
+ChargeMeter	MedeCarga	MedeCarga	m	nome de status do Techscan (CamelCase, como o original)	MedeCarga: pronto
+MorphogeneticResonator	RessoadorMorfogênico	RessoadorMorfogênico	m	nome de status do Techscan (CamelCase, como o original)	RessoadorMorfogênico: pronto
+ReactiveTeleporter	TeleReativo	TeleReativo	m	nome de status do Techscan (CamelCase, como o original)	TeleReativo: pronto
+Nanon	Nanogume	Nanogume	m	nome de status do Techscan (CamelCase, como o original)	Nanogume: pronto
+PowerRegulator	RegulaPotência	RegulaPotência	m	nome de status do Techscan (CamelCase, como o original)	RegulaPotência: pronto
+Padding	AcolchoaMento	AcolchoaMento	m	nome de status do Techscan (CamelCase, como o original)	AcolchoaMento: pronto
+PhaseRegulator	RegulaFase	RegulaFase	m	nome de status do Techscan (CamelCase, como o original)	RegulaFase: pronto
+QuantumReverb	EcoQuântico	EcoQuântico	m	nome de status do Techscan (CamelCase, como o original)	EcoQuântico: pronto
+SereneVisage	SemblanteSereno	SemblanteSereno	m	nome de status do Techscan (CamelCase, como o original)	SemblanteSereno: pronto
+EdgeEnhancement	AfiaGume	AfiaGume	m	nome de status do Techscan (CamelCase, como o original)	AfiaGume: pronto
+PenetrationModule	MóduloPerfurante	MóduloPerfurante	m	nome de status do Techscan (CamelCase, como o original)	MóduloPerfurante: pronto
+MobilityAssist	MobiliAjuda	MobiliAjuda	m	nome de status do Techscan (CamelCase, como o original)	MobiliAjuda: pronto
+StructuralSupport	EsteioEstrutural	EsteioEstrutural	m	nome de status do Techscan (CamelCase, como o original)	EsteioEstrutural: pronto
+TerrifyingVisage	SemblanteTerrível	SemblanteTerrível	m	nome de status do Techscan (CamelCase, como o original)	SemblanteTerrível: pronto
+Visor	ViseiraViva	ViseiraViva	m	nome de status do Techscan (CamelCase, como o original)	ViseiraViva: pronto
+Wiring	FiaTeia	FiaTeia	m	nome de status do Techscan (CamelCase, como o original)	FiaTeia: pronto
+ImprovedBlock	BloqueioAprimo	BloqueioAprimo	m	nome de status do Techscan (CamelCase, como o original)	BloqueioAprimo: pronto
+hydropon	hidroberço	hidroberços	m	hidro + berço (berço hidropônico)	o Hidroberço
+nanon	nanogume	nanogumes	m	nano + gume (desmembra ao penetrar)	dedos nanogume
+mercurial	azougado / azougada	azougados / azougadas	m	azougue = mercúrio; azougado = irrequieto, fugidio	capa azougada
+Histographicnomicon	Histografonomicon	Histografonomicons	m	histógrafo + -nomicon	o Histografonomicon
+AutomatedInternalDefibrillator	DesfibriladorInterno	DesfibriladorInterno	m	nome de status vindo do C# (padrão ou nome da classe)	DesfibriladorInterno: pronto
+AuxiliaryPowerRegulator	ReguladorAuxiliar	ReguladorAuxiliar	m	nome de status vindo do C# (padrão ou nome da classe)	ReguladorAuxiliar: pronto
+BecomingNookInterface	InterfaceRecantoDevir	InterfaceRecantoDevir	m	nome de status vindo do C# (padrão ou nome da classe)	InterfaceRecantoDevir: pronto
+BiodynamicPowerPlant	BioUsina	BioUsina	m	nome de status vindo do C# (padrão ou nome da classe)	BioUsina: pronto
+CardiacDisruptor	TravaCoração	TravaCoração	m	nome de status vindo do C# (padrão ou nome da classe)	TravaCoração: pronto
+ChargingSystem	CarregaSistema	CarregaSistema	m	nome de status vindo do C# (padrão ou nome da classe)	CarregaSistema: pronto
+ConversionSystems	ConverteSistemas	ConverteSistemas	m	nome de status vindo do C# (padrão ou nome da classe)	ConverteSistemas: pronto
+DeploymentExpertSystem	PeritoImplantação	PeritoImplantação	m	nome de status vindo do C# (padrão ou nome da classe)	PeritoImplantação: pronto
+DischargeGenerator	GeraDescarga	GeraDescarga	m	nome de status vindo do C# (padrão ou nome da classe)	GeraDescarga: pronto
+EdgeHyperEnhancement	HiperAfiaGume	HiperAfiaGume	m	nome de status vindo do C# (padrão ou nome da classe)	HiperAfiaGume: pronto
+FlightInterdiction	CortaVoo	CortaVoo	m	nome de status vindo do C# (padrão ou nome da classe)	CortaVoo: pronto
+FoodProcessing	PreparaRango	PreparaRango	m	nome de status vindo do C# (padrão ou nome da classe)	PreparaRango: pronto
+GeospatialCore	NúcleoGeoespacial	NúcleoGeoespacial	m	nome de status vindo do C# (padrão ou nome da classe)	NúcleoGeoespacial: pronto
+GritGateMainframeTerminalInterface	InterfaceMainframeGritGate	InterfaceMainframeGritGate	m	nome de status vindo do C# (padrão ou nome da classe)	InterfaceMainframeGritGate: pronto
+LiftAmplifier	AmpliaEmpuxo	AmpliaEmpuxo	m	nome de status vindo do C# (padrão ou nome da classe)	AmpliaEmpuxo: pronto
+MatterRecompositionSystem	RecompõeMatéria	RecompõeMatéria	m	nome de status vindo do C# (padrão ou nome da classe)	RecompõeMatéria: pronto
+NormalityProjection	ProjetaNormalidade	ProjetaNormalidade	m	nome de status vindo do C# (padrão ou nome da classe)	ProjetaNormalidade: pronto
+OrthopedicSystems	OrtoSistemas	OrtoSistemas	m	nome de status vindo do C# (padrão ou nome da classe)	OrtoSistemas: pronto
+PhaseAdaptiveScope	LunetaFásica	LunetaFásica	m	nome de status vindo do C# (padrão ou nome da classe)	LunetaFásica: pronto
+PhasedRadarArray	RadarFasado	RadarFasado	m	nome de status vindo do C# (padrão ou nome da classe)	RadarFasado: pronto
+PrecisionForceLathe	TornoDeForça	TornoDeForça	m	nome de status vindo do C# (padrão ou nome da classe)	TornoDeForça: pronto
+ReclamationSystems	RecuperaSistemas	RecuperaSistemas	m	nome de status vindo do C# (padrão ou nome da classe)	RecuperaSistemas: pronto
+ServoMechanisms	ServoMecanismos	ServoMecanismos	m	nome de status vindo do C# (padrão ou nome da classe)	ServoMecanismos: pronto
+StasisArena	ArenaEstática	ArenaEstática	m	nome de status vindo do C# (padrão ou nome da classe)	ArenaEstática: pronto
+StasisEntangler	EnredaEstase	EnredaEstase	m	nome de status vindo do C# (padrão ou nome da classe)	EnredaEstase: pronto
+StasisProjector	ProjetaEstase	ProjetaEstase	m	nome de status vindo do C# (padrão ou nome da classe)	ProjetaEstase: pronto
+TeleportationSystem	TeleSistema	TeleSistema	m	nome de status vindo do C# (padrão ou nome da classe)	TeleSistema: pronto
+AccelerativeTeleporter	TeleAcelerador	TeleAcelerador	m	nome de status vindo do C# (padrão ou nome da classe)	TeleAcelerador: pronto
+AdjustSpecialEffectChances	AjustaAcaso	AjustaAcaso	m	nome de status vindo do C# (padrão ou nome da classe)	AjustaAcaso: pronto
+AmbientCollector	CataAmbiente	CataAmbiente	m	nome de status vindo do C# (padrão ou nome da classe)	CataAmbiente: pronto
+AmbientPowerReceiver	CataEnergia	CataEnergia	m	nome de status vindo do C# (padrão ou nome da classe)	CataEnergia: pronto
+AnimateObject	AnimaObjeto	AnimaObjeto	m	nome de status vindo do C# (padrão ou nome da classe)	AnimaObjeto: pronto
+ArtificialIntelligence	MenteSintética	MenteSintética	m	nome de status vindo do C# (padrão ou nome da classe)	MenteSintética: pronto
+AutomatedExternalDefibrillator	DesfibriladorExterno	DesfibriladorExterno	m	nome de status vindo do C# (padrão ou nome da classe)	DesfibriladorExterno: pronto
+Biocapacitor	BioCapacitor	BioCapacitor	m	nome de status vindo do C# (padrão ou nome da classe)	BioCapacitor: pronto
+BiomechanicalPowerTransmission	BioMecTransmissão	BioMecTransmissão	m	nome de status vindo do C# (padrão ou nome da classe)	BioMecTransmissão: pronto
+BootSequence	SequênciaPartida	SequênciaPartida	m	nome de status vindo do C# (padrão ou nome da classe)	SequênciaPartida: pronto
+BroadcastPowerReceiver	CataTransmissão	CataTransmissão	m	nome de status vindo do C# (padrão ou nome da classe)	CataTransmissão: pronto
+BroadcastPowerTransmitter	TransmissorEnergia	TransmissorEnergia	m	nome de status vindo do C# (padrão ou nome da classe)	TransmissorEnergia: pronto
+CancelRangedAttacks	AnulaDisparos	AnulaDisparos	m	nome de status vindo do C# (padrão ou nome da classe)	AnulaDisparos: pronto
+Capacitor	GuardaCarga	GuardaCarga	m	nome de status vindo do C# (padrão ou nome da classe)	GuardaCarga: pronto
+ChargeSink	SorveCarga	SorveCarga	m	nome de status vindo do C# (padrão ou nome da classe)	SorveCarga: pronto
+Circuitry	CircuitoTeia	CircuitoTeia	m	nome de status vindo do C# (padrão ou nome da classe)	CircuitoTeia: pronto
+Clockwork	CordaRelógio	CordaRelógio	m	nome de status vindo do C# (padrão ou nome da classe)	CordaRelógio: pronto
+ComputeNode	NóCalculante	NóCalculante	m	nome de status vindo do C# (padrão ou nome da classe)	NóCalculante: pronto
+CyberneticsSocialCoprocessor	CoProcessadorSocial	CoProcessadorSocial	m	nome de status vindo do C# (padrão ou nome da classe)	CoProcessadorSocial: pronto
+DamageContents	EstragaRecheio	EstragaRecheio	m	nome de status vindo do C# (padrão ou nome da classe)	EstragaRecheio: pronto
+DecoyHologramEmitter	HoloChamariz	HoloChamariz	m	nome de status vindo do C# (padrão ou nome da classe)	HoloChamariz: pronto
+DefensiveStasisGenerator	EstaseDefensiva	EstaseDefensiva	m	nome de status vindo do C# (padrão ou nome da classe)	EstaseDefensiva: pronto
+DeploymentMaintainer	MantémImplantação	MantémImplantação	m	nome de status vindo do C# (padrão ou nome da classe)	MantémImplantação: pronto
+Displacer	DeslocaTudo	DeslocaTudo	m	nome de status vindo do C# (padrão ou nome da classe)	DeslocaTudo: pronto
+Drill	BrocaViva	BrocaViva	m	nome de status vindo do C# (padrão ou nome da classe)	BrocaViva: pronto
+ElectricalDischargeLoader	CarregaDescarga	CarregaDescarga	m	nome de status vindo do C# (padrão ou nome da classe)	CarregaDescarga: pronto
+ElectricalPowerTransmission	EletroTransmissão	EletroTransmissão	m	nome de status vindo do C# (padrão ou nome da classe)	EletroTransmissão: pronto
+Enclosing	EnvolveTudo	EnvolveTudo	m	nome de status vindo do C# (padrão ou nome da classe)	EnvolveTudo: pronto
+EnergyAmmoLoader	CarregaEnergia	CarregaEnergia	m	nome de status vindo do C# (padrão ou nome da classe)	CarregaEnergia: pronto
+EnergyCell	CélulaEnergia	CélulaEnergia	m	nome de status vindo do C# (padrão ou nome da classe)	CélulaEnergia: pronto
+EnergyCellRack	PorteiraDeCélulas	PorteiraDeCélulas	m	nome de status vindo do C# (padrão ou nome da classe)	PorteiraDeCélulas: pronto
+EnergyCellSocket	EncaixeCélula	EncaixeCélula	m	nome de status vindo do C# (padrão ou nome da classe)	EncaixeCélula: pronto
+Engraver	BurilAutomático	BurilAutomático	m	nome de status vindo do C# (padrão ou nome da classe)	BurilAutomático: pronto
+Engulfing	EngoleTudo	EngoleTudo	m	nome de status vindo do C# (padrão ou nome da classe)	EngoleTudo: pronto
+EquipCharge	CargaTrajada	CargaTrajada	m	nome de status vindo do C# (padrão ou nome da classe)	CargaTrajada: pronto
+EquipIntProperties	TrajaPropriedades	TrajaPropriedades	m	nome de status vindo do C# (padrão ou nome da classe)	TrajaPropriedades: pronto
+FabricateFromSelf	AutoFábrica	AutoFábrica	m	nome de status vindo do C# (padrão ou nome da classe)	AutoFábrica: pronto
+Fan	VentaVentoinha	VentaVentoinha	m	nome de status vindo do C# (padrão ou nome da classe)	VentaVentoinha: pronto
+FireSuppressionSystem	ApagaFogo	ApagaFogo	m	nome de status vindo do C# (padrão ou nome da classe)	ApagaFogo: pronto
+FlareCompensation	AntiClarão	AntiClarão	m	nome de status vindo do C# (padrão ou nome da classe)	AntiClarão: pronto
+Flywheel	VolanteInercial	VolanteInercial	m	nome de status vindo do C# (padrão ou nome da classe)	VolanteInercial: pronto
+ForceProjector	ProjetaForça	ProjetaForça	m	nome de status vindo do C# (padrão ou nome da classe)	ProjetaForça: pronto
+FreePower	EnergiaGrátis	EnergiaGrátis	m	nome de status vindo do C# (padrão ou nome da classe)	EnergiaGrátis: pronto
+FusionReactor	ReatorFusão	ReatorFusão	m	nome de status vindo do C# (padrão ou nome da classe)	ReatorFusão: pronto
+Gaslight	LuzDeGás	LuzDeGás	m	nome de status vindo do C# (padrão ou nome da classe)	LuzDeGás: pronto
+GenericPowerTransmission	TransmiteEnergia	TransmiteEnergia	m	nome de status vindo do C# (padrão ou nome da classe)	TransmiteEnergia: pronto
+GenericTerminal	TerminalComum	TerminalComum	m	nome de status vindo do C# (padrão ou nome da classe)	TerminalComum: pronto
+GeomagneticDisc	DiscoGeomagnético	DiscoGeomagnético	m	nome de status vindo do C# (padrão ou nome da classe)	DiscoGeomagnético: pronto
+GlimmerAlteration	AlteraBrilhoPsi	AlteraBrilhoPsi	m	nome de status vindo do C# (padrão ou nome da classe)	AlteraBrilhoPsi: pronto
+GrapplingGun	LançaGancho	LançaGancho	m	nome de status vindo do C# (padrão ou nome da classe)	LançaGancho: pronto
+HologramMaterialPrimary	HoloMatéria	HoloMatéria	m	nome de status vindo do C# (padrão ou nome da classe)	HoloMatéria: pronto
+HUD	VisorDeCampo	VisorDeCampo	m	nome de status vindo do C# (padrão ou nome da classe)	VisorDeCampo: pronto
+HydraulicPowerTransmission	HidroTransmissão	HidroTransmissão	m	nome de status vindo do C# (padrão ou nome da classe)	HidroTransmissão: pronto
+HydroTurbine	HidroTurbina	HidroTurbina	m	nome de status vindo do C# (padrão ou nome da classe)	HidroTurbina: pronto
+InductionCharger	CarregaIndução	CarregaIndução	m	nome de status vindo do C# (padrão ou nome da classe)	CarregaIndução: pronto
+InductionChargeReceiver	CataIndução	CataIndução	m	nome de status vindo do C# (padrão ou nome da classe)	CataIndução: pronto
+IntegralRecharger	RecargaEmbutida	RecargaEmbutida	m	nome de status vindo do C# (padrão ou nome da classe)	RecargaEmbutida: pronto
+IntegratedPowerSystems	EnergiaIntegrada	EnergiaIntegrada	m	nome de status vindo do C# (padrão ou nome da classe)	EnergiaIntegrada: pronto
+IntPropertyChanger	MudaPropriedade	MudaPropriedade	m	nome de status vindo do C# (padrão ou nome da classe)	MudaPropriedade: pronto
+InventoryItemConvertor	ConverteBagagem	ConverteBagagem	m	nome de status vindo do C# (padrão ou nome da classe)	ConverteBagagem: pronto
+IPoweredPart	PeçaEnergizada	PeçaEnergizada	m	nome de status vindo do C# (padrão ou nome da classe)	PeçaEnergizada: pronto
+KindrishProperties	DomKindrish	DomKindrish	m	nome de status vindo do C# (padrão ou nome da classe)	DomKindrish: pronto
+LeaksFluid	PingaFluido	PingaFluido	m	nome de status vindo do C# (padrão ou nome da classe)	PingaFluido: pronto
+LifeSaver	SalvaVidas	SalvaVidas	m	nome de status vindo do C# (padrão ou nome da classe)	SalvaVidas: pronto
+LiquidFueledEnergyCell	CélulaLíquida	CélulaLíquida	m	nome de status vindo do C# (padrão ou nome da classe)	CélulaLíquida: pronto
+LiquidFueledPowerPlant	UsinaLíquida	UsinaLíquida	m	nome de status vindo do C# (padrão ou nome da classe)	UsinaLíquida: pronto
+LiquidProducer	VerteLíquido	VerteLíquido	m	nome de status vindo do C# (padrão ou nome da classe)	VerteLíquido: pronto
+LiquidPump	BombaLíquida	BombaLíquida	m	nome de status vindo do C# (padrão ou nome da classe)	BombaLíquida: pronto
+LowStatBooster	AnimaFracos	AnimaFracos	m	nome de status vindo do C# (padrão ou nome da classe)	AnimaFracos: pronto
+MaintenanceSystems	SistemaManutenção	SistemaManutenção	m	nome de status vindo do C# (padrão ou nome da classe)	SistemaManutenção: pronto
+MechanicalPowerTransmission	MecaTransmissão	MecaTransmissão	m	nome de status vindo do C# (padrão ou nome da classe)	MecaTransmissão: pronto
+MechanicalWings	AsasMecânicas	AsasMecânicas	m	nome de status vindo do C# (padrão ou nome da classe)	AsasMecânicas: pronto
+MentalScreen	AnteparoMental	AnteparoMental	m	nome de status vindo do C# (padrão ou nome da classe)	AnteparoMental: pronto
+Mill	MoinhoTudo	MoinhoTudo	m	nome de status vindo do C# (padrão ou nome da classe)	MoinhoTudo: pronto
+MultiIntPropertyChanger	MudaPropriedades	MudaPropriedades	m	nome de status vindo do C# (padrão ou nome da classe)	MudaPropriedades: pronto
+MultiNavigationBonus	BússolaMúltipla	BússolaMúltipla	m	nome de status vindo do C# (padrão ou nome da classe)	BússolaMúltipla: pronto
+NavigationBonus	BússolaExtra	BússolaExtra	m	nome de status vindo do C# (padrão ou nome da classe)	BússolaExtra: pronto
+NeutronFluxContainment	ContémNêutrons	ContémNêutrons	m	nome de status vindo do C# (padrão ou nome da classe)	ContémNêutrons: pronto
+NightSightInterpolators	OlhoNoturnoInterpolador	OlhoNoturnoInterpolador	m	nome de status vindo do C# (padrão ou nome da classe)	OlhoNoturnoInterpolador: pronto
+NightVision	VisãoNoturna	VisãoNoturna	m	nome de status vindo do C# (padrão ou nome da classe)	VisãoNoturna: pronto
+PetPhylactery	FilactérioDeEstimação	FilactérioDeEstimação	m	nome de status vindo do C# (padrão ou nome da classe)	FilactérioDeEstimação: pronto
+PowerSwitch	ChaveGeral	ChaveGeral	m	nome de status vindo do C# (padrão ou nome da classe)	ChaveGeral: pronto
+ProgrammableRecoiler	ReverteProgramável	ReverteProgramável	m	nome de status vindo do C# (padrão ou nome da classe)	ReverteProgramável: pronto
+QuantumRippler	OndulaQuanta	OndulaQuanta	m	nome de status vindo do C# (padrão ou nome da classe)	OndulaQuanta: pronto
+RadiusEventSender	AvisaArredores	AvisaArredores	m	nome de status vindo do C# (padrão ou nome da classe)	AvisaArredores: pronto
+RandomLongRangeTeleportOnDamage	SaltoLonjuraAoFerir	SaltoLonjuraAoFerir	m	nome de status vindo do C# (padrão ou nome da classe)	SaltoLonjuraAoFerir: pronto
+RealityStabilization	EstabilizaReal	EstabilizaReal	m	nome de status vindo do C# (padrão ou nome da classe)	EstabilizaReal: pronto
+ReduceCooldowns	AbreviaEspera	AbreviaEspera	m	nome de status vindo do C# (padrão ou nome da classe)	AbreviaEspera: pronto
+ReduceEnergyCosts	PoupaEnergia	PoupaEnergia	m	nome de status vindo do C# (padrão ou nome da classe)	PoupaEnergia: pronto
+ReflectProjectiles	RebateTiros	RebateTiros	m	nome de status vindo do C# (padrão ou nome da classe)	RebateTiros: pronto
+RegenTank	TanqueRegen	TanqueRegen	m	nome de status vindo do C# (padrão ou nome da classe)	TanqueRegen: pronto
+RemotePowerSwitch	ChaveRemota	ChaveRemota	m	nome de status vindo do C# (padrão ou nome da classe)	ChaveRemota: pronto
+RepairBay	OficinaDeReparo	OficinaDeReparo	m	nome de status vindo do C# (padrão ou nome da classe)	OficinaDeReparo: pronto
+RequiresPowerToEquip	EnergiaParaTrajar	EnergiaParaTrajar	m	nome de status vindo do C# (padrão ou nome da classe)	EnergiaParaTrajar: pronto
+RespondToEvent	RespondeEvento	RespondeEvento	m	nome de status vindo do C# (padrão ou nome da classe)	RespondeEvento: pronto
+SlipRing	AnelDeslizante	AnelDeslizante	m	nome de status vindo do C# (padrão ou nome da classe)	AnelDeslizante: pronto
+Smartgun	ArmaEsperta	ArmaEsperta	m	nome de status vindo do C# (padrão ou nome da classe)	ArmaEsperta: pronto
+SolarArray	PainelSolar	PainelSolar	m	nome de status vindo do C# (padrão ou nome da classe)	PainelSolar: pronto
+StrideMason	PassoPedreiro	PassoPedreiro	m	nome de status vindo do C# (padrão ou nome da classe)	PassoPedreiro: pronto
+Suspensor	SuspensorAéreo	SuspensorAéreo	m	nome de status vindo do C# (padrão ou nome da classe)	SuspensorAéreo: pronto
+Teleporter	TeleTransporte	TeleTransporte	m	nome de status vindo do C# (padrão ou nome da classe)	TeleTransporte: pronto
+TeleporterPair	TeleParelha	TeleParelha	m	nome de status vindo do C# (padrão ou nome da classe)	TeleParelha: pronto
+TeleportGate	PortalSaltador	PortalSaltador	m	nome de status vindo do C# (padrão ou nome da classe)	PortalSaltador: pronto
+TemperatureAdjuster	AjustaTemperatura	AjustaTemperatura	m	nome de status vindo do C# (padrão ou nome da classe)	AjustaTemperatura: pronto
+TemperatureController	MandaTemperatura	MandaTemperatura	m	nome de status vindo do C# (padrão ou nome da classe)	MandaTemperatura: pronto
+TonicDurationModifier	EsticaTônico	EsticaTônico	m	nome de status vindo do C# (padrão ou nome da classe)	EsticaTônico: pronto
+UniversalCharger	CarregaGeral	CarregaGeral	m	nome de status vindo do C# (padrão ou nome da classe)	CarregaGeral: pronto
+VehicleRecall	ChamaVeículo	ChamaVeículo	m	nome de status vindo do C# (padrão ou nome da classe)	ChamaVeículo: pronto
+VehicleRepair	ConsertaVeículo	ConsertaVeículo	m	nome de status vindo do C# (padrão ou nome da classe)	ConsertaVeículo: pronto
+VibroWeapon	ArmaVibrante	ArmaVibrante	m	nome de status vindo do C# (padrão ou nome da classe)	ArmaVibrante: pronto
+Waldopack	MochilaBraçal	MochilaBraçal	m	nome de status vindo do C# (padrão ou nome da classe)	MochilaBraçal: pronto
+WindTurbine	CataVento	CataVento	m	nome de status vindo do C# (padrão ou nome da classe)	CataVento: pronto
+Windup	DarCorda	DarCorda	m	nome de status vindo do C# (padrão ou nome da classe)	DarCorda: pronto
+ZeroPointEnergyCollector	CataPontoZero	CataPontoZero	m	nome de status vindo do C# (padrão ou nome da classe)	CataPontoZero: pronto
+ZoneAdjust	AjustaZona	AjustaZona	m	nome de status vindo do C# (padrão ou nome da classe)	AjustaZona: pronto
+ActiveLightSource	LuzAtiva	LuzAtiva	m	nome de classe de peça (status)	LuzAtiva: pronto
+ActiveStatPercent	PercentualAtivo	PercentualAtivo	m	nome de classe de peça (status)	PercentualAtivo: pronto
+AddsRep	SomaReputação	SomaReputação	m	nome de classe de peça (status)	SomaReputação: pronto
+AddsTelepathyOnEquip	TelepatiaAoTrajar	TelepatiaAoTrajar	m	nome de classe de peça (status)	TelepatiaAoTrajar: pronto
+AdjustingAura	AuraAjustável	AuraAjustável	m	nome de classe de peça (status)	AuraAjustável: pronto
+AfferentWeapon	ArmaAferente	ArmaAferente	m	nome de classe de peça (status)	ArmaAferente: pronto
+AilingQuickness	AgilidadeEnferma	AgilidadeEnferma	m	nome de classe de peça (status)	AgilidadeEnferma: pronto
+AloePorta	AloPorta	AloPorta	m	nome de classe de peça (status)	AloPorta: pronto
+ArtifactDetection	FaroDeArtefatos	FaroDeArtefatos	m	nome de classe de peça (status)	FaroDeArtefatos: pronto
+Banner	EstandarteVivo	EstandarteVivo	m	nome de classe de peça (status)	EstandarteVivo: pronto
+Bed	CamaDescanso	CamaDescanso	m	nome de classe de peça (status)	CamaDescanso: pronto
+BioAmmoLoader	BioCarregador	BioCarregador	m	nome de classe de peça (status)	BioCarregador: pronto
+BleedingOnHit	SangraAoFerir	SangraAoFerir	m	nome de classe de peça (status)	SangraAoFerir: pronto
+BurnMe	QueimeMe	QueimeMe	m	nome de classe de peça (status)	QueimeMe: pronto
+Campfire	FogueiraViva	FogueiraViva	m	nome de classe de peça (status)	FogueiraViva: pronto
+CannotBeInfluenced	ImuneAInfluência	ImuneAInfluência	m	nome de classe de peça (status)	ImuneAInfluência: pronto
+CardiacArrestOnHit	ParaCoraçãoAoFerir	ParaCoraçãoAoFerir	m	nome de classe de peça (status)	ParaCoraçãoAoFerir: pronto
+CarryBonus	CargaExtra	CargaExtra	m	nome de classe de peça (status)	CargaExtra: pronto
+Chair	AssentoVivo	AssentoVivo	m	nome de classe de peça (status)	AssentoVivo: pronto
+ClearInventoryOnZoneThaw	LimpaBagagemAoDegelar	LimpaBagagemAoDegelar	m	nome de classe de peça (status)	LimpaBagagemAoDegelar: pronto
+CompanionCapacity	VagasDeCompanheiro	VagasDeCompanheiro	m	nome de classe de peça (status)	VagasDeCompanheiro: pronto
+CrossFlameOnStep	ChamaEmCruzAoPisar	ChamaEmCruzAoPisar	m	nome de classe de peça (status)	ChamaEmCruzAoPisar: pronto
+Cursed	Maldiçoado	Maldiçoado	m	nome de classe de peça (status)	Maldiçoado: pronto
+CyberneticsEffectSuppressor	SupressorDeEfeitos	SupressorDeEfeitos	m	nome de classe de peça (status)	SupressorDeEfeitos: pronto
+CyberneticsTonicDurationModifier	EsticaTônicoCibernético	EsticaTônicoCibernético	m	nome de classe de peça (status)	EsticaTônicoCibernético: pronto
+DepositCorpses	EmpilhaCadáveres	EmpilhaCadáveres	m	nome de classe de peça (status)	EmpilhaCadáveres: pronto
+DestroyMe	DestruaMe	DestruaMe	m	nome de classe de peça (status)	DestruaMe: pronto
+DiggingTool	FerramentaCavadora	FerramentaCavadora	m	nome de classe de peça (status)	FerramentaCavadora: pronto
+DischargeOnStep	DescargaAoPisar	DescargaAoPisar	m	nome de classe de peça (status)	DescargaAoPisar: pronto
+DrinkMagnifier	AumentaGole	AumentaGole	m	nome de classe de peça (status)	AumentaGole: pronto
+EjectionSeat	AssentoEjetor	AssentoEjetor	m	nome de classe de peça (status)	AssentoEjetor: pronto
+ElementalDamage	DanoElemental	DanoElemental	m	nome de classe de peça (status)	DanoElemental: pronto
+EmitGasOnHit	SoltaGásAoFerir	SoltaGásAoFerir	m	nome de classe de peça (status)	SoltaGásAoFerir: pronto
+EmitSmoke	SoltaFumaça	SoltaFumaça	m	nome de classe de peça (status)	SoltaFumaça: pronto
+FeelingOnTarget	SentidoNoAlvo	SentidoNoAlvo	m	nome de classe de peça (status)	SentidoNoAlvo: pronto
+FoliageCamouflage	CamuflagemFolhosa	CamuflagemFolhosa	m	nome de classe de peça (status)	CamuflagemFolhosa: pronto
+FollowersGetTeleport	SeguidoresTeletransportam	SeguidoresTeletransportam	m	nome de classe de peça (status)	SeguidoresTeletransportam: pronto
+FugueOnStep	FugaAoPisar	FugaAoPisar	m	nome de classe de peça (status)	FugaAoPisar: pronto
+FungalFortitude	VigorFúngico	VigorFúngico	m	nome de classe de peça (status)	VigorFúngico: pronto
+GiantHands	MãosGigantes	MãosGigantes	m	nome de classe de peça (status)	MãosGigantes: pronto
+GrandfatherHorn	ChifreAncestral	ChifreAncestral	m	nome de classe de peça (status)	ChifreAncestral: pronto
+HighBitBonus	BônusDeBitAlto	BônusDeBitAlto	m	nome de classe de peça (status)	BônusDeBitAlto: pronto
+IActivePart	PeçaAtiva	PeçaAtiva	m	nome de classe de peça (status)	PeçaAtiva: pronto
+ItemElements	ElementosDoItem	ElementosDoItem	m	nome de classe de peça (status)	ElementosDoItem: pronto
+JumpBoost	ImpulsoDeSalto	ImpulsoDeSalto	m	nome de classe de peça (status)	ImpulsoDeSalto: pronto
+LatchesOn	Engancha	Engancha	m	nome de classe de peça (status)	Engancha: pronto
+LiquidRepellent	RepeleLíquido	RepeleLíquido	m	nome de classe de peça (status)	RepeleLíquido: pronto
+MissilePerformance	DesempenhoDeProjétil	DesempenhoDeProjétil	m	nome de classe de peça (status)	DesempenhoDeProjétil: pronto
+ModAirfoil	AerofólioMod	AerofólioMod	m	nome de classe de peça (status)	AerofólioMod: pronto
+ModAntiGravity	AntiGravidadeMod	AntiGravidadeMod	m	nome de classe de peça (status)	AntiGravidadeMod: pronto
+ModCamo	CamuflagemMod	CamuflagemMod	m	nome de classe de peça (status)	CamuflagemMod: pronto
+ModDefib	DesfibriladorMod	DesfibriladorMod	m	nome de classe de peça (status)	DesfibriladorMod: pronto
+ModDesecrated	ProfanadoMod	ProfanadoMod	m	nome de classe de peça (status)	ProfanadoMod: pronto
+ModDisguise	DisfarceMod	DisfarceMod	m	nome de classe de peça (status)	DisfarceMod: pronto
+ModDrumLoaded	TamborMod	TamborMod	m	nome de classe de peça (status)	TamborMod: pronto
+ModEngraved	GravadoMod	GravadoMod	m	nome de classe de peça (status)	GravadoMod: pronto
+ModFeathered	EmplumadoMod	EmplumadoMod	m	nome de classe de peça (status)	EmplumadoMod: pronto
+ModFilters	FiltrosMod	FiltrosMod	m	nome de classe de peça (status)	FiltrosMod: pronto
+ModFlareCompensating	AntiClarãoMod	AntiClarãoMod	m	nome de classe de peça (status)	AntiClarãoMod: pronto
+ModFlexiweaved	FlexitramaMod	FlexitramaMod	m	nome de classe de peça (status)	FlexitramaMod: pronto
+ModGearbox	CaixaEngrenagemMod	CaixaEngrenagemMod	m	nome de classe de peça (status)	CaixaEngrenagemMod: pronto
+ModGesticulating	GesticulanteMod	GesticulanteMod	m	nome de classe de peça (status)	GesticulanteMod: pronto
+ModGlassArmor	ArmaduraVidroMod	ArmaduraVidroMod	m	nome de classe de peça (status)	ArmaduraVidroMod: pronto
+ModGlazed	VitrificadoMod	VitrificadoMod	m	nome de classe de peça (status)	VitrificadoMod: pronto
+ModHUD	VisorDeCampoMod	VisorDeCampoMod	m	nome de classe de peça (status)	VisorDeCampoMod: pronto
+ModHypervelocity	HiperVelocidadeMod	HiperVelocidadeMod	m	nome de classe de peça (status)	HiperVelocidadeMod: pronto
+ModIlluminated	IluminadoMod	IluminadoMod	m	nome de classe de peça (status)	IluminadoMod: pronto
+ModImprovedClairvoyance	ClarividênciaAprimorada	ClarividênciaAprimorada	m	nome de classe de peça (status)	ClarividênciaAprimorada: pronto
+ModImprovedConfusion	ConfusãoAprimorada	ConfusãoAprimorada	m	nome de classe de peça (status)	ConfusãoAprimorada: pronto
+ModImprovedElectricalGeneration	GeraçãoElétricaAprimorada	GeraçãoElétricaAprimorada	m	nome de classe de peça (status)	GeraçãoElétricaAprimorada: pronto
+ModImprovedLightManipulation	ManipulaLuzAprimorada	ManipulaLuzAprimorada	m	nome de classe de peça (status)	ManipulaLuzAprimorada: pronto
+ModImprovedTelekinesis	TelecineseAprimorada	TelecineseAprimorada	m	nome de classe de peça (status)	TelecineseAprimorada: pronto
+ModImprovedTeleportation	TeletransporteAprimorado	TeletransporteAprimorado	m	nome de classe de peça (status)	TeletransporteAprimorado: pronto
+ModImprovedTemporalFugue	FugaTemporalAprimorada	FugaTemporalAprimorada	m	nome de classe de peça (status)	FugaTemporalAprimorada: pronto
+ModInduction	InduçãoMod	InduçãoMod	m	nome de classe de peça (status)	InduçãoMod: pronto
+ModJacked	PlugadoMod	PlugadoMod	m	nome de classe de peça (status)	PlugadoMod: pronto
+ModJewelEncrusted	JoiasMod	JoiasMod	m	nome de classe de peça (status)	JoiasMod: pronto
+ModLacquered	LaqueadoMod	LaqueadoMod	m	nome de classe de peça (status)	LaqueadoMod: pronto
+ModLanterned	LanternaMod	LanternaMod	m	nome de classe de peça (status)	LanternaMod: pronto
+ModLegendary	LendárioMod	LendárioMod	m	nome de classe de peça (status)	LendárioMod: pronto
+ModMasterwork	ObraPrimaMod	ObraPrimaMod	m	nome de classe de peça (status)	ObraPrimaMod: pronto
+ModMetallized	MetalizadoMod	MetalizadoMod	m	nome de classe de peça (status)	MetalizadoMod: pronto
+ModMicroserrated	MicroSerrilhaMod	MicroSerrilhaMod	m	nome de classe de peça (status)	MicroSerrilhaMod: pronto
+ModMighty	PoderosoMod	PoderosoMod	m	nome de classe de peça (status)	PoderosoMod: pronto
+ModNanochelated	NanoquelaçãoMod	NanoquelaçãoMod	m	nome de classe de peça (status)	NanoquelaçãoMod: pronto
+ModNav	NavegaçãoMod	NavegaçãoMod	m	nome de classe de peça (status)	NavegaçãoMod: pronto
+ModNulling	AnuladorMod	AnuladorMod	m	nome de classe de peça (status)	AnuladorMod: pronto
+ModOverbuilt	ReforçoTotalMod	ReforçoTotalMod	m	nome de classe de peça (status)	ReforçoTotalMod: pronto
+ModPainted	PintadoMod	PintadoMod	m	nome de classe de peça (status)	PintadoMod: pronto
+ModPhaseConjugate	FaseConjugadaMod	FaseConjugadaMod	m	nome de classe de peça (status)	FaseConjugadaMod: pronto
+ModPiping	EncanadoMod	EncanadoMod	m	nome de classe de peça (status)	EncanadoMod: pronto
+ModPolarized	PolarizadoMod	PolarizadoMod	m	nome de classe de peça (status)	PolarizadoMod: pronto
+ModPsionic	PsiônicoMod	PsiônicoMod	m	nome de classe de peça (status)	PsiônicoMod: pronto
+ModRadioPowered	RádioAlimentadoMod	RádioAlimentadoMod	m	nome de classe de peça (status)	RádioAlimentadoMod: pronto
+ModRecycling	ReciclagemMod	ReciclagemMod	m	nome de classe de peça (status)	ReciclagemMod: pronto
+ModRefractive	RefrativoMod	RefrativoMod	m	nome de classe de peça (status)	RefrativoMod: pronto
+ModReinforced	ReforçadoMod	ReforçadoMod	m	nome de classe de peça (status)	ReforçadoMod: pronto
+ModScaled	EscamadoMod	EscamadoMod	m	nome de classe de peça (status)	EscamadoMod: pronto
+ModScoped	LunetaMod	LunetaMod	m	nome de classe de peça (status)	LunetaMod: pronto
+ModSerrated	SerrilhadoMod	SerrilhadoMod	m	nome de classe de peça (status)	SerrilhadoMod: pronto
+ModSixFingered	SeisDedosMod	SeisDedosMod	m	nome de classe de peça (status)	SeisDedosMod: pronto
+ModSlender	EsguioMod	EsguioMod	m	nome de classe de peça (status)	EsguioMod: pronto
+ModSmart	ArmaEspertaMod	ArmaEspertaMod	m	nome de classe de peça (status)	ArmaEspertaMod: pronto
+ModSnailEncrusted	CaramujoMod	CaramujoMod	m	nome de classe de peça (status)	CaramujoMod: pronto
+ModSuspensor	SuspensorMod	SuspensorMod	m	nome de classe de peça (status)	SuspensorMod: pronto
+ModTransmuteOnHit	TransmutaAoFerirMod	TransmutaAoFerirMod	m	nome de classe de peça (status)	TransmutaAoFerirMod: pronto
+ModTwoFaced	DuasCarasMod	DuasCarasMod	m	nome de classe de peça (status)	DuasCarasMod: pronto
+ModUrbanCamo	CamuflagemUrbanaMod	CamuflagemUrbanaMod	m	nome de classe de peça (status)	CamuflagemUrbanaMod: pronto
+ModWillowy	SalgueiroMod	SalgueiroMod	m	nome de classe de peça (status)	SalgueiroMod: pronto
+ModWooly	LanosoMod	LanosoMod	m	nome de classe de peça (status)	LanosoMod: pronto
+MutationOnEquip	MutaAoTrajar	MutaAoTrajar	m	nome de classe de peça (status)	MutaAoTrajar: pronto
+NoKnockdown	NãoDerruba	NãoDerruba	m	nome de classe de peça (status)	NãoDerruba: pronto
+PhaseOnSlam	FaseAoEsmagar	FaseAoEsmagar	m	nome de classe de peça (status)	FaseAoEsmagar: pronto
+Pounder	Socador	Socador	m	nome de classe de peça (status)	Socador: pronto
+PsychicMeridian	MeridianoPsíquico	MeridianoPsíquico	m	nome de classe de peça (status)	MeridianoPsíquico: pronto
+QuickenMind	AceleraMente	AceleraMente	m	nome de classe de peça (status)	AceleraMente: pronto
+ReflectDamage	RebateDano	RebateDano	m	nome de classe de peça (status)	RebateDano: pronto
+RocketSkates	PatinsFoguete	PatinsFoguete	m	nome de classe de peça (status)	PatinsFoguete: pronto
+SapChargeOnHit	SugaCargaAoFerir	SugaCargaAoFerir	m	nome de classe de peça (status)	SugaCargaAoFerir: pronto
+SaveModifier	ModificaTeste	ModificaTeste	m	nome de classe de peça (status)	ModificaTeste: pronto
+SaveModifiers	ModificaTestes	ModificaTestes	m	nome de classe de peça (status)	ModificaTestes: pronto
+SkillOnEquip	PeríciaAoTrajar	PeríciaAoTrajar	m	nome de classe de peça (status)	PeríciaAoTrajar: pronto
+SwapOnHit	TrocaAoFerir	TrocaAoFerir	m	nome de classe de peça (status)	TrocaAoFerir: pronto
+TrashOracle	OráculoDoLixo	OráculoDoLixo	m	nome de classe de peça (status)	OráculoDoLixo: pronto
+UrbanCamouflage	CamuflagemUrbana	CamuflagemUrbana	m	nome de classe de peça (status)	CamuflagemUrbana: pronto
+VampiricWeapon	ArmaVampírica	ArmaVampírica	m	nome de classe de peça (status)	ArmaVampírica: pronto
+WaterRitualDiscount	DescontoRitualÁgua	DescontoRitualÁgua	m	nome de classe de peça (status)	DescontoRitualÁgua: pronto

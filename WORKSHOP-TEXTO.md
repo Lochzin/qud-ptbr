@@ -21,7 +21,7 @@ Tradução completa do Caves of Qud para o português do Brasil: menus, itens, c
 
 [h2]O que está incluído[/h2]
 [list]
-[*] Mais de 99% dos textos traduzidos (interface, criaturas, itens, missões, diálogos), além de textos escritos direto no código do jogo (combate, diário, categorias do inventário).
+[*] Todos os textos dos arquivos do jogo traduzidos (interface, criaturas, itens, missões, diálogos), além de cerca de 850 frases escritas direto no código (combate, diário, categorias do inventário).
 [*] Gramática em português: concordância de gênero e número, contrações (da, no, pelo, à), verbos conjugados, artigos e pronomes.
 [*] Textos procedurais (HistorySpice): culinária, lendas, vilas e lápides, em português.
 [*] [b]Livros da biblioteca em português[/b]: os livros gerados pelo jogo (estantes, tatuagens, trechos legíveis) são montados a partir de textos em português de época: Livro de Esopo (séc. XV), Cantigas de Santa Maria, Fernão Lopes, Camões, Vieira e outros. O texto é aleatório e a grafia antiga é proposital.
@@ -42,6 +42,40 @@ Tradução completa do Caves of Qud para o português do Brasil: menus, itens, c
 Encontrou um erro ou uma tradução que pode melhorar? Poste na aba [b]Discussões[/b] desta página do Workshop, nos tópicos "Bugs" ou "Melhorias de tradução" (de preferência com um print).
 
 Feito por Lochzin.
+```
+
+## Changelist (versão 0.3.11e)
+
+```
+[b]0.3.11[/b]
+[list]
+[*] Pronomes em português: a escolha de pronomes e as criaturas "ela/ele/elu" saem em português (dele/dela, deus, senhor, filho...).
+[*] Datas: "Em 13º de Nivvun Ut" (antes "No 13º de…").
+[*] Descrição do golem da Ascensão traduzida: todos os textos dos arquivos do jogo estão em português.
+[*] Cerca de 320 frases novas escritas no código do jogo (avisos, estados como paralisado e adormecido, mutações, cibernética, diário, comércio, tela de status, mortes). Total: cerca de 850.
+[*] Nomes criativos de tecnologia e criaturas: status do Techscan (BombaTérmica, RumoBússola, TecnoVarredura...), eletrófugo, agolmosca, penhascudo, brocabô, hircão, Nuke-de-Mão, Arrivário, Artífice e outros. O original aparece no hover.
+[/list]
+
+[b]0.3.10[/b]
+[list]
+[*] Os 46 "segredos" da Ruína da Casa Isner traduzidos.
+[*] Hidroberço, nanogume, azougado e Histografonomicon; status do Techscan com nomes criativos.
+[*] Mais 75 frases do código (avisos, seguidores, ganhos de atributo, confirmações, "Você viajou até…").
+[/list]
+
+[b]0.3.9[/b]
+[list]
+[*] Livros da biblioteca em português: gerados a partir de textos de época (Livro de Esopo, Cantigas de Santa Maria, Fernão Lopes, Camões, Vieira, Bernardim, Gil Vicente, Augusto dos Anjos, Pessoa) e do próprio texto do jogo. A grafia antiga é proposital.
+[*] Modo comparar: aviso de que o texto gerado não tem original. Títulos de livro sem "de/e/que" soltos no começo ou no fim.
+[/list]
+
+[b]0.3.8[/b]
+[list]
+[*] Verbos de combate conjugados em português (acerta, erra, esquiva...) e frases de combate traduzidas.
+[*] Textos escritos direto no código do jogo: categorias do inventário, diário, "dracma", mensagens avulsas.
+[*] Nomes: canossalgue e pedra de sal; fala da Yrame corrigida.
+[*] Modo comparar: sublinhado do original de volta; descrições longas de itens e criaturas com o original embaixo.
+[/list]
 ```
 
 ## Changelist (versão 0.3.7)
@@ -121,7 +155,7 @@ A Brazilian Portuguese translation of Caves of Qud: menus, items, creatures, que
 
 [h2]What is included[/h2]
 [list]
-[*] Over 99% of the text translated (interface, creatures, items, quests, dialogue), plus text hard-coded in the game (combat, journal, inventory categories).
+[*] All text in the game's files translated (interface, creatures, items, quests, dialogue), plus about 850 phrases written directly in the code (combat, journal, inventory categories).
 [*] Portuguese grammar: gender and number agreement, contractions (da, no, pelo, à), conjugated verbs, articles and pronouns.
 [*] Procedural text (HistorySpice): cooking, legends, villages and tombstones, in Portuguese.
 [*] [b]Library books in Portuguese[/b]: the books the game generates (shelves, tattoos, legible excerpts) are built from period Portuguese texts: Livro de Esopo (15th c.), Cantigas de Santa Maria, Fernão Lopes, Camões, Vieira and others. The text is random and the old spelling is intentional.
@@ -142,6 +176,40 @@ A Brazilian Portuguese translation of Caves of Qud: menus, items, creatures, que
 Found a bug or a translation that could be better? Post it in the [b]Discussions[/b] tab of this Workshop page, in the "Bugs" or "Translation improvements" threads (a screenshot helps).
 
 Made by Lochzin.
+```
+
+## Changelist (version 0.3.11e)
+
+```
+[b]0.3.11[/b]
+[list]
+[*] Portuguese pronouns: pronoun choice and "she/he/they" creatures appear in Portuguese (dele/dela, deus, senhor, filho...).
+[*] Dates: "Em 13º de Nivvun Ut" (was "No 13º de…").
+[*] Description of the Ascension golem translated: all text in the game's files is in Portuguese.
+[*] About 320 new phrases written in the game's code (warnings, states like paralyzed and asleep, mutations, cybernetics, journal, trade, status screen, deaths). Total: about 850.
+[*] Creative names for technology and creatures: Techscan statuses (BombaTérmica, RumoBússola, TecnoVarredura...), eletrófugo, agolmosca, penhascudo, brocabô, hircão, Nuke-de-Mão, Arrivário, Artífice and others. The original shows on hover.
+[/list]
+
+[b]0.3.10[/b]
+[list]
+[*] The 46 "secrets" of the Ruin of House Isner translated.
+[*] Hidroberço, nanogume, azougado and Histografonomicon; Techscan statuses with creative names.
+[*] 75 more phrases from the code (warnings, followers, attribute gains, confirmations, "Você viajou até…").
+[/list]
+
+[b]0.3.9[/b]
+[list]
+[*] Library books in Portuguese: generated from period texts (Livro de Esopo, Cantigas de Santa Maria, Fernão Lopes, Camões, Vieira, Bernardim, Gil Vicente, Augusto dos Anjos, Pessoa) and the game's own text. The old spelling is intentional.
+[*] Compare mode: notice that generated text has no original. Book titles no longer start or end with stray "de/e/que".
+[/list]
+
+[b]0.3.8[/b]
+[list]
+[*] Conjugated combat verbs in Portuguese (acerta, erra, esquiva...) and translated combat sentences.
+[*] Text written directly in the game's code: inventory categories, journal, "dracma", stray messages.
+[*] Names: canossalgue and pedra de sal; Yrame's line fixed.
+[*] Compare mode: underline of the original is back; long item and creature descriptions show the original below.
+[/list]
 ```
 
 ## Changelist (version 0.3.7)
@@ -296,11 +364,13 @@ Spotted an odd translation, a better term or an agreement error? Suggest it here
 [/list]
 ```
 
-# Nota de alteração para o upload da 0.3.11c (campo "change note")
+# Nota de alteração para o upload da 0.3.11e (campo "change note")
 
 ```
-[b]0.3.11c[/b]
+[b]0.3.11e[/b]
 [list]
+[*] [b]Datas[/b]: "Em 13º de Nivvun Ut" (antes "No 13º de…").
+[*] Golem da Ascensão: descrição traduzida; todos os textos dos arquivos do jogo estão em português.
 [*] [b]Pronomes em português[/b]: a escolha de pronomes e as criaturas "ela/ele/elu" agora saem em português (dele/dela, deus, senhor, filho...).
 [*] [b]Casa Isner[/b]: os 46 "segredos" da Ruína da Casa Isner traduzidos.
 [*] [b]Mais textos do código[/b]: cerca de 400 frases novas (avisos, estados como paralisado e adormecido, mutações, cibernética, diário, comércio, tela de status, mortes).
@@ -310,11 +380,13 @@ Spotted an odd translation, a better term or an agreement error? Suggest it here
 [/list]
 ```
 
-# Change note for the 0.3.11c upload
+# Change note for the 0.3.11e upload
 
 ```
-[b]0.3.11c[/b]
+[b]0.3.11e[/b]
 [list]
+[*] [b]Dates[/b]: "Em 13º de Nivvun Ut" (was "No 13º de…").
+[*] Ascension golem: description translated; all text in the game's files is in Portuguese.
 [*] [b]Portuguese pronouns[/b]: pronoun choice and "she/he/they" creatures now appear in Portuguese (dele/dela, deus, senhor, filho...).
 [*] [b]House Isner[/b]: the 46 "secrets" of the Ruin of House Isner are translated.
 [*] [b]More hard-coded text[/b]: about 400 new phrases (warnings, states like paralyzed and asleep, mutations, cybernetics, journal, trade, status screen, deaths).

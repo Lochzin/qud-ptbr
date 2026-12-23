@@ -201,7 +201,7 @@
   <string Context="Core No Companions Nearby" ID="None of your companions are nearby.">Nenhum de seus companheiros está por perto.</string>
   <string Context="Core Companions Which" ID="Interact with which companion?">Interagir com qual companheiro?</string>
   <string Context="Core AbandonHope DeathReason" ID="You abandoned all hope.">Você abandonou toda a esperança.</string>
-  <string Context="Core AbandonHope Accomplishment" ID="On the =day= of =month=, you abandoned all hope.">No =day= de =month=, você abandonou toda a esperança.</string>
+  <string Context="Core AbandonHope Accomplishment" ID="On the =day= of =month=, you abandoned all hope.">Em =day= de =month=, você abandonou toda a esperança.</string>
   <string Context="Core LostSightOf" ID="You have lost sight of =object.the.name=.">Você perdeu =object.the.name= de vista.</string>
   <string Context="MarkOfDeathSecret" ID="The lost Mark of Death from the late sultanate was =MarkOfDeath=.">A Marca da Morte perdida do finado sultanato era =MarkOfDeath=.</string>
   <string Context="Core MarkOfDeathReveal" ID="You recover the Mark of Death of the late sultanate.">Você recupera a Marca da Morte do finado sultanato.</string>

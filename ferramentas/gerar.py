@@ -14,7 +14,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import MOD, TRABALHO, RAIZ, MARCA
 from validar import valida
 
-VERSAO = "0.3.11c"  # exibida; o manifest só aceita números: letra a=1, b=2...
+VERSAO = "0.3.11e"  # exibida; o manifest só aceita números: letra a=1, b=2...
 
 
 def versao_numerica(v):

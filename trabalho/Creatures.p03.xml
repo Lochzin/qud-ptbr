@@ -881,7 +881,7 @@
   </object>
   <object Name="BaseVehicleGolem" Load="Merge">
     <part Name="Render" DisplayName="golem" />
-    <part Name="Description" Short="▶Magnetized clay is knit together by circuitry that traces colossal and familiar features: =body.features=. A bright mixture of primordial soup and =catalyst= courses through =pronouns.possessive= glass arteries, and in its soft light =pronouns.possessive= posture evokes the presence of =atzmus.creature.an=. Diamondlike metachrome limbs are sculpted in the way of =armament.skill.snippet=, and in a position of prominence on =pronouns.possessive= body, =pronouns.subjective= =verb:bear:afterpronoun= the sacred amulet of =hamsa.an=." />
+    <part Name="Description" Short="Argila magnetizada é tecida por circuitos que traçam feições colossais e familiares: =body.features=. Uma mistura brilhante de sopa primordial e =catalyst= corre pelas artérias de vidro =pronouns.possessive=, e, em sua luz suave, a postura =pronouns.possessive= evoca a presença de =atzmus.creature.an=. Membros de metacromo adamantino foram esculpidos à maneira de =armament.skill.snippet=, e, em posição de destaque no corpo =pronouns.possessive=, =pronouns.subjective= =verb:ostentar:afterpronoun= o amuleto sagrado de =hamsa.an=." />
   </object>
   <object Name="Antelope Golem" Load="Merge">
     <part Name="Render" DisplayName="golem de antílope" />

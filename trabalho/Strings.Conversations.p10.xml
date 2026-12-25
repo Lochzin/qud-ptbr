@@ -456,7 +456,7 @@ Preciso entrar na Tumba dos Devoradores.
   <string Context="Conversation Zothom.ZothomLovesMopango.Text" ID="Mopango are plated, digging creatures whose armor scales glow a pale white. They are contemplative, sociable, and mostly peaceful. They commune with ancient objects, which is why a coterie of their kind lives in the Tomb of the Eaters.&#10;&#10;They are patient even with rough-hewn wanderers such as we, but it's still not best to ask one to explain eir credo.">
 Os mopango são criaturas encouraçadas e escavadoras, cujas escamas de armadura brilham num branco pálido. São contemplativos, sociáveis e, em sua maioria, pacíficos. Comungam com objetos antigos, e é por isso que um grupo deles vive na Tumba dos Devoradores.
 
-São pacientes até com andarilhos toscos como nós, mas ainda assim não convém pedir a um deles que explique o credo delu.
+São pacientes até com andarilhos toscos como nós, mas ainda assim não convém pedir a um deles que explique o credo dele.
   </string>
   <string Context="Conversation Zothom.ZothomLovesMopango.PangoQuestChoice.Text" ID="I'd like to meet these mopango.">
 Gostaria de conhecer esses mopango.
@@ -620,7 +620,7 @@ Algo o incomoda?
 Suponho que vou embora, então.
   </string>
   <string Context="Conversation Sixshrew.Introduction.Text" ID="I am Sixshrew, a merchant from the Consortium of Phyta disinclined to waste xyr time on talkative strangers.&#10;&#10;I sell things, and you can buy them. I would in fact strongly encourage you to buy them, or be on your way.">
-Sou Sixshrew, mercadore do Consórcio de Phyta, sem disposição de desperdiçar o tempo dile com estranhos tagarelas.
+Sou Sixshrew, mercador do Consórcio de Phyta, sem disposição de desperdiçar o tempo dele com estranhos tagarelas.
 
 Eu vendo coisas, e você pode comprá-las. Aliás, eu o aconselho fortemente a comprá-las, ou seguir seu caminho.
   </string>

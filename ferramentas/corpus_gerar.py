@@ -58,6 +58,8 @@ RE_TAG = re.compile(r"<[^\s>]*?>")
 RE_COR = re.compile(r"\{\{[^|{}]*\|([^{}]*)\}\}")  # {{W|texto}} -> texto
 RE_DOIS = re.compile(r"\[\[.*?\]\]", re.S)         # [[ ... ]] = ignorar (marcador do gerador do jogo)
 
+RE_NEUTRO = re.compile(r"\b(elu|elus|delu|delus|ile|iles|dile|diles|ilu|ilus|dilu|dilus|mesme|mesmes)\b", re.I)
+
 def limpa_jogo_linha(s):
     s = html.unescape(s)
     s = RE_DOIS.sub(" ", s)
@@ -74,6 +76,8 @@ def frases_jogo(textos, min_palavras=6):
     for bruto in textos:
         for linha in re.split(r"[\r\n]+", bruto):
             l = limpa_jogo_linha(linha)
+            if RE_NEUTRO.search(l):
+                continue                                      # sem pronome neutro nos livros (decisao do autor)
             if len(l.split()) < min_palavras:
                 continue
             if re.search(r"[={}~|<>\\\[\]_@#]|\bCmd[A-Z]|\bUI:", l):

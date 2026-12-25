@@ -38,6 +38,12 @@ Tradução completa do Caves of Qud para o português do Brasil: menus, itens, c
 [*] Não é possível trocar de idioma sem reiniciar o jogo.
 [/list]
 
+[h2]Aviso importante: gramática e pronomes[/h2]
+[b]ESTA TRADUÇÃO NÃO USA PRONOMES NEUTROS[/b] (elu, delu, ile, ilu, "todes", "amigue" e similares). Ela segue [b]estritamente as regras da língua portuguesa[/b] (norma-padrão): masculino genérico, concordância de gênero e número, contrações e conjugação verbal corretas. Os pronomes e conjuntos "neutros" que o jogo oferece em inglês aparecem aqui na forma padrão do português. Essa é uma decisão do autor e não vai mudar. [i]Única exceção:[/i] uma cena de um NPC (Agyra) cuja piada é justamente o pronome neutro, mantida como no original.
+
+[h2]DLCs[/h2]
+Quer a tradução das DLCs (expansões)? [b]Se pedirem, eu faço.[/b] Deixe seu pedido na aba [b]Discussões[/b] desta página ou nos comentários.
+
 [h2]Bugs e sugestões[/h2]
 Encontrou um erro ou uma tradução que pode melhorar? Poste na aba [b]Discussões[/b] desta página do Workshop, nos tópicos "Bugs" ou "Melhorias de tradução" (de preferência com um print).
 
@@ -171,6 +177,12 @@ A Brazilian Portuguese translation of Caves of Qud: menus, items, creatures, que
 [*] The name hover works on titles, menus and names, not yet inside long descriptions.
 [*] Switching language requires a restart (game limitation).
 [/list]
+
+[h2]Important notice: grammar and pronouns[/h2]
+[b]THIS TRANSLATION DOES NOT USE NEUTRAL PRONOUNS[/b] (elu, delu, ile, ilu, "todes", "amigue" and the like). It follows [b]the rules of the Portuguese language strictly[/b] (standard norm): generic masculine, correct gender and number agreement, contractions and verb conjugation. The "neutral" pronouns and pronoun sets the game offers in English appear here in standard Portuguese form. This is the author's decision and it will not change. [i]Only exception:[/i] one NPC scene (Agyra) whose joke is precisely the neutral pronoun, kept as in the original.
+
+[h2]DLCs[/h2]
+Want the DLCs (expansions) translated? [b]If you ask, I will do it.[/b] Leave your request in the [b]Discussions[/b] tab of this page or in the comments.
 
 [h2]Bugs and suggestions[/h2]
 Found a bug or a translation that could be better? Post it in the [b]Discussions[/b] tab of this Workshop page, in the "Bugs" or "Translation improvements" threads (a screenshot helps).

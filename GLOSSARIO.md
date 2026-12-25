@@ -116,7 +116,7 @@ A tabela oficial é `propostas/qud-regras-nomes.md` (aprovada pela gerente). Use
 | tooltip / bump attack / keybind / build | dica / ataque de esbarrão / atalho / montagem | |
 | unaccrete | desagregar-se | |
 | Live and drink. | Viva e beba. | Resheph usa "tu": "VIVE E SORVE" |
-| neopronomes sie/hir, xe/xem, ze/zir | elu/delu, ile/dile, ilu/dilu | conjuntos neutros usados no Brasil, um para cada |
+| neopronomes sie/hir, xe/xem, ze/zir | ele/dele (masculino padrão) | DECISÃO DO AUTOR: a tradução NÃO usa pronomes neutros (elu, ile, ilu, -e/-u neutros); segue as regras do português. Única exceção: a cena da Agyra (piada sobre o pronome neutro), mantida como no original |
 
 ## Verbos soltos e gramática (FASE2)
 

@@ -72,3 +72,4 @@ CORREÇÃO DO ESQUEMA (2026-12-19): o 3º número sobe a cada atualização pequ
 - 0.3.11b — triagem de ~750 candidatos de C#: ~320 fixos visíveis traduzidos (total 847), internos/erros/IA deixados em inglês (ver fixos-codigo.md)
 - 0.3.11d — datas: "Em 13º de Nivvun Ut" (antes "No 13º de…"): as 12 frases "No =day= de/do" viraram "Em =day= de/do"; o "º" do dia continua (PosOrdinal inalterado).
 - 0.3.11e — Creatures.p03 linha 884 (descrição do golem da Ascensão) traduzida com as mesmas variáveis do golem de HiddenObjects: último texto de XML que faltava.
+- 0.3.11f — sem pronome neutro (decisão do autor): PronounSets.xml, Genders.xml e PosPronomes.cs → masculino padrão; falas de NPCs p10/p11 corrigidas; ÚNICA exceção mantida: a cena da Agyra (p10), cuja piada é o próprio pronome neutro ("Elu, elu, delu…"); corpus de livros sem formas neutras (filtro RE_NEUTRO); glossário atualizado.

@@ -227,7 +227,7 @@ Pois bem, suponho que não tenho discernimento algum para =ifplayerplural:vós:t
 Viva e beba, vigia.
   </string>
   <string Context="Conversation Doyoba.Commune.Text" ID="{{emote|*Doyoba's face scrunches in pain as ey communes with the device, before finally pushing it back into your grasp*}}&#10;&#10;By her light, that was unpleasant. How it twisted and turned, leading me to visions of Nacham's past, scraps and flashes. I can discern only glimpses of significance. Once a creator, an innovator. Can these parts of itself return intact, under the device's influence? An thou sendest void away, hast thou lost a part of thee?">
-{{emote|*O rosto de Doyoba se contorce de dor enquanto elu comunga com o dispositivo, até finalmente o empurrar de volta para suas mãos*}}
+{{emote|*O rosto de Doyoba se contorce de dor enquanto ele comunga com o dispositivo, até finalmente o empurrar de volta para suas mãos*}}
 
 Por Sua luz, isso foi desagradável. Como ele se torceu e se retorceu, levando-me a visões do passado de Nacham, farrapos e lampejos. Só consigo discernir vislumbres de significado. Outrora um criador, um inovador. Poderiam essas partes de si voltar intactas, sob a influência do dispositivo? Se mandas o vazio embora, perdeste uma parte de ti?
   </string>
@@ -319,7 +319,7 @@ Ah, pena.
 Viva e beba, vigia.
   </string>
   <string Context="Conversation Dadogom.Commune.Text" ID="{{emote|*Dadogom is still for a while, and you can see no expression on eir face. At last, ey returns the device.*}}&#10;&#10;Unique. Puzzling, but clear. Painfully illuminating.&#10;&#10;Grant this to Va'am and it shall become as 'twere once: still stalwart, but confined to a crawl no longer. At least, so I believe. Communion and certainty share no blood.">
-{{emote|*Dadogom fica imóvel por um tempo, e você não vê expressão alguma no rosto delu. Por fim, elu devolve o dispositivo.*}}
+{{emote|*Dadogom fica imóvel por um tempo, e você não vê expressão alguma no rosto dele. Por fim, ele devolve o dispositivo.*}}
 
 Único. Intrigante, mas claro. Dolorosamente esclarecedor.
 
@@ -426,7 +426,7 @@ Hm. Fico a me perguntar sobre =ifplayerplural:a vossa:a tua= decisão.
 Viva e beba, vigia.
   </string>
   <string Context="Conversation Gyamyo.Commune.Text" ID="{{emote|*Gyamyo moves little during communion, but shivers and twitches from time to time. After a minute or so, ey returns the device to you.*}}&#10;&#10;I am shaken. No doubt my journey wast shallow compared to Lebah's dive. But now, by my troth I say: Kah hath ever been a being of motion. Swift, kinetic, and elegant. No doubt 'twould be so if freed by yon device.">
-{{emote|*Gyamyo se move pouco durante a comunhão, mas estremece e se contrai de vez em quando. Após cerca de um minuto, elu devolve o dispositivo a você.*}}
+{{emote|*Gyamyo se move pouco durante a comunhão, mas estremece e se contrai de vez em quando. Após cerca de um minuto, ele devolve o dispositivo a você.*}}
 
 Estou abalado. Sem dúvida minha jornada foi rasa comparada ao mergulho de Lebah. Mas agora, por minha fé, digo: Kah sempre foi um ser de movimento. Veloz, cinético e elegante. Sem dúvida seria assim se libertado por aquele dispositivo.
   </string>

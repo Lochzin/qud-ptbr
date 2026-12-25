@@ -15,7 +15,7 @@ namespace QudPTBR
     {
         const string Fem = "ela/ela/dela/dela/ela mesma/mulher/menina/amiga/filha/irmã/mãe";
         const string Masc = "ele/ele/dele/dele/ele mesmo/homem/menino/amigo/filho/irmão/pai";
-        const string Elu = "elu/elu/delu/delu/elu mesme/pessoa/criança/amigue/filhe/irmane/genitor";
+        const string Elu = "ele/ele/dele/dele/ele mesmo/homem/criança/amigo/filho/irmão/genitor";
         const string Eles = "eles/eles/deles/deles/eles mesmos/pessoas/crianças/amigos/crianças/irmãos/genitores";
 
         static readonly Dictionary<string, string> Termos = new Dictionary<string, string>
@@ -23,7 +23,7 @@ namespace QudPTBR
             { "god", "deus" }, { "goddess", "deusa" }, { "godling", "deusinho" }, { "lord", "senhor" }, { "lady", "senhora" },
             { "son", "filho" }, { "daughter", "filha" }, { "brother", "irmão" }, { "sister", "irmã" }, { "father", "pai" }, { "mother", "mãe" },
             { "man", "homem" }, { "woman", "mulher" }, { "boy", "menino" }, { "girl", "menina" }, { "friend", "amigo" }, { "human", "pessoa" }, { "child", "criança" },
-            { "sib", "irmane" }, { "progenitor", "genitor" }, { "sibling", "irmane" }, { "parent", "genitor" }
+            { "sib", "irmão" }, { "progenitor", "genitor" }, { "sibling", "irmão" }, { "parent", "genitor" }
         };
 
         // devolve a especificação PT, ou null se o nome não for um conjunto inglês conhecido
